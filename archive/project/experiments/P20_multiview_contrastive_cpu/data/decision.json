@@ -1,0 +1,69 @@
+{
+  "status": "STOP",
+  "checks": {
+    "train_multi_coverage": true,
+    "val_multi_coverage": true,
+    "confirmation_size": true,
+    "paired_R1_gain_over_C1": true,
+    "3_seed_direction": true,
+    "noncollapse": true,
+    "property_guard": true,
+    "structural_increment_beyond_composition": false,
+    "dual_target_generation_support_confirmed": false
+  },
+  "property_relative_changes": {
+    "formation_energy_per_atom": -0.02412018911467595,
+    "band_gap": -0.0006501442673404467
+  },
+  "primary": {
+    "r1": {
+      "delta": 44.07407407407406,
+      "ci95": [
+        39.70185185185184,
+        48.74074074074074
+      ],
+      "groups": 225
+    },
+    "hard_r1": {
+      "delta": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "groups": 2
+    },
+    "eform_abs": {
+      "delta": -0.009744311902258133,
+      "ci95": [
+        -0.017172884066347725,
+        -0.002336086408959499
+      ],
+      "groups": 225
+    },
+    "bandgap_abs": {
+      "delta": -0.0005088468392689949,
+      "ci95": [
+        -0.011920966539118021,
+        0.010712203620760535
+      ],
+      "groups": 225
+    },
+    "positive": {
+      "delta": 0.08312912415575097,
+      "ci95": [
+        0.07025209853770556,
+        0.09673938562527848
+      ],
+      "groups": 225
+    },
+    "per_seed_r1": [
+      48.888888888888886,
+      42.44444444444444,
+      40.888888888888886
+    ]
+  },
+  "chemistry_only_r1": 100.0,
+  "same_formula_val_pairs": 0,
+  "accelerator_hours": 0,
+  "end_to_end_independent_gain_over_AR_augmentation": null
+}

@@ -1,0 +1,25 @@
+{
+  "status": "STOP",
+  "checks": {
+    "parser": true,
+    "causal": true,
+    "CPU_cost": true,
+    "masked_endpoint_gain": false
+  },
+  "primary": {
+    "ce_nats": {
+      "estimate": -0.3343933735340567,
+      "lo": -0.38956776152975636,
+      "hi": -0.2804491208777732,
+      "groups": 238
+    },
+    "accuracy_pp": {
+      "estimate": 2.840896345250401,
+      "lo": 2.2305860628091962,
+      "hi": 3.4520262684640133,
+      "groups": 238
+    },
+    "n_role_pairs": 238
+  },
+  "authorized_gpu": false
+}

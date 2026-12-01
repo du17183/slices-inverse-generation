@@ -1,0 +1,216 @@
+{
+  "source_inputs": [
+    {
+      "formula": "Si",
+      "raw_cif_sha256": "7c36fbef49042c6a927e915238d1eb741ebc85d724007482bc0aec47fb672cf9",
+      "standardization_only_periodic_wrap_check": true
+    },
+    {
+      "formula": "NaCl",
+      "raw_cif_sha256": "0f9dd590521373742634317f0242fc559e7999857c25412d93135e6516e2c468",
+      "standardization_only_periodic_wrap_check": true
+    },
+    {
+      "formula": "BaS",
+      "raw_cif_sha256": "5c51be1eb2e0d1624c3d2c58d17868e496f0e65e74cfe0e8993855cb50a7ba4f",
+      "standardization_only_periodic_wrap_check": true
+    },
+    {
+      "formula": "AgS",
+      "raw_cif_sha256": "58c7de925f10fe8209e553f2cebae66bcf7ae8d7eb581da88b02bad74a67f90f",
+      "standardization_only_periodic_wrap_check": true
+    }
+  ],
+  "jobs": [
+    {
+      "id": "Si_representative_path",
+      "verified": true,
+      "success": true
+    },
+    {
+      "id": "BaS_uniform_1",
+      "verified": true,
+      "success": true
+    },
+    {
+      "id": "BaS_uniform_2",
+      "verified": true,
+      "success": true
+    },
+    {
+      "id": "NaCl_uniform_1",
+      "verified": true,
+      "success": true
+    },
+    {
+      "id": "NaCl_uniform_2",
+      "verified": true,
+      "success": true
+    },
+    {
+      "id": "Si_uniform_1",
+      "verified": true,
+      "success": true
+    },
+    {
+      "id": "Si_uniform_2",
+      "verified": true,
+      "success": true
+    },
+    {
+      "id": "BaS_cell_ions",
+      "verified": true,
+      "success": true
+    },
+    {
+      "id": "BaS_cutoff_lattice_probe",
+      "verified": true,
+      "success": true
+    },
+    {
+      "id": "NaCl_cell_ions",
+      "verified": true,
+      "success": true
+    },
+    {
+      "id": "NaCl_cutoff_lattice_probe",
+      "verified": true,
+      "success": true
+    },
+    {
+      "id": "Si_cell_ions",
+      "verified": true,
+      "success": true
+    },
+    {
+      "id": "Si_cutoff_lattice_probe",
+      "verified": true,
+      "success": true
+    },
+    {
+      "id": "AgS_cutoff_120",
+      "verified": true,
+      "success": false
+    },
+    {
+      "id": "AgS_cutoff_base",
+      "verified": true,
+      "success": true
+    },
+    {
+      "id": "AgS_init_none",
+      "verified": true,
+      "success": true
+    },
+    {
+      "id": "AgS_init_parallel",
+      "verified": true,
+      "success": true
+    },
+    {
+      "id": "AgS_init_staggered",
+      "verified": true,
+      "success": true
+    },
+    {
+      "id": "AgS_mpi_pool8_anchor",
+      "verified": true,
+      "success": true
+    },
+    {
+      "id": "BaS_cutoff_120",
+      "verified": true,
+      "success": true
+    },
+    {
+      "id": "BaS_cutoff_base",
+      "verified": true,
+      "success": true
+    },
+    {
+      "id": "BaS_final",
+      "verified": true,
+      "success": true
+    },
+    {
+      "id": "BaS_init_none",
+      "verified": true,
+      "success": true
+    },
+    {
+      "id": "BaS_kpoint_dense",
+      "verified": true,
+      "success": true
+    },
+    {
+      "id": "NaCl_cutoff_120",
+      "verified": true,
+      "success": true
+    },
+    {
+      "id": "NaCl_cutoff_base",
+      "verified": true,
+      "success": true
+    },
+    {
+      "id": "NaCl_final",
+      "verified": true,
+      "success": true
+    },
+    {
+      "id": "NaCl_init_none",
+      "verified": true,
+      "success": true
+    },
+    {
+      "id": "NaCl_kpoint_dense",
+      "verified": true,
+      "success": true
+    },
+    {
+      "id": "Si_bench1",
+      "verified": true,
+      "success": true
+    },
+    {
+      "id": "Si_bench2",
+      "verified": true,
+      "success": true
+    },
+    {
+      "id": "Si_bench4",
+      "verified": true,
+      "success": true
+    },
+    {
+      "id": "Si_bench8",
+      "verified": true,
+      "success": true
+    },
+    {
+      "id": "Si_cutoff_120",
+      "verified": true,
+      "success": true
+    },
+    {
+      "id": "Si_cutoff_base",
+      "verified": true,
+      "success": true
+    },
+    {
+      "id": "Si_final",
+      "verified": true,
+      "success": true
+    },
+    {
+      "id": "Si_init_none",
+      "verified": true,
+      "success": true
+    },
+    {
+      "id": "Si_kpoint_dense",
+      "verified": true,
+      "success": true
+    }
+  ]
+}

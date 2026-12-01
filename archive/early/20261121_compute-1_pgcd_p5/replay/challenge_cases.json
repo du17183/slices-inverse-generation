@@ -1,0 +1,122 @@
+[
+  {
+    "name": "too few future cycles",
+    "prefix": "",
+    "horizon": 7,
+    "proposed": "Si",
+    "grammar_admitted": true,
+    "M1_certificate": null,
+    "RAPG_certificate": "CYCLE_DEFICIT",
+    "can_EOS": false,
+    "phase": "header",
+    "ordinary_cycles": 0
+  },
+  {
+    "name": "coverage and cycles cannot be attained together",
+    "prefix": "Si Si Si",
+    "horizon": 13,
+    "proposed": "Si",
+    "grammar_admitted": true,
+    "M1_certificate": null,
+    "RAPG_certificate": "JOINT_CYCLE_COVERAGE",
+    "can_EOS": false,
+    "phase": "atoms",
+    "ordinary_cycles": 0
+  },
+  {
+    "name": "two future masks needed",
+    "prefix": "Si Si Si Si 0 1 ooo 0 2 ooo 0 3 ooo 1 2 ooo 1 3 ooo 2 3",
+    "horizon": 25,
+    "proposed": "ooo",
+    "grammar_admitted": true,
+    "M1_certificate": null,
+    "RAPG_certificate": "AXIS_PATTERN_DEFICIT",
+    "can_EOS": false,
+    "phase": "label",
+    "ordinary_cycles": 2
+  },
+  {
+    "name": "no reference for atom index 20",
+    "prefix": "Si Si Si Si Si Si Si Si Si Si Si Si Si Si Si Si Si Si Si Si",
+    "horizon": 415,
+    "proposed": "Si",
+    "grammar_admitted": true,
+    "M1_certificate": null,
+    "RAPG_certificate": "INDEX_COVERAGE",
+    "can_EOS": false,
+    "phase": "atoms",
+    "ordinary_cycles": 0
+  },
+  {
+    "name": "index will not become available after edge block",
+    "prefix": "Si 0",
+    "horizon": 9,
+    "proposed": "1",
+    "grammar_admitted": false,
+    "M1_certificate": null,
+    "RAPG_certificate": "SHARED_GRAMMAR",
+    "can_EOS": false,
+    "phase": "second",
+    "ordinary_cycles": 0
+  },
+  {
+    "name": "translation cannot fit at cap",
+    "prefix": "Si 0 0 +oo",
+    "horizon": 6,
+    "proposed": "0",
+    "grammar_admitted": false,
+    "M1_certificate": null,
+    "RAPG_certificate": "SHARED_GRAMMAR",
+    "can_EOS": false,
+    "phase": "edge",
+    "ordinary_cycles": 1
+  },
+  {
+    "name": "partial translation word",
+    "prefix": "Si 0 0",
+    "horizon": 8,
+    "proposed": "+o",
+    "grammar_admitted": false,
+    "M1_certificate": null,
+    "RAPG_certificate": "SHARED_GRAMMAR",
+    "can_EOS": false,
+    "phase": "label",
+    "ordinary_cycles": 0
+  },
+  {
+    "name": "partial edge EOS",
+    "prefix": "Si 0",
+    "horizon": 8,
+    "proposed": "<",
+    "grammar_admitted": false,
+    "M1_certificate": null,
+    "RAPG_certificate": "SHARED_GRAMMAR",
+    "can_EOS": false,
+    "phase": "second",
+    "ordinary_cycles": 0
+  },
+  {
+    "name": "reversed duplicated edge",
+    "prefix": "Si Si 0 1 +oo 1 0",
+    "horizon": 415,
+    "proposed": "-oo",
+    "grammar_admitted": false,
+    "M1_certificate": null,
+    "RAPG_certificate": "SHARED_GRAMMAR",
+    "can_EOS": false,
+    "phase": "label",
+    "ordinary_cycles": 0
+  },
+  {
+    "name": "all physical self-loop labels are exhausted",
+    "prefix": "Si 0 0 o-o 0 0 -+- 0 0 ++o 0 0 o++ 0 0 -+o 0 0 -oo 0 0 o-+ 0 0 +o- 0 0 -o- 0 0 ++- 0 0 --- 0 0 ooo 0 0 oo+ 0 0 -++",
+    "horizon": 415,
+    "proposed": "0",
+    "grammar_admitted": true,
+    "M1_certificate": null,
+    "RAPG_certificate": "ALL_SECOND_ENDPOINTS_EXHAUSTED",
+    "can_EOS": true,
+    "phase": "edge",
+    "ordinary_cycles": 14
+  }
+]

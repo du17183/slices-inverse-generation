@@ -1,0 +1,125 @@
+{
+  "id": "Si_cutoff_base",
+  "formula": "Si",
+  "mode": "scf",
+  "grid": [
+    10,
+    10,
+    10
+  ],
+  "input_no_symmetry_nk": 1000,
+  "omp": 1,
+  "cpu_ids": [
+    1,
+    2,
+    4,
+    8,
+    10,
+    12,
+    15,
+    16
+  ],
+  "mpi": 8,
+  "spin": "none",
+  "cutoff_wfc_Ry": 30,
+  "cutoff_rho_Ry": 240,
+  "command": [
+    "/usr/bin/time",
+    "-o",
+    "@EARLY_EXPERIMENTS_ROOT@/20261121_compute-1_mattergpt_p12/calculations/SCF/Si_cutoff_base/gnu_time.txt",
+    "-f",
+    "%U %S %M %e",
+    "nice",
+    "-n",
+    "8",
+    "taskset",
+    "-c",
+    "1,2,4,8,10,12,15,16",
+    "mpirun",
+    "-np",
+    "8",
+    "--bind-to",
+    "none",
+    "pw.x",
+    "-nk",
+    "1",
+    "-in",
+    "@EARLY_EXPERIMENTS_ROOT@/20261121_compute-1_mattergpt_p12/calculations/SCF/Si_cutoff_base/input.in"
+  ],
+  "input_sha256": "0f387037755929d85a12e758c4347cce433e46d4b1bfc854aadb26aafb5b78c9",
+  "pseudopotentials": "@EARLY_EXPERIMENTS_ROOT@/20261121_compute-1_mattergpt_p12/audit/pseudos.json",
+  "parent": null,
+  "start_utc_epoch": 1795252078.2583697,
+  "returncode": 0,
+  "timed_out": false,
+  "wall_s": 24.95664335694164,
+  "peak_aggregate_rss_MiB_sampled": 418.28515625,
+  "user_s": 113.87,
+  "system_s": 6.12,
+  "cpu_core_h": 0.03333055555555556,
+  "gnu_single_peak_rss_MiB": 52.66796875,
+  "gnu_wall_s": 24.79,
+  "job_done": true,
+  "scf_tracks": 1,
+  "scf_iterations": 8,
+  "electronic_fail_count": 0,
+  "bfgs_converged": false,
+  "relax_steps": 0,
+  "scf_final_iterations": 8,
+  "total_energy_eV": -310.75299631792325,
+  "force_eV_A": [
+    [
+      2.1516680206634226e-06,
+      1.4273050502046076e-06,
+      0.0
+    ],
+    [
+      -2.1516680206634226e-06,
+      -1.4273050502046076e-06,
+      0.0
+    ]
+  ],
+  "max_force_eV_A": 2.5820292363730564e-06,
+  "stress_GPa": [
+    [
+      0.01665938681296684,
+      -1.725841630187083e-05,
+      0.0
+    ],
+    [
+      -1.7258416281935937e-05,
+      0.016702702666840437,
+      0.0
+    ],
+    [
+      0.0,
+      -1.5575356022900074e-18,
+      0.01663980224867704
+    ]
+  ],
+  "max_abs_stress_GPa": 0.016702702666840437,
+  "magnetization_total": 0.0,
+  "magnetization_absolute": 0.0,
+  "volume_A3": 40.88829274510336,
+  "lattice_abc_A": [
+    3.86697465,
+    3.86697465,
+    3.8669746500000004
+  ],
+  "min_periodic_distance_A": 2.368028685194392,
+  "nk_irreducible": 282,
+  "nbnd_total": 8,
+  "fermi_eV": 5.968014954282231,
+  "electrons": 8.0,
+  "lsda": false,
+  "vbm_eV": 5.985778875151766,
+  "cbm_eV": 6.604511549084407,
+  "band_overlap_eV": 0.6187326739326409,
+  "classification": "insulator_or_semiconductor",
+  "indirect_gap_eV": 0.6187326739326409,
+  "direct_gap_eV": 2.5543684489964757,
+  "filled_bands_per_spin": [
+    4
+  ],
+  "pass_execution": true
+}

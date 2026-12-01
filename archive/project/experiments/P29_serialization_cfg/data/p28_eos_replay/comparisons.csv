@@ -1,0 +1,17 @@
+id,mode,old_status,new_status,reasonable,classification_identical,geometry_identical,energy_diff_ev_per_atom,pass_record
+P14_conditional:C0:3,C0,PARSER_FAIL,PARSER_FAIL,False,True,True,,True
+P14_conditional:C0:7,C0,PARSER_FAIL,PARSER_FAIL,False,True,True,,True
+F1_a2:C0:9,C0,PARSER_FAIL,PARSER_FAIL,False,True,True,,True
+P14_conditional:C0:6,C0,PARSER_FAIL,PARSER_FAIL,False,True,True,,True
+F0:C0:13,C0,FULL_ENDPOINT,FULL_ENDPOINT,True,True,True,0.0,True
+F1_a05:C0:12,C0,FULL_ENDPOINT,FULL_ENDPOINT,True,True,True,0.0,True
+F1_a05:C0:14,C0,FULL_ENDPOINT,FULL_ENDPOINT,True,True,True,0.0,True
+F1_a2:C0:12,C0,FULL_ENDPOINT,FULL_ENDPOINT,True,True,True,0.0,True
+P14_conditional:C2:8,C2,RECONSTRUCTION_FAIL,RECONSTRUCTION_FAIL,False,True,True,,True
+F1_a2:C2:11,C2,FULL_ENDPOINT,FULL_ENDPOINT,False,True,True,,True
+F1_a05:C2:0,C2,RECONSTRUCTION_FAIL,RECONSTRUCTION_FAIL,False,True,True,,True
+F3_logodds:C2:11,C2,FULL_ENDPOINT,FULL_ENDPOINT,False,True,True,,True
+F3_logodds:C2:10,C2,FULL_ENDPOINT,FULL_ENDPOINT,True,True,True,0.0,True
+P14_conditional:C2:7,C2,FULL_ENDPOINT,FULL_ENDPOINT,True,True,True,0.0,True
+F1_a2:C2:5,C2,FULL_ENDPOINT,FULL_ENDPOINT,True,True,True,0.0,True
+P14_conditional:C2:2,C2,FULL_ENDPOINT,FULL_ENDPOINT,True,True,True,0.0,True

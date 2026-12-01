@@ -1,0 +1,9 @@
+# 413-token 秩 0 反例及 CPU 结构验证
+
+【已直接核查】源自 P3 代码构造的 17 个 Si 节点和 132 条 K17 子图边，所有像移都是所指定整数顶点势的差。生成压力案例有 413 个内容 token，连通分量 1，普通环秩 116，精确周期秩 0，官方严格检查 True。原始 SLICES 的 SHA256 为 8d9e1d1e4fea564053a6b573be9db5672e55c6fa1f60a89a87d429064c14e36f。**没有源 CIF、晶格或物理坐标。** 源因属选项 D 人工构造，无法归为分子晶体、邻居未捕获、真实编码丢失或材料类别。 [P3 生成构造](../../20261121_compute-1_pgcd_p3/pgcd/src/test_production_horizon_rank.py) · [输入文本与来源](../reconstruction/initial/case_manifest.json)
+
+【已直接核查】SLICES v4.0.2 原生 to_structures 用本机既有 GFN-FF 与 NequIP-OAM-S/L CPU 后端。413-token 图在 3.68 秒内结束，GFN-FF 子调用约 3.17 秒，第一阶段有效几何结构未返回。源代码 get_lattice_basis 返回失败后，外层未检查该状态。入口继续到 get_metric_tensor，空的 lattice_basis 导致 TypeError。阶段 2/3 无记录、无 CIF、无最短距离、无最终能量。由于没有源 CIF，StructureMatcher 不适用。此图可作为官方检查与可重建性相区分的反例。 [真实异常](../reconstruction/initial/worker_logs/P3_R0_413.log) · [逐项证据](../reconstruction/reconstruction_results.csv) · [基失败返回](../../../slices_baseline_diagnostic_20261120/upstream/src/slices/tobascco_net.py#L511) · [构造度量](../../../slices_baseline_diagnostic_20261120/upstream/src/slices/tobascco_net.py#L703)
+
+【已直接核查】P2 从真实 CIF 构造的两个秩 1、两个秩 2 距离图均未返回 Stage 1。四例中官方严格 True 为 3/4。实际 CIF 1096 的 MinimumDistanceNN 全覆盖图由三个秩 0 分量组成，官方拒绝。越过该布尔门仅作诊断时仍于拓扑嵌入失败。相同 CIF 的冻结原图是秩 3，返回三阶段并有 CPU 势收敛，但三阶段均未匹配原 CIF。另两个冻结秩 3 阳性对照均返回三阶段、收敛、并通过最终匹配。有限面板不能作为各秩总体成功率，势能值仅是后端诊断。冻结数据没有整图秩 0；三个替代规则各能找到的一个全覆盖秩 0 训练图对应同一 CIF 1096，官方均拒绝。 [配对复核](../reconstruction/matched_rank0_diagnostic/case_manifest.json) · [全量分布](rank_distribution.csv) · [秩 0 表](../reconstruction/rank0_cases.csv)
+
+【已直接核查】唯一冻结混合分量图 CIF 45 的分量秩为 [3,0]，样本汇总秩为 3。官方严格返回 True，但原生解码在拓扑嵌入出现矩阵尺寸 28×28 与 29×3 不匹配，未返回 Stage 1。这是多分量案例，不能作为整体低秩证据。第一次调用因 P4 统计模块文件名遮蔽 Python 标准库而中断于后端导入。重命名后独立重跑，保留两个日志，结构失败来自第二次的 SLI2Cry。 [原生失败](../reconstruction/mixed_component/reconstruction.jsonl) · [初次导入日志](../reconstruction/mixed_component_attempt1_import_collision.log)

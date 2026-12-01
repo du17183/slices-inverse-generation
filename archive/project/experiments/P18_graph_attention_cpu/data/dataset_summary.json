@@ -1,0 +1,32 @@
+{
+  "train": {
+    "groups": 1903,
+    "prefix_rows": 274524,
+    "prediction_positions": 274524,
+    "endpoint_U": 78263,
+    "endpoint_V": 78263,
+    "declared_reference_failures": 0,
+    "c2_eos_n": 36963,
+    "native_eos_under_C2": 36556,
+    "native_positive_total": 36556,
+    "irrecoverable_positions": 0,
+    "groups_extend_after_first_legal": 1889,
+    "median_edges_logged_beyond_first": 15.0,
+    "max_edges_logged_beyond_first": 108
+  },
+  "val": {
+    "groups": 238,
+    "prefix_rows": 34152,
+    "prediction_positions": 34152,
+    "endpoint_U": 9693,
+    "endpoint_V": 9693,
+    "declared_reference_failures": 0,
+    "c2_eos_n": 4228,
+    "native_eos_under_C2": 4171,
+    "native_positive_total": 4171,
+    "irrecoverable_positions": 0,
+    "groups_extend_after_first_legal": 238,
+    "median_edges_logged_beyond_first": 12.0,
+    "max_edges_logged_beyond_first": 81
+  }
+}

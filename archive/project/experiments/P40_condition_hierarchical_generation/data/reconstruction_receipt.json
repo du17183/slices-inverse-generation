@@ -1,0 +1,127 @@
+{
+  "workers": 24,
+  "warmup": 31.410106096882373,
+  "stages": [
+    {
+      "mode": "C0",
+      "label": "T20",
+      "outcome": "runs/generation/C0/T20/outcomes.json",
+      "reasonable": 44,
+      "service_seconds": 267.0490735559999,
+      "cpu_wall": 24.581619396340102,
+      "parser_s": 0.7933701542206109,
+      "reconstruction_s": 268.20314134377986
+    },
+    {
+      "mode": "C0",
+      "label": "T15",
+      "outcome": "runs/generation/C0/T15/outcomes.json",
+      "reasonable": 47,
+      "service_seconds": 197.14928730600013,
+      "cpu_wall": 17.547161296010017,
+      "parser_s": 0.5854906067252159,
+      "reconstruction_s": 194.1273629614152
+    },
+    {
+      "mode": "C0",
+      "label": "T10",
+      "outcome": "runs/generation/C0/T10/outcomes.json",
+      "reasonable": 42,
+      "service_seconds": 100.16531795299997,
+      "cpu_wall": 11.303762946743518,
+      "parser_s": 0.4025515238754451,
+      "reconstruction_s": 98.43597304495052
+    },
+    {
+      "mode": "C0",
+      "label": "T05",
+      "outcome": "runs/generation/C0/T05/outcomes.json",
+      "reasonable": 29,
+      "service_seconds": 62.587918493999986,
+      "cpu_wall": 16.952170425094664,
+      "parser_s": 0.3445463269017637,
+      "reconstruction_s": 61.9271711721085
+    },
+    {
+      "mode": "C0",
+      "label": "mean",
+      "outcome": "runs/generation/C0/mean/outcomes.json",
+      "reasonable": 39,
+      "service_seconds": 107.78056705999998,
+      "cpu_wall": 9.89710002206266,
+      "parser_s": 0.4695512722246349,
+      "reconstruction_s": 105.37049867818132
+    },
+    {
+      "mode": "C0",
+      "label": "zero",
+      "outcome": "runs/generation/C0/zero/outcomes.json",
+      "reasonable": 31,
+      "service_seconds": 55.79720811999997,
+      "cpu_wall": 8.560502486303449,
+      "parser_s": 0.37091482104733586,
+      "reconstruction_s": 54.25835210410878
+    },
+    {
+      "mode": "C2",
+      "label": "T20",
+      "outcome": "runs/generation/C2/T20/outcomes.json",
+      "reasonable": 110,
+      "service_seconds": 726.464093028,
+      "cpu_wall": 38.94305302016437,
+      "parser_s": 0.9832508102990687,
+      "reconstruction_s": 727.8381059593521
+    },
+    {
+      "mode": "C2",
+      "label": "T15",
+      "outcome": "runs/generation/C2/T15/outcomes.json",
+      "reasonable": 107,
+      "service_seconds": 756.3673391179993,
+      "cpu_wall": 40.55135802505538,
+      "parser_s": 0.9188784491270781,
+      "reconstruction_s": 748.1317879678681
+    },
+    {
+      "mode": "C2",
+      "label": "T10",
+      "outcome": "runs/generation/C2/T10/outcomes.json",
+      "reasonable": 96,
+      "service_seconds": 620.5414916180002,
+      "cpu_wall": 39.63046585395932,
+      "parser_s": 0.789156231097877,
+      "reconstruction_s": 611.3237580051646
+    },
+    {
+      "mode": "C2",
+      "label": "T05",
+      "outcome": "runs/generation/C2/T05/outcomes.json",
+      "reasonable": 80,
+      "service_seconds": 724.6020597459997,
+      "cpu_wall": 41.74966765008867,
+      "parser_s": 0.8553960812278092,
+      "reconstruction_s": 712.2809217432514
+    },
+    {
+      "mode": "C2",
+      "label": "mean",
+      "outcome": "runs/generation/C2/mean/outcomes.json",
+      "reasonable": 93,
+      "service_seconds": 649.7311742280001,
+      "cpu_wall": 43.35305888298899,
+      "parser_s": 0.8544748146086931,
+      "reconstruction_s": 639.9519881024025
+    },
+    {
+      "mode": "C2",
+      "label": "zero",
+      "outcome": "runs/generation/C2/zero/outcomes.json",
+      "reasonable": 79,
+      "service_seconds": 668.0153391850004,
+      "cpu_wall": 35.26854071812704,
+      "parser_s": 0.8498649024404585,
+      "reconstruction_s": 656.3610724615864
+    }
+  ],
+  "stage_wall": 421.9750053402968
+}

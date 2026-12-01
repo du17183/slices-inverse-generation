@@ -1,0 +1,12 @@
+{
+  "host": "compute-1",
+  "default_context": {"nvidia_device_nodes_visible": false, "nvidia_smi_exit": 9},
+  "host_context": {"physical_gpu": 3, "model": "NVIDIA H20", "uuid": "GPU-REDACTED", "driver": "580.178.04", "memory_total_mib": 97871, "memory_used_mib": 0, "utilization_pct": 0, "compute_processes": [], "scope": "read-only snapshot, not a reservation"},
+  "logical_cpu_count": 180,
+  "available_ram_at_check": "1.4 TiB",
+  "workspace_available_at_check": "968T (df -h, JuiceFS)",
+  "P0_P1_P2_residual_processes": "none observed by process-name and command-line filter",
+  "target_source_git": "94ef8e079b69c37138159805e3c701b8df87a5d7",
+  "cuda_contexts_started": 0,
+  "gpu4_accessed": false
+}

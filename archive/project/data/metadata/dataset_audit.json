@@ -1,0 +1,733 @@
+{
+  "raw_CIFs": 2383,
+  "unique_raw_CIF_texts": 2383,
+  "grouped_structures": 2379,
+  "composition_candidate_pairs": 43,
+  "same_structure_pairs": [
+    [
+      122,
+      1401
+    ],
+    [
+      919,
+      1840
+    ],
+    [
+      1436,
+      2248
+    ],
+    [
+      1806,
+      1999
+    ]
+  ],
+  "old_split_cross_pairs": [
+    [
+      1806,
+      1999
+    ]
+  ],
+  "equivalent_group_cross_pairs": 0,
+  "missing_labels": 0,
+  "failed_cifs": 0,
+  "unique_strings": 2379,
+  "element_counts": {
+    "Na": 124,
+    "Mn": 140,
+    "Co": 135,
+    "Ni": 154,
+    "O": 619,
+    "Nd": 78,
+    "Al": 136,
+    "Cu": 181,
+    "Li": 235,
+    "Ir": 54,
+    "La": 115,
+    "Eu": 63,
+    "S": 141,
+    "Yb": 53,
+    "Ga": 115,
+    "Pt": 83,
+    "C": 62,
+    "Bi": 79,
+    "In": 105,
+    "Tb": 74,
+    "Cd": 68,
+    "Te": 72,
+    "As": 71,
+    "Ti": 85,
+    "Cs": 81,
+    "Mo": 40,
+    "I": 36,
+    "Si": 139,
+    "Ge": 128,
+    "Au": 87,
+    "K": 88,
+    "Sb": 102,
+    "Hg": 64,
+    "Y": 81,
+    "Lu": 52,
+    "B": 72,
+    "Fe": 160,
+    "Mg": 167,
+    "Sc": 57,
+    "F": 161,
+    "Sn": 109,
+    "Sm": 62,
+    "Tl": 74,
+    "Ca": 91,
+    "Cr": 84,
+    "Se": 78,
+    "Dy": 65,
+    "Ta": 48,
+    "Ru": 55,
+    "Hf": 43,
+    "Be": 27,
+    "Er": 56,
+    "H": 51,
+    "Zn": 115,
+    "Pd": 99,
+    "Sr": 116,
+    "Ba": 115,
+    "Pr": 59,
+    "Rh": 79,
+    "V": 91,
+    "Ce": 76,
+    "Cl": 84,
+    "Ag": 104,
+    "Rb": 80,
+    "P": 78,
+    "Tm": 49,
+    "Zr": 65,
+    "Re": 21,
+    "Pa": 15,
+    "Os": 32,
+    "N": 58,
+    "Pb": 50,
+    "W": 37,
+    "Pm": 34,
+    "Ho": 75,
+    "Br": 44,
+    "U": 43,
+    "Ac": 13,
+    "Nb": 61,
+    "He": 1,
+    "Th": 30,
+    "Gd": 35,
+    "Tc": 17,
+    "Np": 5,
+    "Pu": 7,
+    "Kr": 1
+  },
+  "element_count": 86,
+  "vocab": 183,
+  "context": 415,
+  "overlap_checked": true,
+  "split": {
+    "train": {
+      "n": 1903,
+      "tokens": {
+        "min": 22.0,
+        "p10": 67.20000000000002,
+        "median": 126.0,
+        "p90": 252.0,
+        "max": 414.0
+      },
+      "zero_gap": 1223,
+      "eform": {
+        "min": -4.303609819880953,
+        "p10": -2.8568650808511498,
+        "median": -0.7872241868750001,
+        "p90": -0.1753808923397437,
+        "max": 0.0753139281249994
+      },
+      "gap": {
+        "min": 0.0,
+        "p10": 0.0,
+        "median": 0.0,
+        "p90": 3.0578400000000006,
+        "max": 16.5964
+      },
+      "crystal_counts": {
+        "monoclinic": 280,
+        "tetragonal": 299,
+        "cubic": 467,
+        "orthorhombic": 390,
+        "hexagonal": 186,
+        "triclinic": 95,
+        "trigonal": 186
+      }
+    },
+    "val": {
+      "n": 238,
+      "tokens": {
+        "min": 29.0,
+        "p10": 63.7,
+        "median": 132.0,
+        "p90": 244.20000000000005,
+        "max": 381.0
+      },
+      "zero_gap": 133,
+      "eform": {
+        "min": -4.235024944166668,
+        "p10": -2.9038159698966663,
+        "median": -0.9753925863888887,
+        "p90": -0.22592867788649432,
+        "max": 0.05004994
+      },
+      "gap": {
+        "min": 0.0,
+        "p10": 0.0,
+        "median": 0.0,
+        "p90": 3.4514800000000005,
+        "max": 5.9275
+      },
+      "crystal_counts": {
+        "cubic": 54,
+        "monoclinic": 45,
+        "trigonal": 27,
+        "tetragonal": 42,
+        "orthorhombic": 45,
+        "hexagonal": 18,
+        "triclinic": 7
+      }
+    },
+    "test": {
+      "n": 238,
+      "tokens": {
+        "min": 21.0,
+        "p10": 63.0,
+        "median": 122.5,
+        "p90": 220.20000000000005,
+        "max": 371.0
+      },
+      "zero_gap": 150,
+      "eform": {
+        "min": -3.964886146041666,
+        "p10": -2.7615145074999994,
+        "median": -0.8533592325859373,
+        "p90": -0.1603640704374996,
+        "max": 0.0562029739999999
+      },
+      "gap": {
+        "min": 0.0,
+        "p10": 0.0,
+        "median": 0.0,
+        "p90": 2.9704300000000003,
+        "max": 5.5189
+      },
+      "crystal_counts": {
+        "hexagonal": 26,
+        "cubic": 62,
+        "tetragonal": 37,
+        "trigonal": 25,
+        "orthorhombic": 41,
+        "monoclinic": 36,
+        "triclinic": 11
+      }
+    }
+  },
+  "data_gate": "PASS",
+  "sampled_100": [
+    {
+      "split": "train",
+      "index": 1349,
+      "tokens": 149
+    },
+    {
+      "split": "train",
+      "index": 1328,
+      "tokens": 135
+    },
+    {
+      "split": "train",
+      "index": 68,
+      "tokens": 223
+    },
+    {
+      "split": "train",
+      "index": 1074,
+      "tokens": 172
+    },
+    {
+      "split": "train",
+      "index": 342,
+      "tokens": 177
+    },
+    {
+      "split": "train",
+      "index": 1327,
+      "tokens": 304
+    },
+    {
+      "split": "test",
+      "index": 195,
+      "tokens": 37
+    },
+    {
+      "split": "train",
+      "index": 1735,
+      "tokens": 169
+    },
+    {
+      "split": "test",
+      "index": 84,
+      "tokens": 133
+    },
+    {
+      "split": "val",
+      "index": 20,
+      "tokens": 157
+    },
+    {
+      "split": "train",
+      "index": 1119,
+      "tokens": 96
+    },
+    {
+      "split": "train",
+      "index": 1281,
+      "tokens": 193
+    },
+    {
+      "split": "train",
+      "index": 1820,
+      "tokens": 135
+    },
+    {
+      "split": "test",
+      "index": 191,
+      "tokens": 136
+    },
+    {
+      "split": "train",
+      "index": 854,
+      "tokens": 103
+    },
+    {
+      "split": "train",
+      "index": 1272,
+      "tokens": 103
+    },
+    {
+      "split": "train",
+      "index": 279,
+      "tokens": 135
+    },
+    {
+      "split": "train",
+      "index": 1058,
+      "tokens": 87
+    },
+    {
+      "split": "train",
+      "index": 807,
+      "tokens": 325
+    },
+    {
+      "split": "train",
+      "index": 1724,
+      "tokens": 133
+    },
+    {
+      "split": "train",
+      "index": 1351,
+      "tokens": 223
+    },
+    {
+      "split": "train",
+      "index": 1706,
+      "tokens": 123
+    },
+    {
+      "split": "train",
+      "index": 667,
+      "tokens": 117
+    },
+    {
+      "split": "train",
+      "index": 1467,
+      "tokens": 159
+    },
+    {
+      "split": "train",
+      "index": 1803,
+      "tokens": 123
+    },
+    {
+      "split": "train",
+      "index": 1375,
+      "tokens": 129
+    },
+    {
+      "split": "train",
+      "index": 1755,
+      "tokens": 95
+    },
+    {
+      "split": "train",
+      "index": 609,
+      "tokens": 96
+    },
+    {
+      "split": "train",
+      "index": 1470,
+      "tokens": 165
+    },
+    {
+      "split": "train",
+      "index": 847,
+      "tokens": 65
+    },
+    {
+      "split": "train",
+      "index": 1227,
+      "tokens": 266
+    },
+    {
+      "split": "train",
+      "index": 446,
+      "tokens": 87
+    },
+    {
+      "split": "train",
+      "index": 1314,
+      "tokens": 95
+    },
+    {
+      "split": "val",
+      "index": 75,
+      "tokens": 169
+    },
+    {
+      "split": "test",
+      "index": 91,
+      "tokens": 111
+    },
+    {
+      "split": "train",
+      "index": 1380,
+      "tokens": 299
+    },
+    {
+      "split": "val",
+      "index": 7,
+      "tokens": 127
+    },
+    {
+      "split": "train",
+      "index": 553,
+      "tokens": 91
+    },
+    {
+      "split": "train",
+      "index": 625,
+      "tokens": 87
+    },
+    {
+      "split": "train",
+      "index": 1395,
+      "tokens": 87
+    },
+    {
+      "split": "train",
+      "index": 561,
+      "tokens": 114
+    },
+    {
+      "split": "train",
+      "index": 590,
+      "tokens": 223
+    },
+    {
+      "split": "train",
+      "index": 1104,
+      "tokens": 377
+    },
+    {
+      "split": "train",
+      "index": 415,
+      "tokens": 108
+    },
+    {
+      "split": "test",
+      "index": 217,
+      "tokens": 127
+    },
+    {
+      "split": "train",
+      "index": 1825,
+      "tokens": 287
+    },
+    {
+      "split": "val",
+      "index": 165,
+      "tokens": 179
+    },
+    {
+      "split": "train",
+      "index": 1668,
+      "tokens": 93
+    },
+    {
+      "split": "train",
+      "index": 1193,
+      "tokens": 193
+    },
+    {
+      "split": "test",
+      "index": 201,
+      "tokens": 72
+    },
+    {
+      "split": "train",
+      "index": 774,
+      "tokens": 143
+    },
+    {
+      "split": "train",
+      "index": 1493,
+      "tokens": 207
+    },
+    {
+      "split": "train",
+      "index": 1023,
+      "tokens": 130
+    },
+    {
+      "split": "train",
+      "index": 1653,
+      "tokens": 261
+    },
+    {
+      "split": "train",
+      "index": 1826,
+      "tokens": 282
+    },
+    {
+      "split": "train",
+      "index": 961,
+      "tokens": 103
+    },
+    {
+      "split": "val",
+      "index": 125,
+      "tokens": 175
+    },
+    {
+      "split": "train",
+      "index": 1433,
+      "tokens": 103
+    },
+    {
+      "split": "train",
+      "index": 1551,
+      "tokens": 97
+    },
+    {
+      "split": "train",
+      "index": 186,
+      "tokens": 203
+    },
+    {
+      "split": "train",
+      "index": 1747,
+      "tokens": 117
+    },
+    {
+      "split": "train",
+      "index": 690,
+      "tokens": 103
+    },
+    {
+      "split": "train",
+      "index": 1468,
+      "tokens": 90
+    },
+    {
+      "split": "train",
+      "index": 223,
+      "tokens": 115
+    },
+    {
+      "split": "train",
+      "index": 1269,
+      "tokens": 103
+    },
+    {
+      "split": "train",
+      "index": 1902,
+      "tokens": 169
+    },
+    {
+      "split": "train",
+      "index": 1292,
+      "tokens": 103
+    },
+    {
+      "split": "train",
+      "index": 289,
+      "tokens": 165
+    },
+    {
+      "split": "train",
+      "index": 101,
+      "tokens": 144
+    },
+    {
+      "split": "train",
+      "index": 234,
+      "tokens": 205
+    },
+    {
+      "split": "train",
+      "index": 560,
+      "tokens": 29
+    },
+    {
+      "split": "train",
+      "index": 117,
+      "tokens": 234
+    },
+    {
+      "split": "train",
+      "index": 1896,
+      "tokens": 89
+    },
+    {
+      "split": "test",
+      "index": 5,
+      "tokens": 128
+    },
+    {
+      "split": "train",
+      "index": 539,
+      "tokens": 121
+    },
+    {
+      "split": "test",
+      "index": 117,
+      "tokens": 103
+    },
+    {
+      "split": "train",
+      "index": 54,
+      "tokens": 86
+    },
+    {
+      "split": "val",
+      "index": 236,
+      "tokens": 135
+    },
+    {
+      "split": "train",
+      "index": 400,
+      "tokens": 189
+    },
+    {
+      "split": "train",
+      "index": 445,
+      "tokens": 129
+    },
+    {
+      "split": "train",
+      "index": 954,
+      "tokens": 254
+    },
+    {
+      "split": "train",
+      "index": 173,
+      "tokens": 103
+    },
+    {
+      "split": "val",
+      "index": 62,
+      "tokens": 191
+    },
+    {
+      "split": "val",
+      "index": 73,
+      "tokens": 133
+    },
+    {
+      "split": "test",
+      "index": 80,
+      "tokens": 207
+    },
+    {
+      "split": "train",
+      "index": 98,
+      "tokens": 207
+    },
+    {
+      "split": "test",
+      "index": 171,
+      "tokens": 143
+    },
+    {
+      "split": "train",
+      "index": 1221,
+      "tokens": 103
+    },
+    {
+      "split": "val",
+      "index": 3,
+      "tokens": 107
+    },
+    {
+      "split": "train",
+      "index": 1754,
+      "tokens": 60
+    },
+    {
+      "split": "val",
+      "index": 227,
+      "tokens": 87
+    },
+    {
+      "split": "train",
+      "index": 490,
+      "tokens": 65
+    },
+    {
+      "split": "train",
+      "index": 255,
+      "tokens": 123
+    },
+    {
+      "split": "train",
+      "index": 369,
+      "tokens": 129
+    },
+    {
+      "split": "train",
+      "index": 1406,
+      "tokens": 143
+    },
+    {
+      "split": "train",
+      "index": 47,
+      "tokens": 143
+    },
+    {
+      "split": "train",
+      "index": 1671,
+      "tokens": 119
+    },
+    {
+      "split": "test",
+      "index": 157,
+      "tokens": 70
+    },
+    {
+      "split": "train",
+      "index": 601,
+      "tokens": 65
+    },
+    {
+      "split": "val",
+      "index": 146,
+      "tokens": 195
+    }
+  ]
+}

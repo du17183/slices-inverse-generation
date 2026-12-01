@@ -1,0 +1,65 @@
+{
+  "verdict": "CONDITIONAL GO",
+  "performance": [],
+  "data_efficiency": false,
+  "conditional": [
+    "A4"
+  ],
+  "evidence": {
+    "A3-A1": {
+      "same_data_performance": false,
+      "noninferior": false,
+      "novelty_guard": true,
+      "opposite_P0": false,
+      "frozen_competitive": true,
+      "resource_signal": false,
+      "same_batch_memory_saving_both_cards": false,
+      "conditional": false,
+      "trained_adapter": true
+    },
+    "A4-A2": {
+      "same_data_performance": false,
+      "noninferior": true,
+      "novelty_guard": true,
+      "opposite_P0": false,
+      "frozen_competitive": true,
+      "resource_signal": false,
+      "same_batch_memory_saving_both_cards": false,
+      "conditional": false,
+      "trained_adapter": true
+    },
+    "A4-B2": {
+      "same_data_performance": false,
+      "noninferior": false,
+      "novelty_guard": true,
+      "opposite_P0": false,
+      "frozen_competitive": true,
+      "resource_signal": false,
+      "same_batch_memory_saving_both_cards": false,
+      "conditional": true,
+      "trained_adapter": true
+    },
+    "B4-B2": {
+      "same_data_performance": false,
+      "noninferior": false,
+      "novelty_guard": true,
+      "opposite_P0": true,
+      "frozen_competitive": false,
+      "resource_signal": false,
+      "same_batch_memory_saving_both_cards": false,
+      "conditional": false,
+      "trained_adapter": true
+    },
+    "B3-B1": {
+      "same_data_performance": false,
+      "noninferior": false,
+      "novelty_guard": true,
+      "opposite_P0": true,
+      "frozen_competitive": false,
+      "resource_signal": false,
+      "same_batch_memory_saving_both_cards": false,
+      "conditional": false,
+      "trained_adapter": true
+    }
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "files": [
+    {
+      "path": "@DIAGNOSTIC_ROOT@/upstream/MatterGPT/raw_mp20_dataset_mini.csv",
+      "bytes": 3310051,
+      "sha256": "889dfda365876656d8782a560eacf703fafaec5182a3162d087cf6c914aa6d96"
+    },
+    {
+      "path": "@DIAGNOSTIC_ROOT@/upstream/MatterGPT/0_dataset/train_data.csv",
+      "bytes": 819701,
+      "sha256": "0ed5d240e466f2de3bb988b5c63dd34cf7aa6830e9aed40f713fc4e02134dd23"
+    },
+    {
+      "path": "@DIAGNOSTIC_ROOT@/upstream/MatterGPT/0_dataset/val_data.csv",
+      "bytes": 210048,
+      "sha256": "c919bde5283ab0e0c8197fcb731c84d749dc10181de48a37d9d20bc4b75496bc"
+    },
+    {
+      "path": "@DIAGNOSTIC_ROOT@/upstream/MatterGPT/0_dataset/cifs_filtered.json",
+      "bytes": 3177627,
+      "sha256": "33d467d00c0478a9f8dacccb2551d7c322dec6186ebe5ea61ac0fcf6bafcdda5"
+    },
+    {
+      "path": "amfr/profiling/cohort.jsonl",
+      "bytes": 941745,
+      "sha256": "e3245837d9bf42fd9742e6ff6737de8ea9a1558b44b75396696a90673d1edd47"
+    }
+  ],
+  "train_rows": 1906,
+  "validation_rows": 477,
+  "mp20_mini_rows": 2573,
+  "amfr_development": 100,
+  "amfr_validation": 400,
+  "amfr_test_used": false,
+  "note": "Public packaged MP-20 mini derivative, not the full publisher Alex-20 training corpus."
+}

@@ -1,0 +1,5404 @@
+{
+  "status": "FULL_ENDPOINT",
+  "generation_row": "P93:9301:test:PRA-K2-u2000:0350",
+  "parser_sha256": "9c4f6d6f827cd3b7446fbb4a8ff3a2bd284497fb0556c0935a062ce9d8dbf18b",
+  "original_recon_rng": 15599895,
+  "input_sha256": "0f0bc4cfa749a1659b3cef6adf6ffe8ce62e17305fed87ce42591104b2abfdd7",
+  "repeat_folder": "@PROJECT_ROOT@/experiments/P95_reconstruction_property_bottleneck_attribution/replay/PRA_ONLY_02/PRA/repeat_1",
+  "P0_evaluation": "DISABLED_AFTER_GEOMETRY",
+  "internal_phases": [
+    {
+      "stage": "from_SLICES",
+      "outcome": "PASS",
+      "seconds": 0.005283211823552847
+    },
+    {
+      "stage": "from_SLICES",
+      "outcome": "PASS",
+      "seconds": 0.0031050872057676315
+    },
+    {
+      "stage": "native_check",
+      "outcome": "PASS",
+      "seconds": 0.026563254185020924
+    },
+    {
+      "stage": "from_SLICES",
+      "outcome": "PASS",
+      "seconds": 0.0019395728595554829
+    },
+    {
+      "stage": "simple_cycle_basis",
+      "outcome": "PASS",
+      "seconds": 0.0015917783603072166
+    },
+    {
+      "stage": "get_lattice_basis",
+      "outcome": "PASS",
+      "seconds": 0.011661362368613482
+    },
+    {
+      "stage": "get_cocycle_basis",
+      "outcome": "PASS",
+      "seconds": 0.0008965739980340004
+    },
+    {
+      "stage": "get_inner_p_target",
+      "outcome": "PASS",
+      "seconds": 0.9183989414013922
+    },
+    {
+      "stage": "get_metric_tensor",
+      "outcome": "PASS",
+      "seconds": 0.004703287035226822
+    },
+    {
+      "stage": "lattice_arcs",
+      "outcome": "PASS",
+      "seconds": 6.802612915635109e-05
+    },
+    {
+      "stage": "lattice_arcs",
+      "outcome": "PASS",
+      "seconds": 5.302950739860535e-06
+    },
+    {
+      "stage": "lattice_arcs",
+      "outcome": "PASS",
+      "seconds": 3.247056156396866e-06
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 8.571892976760864e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 8.01808200776577e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 7.374119013547897e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 7.084058597683907e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 7.111625745892525e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.975512951612473e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.931088864803314e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.988085806369781e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.965501233935356e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.939982995390892e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.844615563750267e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 7.090764120221138e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 7.020542398095131e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.951484829187393e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.881868466734886e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.905710324645042e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.965268403291702e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.956001743674278e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.942916661500931e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.891600787639618e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.916094571352005e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.94110058248043e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.885826587677002e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.885221228003502e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 7.644481956958771e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.921123713254929e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 7.15041533112526e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 8.738087490200996e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 7.082289084792137e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 7.13118351995945e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 7.018400356173515e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 7.028784602880478e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 7.01812095940113e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 7.014907896518707e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 7.862411439418793e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 7.234979420900345e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 7.046712562441826e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.976677104830742e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.994232535362244e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 7.005501538515091e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.935186684131622e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.934208795428276e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 8.64081084728241e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.95129856467247e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.93327747285366e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.972393020987511e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 7.294677197933197e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 7.014116272330284e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 7.228320464491844e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 7.131602615118027e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.95972703397274e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 7.027201354503632e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 7.14501366019249e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 7.027527317404747e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.877398118376732e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.977608427405357e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.874697282910347e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.978819146752357e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.93020410835743e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.975419819355011e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.864313036203384e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.918609142303467e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.913207471370697e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.905011832714081e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.925081834197044e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.861984729766846e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.894394755363464e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.965082138776779e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.892578676342964e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.973324343562126e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.913207471370697e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.992975249886513e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.926711648702621e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.935792043805122e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.937002763152122e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.884196773171425e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 7.229484617710114e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 7.051276043057442e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.99278898537159e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.888620555400848e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.859004497528076e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.956188008189201e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.943987682461739e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.894860416650772e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.895000115036964e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.923219189047813e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.920890882611275e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.872089579701424e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.909901276230812e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.866129115223885e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 7.034791633486748e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.910180673003197e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.976397708058357e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.92722387611866e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.942683830857277e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.882194429636002e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.94049522280693e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.932578980922699e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.925594061613083e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.950739771127701e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.888993084430695e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 7.902504876255989e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 7.11372122168541e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 7.035071030259132e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.98380172252655e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.988877430558205e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.976677104830742e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.914418190717697e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.893696263432503e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.858212873339653e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.871996447443962e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.908923387527466e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.972299888730049e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.91157765686512e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.880424916744232e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.930483505129814e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.920425221323967e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.8670604377985e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.866781041026115e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.964011117815971e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.896816194057465e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.946036592125893e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.98380172252655e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.993906572461128e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.906688213348389e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.95190392434597e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.956513971090317e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 7.066410034894943e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.987201049923897e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.901705637574196e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.95488415658474e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.988504901528358e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 7.057329639792442e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 7.022498175501823e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.975792348384857e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 7.011182606220245e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.949901580810547e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.980122998356819e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 7.1739312261343e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.945198401808739e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.923219189047813e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 7.016072049736977e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.931181997060776e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.95311464369297e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 7.050996646285057e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.888201460242271e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.940262392163277e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.945570930838585e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.961124017834663e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.933603435754776e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.964430212974548e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 7.00727105140686e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 7.080892100930214e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 7.028598338365555e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.970809772610664e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 8.385209366679192e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.997911259531975e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.958097219467163e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 7.003219798207283e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 7.017794996500015e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.979703903198242e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.972998380661011e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.953161209821701e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 7.000984624028206e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.977887824177742e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.998376920819283e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.866594776511192e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.949761882424355e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.953580304980278e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.950506940484047e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.891414523124695e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.860820576548576e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 7.026921957731247e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 7.057422772049904e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.978306919336319e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.96689821779728e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 7.016677409410477e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 7.089879363775253e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.883777678012848e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.969878450036049e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.98980875313282e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.867665797472e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.98678195476532e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.921403110027313e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.877584382891655e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.938539445400238e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.92298635840416e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.939703598618507e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.898818537592888e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.902217864990234e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 8.297804743051529e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.953300908207893e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.941892206668854e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.891274824738503e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.885500624775887e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.894301623106003e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.874138489365578e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.894627586007118e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.896676495671272e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.899703294038773e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.94110058248043e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.949203088879585e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 7.005129009485245e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.847688928246498e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.863009184598923e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.864592432975769e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.80629163980484e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.94463960826397e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 7.037725299596786e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.902404129505157e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.912695243954659e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.816163659095764e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.805779412388802e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.85863196849823e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.864732131361961e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.818212568759918e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.891321390867233e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.872601807117462e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.878189742565155e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.896629929542542e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.858306005597115e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.927689537405968e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.922474130988121e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.835302338004112e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.87791034579277e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.924616172909737e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 7.141195237636566e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 7.047085091471672e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.971089169383049e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.894581019878387e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.860727444291115e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.934767588973045e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.880192086100578e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.91758468747139e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.849179044365883e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.927968934178352e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.909295916557312e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.91218301653862e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.910227239131927e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.896303966641426e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.89537264406681e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.91218301653862e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.960798054933548e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 8.328398689627647e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.984919309616089e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.964709609746933e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.946409121155739e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.975000724196434e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.88810832798481e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.915908306837082e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.932113319635391e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.940262392163277e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.977282464504242e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 7.040007039904594e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 7.012207061052322e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.839679554104805e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.947200745344162e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.841123104095459e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.913021206855774e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.89113512635231e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.89169391989708e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 7.062964141368866e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.953394040465355e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.933789700269699e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.860308349132538e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.942730396986008e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.860587745904922e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.856909021735191e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.935698911547661e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.913207471370697e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.822822615504265e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.908643990755081e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.84838742017746e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.91879540681839e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.880192086100578e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.846105679869652e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.990227848291397e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.976723670959473e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.978493183851242e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.917491555213928e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.894581019878387e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.873859092593193e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.931321695446968e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.865803152322769e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.90799206495285e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.918609142303467e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.873579695820808e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.860820576548576e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.875069811940193e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.90319575369358e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.913719698786736e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.891228258609772e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.835674867033958e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.847456097602844e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.861612200737e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.969086825847626e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.917305290699005e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.951391696929932e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.905617192387581e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.8610068410635e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.946362555027008e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.91218301653862e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 7.064733654260635e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.889877840876579e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.8597961217165e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.821798160672188e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.911111995577812e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.894208490848541e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.909109652042389e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.844615563750267e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.860820576548576e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.857933476567268e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.898585706949234e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 9.162398055195808e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.962567567825317e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 7.009180262684822e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.972998380661011e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.995396688580513e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.998004391789436e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.946688517928123e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.897794082760811e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.871996447443962e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.931601092219353e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.91879540681839e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.91399909555912e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.892019882798195e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.988504901528358e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 7.010577246546745e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.99521042406559e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 7.004197686910629e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 8.83759930729866e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.999494507908821e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 7.00000673532486e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.910506635904312e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.998423486948013e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.96512870490551e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.952602416276932e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.966385990381241e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.94110058248043e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.884289905428886e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.984267383813858e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.924010813236237e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 7.044710218906403e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.945198401808739e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 7.028179243206978e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.998004391789436e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 7.020588964223862e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 7.050298154354095e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 7.032789289951324e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 7.081171497702599e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 7.0126261562109e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 7.185013964772224e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 7.081497460603714e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.931228563189507e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.864359602332115e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.928201764822006e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.940914317965508e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.968574598431587e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.954418495297432e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.871204823255539e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.946036592125893e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.985524669289589e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.869807839393616e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.992323324084282e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.976490840315819e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 8.106697350740433e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.970809772610664e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.968295201659203e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.938306614756584e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.944593042135239e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.876420229673386e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.867805495858192e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.972393020987511e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.95791095495224e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.889272481203079e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.946874782443047e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.987107917666435e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 7.029017433524132e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.995536386966705e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.947992369532585e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.898818537592888e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.91516324877739e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.954511627554893e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 7.024407386779785e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.967596709728241e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.966805085539818e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.956281140446663e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 7.150508463382721e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 7.072184234857559e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 7.062405347824097e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.991764530539513e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.885221228003502e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.938586011528969e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.880611181259155e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.931321695446968e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.972998380661011e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.880098953843117e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.878096610307693e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.891274824738503e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.905803456902504e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 8.387211710214615e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 7.125129923224449e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 7.237168028950691e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 7.054489105939865e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.870506331324577e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.998470053076744e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.885780021548271e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.942776963114738e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.843404844403267e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.932299584150314e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.931787356734276e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.974814459681511e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.996886804699898e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.904127076268196e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.979191675782204e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 7.025524973869324e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.867805495858192e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.92121684551239e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.999913603067398e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.885780021548271e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.95372000336647e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.972905248403549e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.942497566342354e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.901798769831657e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.937189027667046e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.903102621436119e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.996281445026398e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 7.200706750154495e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 7.049599662423134e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.927596405148506e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.979517638683319e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.978306919336319e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.986409425735474e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.925920024514198e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.89411535859108e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 7.192837074398994e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.993627175688744e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.882008165121078e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.919726729393005e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.82491809129715e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.989110261201859e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.937794387340546e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.917538121342659e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.848294287919998e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.869202479720116e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.804615259170532e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.90259039402008e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.848620250821114e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.844662129878998e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.839679554104805e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.90859742462635e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.936630234122276e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 7.020309567451477e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 7.035303860902786e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.859702989459038e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.930297240614891e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.921496242284775e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.84238038957119e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.938818842172623e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.84419646859169e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.847595795989037e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.882613524794579e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.891507655382156e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.846198812127113e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.84061087667942e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.867386400699615e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.942031905055046e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.836792454123497e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.847502663731575e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.890902295708656e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 8.366676047444344e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.912695243954659e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.900308653712273e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.88573345541954e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.889225915074348e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.914464756846428e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 7.042335346341133e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 7.020588964223862e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.910227239131927e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.895000115036964e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.917305290699005e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.958609446883202e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.905291229486465e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.91399909555912e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.993487477302551e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.984779611229897e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 7.033394649624825e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.880005821585655e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 7.063522934913635e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.939424201846123e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 7.060496136546135e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.884103640913963e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.905803456902504e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.962288171052933e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.938911974430084e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.935512647032738e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.892392411828041e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.911624222993851e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.860122084617615e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.883963942527771e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.901426240801811e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.997166201472282e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.996281445026398e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.865430623292923e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.812484934926033e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 8.165370672941208e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.963126361370087e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.978074088692665e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.940681487321854e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.926571950316429e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.920984014868736e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.939610466361046e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 7.07888975739479e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.967270746827126e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.92605972290039e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.888201460242271e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.913486868143082e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.861519068479538e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.92177563905716e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.905710324645042e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.962521001696587e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.954791024327278e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.887223571538925e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.986409425735474e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.882799789309502e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.870878860354424e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.951997056603432e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.98440708220005e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.957445293664932e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.927317008376122e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.934488192200661e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.899610161781311e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.80088996887207e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.933137774467468e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.930390372872353e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.862916052341461e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.935000419616699e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.935605779290199e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.928294897079468e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.976909935474396e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.950786337256432e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 7.010903209447861e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.926525384187698e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.852485239505768e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 7.030600681900978e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.99702650308609e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.900029256939888e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.973790004849434e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.953813135623932e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.969599053263664e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.988830864429474e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.983103230595589e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 7.070973515510559e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 7.018400356173515e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.9465022534132e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.947619840502739e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.962940096855164e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 7.144920527935028e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 7.038097828626633e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 7.069390267133713e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.912695243954659e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.864313036203384e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 7.042055949568748e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.919866427779198e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.821006536483765e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.955582648515701e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.895419210195541e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.95311464369297e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.874604150652885e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.842194125056267e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.935000419616699e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.857793778181076e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.871065124869347e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.956560537219048e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.95609487593174e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.893277168273926e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.966618821024895e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 7.050903514027596e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 7.020682096481323e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.874185055494308e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.960798054933548e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.90319575369358e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.860494613647461e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.89052976667881e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.917305290699005e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.943708285689354e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.930995732545853e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.875908002257347e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.942171603441238e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.891461089253426e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.900494918227196e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.972905248403549e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.95791095495224e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 7.099099457263947e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.986595690250397e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.91157765686512e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.98859803378582e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 7.022218778729439e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.925500929355621e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 7.031206041574478e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.931787356734276e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.933510303497314e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 7.044197991490364e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.880704313516617e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.965873762965202e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.938725709915161e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.962288171052933e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.937887519598007e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 7.202941924333572e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 7.099704816937447e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 7.134117186069489e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 7.140915840864182e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.982218474149704e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.982637569308281e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.991298869252205e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.934627890586853e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.935559213161469e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.959307938814163e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.885500624775887e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.932113319635391e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.871530786156654e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.829295307397842e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 7.036188617348671e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 7.043732330203056e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.977096199989319e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.897002458572388e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 7.042102515697479e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 8.500181138515472e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 7.039681077003479e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.878608837723732e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.996188312768936e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.933929398655891e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.85802660882473e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.942730396986008e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.888993084430695e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.942590698599815e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.912508979439735e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.854813545942307e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.946409121155739e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.980681791901588e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.937328726053238e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.864918395876884e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.977841258049011e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 7.011089473962784e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.884010508656502e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 8.228328078985214e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.984639912843704e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.96633942425251e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.924429908394814e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.98617659509182e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.947899237275124e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 7.001776248216629e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 7.243920117616653e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 7.028179243206978e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.942171603441238e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.891461089253426e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.901007145643234e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.931181997060776e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 7.023615762591362e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.876327097415924e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.910879164934158e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.981240585446358e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 8.086394518613815e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.965594366192818e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.883591413497925e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.90859742462635e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.904685869812965e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.893184036016464e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.898865103721619e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.928713992238045e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.92601315677166e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.867293268442154e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.897468119859695e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.893230602145195e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.965221837162971e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.913533434271812e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.983568891882896e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 7.105758413672447e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 7.021613419055939e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.89048320055008e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 7.291790097951889e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.949529051780701e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.893323734402657e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.982171908020973e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 7.027527317404747e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.873905658721924e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.898492574691772e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.936909630894661e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.874231621623039e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.863102316856384e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.982078775763512e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.896303966641426e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.866315379738808e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.958935409784317e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.884802132844925e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.894906982779503e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 7.004011422395706e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.911484524607658e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.954232230782509e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.88270665705204e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.888899952173233e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.90557062625885e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 7.006805390119553e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.996700540184975e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.936630234122276e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.901239976286888e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.903707981109619e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.963685154914856e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 7.028598338365555e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.899610161781311e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.960378959774971e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.988877430558205e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 7.025664672255516e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.918981671333313e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.903801113367081e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 7.057096809148788e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.933975964784622e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.965920329093933e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.963172927498817e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.965268403291702e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.97472132742405e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.980122998356819e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.894208490848541e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.843497976660728e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.931694224476814e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.933091208338737e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.95791095495224e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 7.053185254335403e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.940402090549469e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.940308958292007e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.919214501976967e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.940122693777084e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.938213482499123e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 7.017375901341438e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 7.038610056042671e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.937235593795776e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.920890882611275e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.948225200176239e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.976677104830742e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.955396384000778e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.973510608077049e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.976816803216934e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.871437653899193e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.978493183851242e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.95670023560524e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.914883852005005e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.929505616426468e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.931088864803314e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.851088255643845e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.874697282910347e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 0.0013545667752623558
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 7.467297837138176e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 7.121032103896141e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 7.036281749606133e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.909482181072235e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.919028237462044e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.979797035455704e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.833206862211227e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.898399442434311e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.915908306837082e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 8.945027366280556e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.899191066622734e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.894208490848541e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.89472071826458e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.916187703609467e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.870971992611885e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.956374272704124e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.909715011715889e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.851274520158768e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.88210129737854e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.922101601958275e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.875395774841309e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.869900971651077e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.933975964784622e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.853882223367691e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.848713383078575e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.985990330576897e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 7.072603330016136e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 7.000518962740898e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.993627175688744e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.92419707775116e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.935698911547661e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.972486153244972e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.896071135997772e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.846990436315536e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.878003478050232e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.904499605298042e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.873719394207001e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.84778206050396e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.90259039402008e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.879493594169617e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.861984729766846e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.910692900419235e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.934721022844315e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.805500015616417e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.910599768161774e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.903335452079773e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.936304271221161e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.92480243742466e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.83339312672615e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.935279816389084e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.97053037583828e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 7.160799577832222e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 7.011694833636284e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.898818537592888e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.930483505129814e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.874091923236847e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.887828931212425e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.936304271221161e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.879772990942001e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.880005821585655e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.819004192948341e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.860308349132538e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 7.055001333355904e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.911810487508774e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.915396079421043e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.85141421854496e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.966525688767433e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.879493594169617e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.937002763152122e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.94049522280693e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.935233250260353e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.884755566716194e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.910786032676697e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.900215521454811e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.937235593795776e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 7.012765854597092e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 7.092999294400215e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.845500320196152e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.932904943823814e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 8.161691948771477e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.934767588973045e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.931321695446968e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 7.059192284941673e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.90259039402008e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.872322410345078e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 7.013184949755669e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.949575617909431e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.891973316669464e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.990600377321243e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.948970258235931e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.895419210195541e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.92903995513916e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.930436939001083e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 7.054908201098442e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.972625851631165e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.882520392537117e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.8597961217165e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 7.094908505678177e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.990693509578705e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.887689232826233e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 7.061799988150597e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 7.02226534485817e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.943102926015854e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.957678124308586e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.922706961631775e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.916001439094543e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.957072764635086e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.866920739412308e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.98380172252655e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.949901580810547e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.979191675782204e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.877398118376732e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.928015500307083e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 7.102731615304947e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 8.185114711523056e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.904313340783119e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 7.03851692378521e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 7.008574903011322e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.896583363413811e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.942125037312508e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.93746842443943e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.978726014494896e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.95069320499897e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.942497566342354e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.941892206668854e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.98440708220005e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.995582953095436e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.939610466361046e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.916793063282967e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.938306614756584e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.932578980922699e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.902264431118965e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.997724995017052e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 7.028831169009209e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.926199421286583e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.91879540681839e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 7.007457315921783e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.871996447443962e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.894674152135849e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.967410445213318e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.844475865364075e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.988225504755974e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.978912279009819e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.888573989272118e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.995908915996552e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.927084177732468e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.929924711585045e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 7.017189636826515e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.995024159550667e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.926804780960083e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 7.073301821947098e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 7.099099457263947e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.983894854784012e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.912695243954659e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.854673847556114e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.904779002070427e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.91576860845089e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.886105984449387e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.835721433162689e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.852997466921806e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 7.00661912560463e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 7.047178223729134e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.895884871482849e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 7.021334022283554e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 7.06980936229229e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.919633597135544e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.864406168460846e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 7.03670084476471e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.939191371202469e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.9471076130867e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.853090599179268e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.925826892256737e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.85378909111023e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.894581019878387e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.887409836053848e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 7.385993376374245e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 7.024407386779785e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.90552406013012e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.844289600849152e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.906874477863312e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.863987073302269e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.903894245624542e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.9471076130867e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.95609487593174e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 7.045920938253403e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.927968934178352e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.950506940484047e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.916141137480736e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.92843459546566e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.956886500120163e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.864918395876884e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.897421553730965e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.917724385857582e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.900215521454811e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.936118006706238e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 7.033022120594978e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.865803152322769e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.815185770392418e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.907014176249504e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.937002763152122e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.953394040465355e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 8.419714868068695e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.933696568012238e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.88750296831131e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.87609426677227e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.973370909690857e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.976677104830742e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.92000612616539e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.853882223367691e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.908876821398735e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.86882995069027e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.865989416837692e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.907200440764427e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.930623203516006e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.87367282807827e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.934208795428276e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.914464756846428e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.921263411641121e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.902776658535004e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 8.312705904245377e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.954791024327278e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.899656727910042e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.954697892069817e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.878701969981194e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.90012238919735e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.958004087209702e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.978819146752357e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.953207775950432e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.872229278087616e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.962800398468971e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.88210129737854e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.906827911734581e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.933184340596199e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.892206147313118e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.95670023560524e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 7.006479427218437e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.853882223367691e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.992602720856667e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.975838914513588e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.920425221323967e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.917119026184082e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.900681182742119e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 7.008668035268784e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.939191371202469e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.944406777620316e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.892578676342964e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.976211443543434e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.933696568012238e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.894301623106003e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.903707981109619e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.970111280679703e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 7.009971886873245e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.952788680791855e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.863800808787346e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 7.05113634467125e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.957398727536201e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.964011117815971e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.970483809709549e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.965780630707741e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.88270665705204e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.894581019878387e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.937934085726738e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.898166611790657e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.89532607793808e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.902124732732773e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.875908002257347e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 7.196096703410149e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 7.235398516058922e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 7.085828110575676e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.969785317778587e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.955815479159355e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.863195449113846e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 7.072789594531059e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.790598854422569e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.673857569694519e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.88028521835804e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 7.001031190156937e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.88149593770504e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.761681288480759e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.743473932147026e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.666872650384903e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.747758015990257e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.796512752771378e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.697606295347214e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.613088771700859e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.619701161980629e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.656115874648094e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.698118522763252e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.735185161232948e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.833020597696304e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.700726225972176e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.634090095758438e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.712228059768677e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.831204518675804e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.728898733854294e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.737979128956795e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.666360422968864e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.610527634620667e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.610807031393051e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 6.62938691675663e-05
+    },
+    {
+      "stage": "lbfgsb",
+      "outcome": "PASS",
+      "seconds": 0.24578440794721246
+    },
+    {
+      "stage": "lattice_arcs",
+      "outcome": "PASS",
+      "seconds": 1.0788906365633011e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 7.469533011317253e-05
+    },
+    {
+      "stage": "relax",
+      "outcome": "PASS",
+      "seconds": 1.2421142351813614
+    },
+    {
+      "stage": "to_structures",
+      "outcome": "PASS",
+      "seconds": 2.4285517809912562
+    }
+  ],
+  "native_certificate": true,
+  "native_lattice_basis_status": 1,
+  "first_init_hash": "96800b7588893c312cfeed7f6bec2e928a6949ee1fa85f4546ffbdfb3d699d95",
+  "lbfgsb": {
+    "warnflag": 0,
+    "nit": 39,
+    "funcalls": 1050,
+    "task": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+    "seconds": 0.24579596426337957
+  },
+  "matrix": {
+    "A_shape": [
+      21,
+      21
+    ],
+    "rhs_shape": [
+      21,
+      3
+    ],
+    "corrected_rhs_shape": [
+      21,
+      3
+    ],
+    "matrix_sha": "e6eff0904fde5d85a0aa290177dc02d87e789de010809942c994746397a0f715",
+    "same_shape_as_original": true,
+    "rank": 21,
+    "condition": 5.009368178114438,
+    "FP32": {
+      "status": "PASS",
+      "relative_residual": 3.129075750336501e-08
+    },
+    "FP64": {
+      "status": "PASS",
+      "relative_residual": 2.870626254161518e-16
+    },
+    "max_abs_arc_difference": 2.826612022222008e-08
+  },
+  "cif_sha256": "f255a23f076d4f09213f5c5a7049977001e6a4cb12d5cb7b469fc8e80bc36663",
+  "cif_file": "@PROJECT_ROOT@/experiments/P95_reconstruction_property_bottleneck_attribution/replay/PRA_ONLY_02/PRA/repeat_1/structures/0350.cif",
+  "reasonable": true,
+  "relax_converged": true,
+  "full_cif": true,
+  "geometry": {
+    "minimum_periodic_distance_A": 2.693821715891469,
+    "volume_per_atom_A3": 27.39276965761137,
+    "lattice_condition": 3.846750479062791,
+    "collision": false
+  },
+  "error": null,
+  "traceback": null,
+  "worker_log": "@PROJECT_ROOT@/experiments/P95_reconstruction_property_bottleneck_attribution/replay/PRA_ONLY_02/PRA/repeat_1/worker_logs/0350.log",
+  "python_cpu_s": 1.6044355750000001,
+  "worker_wall_s": 2.525932332035154
+}

@@ -1,0 +1,36 @@
+{
+  "status": "ARCHIVED_EXPOSURE_MATCH",
+  "scope": "Receipts only. Use a new shared, locked request list if a pilot is authorized.",
+  "fields": {
+    "same_exposure_mle": {
+      "path": "experiments/P46_mtp_k2_replication/runs/seed_42/M1/receipt.json",
+      "receipt_sha256": "2a0dd0ede7b7ac8cdcc2172bd467991e7e0bd1210af42701e111c76d7f4bf0e0",
+      "seed": 42,
+      "updates": 2000,
+      "initial_sha": "ec952a4de9e207b4686e3ae16f195243f64dc3b0f88ebe1108aa63aaa8f5230e",
+      "schedule_sha": "4edbc82c09e1132ce11ef6f06e231d85768cdf52b530e0100fe66b75a0fdf217",
+      "raw_input_tokens": 9266069,
+      "active_seconds": 118.79780669277534
+    },
+    "standard_k2": {
+      "path": "experiments/P46_mtp_k2_replication/runs/seed_42/M3/receipt.json",
+      "receipt_sha256": "6e3086547ae0e795ca04bb5045645cc9cce2dc3f1658667c93a7a285654172f9",
+      "seed": 42,
+      "updates": 2000,
+      "initial_sha": "ec952a4de9e207b4686e3ae16f195243f64dc3b0f88ebe1108aa63aaa8f5230e",
+      "schedule_sha": "4edbc82c09e1132ce11ef6f06e231d85768cdf52b530e0100fe66b75a0fdf217",
+      "raw_input_tokens": 9266069,
+      "active_seconds": 126.47251577395946
+    },
+    "w3": {
+      "path": "experiments/P48_mtp_auxiliary_task_optimization/runs/W3/receipt.json",
+      "receipt_sha256": "8706c6faf54be553a9d7b167c1af17c4c49edc459e023f3f331bae8899f853a0",
+      "seed": 42,
+      "updates": 2000,
+      "initial_sha": "ec952a4de9e207b4686e3ae16f195243f64dc3b0f88ebe1108aa63aaa8f5230e",
+      "schedule_sha": "4edbc82c09e1132ce11ef6f06e231d85768cdf52b530e0100fe66b75a0fdf217",
+      "raw_input_tokens": 9266069,
+      "active_seconds": 132.37739269342273
+    }
+  }
+}

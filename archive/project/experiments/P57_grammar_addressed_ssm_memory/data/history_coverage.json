@@ -1,0 +1,72 @@
+{
+  "rows": 1500,
+  "failures": [],
+  "ref_bins": [
+    {
+      "lo": 0,
+      "hi": 32,
+      "u": 11569,
+      "v": 14246,
+      "reads": 11569,
+      "aligned": 11569,
+      "latency_ns": 16334895.66487882,
+      "requests": 1500,
+      "nodes": 1931
+    },
+    {
+      "lo": 33,
+      "hi": 64,
+      "u": 15523,
+      "v": 14827,
+      "reads": 15523,
+      "aligned": 15523,
+      "latency_ns": 19325441.366403308,
+      "requests": 1473,
+      "nodes": 3270
+    },
+    {
+      "lo": 65,
+      "hi": 128,
+      "u": 22639,
+      "v": 21605,
+      "reads": 22639,
+      "aligned": 22639,
+      "latency_ns": 24699786.262180302,
+      "requests": 1318,
+      "nodes": 4311
+    },
+    {
+      "lo": 129,
+      "hi": 256,
+      "u": 16458,
+      "v": 15628,
+      "reads": 16458,
+      "aligned": 16458,
+      "latency_ns": 15025615.003355086,
+      "requests": 692,
+      "nodes": 4033
+    },
+    {
+      "lo": 257,
+      "hi": 415,
+      "u": 2141,
+      "v": 2024,
+      "reads": 2141,
+      "aligned": 2141,
+      "latency_ns": 1613465.7031828365,
+      "requests": 109,
+      "nodes": 625
+    }
+  ],
+  "max_length": 415,
+  "max_nodes": 20,
+  "systems": [
+    "cubic",
+    "hexagonal",
+    "monoclinic",
+    "orthorhombic",
+    "tetragonal",
+    "trigonal"
+  ],
+  "scope": "frozen P46 C2 only"
+}

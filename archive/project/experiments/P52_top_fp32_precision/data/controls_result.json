@@ -1,0 +1,642 @@
+{
+  "status": "PASS",
+  "reason": null,
+  "stage": "controls",
+  "cumulative_gpu_seconds": 5165.867215349805,
+  "stage_card_seconds": 2243.5002617798746,
+  "wall_s": 1347.8050065371208,
+  "records": [
+    {
+      "stage": "controls",
+      "job": "controls_42_Frozen",
+      "index": 0,
+      "pid": 1082234,
+      "return_code": 0,
+      "status": "PASS",
+      "held_s": 178.95526551501825,
+      "prelaunch": {
+        "time": 1795579971.1265988,
+        "index": 0,
+        "uuid": "GPU-REDACTED",
+        "name": "NVIDIA H20",
+        "total": 97871,
+        "used": 24469,
+        "free": 73154,
+        "util": 71,
+        "apps": [
+          [
+            "2045021",
+            "322"
+          ],
+          [
+            "2514654",
+            "322"
+          ],
+          [
+            "560698",
+            "23642"
+          ]
+        ]
+      },
+      "started_unix": 1795579971.1288939,
+      "final": {
+        "time": 1795580150.2774022,
+        "index": 0,
+        "uuid": "GPU-REDACTED",
+        "name": "NVIDIA H20",
+        "total": 97871,
+        "used": 33008,
+        "free": 64614,
+        "util": 20,
+        "apps": [
+          [
+            "2045021",
+            "322"
+          ],
+          [
+            "2514654",
+            "322"
+          ],
+          [
+            "560698",
+            "23642"
+          ]
+        ]
+      }
+    },
+    {
+      "stage": "controls",
+      "job": "controls_43_Frozen",
+      "index": 5,
+      "pid": 1082349,
+      "return_code": 0,
+      "status": "PASS",
+      "held_s": 244.4377809171565,
+      "prelaunch": {
+        "time": 1795579971.8232186,
+        "index": 5,
+        "uuid": "GPU-REDACTED",
+        "name": "NVIDIA H20",
+        "total": 97871,
+        "used": 83912,
+        "free": 13710,
+        "util": 100,
+        "apps": [
+          [
+            "298846",
+            "83902"
+          ]
+        ]
+      },
+      "started_unix": 1795579971.8259401,
+      "final": {
+        "time": 1795580216.4707425,
+        "index": 5,
+        "uuid": "GPU-REDACTED",
+        "name": "NVIDIA H20",
+        "total": 97871,
+        "used": 83912,
+        "free": 13711,
+        "util": 100,
+        "apps": [
+          [
+            "298846",
+            "83902"
+          ]
+        ]
+      }
+    },
+    {
+      "stage": "controls",
+      "job": "controls_42_MLE",
+      "index": 0,
+      "pid": 1137724,
+      "return_code": 0,
+      "status": "PASS",
+      "held_s": 158.40840909304097,
+      "prelaunch": {
+        "time": 1795580150.4795866,
+        "index": 0,
+        "uuid": "GPU-REDACTED",
+        "name": "NVIDIA H20",
+        "total": 97871,
+        "used": 33008,
+        "free": 64614,
+        "util": 17,
+        "apps": [
+          [
+            "2045021",
+            "322"
+          ],
+          [
+            "2514654",
+            "322"
+          ],
+          [
+            "560698",
+            "23642"
+          ]
+        ]
+      },
+      "started_unix": 1795580150.482721,
+      "final": {
+        "time": 1795580309.0735006,
+        "index": 0,
+        "uuid": "GPU-REDACTED",
+        "name": "NVIDIA H20",
+        "total": 97871,
+        "used": 33008,
+        "free": 64614,
+        "util": 62,
+        "apps": [
+          [
+            "2045021",
+            "322"
+          ],
+          [
+            "2514654",
+            "322"
+          ],
+          [
+            "560698",
+            "23642"
+          ]
+        ]
+      }
+    },
+    {
+      "stage": "controls",
+      "job": "controls_43_MLE",
+      "index": 5,
+      "pid": 1151138,
+      "return_code": 0,
+      "status": "PASS",
+      "held_s": 218.82323783775792,
+      "prelaunch": {
+        "time": 1795580216.6873302,
+        "index": 5,
+        "uuid": "GPU-REDACTED",
+        "name": "NVIDIA H20",
+        "total": 97871,
+        "used": 83912,
+        "free": 13711,
+        "util": 100,
+        "apps": [
+          [
+            "298846",
+            "83902"
+          ]
+        ]
+      },
+      "started_unix": 1795580216.6900637,
+      "final": {
+        "time": 1795580435.8352919,
+        "index": 5,
+        "uuid": "GPU-REDACTED",
+        "name": "NVIDIA H20",
+        "total": 97871,
+        "used": 83912,
+        "free": 13711,
+        "util": 100,
+        "apps": [
+          [
+            "298846",
+            "83902"
+          ]
+        ]
+      }
+    },
+    {
+      "stage": "controls",
+      "job": "controls_42_K2",
+      "index": 0,
+      "pid": 1170549,
+      "return_code": 0,
+      "status": "PASS",
+      "held_s": 157.6436383491382,
+      "prelaunch": {
+        "time": 1795580309.2728565,
+        "index": 0,
+        "uuid": "GPU-REDACTED",
+        "name": "NVIDIA H20",
+        "total": 97871,
+        "used": 33008,
+        "free": 64614,
+        "util": 21,
+        "apps": [
+          [
+            "2045021",
+            "322"
+          ],
+          [
+            "2514654",
+            "322"
+          ],
+          [
+            "560698",
+            "23642"
+          ]
+        ]
+      },
+      "started_unix": 1795580309.275193,
+      "final": {
+        "time": 1795580467.5895352,
+        "index": 0,
+        "uuid": "GPU-REDACTED",
+        "name": "NVIDIA H20",
+        "total": 97871,
+        "used": 32430,
+        "free": 65192,
+        "util": 21,
+        "apps": [
+          [
+            "2045021",
+            "322"
+          ],
+          [
+            "2514654",
+            "322"
+          ],
+          [
+            "560698",
+            "23642"
+          ]
+        ]
+      }
+    },
+    {
+      "stage": "controls",
+      "job": "controls_42_W3",
+      "index": 0,
+      "pid": 1203348,
+      "return_code": 0,
+      "status": "PASS",
+      "held_s": 168.77159139793366,
+      "prelaunch": {
+        "time": 1795580467.8025887,
+        "index": 0,
+        "uuid": "GPU-REDACTED",
+        "name": "NVIDIA H20",
+        "total": 97871,
+        "used": 32430,
+        "free": 65192,
+        "util": 64,
+        "apps": [
+          [
+            "2045021",
+            "322"
+          ],
+          [
+            "2514654",
+            "322"
+          ],
+          [
+            "560698",
+            "23642"
+          ]
+        ]
+      },
+      "started_unix": 1795580467.8128967,
+      "final": {
+        "time": 1795580636.828516,
+        "index": 0,
+        "uuid": "GPU-REDACTED",
+        "name": "NVIDIA H20",
+        "total": 97871,
+        "used": 26071,
+        "free": 71552,
+        "util": 20,
+        "apps": [
+          [
+            "2045021",
+            "322"
+          ],
+          [
+            "2514654",
+            "322"
+          ],
+          [
+            "560698",
+            "23642"
+          ]
+        ]
+      }
+    },
+    {
+      "stage": "controls",
+      "job": "controls_43_K2",
+      "index": 5,
+      "pid": 1197426,
+      "return_code": 0,
+      "status": "PASS",
+      "held_s": 221.49282746808603,
+      "prelaunch": {
+        "time": 1795580436.2144308,
+        "index": 5,
+        "uuid": "GPU-REDACTED",
+        "name": "NVIDIA H20",
+        "total": 97871,
+        "used": 83912,
+        "free": 13711,
+        "util": 100,
+        "apps": [
+          [
+            "298846",
+            "83902"
+          ]
+        ]
+      },
+      "started_unix": 1795580436.2174468,
+      "final": {
+        "time": 1795580657.9040308,
+        "index": 5,
+        "uuid": "GPU-REDACTED",
+        "name": "NVIDIA H20",
+        "total": 97871,
+        "used": 83912,
+        "free": 13711,
+        "util": 100,
+        "apps": [
+          [
+            "298846",
+            "83902"
+          ]
+        ]
+      }
+    },
+    {
+      "stage": "controls",
+      "job": "controls_44_Frozen",
+      "index": 0,
+      "pid": 1239241,
+      "return_code": 0,
+      "status": "PASS",
+      "held_s": 170.5625076130964,
+      "prelaunch": {
+        "time": 1795580637.0698342,
+        "index": 0,
+        "uuid": "GPU-REDACTED",
+        "name": "NVIDIA H20",
+        "total": 97871,
+        "used": 26071,
+        "free": 71552,
+        "util": 15,
+        "apps": [
+          [
+            "2045021",
+            "322"
+          ],
+          [
+            "2514654",
+            "322"
+          ],
+          [
+            "560698",
+            "23642"
+          ]
+        ]
+      },
+      "started_unix": 1795580637.0727713,
+      "final": {
+        "time": 1795580807.8074086,
+        "index": 0,
+        "uuid": "GPU-REDACTED",
+        "name": "NVIDIA H20",
+        "total": 97871,
+        "used": 24334,
+        "free": 73289,
+        "util": 81,
+        "apps": [
+          [
+            "2045021",
+            "322"
+          ],
+          [
+            "2514654",
+            "322"
+          ],
+          [
+            "560698",
+            "23642"
+          ]
+        ]
+      }
+    },
+    {
+      "stage": "controls",
+      "job": "controls_43_W3",
+      "index": 5,
+      "pid": 1243639,
+      "return_code": 0,
+      "status": "PASS",
+      "held_s": 215.2161736190319,
+      "prelaunch": {
+        "time": 1795580658.1134691,
+        "index": 5,
+        "uuid": "GPU-REDACTED",
+        "name": "NVIDIA H20",
+        "total": 97871,
+        "used": 83912,
+        "free": 13711,
+        "util": 100,
+        "apps": [
+          [
+            "298846",
+            "83902"
+          ]
+        ]
+      },
+      "started_unix": 1795580658.116592,
+      "final": {
+        "time": 1795580873.5280478,
+        "index": 5,
+        "uuid": "GPU-REDACTED",
+        "name": "NVIDIA H20",
+        "total": 97871,
+        "used": 83912,
+        "free": 13711,
+        "util": 100,
+        "apps": [
+          [
+            "298846",
+            "83902"
+          ]
+        ]
+      }
+    },
+    {
+      "stage": "controls",
+      "job": "controls_44_MLE",
+      "index": 0,
+      "pid": 1277055,
+      "return_code": 0,
+      "status": "PASS",
+      "held_s": 181.7303685164079,
+      "prelaunch": {
+        "time": 1795580807.9981754,
+        "index": 0,
+        "uuid": "GPU-REDACTED",
+        "name": "NVIDIA H20",
+        "total": 97871,
+        "used": 24334,
+        "free": 73289,
+        "util": 85,
+        "apps": [
+          [
+            "2045021",
+            "322"
+          ],
+          [
+            "2514654",
+            "322"
+          ],
+          [
+            "560698",
+            "23642"
+          ]
+        ]
+      },
+      "started_unix": 1795580808.000719,
+      "final": {
+        "time": 1795580989.9169436,
+        "index": 0,
+        "uuid": "GPU-REDACTED",
+        "name": "NVIDIA H20",
+        "total": 97871,
+        "used": 24334,
+        "free": 73289,
+        "util": 57,
+        "apps": [
+          [
+            "2045021",
+            "322"
+          ],
+          [
+            "2514654",
+            "322"
+          ],
+          [
+            "560698",
+            "23642"
+          ]
+        ]
+      }
+    },
+    {
+      "stage": "controls",
+      "job": "controls_44_K2",
+      "index": 0,
+      "pid": 1316959,
+      "return_code": 0,
+      "status": "PASS",
+      "held_s": 169.68849926721305,
+      "prelaunch": {
+        "time": 1795580990.117824,
+        "index": 0,
+        "uuid": "GPU-REDACTED",
+        "name": "NVIDIA H20",
+        "total": 97871,
+        "used": 24334,
+        "free": 73289,
+        "util": 21,
+        "apps": [
+          [
+            "2045021",
+            "322"
+          ],
+          [
+            "2514654",
+            "322"
+          ],
+          [
+            "560698",
+            "23642"
+          ]
+        ]
+      },
+      "started_unix": 1795580990.1207142,
+      "final": {
+        "time": 1795581160.0838165,
+        "index": 0,
+        "uuid": "GPU-REDACTED",
+        "name": "NVIDIA H20",
+        "total": 97871,
+        "used": 24334,
+        "free": 73289,
+        "util": 57,
+        "apps": [
+          [
+            "2045021",
+            "322"
+          ],
+          [
+            "2514654",
+            "322"
+          ],
+          [
+            "560698",
+            "23642"
+          ]
+        ]
+      }
+    },
+    {
+      "stage": "controls",
+      "job": "controls_44_W3",
+      "index": 0,
+      "pid": 1354825,
+      "return_code": 0,
+      "status": "PASS",
+      "held_s": 157.7699621859938,
+      "prelaunch": {
+        "time": 1795581160.2857049,
+        "index": 0,
+        "uuid": "GPU-REDACTED",
+        "name": "NVIDIA H20",
+        "total": 97871,
+        "used": 24334,
+        "free": 73289,
+        "util": 82,
+        "apps": [
+          [
+            "2045021",
+            "322"
+          ],
+          [
+            "2514654",
+            "322"
+          ],
+          [
+            "560698",
+            "23642"
+          ]
+        ]
+      },
+      "started_unix": 1795581160.2888381,
+      "final": {
+        "time": 1795581318.2877104,
+        "index": 0,
+        "uuid": "GPU-REDACTED",
+        "name": "NVIDIA H20",
+        "total": 97871,
+        "used": 24334,
+        "free": 73289,
+        "util": 0,
+        "apps": [
+          [
+            "2045021",
+            "322"
+          ],
+          [
+            "2514654",
+            "322"
+          ],
+          [
+            "560698",
+            "23642"
+          ]
+        ]
+      }
+    }
+  ]
+}

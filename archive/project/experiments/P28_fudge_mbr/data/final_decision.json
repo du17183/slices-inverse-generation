@@ -1,0 +1,33 @@
+{
+  "fudge": "STOP_BEFORE_THREE_SEEDS",
+  "fudge_gates": {
+    "C0": {
+      "hits_gain": 0,
+      "hits_gain_blocks": [
+        0,
+        0
+      ],
+      "diversity_ok": true,
+      "structure_ok": true,
+      "other_ok": true,
+      "hit_gate": false,
+      "pass_gate": false
+    },
+    "C2": {
+      "hits_gain": 0,
+      "hits_gain_blocks": [
+        0,
+        0
+      ],
+      "diversity_ok": true,
+      "structure_ok": true,
+      "other_ok": true,
+      "hit_gate": false,
+      "pass_gate": false
+    }
+  },
+  "MBR": "STRUCTURE_ONLY_STOP_BEFORE_EXPANSION",
+  "independent_property_MBR": "BLOCKED_SECOND_PROXY",
+  "gpu_seconds": 53.39895880501717,
+  "gpu_uuid": "GPU-REDACTED"
+}

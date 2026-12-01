@@ -1,0 +1,12 @@
+scope,check,outcome,evidence
+P108,source provenance,PASS,15 frozen P107 and upstream source hashes plus runtime import roots
+P108,default B2 and B0 fallback,PASS,23 CPU synthetic requests per mode compared to original step engine
+P108,requested C2 and RNG isolation,PASS,all visited tokens and legal and filtered supports match P107 in CPU parity
+P108,KV cache reordering and slot leases,PASS,original SlotKV plus CPU original and resumption tests
+P108,cancellation and failure,PASS,CPU injected errors and queued and active cancellations leave terminal receipts
+P108,interruption recovery,PASS,mid-run resumption validated for B0 and B2 across queued active and terminal states
+P108,locked FP32 checkpoint load,PASS,strict CPU weights-only load plus vocabulary and C2 seal without forward
+P108,CPU suite,PASS,22 reused P107 plus 7 P108 integration checks
+P108,production CUDA acceptance,PENDING,separate short current-entry parity before rollout
+P107,GPU smoke equivalence,300/300,archived original benchmark
+P107,GPU formal endpoint equivalence,3600/3600,archived original benchmark

@@ -1,0 +1,36 @@
+{
+  "prefix_transform_crystals": 64,
+  "contract": {
+    "signed_axes": {
+      "pair_features": 4842,
+      "typed_features_in_chart": 121088,
+      "typed_candidates_out": 0,
+      "typed_targets": 2236,
+      "typed_targets_out": 0
+    },
+    "basis_and_wrap": {
+      "pair_features": 4842,
+      "typed_features_in_chart": 43220,
+      "typed_candidates_out": 77868,
+      "typed_targets": 2236,
+      "typed_targets_out": 1291
+    }
+  },
+  "unit": {
+    "candidate_count_two_nodes": 53,
+    "bce_permutations": 100,
+    "hungarian_permutations": 100,
+    "joint_counterexample": {
+      "marginals": [
+        0.5,
+        0.5
+      ],
+      "event_probabilities": [
+        0.5,
+        0.0
+      ]
+    },
+    "feature_prefix_variants": 5
+  },
+  "status": "PASS"
+}

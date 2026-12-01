@@ -1,0 +1,46 @@
+{
+  "decision": "STOP_BEFORE_FORMAL",
+  "checks": {
+    "pretrain_gain": true,
+    "transfer_val_gain": true,
+    "equal_compute": true
+  },
+  "decoders": {
+    "C0": {
+      "gain_count": 0,
+      "equal_gain_count": 0,
+      "hit_change": 0,
+      "diversity_held": false,
+      "pass_decoder": false
+    },
+    "C2": {
+      "gain_count": -4,
+      "equal_gain_count": -1,
+      "hit_change": -6,
+      "diversity_held": true,
+      "pass_decoder": false
+    }
+  },
+  "nll_differences": {
+    "T0": [
+      -0.5661900125585303,
+      -0.5952955388383393,
+      -0.5386390452123092
+    ],
+    "T0equal": [
+      0.03418264578365559,
+      0.024264841749750687,
+      0.044584324674643426
+    ],
+    "T2": [
+      -0.06437247562922256,
+      -0.0725918535444653,
+      -0.056345313630843816
+    ],
+    "T3": [
+      -0.007451351338456012,
+      -0.012880666085837796,
+      -0.002043830887191532
+    ]
+  }
+}

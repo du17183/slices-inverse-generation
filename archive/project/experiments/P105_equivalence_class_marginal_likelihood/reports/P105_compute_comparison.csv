@@ -1,0 +1,9 @@
+method,groups,sequences_scored,mean_sequences_per_group,valid_target_tokens,estimated_token_ratio,average_CUDA_update_s,cuda_update_GPU_h,observed,measured_training_wall_s,measured_peak_allocated_GiB,measured_peak_reserved_GiB,matched_equal_token_structure_exposure_equivalent,assumptions
+MLE,20000,20000,1.0,2876001,1.0,50.321215081532785,0.013978115300425774,True,95.09956955661376,5.33323335647583,10.1328125,20000,measured P104 average of 3 seeds
+REVA,20000,20000,1.0,2876001,1.0,48.18323502349852,0.01338423195097181,True,67.94482694814603,5.33323335647583,10.1328125,20000,measured P104 average of 3 seeds
+FVML_all_known,20000,21869,1.09345,3147478,1.0943939171092083,55.071231686773636,0.015297564357437121,False,,,,18274.95537697166,"extrapolation, same complete 20k pass, token-proportional only"
+FVML_cap2_with_singleton,20000,21844,1.0922,3143218,1.0929126937021232,54.9966947251219,0.015276859645867193,False,,,,18299.723404485467,"extrapolation, K=2 on audited groups else singleton"
+FVML_K2_only_supported_groups,1844,3688,2.0,534434,0.1858253874042464,9.350959287178236,0.0025974886908828433,False,,,,9923.294258973045,not comparable on exposure: domain only 1844
+IW_ECML_8_hypothetical,20000,160000,8.0,23008008,8.0,402.5697206522623,0.11182492240340619,False,,,,2500.0,requires full q; assumes equal length and 8 distinct scored copies
+Variational_fixed_q_1,20000,20000,1.0,2876001,1.0,50.321215081532785,0.013978115300425774,False,,,,20000,same fixed-q gradient as single-draw REVA; posterior proposal not available
+Variational_learned_q,20000,,,,,,,False,,,,,"proposal cost, support and score-function variance unknown"

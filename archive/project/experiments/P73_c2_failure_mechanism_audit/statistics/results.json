@@ -1,0 +1,466 @@
+{
+  "stages": [
+    {
+      "arm": "C0",
+      "metric_type": "PRIMARY_STAGE",
+      "metric": "S0",
+      "count": 0,
+      "denominator": 1500,
+      "fraction": 0.0,
+      "wilson_lo": 0.0,
+      "wilson_hi": 0.002554430720181488,
+      "first_failure_count": 0,
+      "share_failures": 0.0
+    },
+    {
+      "arm": "C0",
+      "metric_type": "PRIMARY_STAGE",
+      "metric": "S1",
+      "count": 15,
+      "denominator": 1500,
+      "fraction": 0.01,
+      "wilson_lo": 0.006069437504076523,
+      "wilson_hi": 0.016433904601701334,
+      "first_failure_count": 15,
+      "share_failures": 0.015
+    },
+    {
+      "arm": "C0",
+      "metric_type": "PRIMARY_STAGE",
+      "metric": "S2",
+      "count": 84,
+      "denominator": 1500,
+      "fraction": 0.056,
+      "wilson_lo": 0.04545839056668995,
+      "wilson_hi": 0.06880994391283121,
+      "first_failure_count": 84,
+      "share_failures": 0.084
+    },
+    {
+      "arm": "C0",
+      "metric_type": "PRIMARY_STAGE",
+      "metric": "S3",
+      "count": 0,
+      "denominator": 1500,
+      "fraction": 0.0,
+      "wilson_lo": 0.0,
+      "wilson_hi": 0.002554430720181488,
+      "first_failure_count": 0,
+      "share_failures": 0.0
+    },
+    {
+      "arm": "C0",
+      "metric_type": "PRIMARY_STAGE",
+      "metric": "S4",
+      "count": 895,
+      "denominator": 1500,
+      "fraction": 0.5966666666666667,
+      "wilson_lo": 0.5716245993707548,
+      "wilson_hi": 0.6212148773566767,
+      "first_failure_count": 895,
+      "share_failures": 0.895
+    },
+    {
+      "arm": "C0",
+      "metric_type": "PRIMARY_STAGE",
+      "metric": "S5",
+      "count": 4,
+      "denominator": 1500,
+      "fraction": 0.0026666666666666666,
+      "wilson_lo": 0.0010374882451031462,
+      "wilson_hi": 0.006836652177904041,
+      "first_failure_count": 4,
+      "share_failures": 0.004
+    },
+    {
+      "arm": "C0",
+      "metric_type": "PRIMARY_STAGE",
+      "metric": "S6",
+      "count": 0,
+      "denominator": 1500,
+      "fraction": 0.0,
+      "wilson_lo": 0.0,
+      "wilson_hi": 0.002554430720181488,
+      "first_failure_count": 0,
+      "share_failures": 0.0
+    },
+    {
+      "arm": "C0",
+      "metric_type": "PRIMARY_STAGE",
+      "metric": "S7",
+      "count": 2,
+      "denominator": 1500,
+      "fraction": 0.0013333333333333333,
+      "wilson_lo": 0.00036572427558412626,
+      "wilson_hi": 0.0048485612960102115,
+      "first_failure_count": 2,
+      "share_failures": 0.002
+    },
+    {
+      "arm": "C0",
+      "metric_type": "OUTPUT",
+      "metric": "PASS",
+      "count": 500,
+      "denominator": 1500,
+      "fraction": 0.3333333333333333,
+      "wilson_lo": 0.3099298350305162,
+      "wilson_hi": 0.3575883085428776,
+      "first_failure_count": null,
+      "share_failures": null
+    },
+    {
+      "arm": "C0",
+      "metric_type": "OUTPUT",
+      "metric": "UNIQUE",
+      "count": 492,
+      "denominator": 1500,
+      "fraction": 0.328,
+      "wilson_lo": 0.3047068855873008,
+      "wilson_hi": 0.3521718385804416,
+      "first_failure_count": null,
+      "share_failures": null
+    },
+    {
+      "arm": "C0",
+      "metric_type": "OUTPUT",
+      "metric": "DUPLICATE",
+      "count": 8,
+      "denominator": 1500,
+      "fraction": 0.005333333333333333,
+      "wilson_lo": 0.0027049287623018017,
+      "wilson_hi": 0.010488921363531084,
+      "first_failure_count": null,
+      "share_failures": null
+    },
+    {
+      "arm": "C2",
+      "metric_type": "PRIMARY_STAGE",
+      "metric": "S0",
+      "count": 0,
+      "denominator": 1500,
+      "fraction": 0.0,
+      "wilson_lo": 0.0,
+      "wilson_hi": 0.002554430720181488,
+      "first_failure_count": 0,
+      "share_failures": 0.0
+    },
+    {
+      "arm": "C2",
+      "metric_type": "PRIMARY_STAGE",
+      "metric": "S1",
+      "count": 34,
+      "denominator": 1500,
+      "fraction": 0.02266666666666667,
+      "wilson_lo": 0.016265302571047073,
+      "wilson_hi": 0.03150666062315286,
+      "first_failure_count": 34,
+      "share_failures": 0.13438735177865613
+    },
+    {
+      "arm": "C2",
+      "metric_type": "PRIMARY_STAGE",
+      "metric": "S2",
+      "count": 0,
+      "denominator": 1500,
+      "fraction": 0.0,
+      "wilson_lo": 0.0,
+      "wilson_hi": 0.002554430720181488,
+      "first_failure_count": 0,
+      "share_failures": 0.0
+    },
+    {
+      "arm": "C2",
+      "metric_type": "PRIMARY_STAGE",
+      "metric": "S3",
+      "count": 0,
+      "denominator": 1500,
+      "fraction": 0.0,
+      "wilson_lo": 0.0,
+      "wilson_hi": 0.002554430720181488,
+      "first_failure_count": 0,
+      "share_failures": 0.0
+    },
+    {
+      "arm": "C2",
+      "metric_type": "PRIMARY_STAGE",
+      "metric": "S4",
+      "count": 44,
+      "denominator": 1500,
+      "fraction": 0.029333333333333333,
+      "wilson_lo": 0.021922981949671613,
+      "wilson_hi": 0.039148255501592566,
+      "first_failure_count": 44,
+      "share_failures": 0.17391304347826086
+    },
+    {
+      "arm": "C2",
+      "metric_type": "PRIMARY_STAGE",
+      "metric": "S5",
+      "count": 161,
+      "denominator": 1500,
+      "fraction": 0.10733333333333334,
+      "wilson_lo": 0.09265984686884386,
+      "wilson_hi": 0.12401289939007203,
+      "first_failure_count": 161,
+      "share_failures": 0.6363636363636364
+    },
+    {
+      "arm": "C2",
+      "metric_type": "PRIMARY_STAGE",
+      "metric": "S6",
+      "count": 11,
+      "denominator": 1500,
+      "fraction": 0.007333333333333333,
+      "wilson_lo": 0.004099723207137282,
+      "wilson_hi": 0.01308390919581488,
+      "first_failure_count": 11,
+      "share_failures": 0.043478260869565216
+    },
+    {
+      "arm": "C2",
+      "metric_type": "PRIMARY_STAGE",
+      "metric": "S7",
+      "count": 3,
+      "denominator": 1500,
+      "fraction": 0.002,
+      "wilson_lo": 0.0006804084719908739,
+      "wilson_hi": 0.005863804525309888,
+      "first_failure_count": 3,
+      "share_failures": 0.011857707509881422
+    },
+    {
+      "arm": "C2",
+      "metric_type": "OUTPUT",
+      "metric": "PASS",
+      "count": 1247,
+      "denominator": 1500,
+      "fraction": 0.8313333333333334,
+      "wilson_lo": 0.8115424654730142,
+      "wilson_hi": 0.8494314651030789,
+      "first_failure_count": null,
+      "share_failures": null
+    },
+    {
+      "arm": "C2",
+      "metric_type": "OUTPUT",
+      "metric": "UNIQUE",
+      "count": 1237,
+      "denominator": 1500,
+      "fraction": 0.8246666666666667,
+      "wilson_lo": 0.804600984594549,
+      "wilson_hi": 0.8430736717244798,
+      "first_failure_count": null,
+      "share_failures": null
+    },
+    {
+      "arm": "C2",
+      "metric_type": "OUTPUT",
+      "metric": "DUPLICATE",
+      "count": 10,
+      "denominator": 1500,
+      "fraction": 0.006666666666666667,
+      "wilson_lo": 0.003625216034182259,
+      "wilson_hi": 0.01222848894306348,
+      "first_failure_count": null,
+      "share_failures": null
+    }
+  ],
+  "counts": {
+    "C2_ONLY": 749,
+    "BOTH_OK": 498,
+    "BOTH_FAILED": 251,
+    "C0_ONLY": 2
+  },
+  "bootstrap": {
+    "C0_reasonable": {
+      "point": 0.3333333333333333,
+      "low": 0.31112368788700506,
+      "high": 0.35470941883767537
+    },
+    "C2_reasonable": {
+      "point": 0.8313333333333334,
+      "low": 0.8150347601390405,
+      "high": 0.848465628590058
+    },
+    "BOTH_OK": {
+      "point": 0.332,
+      "low": 0.3104545260993337,
+      "high": 0.3527093467894511
+    },
+    "C2_ONLY": {
+      "point": 0.49933333333333335,
+      "low": 0.4749833222148099,
+      "high": 0.5249500998003992
+    },
+    "C0_ONLY": {
+      "point": 0.0013333333333333333,
+      "low": 0.0,
+      "high": 0.00333555703802535
+    },
+    "BOTH_FAILED": {
+      "point": 0.16733333333333333,
+      "low": 0.15036593479707253,
+      "high": 0.18429852760966006
+    },
+    "C0_S0": {
+      "point": 0.0,
+      "low": 0.0,
+      "high": 0.0
+    },
+    "C0_S1": {
+      "point": 0.01,
+      "low": 0.0053475935828877,
+      "high": 0.014715965310517432
+    },
+    "C0_S2": {
+      "point": 0.056,
+      "low": 0.045332578281145904,
+      "high": 0.06786427145708583
+    },
+    "C0_S3": {
+      "point": 0.0,
+      "low": 0.0,
+      "high": 0.0
+    },
+    "C0_S4": {
+      "point": 0.5966666666666667,
+      "low": 0.5745819397993311,
+      "high": 0.6191784065690191
+    },
+    "C0_S5": {
+      "point": 0.0026666666666666666,
+      "low": 0.0006662225183211193,
+      "high": 0.005333333333333333
+    },
+    "C0_S6": {
+      "point": 0.0,
+      "low": 0.0,
+      "high": 0.0
+    },
+    "C0_S7": {
+      "point": 0.0013333333333333333,
+      "low": 0.0,
+      "high": 0.00333555703802535
+    },
+    "C2_S0": {
+      "point": 0.0,
+      "low": 0.0,
+      "high": 0.0
+    },
+    "C2_S1": {
+      "point": 0.02266666666666667,
+      "low": 0.015946843853820596,
+      "high": 0.03
+    },
+    "C2_S2": {
+      "point": 0.0,
+      "low": 0.0,
+      "high": 0.0
+    },
+    "C2_S3": {
+      "point": 0.0,
+      "low": 0.0,
+      "high": 0.0
+    },
+    "C2_S4": {
+      "point": 0.029333333333333333,
+      "low": 0.02130492676431425,
+      "high": 0.038025984835462184
+    },
+    "C2_S5": {
+      "point": 0.10733333333333334,
+      "low": 0.09302171160319961,
+      "high": 0.12266666666666666
+    },
+    "C2_S6": {
+      "point": 0.007333333333333333,
+      "low": 0.0033467202141900937,
+      "high": 0.011348654139609884
+    },
+    "C2_S7": {
+      "point": 0.002,
+      "low": 0.0,
+      "high": 0.004666666666666667
+    },
+    "delta_S0": {
+      "point": 0.0,
+      "low": 0.0,
+      "high": 0.0
+    },
+    "delta_S1": {
+      "point": 0.012666666666666668,
+      "low": 0.004002601734489658,
+      "high": 0.021347565043362243
+    },
+    "delta_S2": {
+      "point": -0.056,
+      "low": -0.06786427145708583,
+      "high": -0.045332578281145904
+    },
+    "delta_S3": {
+      "point": 0.0,
+      "low": 0.0,
+      "high": 0.0
+    },
+    "delta_S4": {
+      "point": -0.5673333333333334,
+      "low": -0.5916079597091453,
+      "high": -0.5439367305405307
+    },
+    "delta_S5": {
+      "point": 0.10466666666666667,
+      "low": 0.09030394678750163,
+      "high": 0.11989283322170127
+    },
+    "delta_S6": {
+      "point": 0.007333333333333333,
+      "low": 0.0033467202141900937,
+      "high": 0.011348654139609884
+    },
+    "delta_S7": {
+      "point": 0.0006666666666666668,
+      "low": -0.001336005344021376,
+      "high": 0.0026791694574681843
+    },
+    "delta_reasonable": {
+      "point": 0.49800000000000005,
+      "low": 0.4736138944555779,
+      "high": 0.523936967022693
+    },
+    "recovery_given_C0_failed": {
+      "point": 0.749,
+      "low": 0.7243807734842571,
+      "high": 0.7748028926482874
+    },
+    "new_failure_given_C0_success": {
+      "point": 0.004,
+      "low": 0.0,
+      "high": 0.0099601593625498
+    }
+  },
+  "reconstruction": {
+    "graph_pass": {
+      "connected": 1276,
+      "disconnected": 145
+    },
+    "c2_R_differences": {
+      "(1, 'PASS')": 1247,
+      "(2, 'S5')": 126,
+      "(3, 'S5')": 17,
+      "(1, 'S5')": 15,
+      "(1, 'S6')": 11,
+      "(6, 'S5')": 1,
+      "(5, 'S5')": 1,
+      "(1, 'S7')": 3
+    },
+    "mismatch": {
+      "n": 142,
+      "disconnected": 142,
+      "cocycle_log": 142
+    },
+    "noCIF_convergence_unknown": 250,
+    "output_nonconvergence": 175,
+    "output_unknown": 22
+  },
+  "seconds": 1.3317859857343137
+}

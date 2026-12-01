@@ -1,0 +1,3599 @@
+{
+  "F0s0000": {
+    "n": 100,
+    "reasonable": 93,
+    "unique": 91,
+    "novel": 87,
+    "exposure": {
+      "train": 6.0,
+      "val": 1.0,
+      "test": 0.0,
+      "pretrain_known": 6.0,
+      "old1903": 6.0,
+      "union23583": 8.0
+    },
+    "duplicate_pp": 2.0,
+    "statuses": {
+      "FULL_ENDPOINT": 93,
+      "NATIVE_GRAPH_REJECTED": 2,
+      "RECONSTRUCTION_FAIL": 5
+    },
+    "mean_tokens": 147.02,
+    "composition_count": 90,
+    "diag": {
+      "e2_parseable": 93,
+      "e2_unique": 92,
+      "e3_unique": 91,
+      "e3_repeat_classes": 2,
+      "geometry_mean": 0.40381031927819117,
+      "geometry_n": 91,
+      "train_exact_token_rows": 2,
+      "train_match_witness_graphs": {
+        "EQUAL": 4,
+        "DIFFERENT": 2
+      },
+      "local_match_unresolved": 0,
+      "e2_unresolved": 0
+    },
+    "metrics": {
+      "ALIGNN": {
+        "novel": 87.0,
+        "joint": 37.0,
+        "unique": 91.0,
+        "hits": 40.0,
+        "reasonable": 93.0,
+        "expanded_novel": 85.0,
+        "expanded_joint": 37.0,
+        "funnel": {
+          "r": 0.93,
+          "u": 0.978494623655914,
+          "n": 0.9560439560439561,
+          "h": 0.42528735632183906
+        },
+        "valid": 93,
+        "mae": 0.4598795946246834
+      },
+      "P0": {
+        "novel": 87.0,
+        "joint": 25.0,
+        "unique": 91.0,
+        "hits": 28.0,
+        "reasonable": 93.0,
+        "expanded_novel": 85.0,
+        "expanded_joint": 25.0,
+        "funnel": {
+          "r": 0.93,
+          "u": 0.978494623655914,
+          "n": 0.9560439560439561,
+          "h": 0.28735632183908044
+        },
+        "valid": 93,
+        "mae": 0.5998214904431567
+      }
+    },
+    "exposed_matches_pct": 0.0,
+    "cpu_worker_s": 319.9314121319998,
+    "gpu_decode_s": 10.785135883837938,
+    "gpu_event_s": 10.767446289062502,
+    "gpu_load_and_decode_s": 12.738675252068788,
+    "match_wall_s": 1.9885319378226995
+  },
+  "11s0250": {
+    "n": 100,
+    "reasonable": 92,
+    "unique": 92,
+    "novel": 90,
+    "exposure": {
+      "train": 2.0,
+      "val": 0.0,
+      "test": 0.0,
+      "pretrain_known": 2.0,
+      "old1903": 2.0,
+      "union23583": 2.0
+    },
+    "duplicate_pp": 0.0,
+    "statuses": {
+      "FULL_ENDPOINT": 94,
+      "RECONSTRUCTION_FAIL": 5,
+      "NATIVE_GRAPH_REJECTED": 1
+    },
+    "mean_tokens": 150.03,
+    "composition_count": 88,
+    "diag": {
+      "e2_parseable": 92,
+      "e2_unique": 92,
+      "e3_unique": 92,
+      "e3_repeat_classes": 0,
+      "geometry_mean": 0.38269227506878617,
+      "geometry_n": 92,
+      "train_exact_token_rows": 0,
+      "train_match_witness_graphs": {
+        "DIFFERENT": 1,
+        "EQUAL": 1
+      },
+      "local_match_unresolved": 0,
+      "e2_unresolved": 0
+    },
+    "metrics": {
+      "ALIGNN": {
+        "novel": 90.0,
+        "joint": 45.0,
+        "unique": 92.0,
+        "hits": 46.0,
+        "reasonable": 92.0,
+        "expanded_novel": 90.0,
+        "expanded_joint": 45.0,
+        "funnel": {
+          "r": 0.92,
+          "u": 1.0,
+          "n": 0.9782608695652174,
+          "h": 0.5
+        },
+        "valid": 92,
+        "mae": 0.388586931011599
+      },
+      "P0": {
+        "novel": 90.0,
+        "joint": 25.0,
+        "unique": 92.0,
+        "hits": 26.0,
+        "reasonable": 92.0,
+        "expanded_novel": 90.0,
+        "expanded_joint": 25.0,
+        "funnel": {
+          "r": 0.92,
+          "u": 1.0,
+          "n": 0.9782608695652174,
+          "h": 0.2777777777777778
+        },
+        "valid": 92,
+        "mae": 0.5709841300172341
+      }
+    },
+    "exposed_matches_pct": 2.0,
+    "cpu_worker_s": 301.38019632699985,
+    "gpu_decode_s": 19.366950870957226,
+    "gpu_event_s": 19.348870117187502,
+    "gpu_load_and_decode_s": 21.736342137213796,
+    "match_wall_s": 1.9003675021231174
+  },
+  "11s0500": {
+    "n": 100,
+    "reasonable": 96,
+    "unique": 95,
+    "novel": 90,
+    "exposure": {
+      "train": 5.0,
+      "val": 0.0,
+      "test": 0.0,
+      "pretrain_known": 5.0,
+      "old1903": 5.0,
+      "union23583": 6.0
+    },
+    "duplicate_pp": 1.0,
+    "statuses": {
+      "FULL_ENDPOINT": 96,
+      "RECONSTRUCTION_FAIL": 4
+    },
+    "mean_tokens": 133.65,
+    "composition_count": 91,
+    "diag": {
+      "e2_parseable": 96,
+      "e2_unique": 95,
+      "e3_unique": 95,
+      "e3_repeat_classes": 1,
+      "geometry_mean": 0.38407801339849534,
+      "geometry_n": 95,
+      "train_exact_token_rows": 3,
+      "train_match_witness_graphs": {
+        "EQUAL": 4,
+        "DIFFERENT": 1
+      },
+      "local_match_unresolved": 0,
+      "e2_unresolved": 0
+    },
+    "metrics": {
+      "ALIGNN": {
+        "novel": 90.0,
+        "joint": 55.0,
+        "unique": 95.0,
+        "hits": 59.0,
+        "reasonable": 96.0,
+        "expanded_novel": 89.0,
+        "expanded_joint": 54.0,
+        "funnel": {
+          "r": 0.96,
+          "u": 0.9895833333333334,
+          "n": 0.9473684210526315,
+          "h": 0.6111111111111112
+        },
+        "valid": 96,
+        "mae": 0.2994404570199549
+      },
+      "P0": {
+        "novel": 90.0,
+        "joint": 29.0,
+        "unique": 95.0,
+        "hits": 33.0,
+        "reasonable": 96.0,
+        "expanded_novel": 89.0,
+        "expanded_joint": 28.0,
+        "funnel": {
+          "r": 0.96,
+          "u": 0.9895833333333334,
+          "n": 0.9473684210526315,
+          "h": 0.32222222222222224
+        },
+        "valid": 96,
+        "mae": 0.5093749839488854
+      }
+    },
+    "exposed_matches_pct": 5.0,
+    "cpu_worker_s": 239.22416333899997,
+    "gpu_decode_s": 10.504328541457653,
+    "gpu_event_s": 10.487593505859374,
+    "gpu_load_and_decode_s": 12.126387054100633,
+    "match_wall_s": 2.0452693621627986
+  },
+  "11s1000": {
+    "n": 100,
+    "reasonable": 98,
+    "unique": 86,
+    "novel": 64,
+    "exposure": {
+      "train": 28.0,
+      "val": 0.0,
+      "test": 0.0,
+      "pretrain_known": 28.0,
+      "old1903": 28.0,
+      "union23583": 33.0
+    },
+    "duplicate_pp": 12.0,
+    "statuses": {
+      "FULL_ENDPOINT": 98,
+      "RECONSTRUCTION_FAIL": 2
+    },
+    "mean_tokens": 149.6,
+    "composition_count": 79,
+    "diag": {
+      "e2_parseable": 98,
+      "e2_unique": 91,
+      "e3_unique": 86,
+      "e3_repeat_classes": 9,
+      "geometry_mean": 0.431483358652591,
+      "geometry_n": 86,
+      "train_exact_token_rows": 21,
+      "train_match_witness_graphs": {
+        "EQUAL": 21,
+        "DIFFERENT": 7
+      },
+      "local_match_unresolved": 0,
+      "e2_unresolved": 0
+    },
+    "metrics": {
+      "ALIGNN": {
+        "novel": 64.0,
+        "joint": 46.0,
+        "unique": 86.0,
+        "hits": 78.0,
+        "reasonable": 98.0,
+        "expanded_novel": 60.0,
+        "expanded_joint": 43.0,
+        "funnel": {
+          "r": 0.98,
+          "u": 0.8775510204081632,
+          "n": 0.7441860465116279,
+          "h": 0.71875
+        },
+        "valid": 98,
+        "mae": 0.241368011248355
+      },
+      "P0": {
+        "novel": 64.0,
+        "joint": 30.0,
+        "unique": 86.0,
+        "hits": 61.0,
+        "reasonable": 98.0,
+        "expanded_novel": 60.0,
+        "expanded_joint": 27.0,
+        "funnel": {
+          "r": 0.98,
+          "u": 0.8775510204081632,
+          "n": 0.7441860465116279,
+          "h": 0.46875
+        },
+        "valid": 98,
+        "mae": 0.3757961009086652
+      }
+    },
+    "exposed_matches_pct": 28.0,
+    "cpu_worker_s": 316.52199394300004,
+    "gpu_decode_s": 15.395910173654556,
+    "gpu_event_s": 15.378033447265626,
+    "gpu_load_and_decode_s": 18.292171568144113,
+    "match_wall_s": 3.015102442819625
+  },
+  "11s1500": {
+    "n": 100,
+    "reasonable": 99,
+    "unique": 68,
+    "novel": 40,
+    "exposure": {
+      "train": 45.0,
+      "val": 0.0,
+      "test": 0.0,
+      "pretrain_known": 45.0,
+      "old1903": 45.0,
+      "union23583": 51.0
+    },
+    "duplicate_pp": 31.0,
+    "statuses": {
+      "FULL_ENDPOINT": 99,
+      "RECONSTRUCTION_FAIL": 1
+    },
+    "mean_tokens": 148.28,
+    "composition_count": 64,
+    "diag": {
+      "e2_parseable": 99,
+      "e2_unique": 70,
+      "e3_unique": 68,
+      "e3_repeat_classes": 18,
+      "geometry_mean": 0.42668625838701024,
+      "geometry_n": 68,
+      "train_exact_token_rows": 42,
+      "train_match_witness_graphs": {
+        "EQUAL": 44,
+        "DIFFERENT": 1
+      },
+      "local_match_unresolved": 0,
+      "e2_unresolved": 0
+    },
+    "metrics": {
+      "ALIGNN": {
+        "novel": 40.0,
+        "joint": 28.0,
+        "unique": 68.0,
+        "hits": 76.0,
+        "reasonable": 99.0,
+        "expanded_novel": 37.0,
+        "expanded_joint": 25.0,
+        "funnel": {
+          "r": 0.99,
+          "u": 0.6868686868686869,
+          "n": 0.5882352941176471,
+          "h": 0.7
+        },
+        "valid": 99,
+        "mae": 0.23917982177902955
+      },
+      "P0": {
+        "novel": 40.0,
+        "joint": 22.0,
+        "unique": 68.0,
+        "hits": 70.0,
+        "reasonable": 99.0,
+        "expanded_novel": 37.0,
+        "expanded_joint": 19.0,
+        "funnel": {
+          "r": 0.99,
+          "u": 0.6868686868686869,
+          "n": 0.5882352941176471,
+          "h": 0.55
+        },
+        "valid": 99,
+        "mae": 0.3076706773647322
+      }
+    },
+    "exposed_matches_pct": 45.0,
+    "cpu_worker_s": 286.9470971239999,
+    "gpu_decode_s": 10.666456675622612,
+    "gpu_event_s": 10.647802734375,
+    "gpu_load_and_decode_s": 36.25019924109802,
+    "match_wall_s": 3.463327480945736
+  },
+  "11s2000": {
+    "n": 100,
+    "reasonable": 100,
+    "unique": 60,
+    "novel": 28,
+    "exposure": {
+      "train": 55.0,
+      "val": 0.0,
+      "test": 0.0,
+      "pretrain_known": 55.0,
+      "old1903": 55.0,
+      "union23583": 56.0
+    },
+    "duplicate_pp": 40.0,
+    "statuses": {
+      "FULL_ENDPOINT": 100
+    },
+    "mean_tokens": 128.08,
+    "composition_count": 57,
+    "diag": {
+      "e2_parseable": 100,
+      "e2_unique": 60,
+      "e3_unique": 60,
+      "e3_repeat_classes": 18,
+      "geometry_mean": 0.43334167692268494,
+      "geometry_n": 60,
+      "train_exact_token_rows": 52,
+      "train_match_witness_graphs": {
+        "EQUAL": 52,
+        "UNKNOWN": 1,
+        "DIFFERENT": 2
+      },
+      "local_match_unresolved": 0,
+      "e2_unresolved": 0
+    },
+    "metrics": {
+      "ALIGNN": {
+        "novel": 28.0,
+        "joint": 25.0,
+        "unique": 60.0,
+        "hits": 92.0,
+        "reasonable": 100.0,
+        "expanded_novel": 27.0,
+        "expanded_joint": 24.0,
+        "funnel": {
+          "r": 1.0,
+          "u": 0.6,
+          "n": 0.4666666666666667,
+          "h": 0.8928571428571429
+        },
+        "valid": 100,
+        "mae": 0.16156371772289277
+      },
+      "P0": {
+        "novel": 28.0,
+        "joint": 16.0,
+        "unique": 60.0,
+        "hits": 72.0,
+        "reasonable": 100.0,
+        "expanded_novel": 27.0,
+        "expanded_joint": 15.0,
+        "funnel": {
+          "r": 1.0,
+          "u": 0.6,
+          "n": 0.4666666666666667,
+          "h": 0.5714285714285714
+        },
+        "valid": 100,
+        "mae": 0.27619405247258255
+      }
+    },
+    "exposed_matches_pct": 55.0,
+    "cpu_worker_s": 276.9085132160001,
+    "gpu_decode_s": 10.587074853479862,
+    "gpu_event_s": 10.5700869140625,
+    "gpu_load_and_decode_s": 12.050257860217243,
+    "match_wall_s": 5.425826769322157
+  },
+  "12s0250": {
+    "n": 100,
+    "reasonable": 95,
+    "unique": 95,
+    "novel": 94,
+    "exposure": {
+      "train": 1.0,
+      "val": 0.0,
+      "test": 0.0,
+      "pretrain_known": 1.0,
+      "old1903": 1.0,
+      "union23583": 1.0
+    },
+    "duplicate_pp": 0.0,
+    "statuses": {
+      "FULL_ENDPOINT": 95,
+      "RECONSTRUCTION_FAIL": 2,
+      "NATIVE_GRAPH_REJECTED": 3
+    },
+    "mean_tokens": 147.92,
+    "composition_count": 94,
+    "diag": {
+      "e2_parseable": 95,
+      "e2_unique": 95,
+      "e3_unique": 95,
+      "e3_repeat_classes": 0,
+      "geometry_mean": 0.3781300984622352,
+      "geometry_n": 95,
+      "train_exact_token_rows": 1,
+      "train_match_witness_graphs": {
+        "EQUAL": 1
+      },
+      "local_match_unresolved": 0,
+      "e2_unresolved": 0
+    },
+    "metrics": {
+      "ALIGNN": {
+        "novel": 94.0,
+        "joint": 52.0,
+        "unique": 95.0,
+        "hits": 52.0,
+        "reasonable": 95.0,
+        "expanded_novel": 94.0,
+        "expanded_joint": 52.0,
+        "funnel": {
+          "r": 0.95,
+          "u": 1.0,
+          "n": 0.9894736842105263,
+          "h": 0.5531914893617021
+        },
+        "valid": 95,
+        "mae": 0.3913318342284152
+      },
+      "P0": {
+        "novel": 94.0,
+        "joint": 31.0,
+        "unique": 95.0,
+        "hits": 31.0,
+        "reasonable": 95.0,
+        "expanded_novel": 94.0,
+        "expanded_joint": 31.0,
+        "funnel": {
+          "r": 0.95,
+          "u": 1.0,
+          "n": 0.9894736842105263,
+          "h": 0.32978723404255317
+        },
+        "valid": 95,
+        "mae": 0.5908334258074375
+      }
+    },
+    "exposed_matches_pct": 0.0,
+    "cpu_worker_s": 295.53006949900004,
+    "gpu_decode_s": 16.59376813424751,
+    "gpu_event_s": 16.574984375,
+    "gpu_load_and_decode_s": 26.89945599762723,
+    "match_wall_s": 1.989394587930292
+  },
+  "12s0500": {
+    "n": 100,
+    "reasonable": 90,
+    "unique": 90,
+    "novel": 89,
+    "exposure": {
+      "train": 1.0,
+      "val": 0.0,
+      "test": 0.0,
+      "pretrain_known": 1.0,
+      "old1903": 1.0,
+      "union23583": 1.0
+    },
+    "duplicate_pp": 0.0,
+    "statuses": {
+      "FULL_ENDPOINT": 90,
+      "RECONSTRUCTION_FAIL": 8,
+      "NATIVE_GRAPH_REJECTED": 2
+    },
+    "mean_tokens": 147.89,
+    "composition_count": 90,
+    "diag": {
+      "e2_parseable": 90,
+      "e2_unique": 90,
+      "e3_unique": 90,
+      "e3_repeat_classes": 0,
+      "geometry_mean": 0.3804606222596544,
+      "geometry_n": 90,
+      "train_exact_token_rows": 1,
+      "train_match_witness_graphs": {
+        "EQUAL": 1
+      },
+      "local_match_unresolved": 0,
+      "e2_unresolved": 0
+    },
+    "metrics": {
+      "ALIGNN": {
+        "novel": 89.0,
+        "joint": 47.0,
+        "unique": 90.0,
+        "hits": 47.0,
+        "reasonable": 90.0,
+        "expanded_novel": 89.0,
+        "expanded_joint": 47.0,
+        "funnel": {
+          "r": 0.9,
+          "u": 1.0,
+          "n": 0.9888888888888889,
+          "h": 0.5280898876404494
+        },
+        "valid": 90,
+        "mae": 0.37768113679356047
+      },
+      "P0": {
+        "novel": 89.0,
+        "joint": 32.0,
+        "unique": 90.0,
+        "hits": 32.0,
+        "reasonable": 90.0,
+        "expanded_novel": 89.0,
+        "expanded_joint": 32.0,
+        "funnel": {
+          "r": 0.9,
+          "u": 1.0,
+          "n": 0.9888888888888889,
+          "h": 0.3595505617977528
+        },
+        "valid": 90,
+        "mae": 0.5309368295835407
+      }
+    },
+    "exposed_matches_pct": 0.0,
+    "cpu_worker_s": 275.34132787099986,
+    "gpu_decode_s": 10.602328329812735,
+    "gpu_event_s": 10.583797607421873,
+    "gpu_load_and_decode_s": 11.712273719254881,
+    "match_wall_s": 1.8956628097221255
+  },
+  "12s1000": {
+    "n": 100,
+    "reasonable": 93,
+    "unique": 93,
+    "novel": 92,
+    "exposure": {
+      "train": 1.0,
+      "val": 0.0,
+      "test": 0.0,
+      "pretrain_known": 1.0,
+      "old1903": 1.0,
+      "union23583": 2.0
+    },
+    "duplicate_pp": 0.0,
+    "statuses": {
+      "FULL_ENDPOINT": 93,
+      "RECONSTRUCTION_FAIL": 6,
+      "NATIVE_GRAPH_REJECTED": 1
+    },
+    "mean_tokens": 148.38,
+    "composition_count": 93,
+    "diag": {
+      "e2_parseable": 93,
+      "e2_unique": 93,
+      "e3_unique": 93,
+      "e3_repeat_classes": 0,
+      "geometry_mean": 0.3844952338982357,
+      "geometry_n": 93,
+      "train_exact_token_rows": 1,
+      "train_match_witness_graphs": {
+        "EQUAL": 1
+      },
+      "local_match_unresolved": 0,
+      "e2_unresolved": 0
+    },
+    "metrics": {
+      "ALIGNN": {
+        "novel": 92.0,
+        "joint": 49.0,
+        "unique": 93.0,
+        "hits": 49.0,
+        "reasonable": 93.0,
+        "expanded_novel": 91.0,
+        "expanded_joint": 49.0,
+        "funnel": {
+          "r": 0.93,
+          "u": 1.0,
+          "n": 0.989247311827957,
+          "h": 0.532608695652174
+        },
+        "valid": 93,
+        "mae": 0.4045986134999542
+      },
+      "P0": {
+        "novel": 92.0,
+        "joint": 26.0,
+        "unique": 93.0,
+        "hits": 26.0,
+        "reasonable": 93.0,
+        "expanded_novel": 91.0,
+        "expanded_joint": 26.0,
+        "funnel": {
+          "r": 0.93,
+          "u": 1.0,
+          "n": 0.989247311827957,
+          "h": 0.2826086956521739
+        },
+        "valid": 93,
+        "mae": 0.5452521306667318
+      }
+    },
+    "exposed_matches_pct": 0.0,
+    "cpu_worker_s": 314.27556868100004,
+    "gpu_decode_s": 17.05960571579635,
+    "gpu_event_s": 17.04126953125,
+    "gpu_load_and_decode_s": 18.7047426472418,
+    "match_wall_s": 1.946047349832952
+  },
+  "12s1500": {
+    "n": 100,
+    "reasonable": 89,
+    "unique": 89,
+    "novel": 86,
+    "exposure": {
+      "train": 3.0,
+      "val": 0.0,
+      "test": 0.0,
+      "pretrain_known": 3.0,
+      "old1903": 3.0,
+      "union23583": 5.0
+    },
+    "duplicate_pp": 0.0,
+    "statuses": {
+      "FULL_ENDPOINT": 89,
+      "NATIVE_GRAPH_REJECTED": 5,
+      "RECONSTRUCTION_FAIL": 6
+    },
+    "mean_tokens": 141.21,
+    "composition_count": 88,
+    "diag": {
+      "e2_parseable": 89,
+      "e2_unique": 89,
+      "e3_unique": 89,
+      "e3_repeat_classes": 0,
+      "geometry_mean": 0.40537897892032215,
+      "geometry_n": 89,
+      "train_exact_token_rows": 1,
+      "train_match_witness_graphs": {
+        "EQUAL": 2,
+        "DIFFERENT": 1
+      },
+      "local_match_unresolved": 0,
+      "e2_unresolved": 0
+    },
+    "metrics": {
+      "ALIGNN": {
+        "novel": 86.0,
+        "joint": 37.0,
+        "unique": 89.0,
+        "hits": 38.0,
+        "reasonable": 89.0,
+        "expanded_novel": 84.0,
+        "expanded_joint": 37.0,
+        "funnel": {
+          "r": 0.89,
+          "u": 1.0,
+          "n": 0.9662921348314607,
+          "h": 0.43023255813953487
+        },
+        "valid": 89,
+        "mae": 0.4162880569026711
+      },
+      "P0": {
+        "novel": 86.0,
+        "joint": 22.0,
+        "unique": 89.0,
+        "hits": 23.0,
+        "reasonable": 89.0,
+        "expanded_novel": 84.0,
+        "expanded_joint": 22.0,
+        "funnel": {
+          "r": 0.89,
+          "u": 1.0,
+          "n": 0.9662921348314607,
+          "h": 0.2558139534883721
+        },
+        "valid": 89,
+        "mae": 0.5694665728155902
+      }
+    },
+    "exposed_matches_pct": 2.0,
+    "cpu_worker_s": 252.10736196500002,
+    "gpu_decode_s": 10.600616230629385,
+    "gpu_event_s": 10.582603515625,
+    "gpu_load_and_decode_s": 11.657238868065178,
+    "match_wall_s": 1.9971505431458354
+  },
+  "12s2000": {
+    "n": 100,
+    "reasonable": 94,
+    "unique": 94,
+    "novel": 90,
+    "exposure": {
+      "train": 4.0,
+      "val": 0.0,
+      "test": 0.0,
+      "pretrain_known": 4.0,
+      "old1903": 4.0,
+      "union23583": 5.0
+    },
+    "duplicate_pp": 0.0,
+    "statuses": {
+      "FULL_ENDPOINT": 94,
+      "NATIVE_GRAPH_REJECTED": 1,
+      "RECONSTRUCTION_FAIL": 5
+    },
+    "mean_tokens": 143.93,
+    "composition_count": 92,
+    "diag": {
+      "e2_parseable": 94,
+      "e2_unique": 94,
+      "e3_unique": 94,
+      "e3_repeat_classes": 0,
+      "geometry_mean": 0.409545003453273,
+      "geometry_n": 94,
+      "train_exact_token_rows": 2,
+      "train_match_witness_graphs": {
+        "EQUAL": 3,
+        "DIFFERENT": 1
+      },
+      "local_match_unresolved": 0,
+      "e2_unresolved": 0
+    },
+    "metrics": {
+      "ALIGNN": {
+        "novel": 90.0,
+        "joint": 45.0,
+        "unique": 94.0,
+        "hits": 47.0,
+        "reasonable": 94.0,
+        "expanded_novel": 89.0,
+        "expanded_joint": 44.0,
+        "funnel": {
+          "r": 0.94,
+          "u": 1.0,
+          "n": 0.9574468085106383,
+          "h": 0.5
+        },
+        "valid": 94,
+        "mae": 0.37706851808631675
+      },
+      "P0": {
+        "novel": 90.0,
+        "joint": 23.0,
+        "unique": 94.0,
+        "hits": 25.0,
+        "reasonable": 94.0,
+        "expanded_novel": 89.0,
+        "expanded_joint": 22.0,
+        "funnel": {
+          "r": 0.94,
+          "u": 1.0,
+          "n": 0.9574468085106383,
+          "h": 0.25555555555555554
+        },
+        "valid": 94,
+        "mae": 0.5705696763314394
+      }
+    },
+    "exposed_matches_pct": 3.0,
+    "cpu_worker_s": 256.3049846450001,
+    "gpu_decode_s": 10.76762868463993,
+    "gpu_event_s": 10.749506591796875,
+    "gpu_load_and_decode_s": 11.832414933014661,
+    "match_wall_s": 1.9933108207769692
+  },
+  "13s0250": {
+    "n": 100,
+    "reasonable": 98,
+    "unique": 98,
+    "novel": 97,
+    "exposure": {
+      "train": 1.0,
+      "val": 0.0,
+      "test": 0.0,
+      "pretrain_known": 1.0,
+      "old1903": 1.0,
+      "union23583": 3.0
+    },
+    "duplicate_pp": 0.0,
+    "statuses": {
+      "FULL_ENDPOINT": 98,
+      "RECONSTRUCTION_FAIL": 2
+    },
+    "mean_tokens": 154.3,
+    "composition_count": 97,
+    "diag": {
+      "e2_parseable": 98,
+      "e2_unique": 98,
+      "e3_unique": 98,
+      "e3_repeat_classes": 0,
+      "geometry_mean": 0.3635009842227479,
+      "geometry_n": 98,
+      "train_exact_token_rows": 0,
+      "train_match_witness_graphs": {
+        "DIFFERENT": 1
+      },
+      "local_match_unresolved": 0,
+      "e2_unresolved": 0
+    },
+    "metrics": {
+      "ALIGNN": {
+        "novel": 97.0,
+        "joint": 44.0,
+        "unique": 98.0,
+        "hits": 45.0,
+        "reasonable": 98.0,
+        "expanded_novel": 95.0,
+        "expanded_joint": 43.0,
+        "funnel": {
+          "r": 0.98,
+          "u": 1.0,
+          "n": 0.9897959183673469,
+          "h": 0.4536082474226804
+        },
+        "valid": 98,
+        "mae": 0.414881671037601
+      },
+      "P0": {
+        "novel": 97.0,
+        "joint": 30.0,
+        "unique": 98.0,
+        "hits": 31.0,
+        "reasonable": 98.0,
+        "expanded_novel": 95.0,
+        "expanded_joint": 29.0,
+        "funnel": {
+          "r": 0.98,
+          "u": 1.0,
+          "n": 0.9897959183673469,
+          "h": 0.30927835051546393
+        },
+        "valid": 98,
+        "mae": 0.5538695790199423
+      }
+    },
+    "exposed_matches_pct": 1.0,
+    "cpu_worker_s": 344.3342884580002,
+    "gpu_decode_s": 16.93042725464329,
+    "gpu_event_s": 16.911227294921876,
+    "gpu_load_and_decode_s": 18.587467320729047,
+    "match_wall_s": 2.0792557448148727
+  },
+  "13s0500": {
+    "n": 100,
+    "reasonable": 98,
+    "unique": 98,
+    "novel": 96,
+    "exposure": {
+      "train": 2.0,
+      "val": 0.0,
+      "test": 0.0,
+      "pretrain_known": 2.0,
+      "old1903": 2.0,
+      "union23583": 2.0
+    },
+    "duplicate_pp": 0.0,
+    "statuses": {
+      "FULL_ENDPOINT": 98,
+      "RECONSTRUCTION_FAIL": 1,
+      "NO_REFINED_ENDPOINT": 1
+    },
+    "mean_tokens": 162.02,
+    "composition_count": 98,
+    "diag": {
+      "e2_parseable": 98,
+      "e2_unique": 98,
+      "e3_unique": 98,
+      "e3_repeat_classes": 0,
+      "geometry_mean": 0.3779886979727584,
+      "geometry_n": 98,
+      "train_exact_token_rows": 1,
+      "train_match_witness_graphs": {
+        "EQUAL": 2
+      },
+      "local_match_unresolved": 0,
+      "e2_unresolved": 0
+    },
+    "metrics": {
+      "ALIGNN": {
+        "novel": 96.0,
+        "joint": 44.0,
+        "unique": 98.0,
+        "hits": 44.0,
+        "reasonable": 98.0,
+        "expanded_novel": 96.0,
+        "expanded_joint": 44.0,
+        "funnel": {
+          "r": 0.98,
+          "u": 1.0,
+          "n": 0.9795918367346939,
+          "h": 0.4583333333333333
+        },
+        "valid": 98,
+        "mae": 0.4409684700777336
+      },
+      "P0": {
+        "novel": 96.0,
+        "joint": 20.0,
+        "unique": 98.0,
+        "hits": 20.0,
+        "reasonable": 98.0,
+        "expanded_novel": 96.0,
+        "expanded_joint": 20.0,
+        "funnel": {
+          "r": 0.98,
+          "u": 1.0,
+          "n": 0.9795918367346939,
+          "h": 0.20833333333333334
+        },
+        "valid": 98,
+        "mae": 0.6285627163359989
+      }
+    },
+    "exposed_matches_pct": 2.0,
+    "cpu_worker_s": 348.42342171200005,
+    "gpu_decode_s": 10.714223274029791,
+    "gpu_event_s": 10.695017333984374,
+    "gpu_load_and_decode_s": 12.07216197438538,
+    "match_wall_s": 2.4139956468716264
+  },
+  "13s1000": {
+    "n": 100,
+    "reasonable": 94,
+    "unique": 94,
+    "novel": 91,
+    "exposure": {
+      "train": 3.0,
+      "val": 0.0,
+      "test": 0.0,
+      "pretrain_known": 3.0,
+      "old1903": 3.0,
+      "union23583": 4.0
+    },
+    "duplicate_pp": 0.0,
+    "statuses": {
+      "FULL_ENDPOINT": 94,
+      "RECONSTRUCTION_FAIL": 3,
+      "NATIVE_GRAPH_REJECTED": 3
+    },
+    "mean_tokens": 164.1,
+    "composition_count": 93,
+    "diag": {
+      "e2_parseable": 94,
+      "e2_unique": 94,
+      "e3_unique": 94,
+      "e3_repeat_classes": 0,
+      "geometry_mean": 0.38259250716796755,
+      "geometry_n": 94,
+      "train_exact_token_rows": 1,
+      "train_match_witness_graphs": {
+        "EQUAL": 2,
+        "DIFFERENT": 1
+      },
+      "local_match_unresolved": 0,
+      "e2_unresolved": 0
+    },
+    "metrics": {
+      "ALIGNN": {
+        "novel": 91.0,
+        "joint": 52.0,
+        "unique": 94.0,
+        "hits": 54.0,
+        "reasonable": 94.0,
+        "expanded_novel": 90.0,
+        "expanded_joint": 52.0,
+        "funnel": {
+          "r": 0.94,
+          "u": 1.0,
+          "n": 0.9680851063829787,
+          "h": 0.5714285714285714
+        },
+        "valid": 94,
+        "mae": 0.38180216401815414
+      },
+      "P0": {
+        "novel": 91.0,
+        "joint": 28.0,
+        "unique": 94.0,
+        "hits": 30.0,
+        "reasonable": 94.0,
+        "expanded_novel": 90.0,
+        "expanded_joint": 28.0,
+        "funnel": {
+          "r": 0.94,
+          "u": 1.0,
+          "n": 0.9680851063829787,
+          "h": 0.3076923076923077
+        },
+        "valid": 94,
+        "mae": 0.5442834310665154
+      }
+    },
+    "exposed_matches_pct": 3.0,
+    "cpu_worker_s": 346.714357569,
+    "gpu_decode_s": 16.976752864662558,
+    "gpu_event_s": 16.957099609375,
+    "gpu_load_and_decode_s": 18.744853302836418,
+    "match_wall_s": 2.403061741963029
+  },
+  "13s1500": {
+    "n": 100,
+    "reasonable": 94,
+    "unique": 94,
+    "novel": 89,
+    "exposure": {
+      "train": 5.0,
+      "val": 0.0,
+      "test": 0.0,
+      "pretrain_known": 5.0,
+      "old1903": 5.0,
+      "union23583": 7.0
+    },
+    "duplicate_pp": 0.0,
+    "statuses": {
+      "FULL_ENDPOINT": 95,
+      "RECONSTRUCTION_FAIL": 3,
+      "SYNTAX_FAIL": 1,
+      "NATIVE_GRAPH_REJECTED": 1
+    },
+    "mean_tokens": 160.45,
+    "composition_count": 94,
+    "diag": {
+      "e2_parseable": 94,
+      "e2_unique": 94,
+      "e3_unique": 94,
+      "e3_repeat_classes": 0,
+      "geometry_mean": 0.37927859973830436,
+      "geometry_n": 94,
+      "train_exact_token_rows": 2,
+      "train_match_witness_graphs": {
+        "EQUAL": 2,
+        "DIFFERENT": 3
+      },
+      "local_match_unresolved": 0,
+      "e2_unresolved": 0
+    },
+    "metrics": {
+      "ALIGNN": {
+        "novel": 89.0,
+        "joint": 50.0,
+        "unique": 94.0,
+        "hits": 54.0,
+        "reasonable": 94.0,
+        "expanded_novel": 87.0,
+        "expanded_joint": 50.0,
+        "funnel": {
+          "r": 0.94,
+          "u": 1.0,
+          "n": 0.9468085106382979,
+          "h": 0.5617977528089888
+        },
+        "valid": 94,
+        "mae": 0.3281911946040519
+      },
+      "P0": {
+        "novel": 89.0,
+        "joint": 34.0,
+        "unique": 94.0,
+        "hits": 38.0,
+        "reasonable": 94.0,
+        "expanded_novel": 87.0,
+        "expanded_joint": 34.0,
+        "funnel": {
+          "r": 0.94,
+          "u": 1.0,
+          "n": 0.9468085106382979,
+          "h": 0.38202247191011235
+        },
+        "valid": 94,
+        "mae": 0.49000216952994324
+      }
+    },
+    "exposed_matches_pct": 5.0,
+    "cpu_worker_s": 324.75040357800003,
+    "gpu_decode_s": 10.577068645507097,
+    "gpu_event_s": 10.557924560546875,
+    "gpu_load_and_decode_s": 12.004464659839869,
+    "match_wall_s": 2.9598787068389356
+  },
+  "13s2000": {
+    "n": 100,
+    "reasonable": 95,
+    "unique": 94,
+    "novel": 86,
+    "exposure": {
+      "train": 9.0,
+      "val": 0.0,
+      "test": 0.0,
+      "pretrain_known": 9.0,
+      "old1903": 9.0,
+      "union23583": 10.0
+    },
+    "duplicate_pp": 1.0,
+    "statuses": {
+      "FULL_ENDPOINT": 95,
+      "NATIVE_GRAPH_REJECTED": 2,
+      "RECONSTRUCTION_FAIL": 2,
+      "SYNTAX_FAIL": 1
+    },
+    "mean_tokens": 169.21,
+    "composition_count": 92,
+    "diag": {
+      "e2_parseable": 95,
+      "e2_unique": 95,
+      "e3_unique": 94,
+      "e3_repeat_classes": 1,
+      "geometry_mean": 0.37475355016510103,
+      "geometry_n": 94,
+      "train_exact_token_rows": 2,
+      "train_match_witness_graphs": {
+        "EQUAL": 4,
+        "DIFFERENT": 5
+      },
+      "local_match_unresolved": 0,
+      "e2_unresolved": 0
+    },
+    "metrics": {
+      "ALIGNN": {
+        "novel": 86.0,
+        "joint": 41.0,
+        "unique": 94.0,
+        "hits": 47.0,
+        "reasonable": 95.0,
+        "expanded_novel": 85.0,
+        "expanded_joint": 40.0,
+        "funnel": {
+          "r": 0.95,
+          "u": 0.9894736842105263,
+          "n": 0.9148936170212766,
+          "h": 0.47674418604651164
+        },
+        "valid": 95,
+        "mae": 0.39226197623892833
+      },
+      "P0": {
+        "novel": 86.0,
+        "joint": 27.0,
+        "unique": 94.0,
+        "hits": 34.0,
+        "reasonable": 95.0,
+        "expanded_novel": 85.0,
+        "expanded_joint": 26.0,
+        "funnel": {
+          "r": 0.95,
+          "u": 0.9894736842105263,
+          "n": 0.9148936170212766,
+          "h": 0.313953488372093
+        },
+        "valid": 95,
+        "mae": 0.5447655058458599
+      }
+    },
+    "exposed_matches_pct": 9.0,
+    "cpu_worker_s": 315.8082996899999,
+    "gpu_decode_s": 10.763923805207014,
+    "gpu_event_s": 10.74406787109375,
+    "gpu_load_and_decode_s": 12.112648259848356,
+    "match_wall_s": 2.6699048751033843
+  },
+  "21s0250": {
+    "n": 100,
+    "reasonable": 93,
+    "unique": 93,
+    "novel": 91,
+    "exposure": {
+      "train": 2.0,
+      "val": 0.0,
+      "test": 0.0,
+      "pretrain_known": 2.0,
+      "old1903": 2.0,
+      "union23583": 2.0
+    },
+    "duplicate_pp": 0.0,
+    "statuses": {
+      "FULL_ENDPOINT": 94,
+      "RECONSTRUCTION_FAIL": 5,
+      "NATIVE_GRAPH_REJECTED": 1
+    },
+    "mean_tokens": 150.68,
+    "composition_count": 91,
+    "diag": {
+      "e2_parseable": 93,
+      "e2_unique": 93,
+      "e3_unique": 93,
+      "e3_repeat_classes": 0,
+      "geometry_mean": 0.3407822436422833,
+      "geometry_n": 93,
+      "train_exact_token_rows": 1,
+      "train_match_witness_graphs": {
+        "EQUAL": 2
+      },
+      "local_match_unresolved": 0,
+      "e2_unresolved": 0
+    },
+    "metrics": {
+      "ALIGNN": {
+        "novel": 91.0,
+        "joint": 53.0,
+        "unique": 93.0,
+        "hits": 55.0,
+        "reasonable": 93.0,
+        "expanded_novel": 91.0,
+        "expanded_joint": 53.0,
+        "funnel": {
+          "r": 0.93,
+          "u": 1.0,
+          "n": 0.978494623655914,
+          "h": 0.5824175824175825
+        },
+        "valid": 93,
+        "mae": 0.3317584924159511
+      },
+      "P0": {
+        "novel": 91.0,
+        "joint": 29.0,
+        "unique": 93.0,
+        "hits": 31.0,
+        "reasonable": 93.0,
+        "expanded_novel": 91.0,
+        "expanded_joint": 29.0,
+        "funnel": {
+          "r": 0.93,
+          "u": 1.0,
+          "n": 0.978494623655914,
+          "h": 0.31868131868131866
+        },
+        "valid": 93,
+        "mae": 0.5048685035033219
+      }
+    },
+    "exposed_matches_pct": 2.0,
+    "cpu_worker_s": 298.26954284099975,
+    "gpu_decode_s": 17.18799495464191,
+    "gpu_event_s": 17.169296630859375,
+    "gpu_load_and_decode_s": 19.007658791728318,
+    "match_wall_s": 2.196370870806277
+  },
+  "21s0500": {
+    "n": 100,
+    "reasonable": 98,
+    "unique": 97,
+    "novel": 94,
+    "exposure": {
+      "train": 4.0,
+      "val": 0.0,
+      "test": 0.0,
+      "pretrain_known": 4.0,
+      "old1903": 4.0,
+      "union23583": 5.0
+    },
+    "duplicate_pp": 1.0,
+    "statuses": {
+      "FULL_ENDPOINT": 99,
+      "RECONSTRUCTION_FAIL": 1
+    },
+    "mean_tokens": 144.48,
+    "composition_count": 88,
+    "diag": {
+      "e2_parseable": 98,
+      "e2_unique": 98,
+      "e3_unique": 97,
+      "e3_repeat_classes": 1,
+      "geometry_mean": 0.3707125502301261,
+      "geometry_n": 97,
+      "train_exact_token_rows": 1,
+      "train_match_witness_graphs": {
+        "EQUAL": 2,
+        "DIFFERENT": 2
+      },
+      "local_match_unresolved": 0,
+      "e2_unresolved": 0
+    },
+    "metrics": {
+      "ALIGNN": {
+        "novel": 94.0,
+        "joint": 53.0,
+        "unique": 97.0,
+        "hits": 57.0,
+        "reasonable": 98.0,
+        "expanded_novel": 93.0,
+        "expanded_joint": 52.0,
+        "funnel": {
+          "r": 0.98,
+          "u": 0.9897959183673469,
+          "n": 0.9690721649484536,
+          "h": 0.5638297872340425
+        },
+        "valid": 98,
+        "mae": 0.3623247161811712
+      },
+      "P0": {
+        "novel": 94.0,
+        "joint": 26.0,
+        "unique": 97.0,
+        "hits": 30.0,
+        "reasonable": 98.0,
+        "expanded_novel": 93.0,
+        "expanded_joint": 25.0,
+        "funnel": {
+          "r": 0.98,
+          "u": 0.9897959183673469,
+          "n": 0.9690721649484536,
+          "h": 0.2765957446808511
+        },
+        "valid": 98,
+        "mae": 0.5309477640583433
+      }
+    },
+    "exposed_matches_pct": 4.0,
+    "cpu_worker_s": 311.5524923199997,
+    "gpu_decode_s": 10.741926724556834,
+    "gpu_event_s": 10.723509765625,
+    "gpu_load_and_decode_s": 12.338759589008987,
+    "match_wall_s": 2.5822380371391773
+  },
+  "21s1000": {
+    "n": 100,
+    "reasonable": 97,
+    "unique": 75,
+    "novel": 55,
+    "exposure": {
+      "train": 37.0,
+      "val": 0.0,
+      "test": 0.0,
+      "pretrain_known": 37.0,
+      "old1903": 37.0,
+      "union23583": 38.0
+    },
+    "duplicate_pp": 22.0,
+    "statuses": {
+      "FULL_ENDPOINT": 97,
+      "RECONSTRUCTION_FAIL": 3
+    },
+    "mean_tokens": 136.74,
+    "composition_count": 70,
+    "diag": {
+      "e2_parseable": 97,
+      "e2_unique": 79,
+      "e3_unique": 75,
+      "e3_repeat_classes": 17,
+      "geometry_mean": 0.3945115653659698,
+      "geometry_n": 75,
+      "train_exact_token_rows": 28,
+      "train_match_witness_graphs": {
+        "EQUAL": 29,
+        "DIFFERENT": 8
+      },
+      "local_match_unresolved": 0,
+      "e2_unresolved": 0
+    },
+    "metrics": {
+      "ALIGNN": {
+        "novel": 55.0,
+        "joint": 36.0,
+        "unique": 75.0,
+        "hits": 76.0,
+        "reasonable": 97.0,
+        "expanded_novel": 54.0,
+        "expanded_joint": 35.0,
+        "funnel": {
+          "r": 0.97,
+          "u": 0.7731958762886598,
+          "n": 0.7333333333333333,
+          "h": 0.6545454545454545
+        },
+        "valid": 97,
+        "mae": 0.2370456088449537
+      },
+      "P0": {
+        "novel": 55.0,
+        "joint": 19.0,
+        "unique": 75.0,
+        "hits": 55.0,
+        "reasonable": 97.0,
+        "expanded_novel": 54.0,
+        "expanded_joint": 18.0,
+        "funnel": {
+          "r": 0.97,
+          "u": 0.7731958762886598,
+          "n": 0.7333333333333333,
+          "h": 0.34545454545454546
+        },
+        "valid": 97,
+        "mae": 0.3823615651514774
+      }
+    },
+    "exposed_matches_pct": 37.0,
+    "cpu_worker_s": 265.744309296,
+    "gpu_decode_s": 16.972581879701465,
+    "gpu_event_s": 16.95496533203125,
+    "gpu_load_and_decode_s": 18.973454501014203,
+    "match_wall_s": 2.9271962656639516
+  },
+  "21s1500": {
+    "n": 100,
+    "reasonable": 99,
+    "unique": 65,
+    "novel": 36,
+    "exposure": {
+      "train": 49.0,
+      "val": 0.0,
+      "test": 0.0,
+      "pretrain_known": 49.0,
+      "old1903": 49.0,
+      "union23583": 49.0
+    },
+    "duplicate_pp": 34.0,
+    "statuses": {
+      "FULL_ENDPOINT": 99,
+      "RECONSTRUCTION_FAIL": 1
+    },
+    "mean_tokens": 136.33,
+    "composition_count": 62,
+    "diag": {
+      "e2_parseable": 99,
+      "e2_unique": 69,
+      "e3_unique": 65,
+      "e3_repeat_classes": 23,
+      "geometry_mean": 0.41630637529803477,
+      "geometry_n": 65,
+      "train_exact_token_rows": 43,
+      "train_match_witness_graphs": {
+        "EQUAL": 44,
+        "DIFFERENT": 5
+      },
+      "local_match_unresolved": 0,
+      "e2_unresolved": 0
+    },
+    "metrics": {
+      "ALIGNN": {
+        "novel": 36.0,
+        "joint": 20.0,
+        "unique": 65.0,
+        "hits": 71.0,
+        "reasonable": 99.0,
+        "expanded_novel": 36.0,
+        "expanded_joint": 20.0,
+        "funnel": {
+          "r": 0.99,
+          "u": 0.6565656565656566,
+          "n": 0.5538461538461539,
+          "h": 0.5555555555555556
+        },
+        "valid": 99,
+        "mae": 0.27434887112391115
+      },
+      "P0": {
+        "novel": 36.0,
+        "joint": 13.0,
+        "unique": 65.0,
+        "hits": 64.0,
+        "reasonable": 99.0,
+        "expanded_novel": 36.0,
+        "expanded_joint": 13.0,
+        "funnel": {
+          "r": 0.99,
+          "u": 0.6565656565656566,
+          "n": 0.5538461538461539,
+          "h": 0.3611111111111111
+        },
+        "valid": 99,
+        "mae": 0.3788654494300263
+      }
+    },
+    "exposed_matches_pct": 49.0,
+    "cpu_worker_s": 239.1071179320001,
+    "gpu_decode_s": 10.47515397472307,
+    "gpu_event_s": 10.457621337890625,
+    "gpu_load_and_decode_s": 12.133378218859434,
+    "match_wall_s": 2.971389823127538
+  },
+  "21s2000": {
+    "n": 100,
+    "reasonable": 100,
+    "unique": 54,
+    "novel": 21,
+    "exposure": {
+      "train": 74.0,
+      "val": 0.0,
+      "test": 0.0,
+      "pretrain_known": 74.0,
+      "old1903": 74.0,
+      "union23583": 74.0
+    },
+    "duplicate_pp": 46.0,
+    "statuses": {
+      "FULL_ENDPOINT": 100
+    },
+    "mean_tokens": 143.04,
+    "composition_count": 52,
+    "diag": {
+      "e2_parseable": 100,
+      "e2_unique": 58,
+      "e3_unique": 54,
+      "e3_repeat_classes": 19,
+      "geometry_mean": 0.4286130591954189,
+      "geometry_n": 54,
+      "train_exact_token_rows": 70,
+      "train_match_witness_graphs": {
+        "EQUAL": 70,
+        "DIFFERENT": 4
+      },
+      "local_match_unresolved": 0,
+      "e2_unresolved": 0
+    },
+    "metrics": {
+      "ALIGNN": {
+        "novel": 21.0,
+        "joint": 11.0,
+        "unique": 54.0,
+        "hits": 81.0,
+        "reasonable": 100.0,
+        "expanded_novel": 21.0,
+        "expanded_joint": 11.0,
+        "funnel": {
+          "r": 1.0,
+          "u": 0.54,
+          "n": 0.3888888888888889,
+          "h": 0.5238095238095238
+        },
+        "valid": 100,
+        "mae": 0.19783605709671975
+      },
+      "P0": {
+        "novel": 21.0,
+        "joint": 7.0,
+        "unique": 54.0,
+        "hits": 73.0,
+        "reasonable": 100.0,
+        "expanded_novel": 21.0,
+        "expanded_joint": 7.0,
+        "funnel": {
+          "r": 1.0,
+          "u": 0.54,
+          "n": 0.3888888888888889,
+          "h": 0.3333333333333333
+        },
+        "valid": 100,
+        "mae": 0.2963913581359379
+      }
+    },
+    "exposed_matches_pct": 74.0,
+    "cpu_worker_s": 231.79986745300008,
+    "gpu_decode_s": 12.523293539881706,
+    "gpu_event_s": 12.502026123046875,
+    "gpu_load_and_decode_s": 14.166310915257782,
+    "match_wall_s": 4.026476151309907
+  },
+  "22s0250": {
+    "n": 100,
+    "reasonable": 91,
+    "unique": 91,
+    "novel": 90,
+    "exposure": {
+      "train": 1.0,
+      "val": 0.0,
+      "test": 0.0,
+      "pretrain_known": 1.0,
+      "old1903": 1.0,
+      "union23583": 1.0
+    },
+    "duplicate_pp": 0.0,
+    "statuses": {
+      "FULL_ENDPOINT": 91,
+      "RECONSTRUCTION_FAIL": 6,
+      "NATIVE_GRAPH_REJECTED": 2,
+      "NO_REFINED_ENDPOINT": 1
+    },
+    "mean_tokens": 137.51,
+    "composition_count": 91,
+    "diag": {
+      "e2_parseable": 91,
+      "e2_unique": 91,
+      "e3_unique": 91,
+      "e3_repeat_classes": 0,
+      "geometry_mean": 0.3864629845983641,
+      "geometry_n": 91,
+      "train_exact_token_rows": 0,
+      "train_match_witness_graphs": {
+        "EQUAL": 1
+      },
+      "local_match_unresolved": 0,
+      "e2_unresolved": 0
+    },
+    "metrics": {
+      "ALIGNN": {
+        "novel": 90.0,
+        "joint": 46.0,
+        "unique": 91.0,
+        "hits": 47.0,
+        "reasonable": 91.0,
+        "expanded_novel": 90.0,
+        "expanded_joint": 46.0,
+        "funnel": {
+          "r": 0.91,
+          "u": 1.0,
+          "n": 0.989010989010989,
+          "h": 0.5111111111111111
+        },
+        "valid": 91,
+        "mae": 0.3925936796835491
+      },
+      "P0": {
+        "novel": 90.0,
+        "joint": 31.0,
+        "unique": 91.0,
+        "hits": 32.0,
+        "reasonable": 91.0,
+        "expanded_novel": 90.0,
+        "expanded_joint": 31.0,
+        "funnel": {
+          "r": 0.91,
+          "u": 1.0,
+          "n": 0.989010989010989,
+          "h": 0.34444444444444444
+        },
+        "valid": 91,
+        "mae": 0.5634284917242884
+      }
+    },
+    "exposed_matches_pct": 0.0,
+    "cpu_worker_s": 261.51932001299997,
+    "gpu_decode_s": 16.964678598102182,
+    "gpu_event_s": 16.946954833984375,
+    "gpu_load_and_decode_s": 18.51563976192847,
+    "match_wall_s": 2.1011399566195905
+  },
+  "22s0500": {
+    "n": 100,
+    "reasonable": 97,
+    "unique": 97,
+    "novel": 97,
+    "exposure": {
+      "train": 0.0,
+      "val": 0.0,
+      "test": 0.0,
+      "pretrain_known": 0.0,
+      "old1903": 0.0,
+      "union23583": 0.0
+    },
+    "duplicate_pp": 0.0,
+    "statuses": {
+      "FULL_ENDPOINT": 97,
+      "RECONSTRUCTION_FAIL": 3
+    },
+    "mean_tokens": 150.55,
+    "composition_count": 97,
+    "diag": {
+      "e2_parseable": 97,
+      "e2_unique": 97,
+      "e3_unique": 97,
+      "e3_repeat_classes": 0,
+      "geometry_mean": 0.36047192928242117,
+      "geometry_n": 97,
+      "train_exact_token_rows": 0,
+      "train_match_witness_graphs": {},
+      "local_match_unresolved": 0,
+      "e2_unresolved": 0
+    },
+    "metrics": {
+      "ALIGNN": {
+        "novel": 97.0,
+        "joint": 49.0,
+        "unique": 97.0,
+        "hits": 49.0,
+        "reasonable": 97.0,
+        "expanded_novel": 97.0,
+        "expanded_joint": 49.0,
+        "funnel": {
+          "r": 0.97,
+          "u": 1.0,
+          "n": 1.0,
+          "h": 0.5051546391752577
+        },
+        "valid": 97,
+        "mae": 0.3791799532230367
+      },
+      "P0": {
+        "novel": 97.0,
+        "joint": 33.0,
+        "unique": 97.0,
+        "hits": 33.0,
+        "reasonable": 97.0,
+        "expanded_novel": 97.0,
+        "expanded_joint": 33.0,
+        "funnel": {
+          "r": 0.97,
+          "u": 1.0,
+          "n": 1.0,
+          "h": 0.3402061855670103
+        },
+        "valid": 97,
+        "mae": 0.5232570065480574
+      }
+    },
+    "exposed_matches_pct": 0.0,
+    "cpu_worker_s": 332.95194698700027,
+    "gpu_decode_s": 10.801073446404189,
+    "gpu_event_s": 10.782373779296874,
+    "gpu_load_and_decode_s": 12.111615321133286,
+    "match_wall_s": 2.2813143697567284
+  },
+  "22s1000": {
+    "n": 100,
+    "reasonable": 93,
+    "unique": 93,
+    "novel": 91,
+    "exposure": {
+      "train": 2.0,
+      "val": 1.0,
+      "test": 0.0,
+      "pretrain_known": 2.0,
+      "old1903": 2.0,
+      "union23583": 2.0
+    },
+    "duplicate_pp": 0.0,
+    "statuses": {
+      "FULL_ENDPOINT": 95,
+      "NATIVE_GRAPH_REJECTED": 1,
+      "SYNTAX_FAIL": 1,
+      "NO_REFINED_ENDPOINT": 1,
+      "RECONSTRUCTION_FAIL": 2
+    },
+    "mean_tokens": 151.46,
+    "composition_count": 93,
+    "diag": {
+      "e2_parseable": 93,
+      "e2_unique": 93,
+      "e3_unique": 93,
+      "e3_repeat_classes": 0,
+      "geometry_mean": 0.354181234463866,
+      "geometry_n": 93,
+      "train_exact_token_rows": 0,
+      "train_match_witness_graphs": {
+        "DIFFERENT": 1,
+        "EQUAL": 1
+      },
+      "local_match_unresolved": 0,
+      "e2_unresolved": 0
+    },
+    "metrics": {
+      "ALIGNN": {
+        "novel": 91.0,
+        "joint": 45.0,
+        "unique": 93.0,
+        "hits": 47.0,
+        "reasonable": 93.0,
+        "expanded_novel": 91.0,
+        "expanded_joint": 45.0,
+        "funnel": {
+          "r": 0.93,
+          "u": 1.0,
+          "n": 0.978494623655914,
+          "h": 0.4945054945054945
+        },
+        "valid": 93,
+        "mae": 0.3862061945180739
+      },
+      "P0": {
+        "novel": 91.0,
+        "joint": 28.0,
+        "unique": 93.0,
+        "hits": 30.0,
+        "reasonable": 93.0,
+        "expanded_novel": 91.0,
+        "expanded_joint": 28.0,
+        "funnel": {
+          "r": 0.93,
+          "u": 1.0,
+          "n": 0.978494623655914,
+          "h": 0.3076923076923077
+        },
+        "valid": 93,
+        "mae": 0.5274428129995444
+      }
+    },
+    "exposed_matches_pct": 0.0,
+    "cpu_worker_s": 307.816582005,
+    "gpu_decode_s": 17.067656067665666,
+    "gpu_event_s": 17.049199462890623,
+    "gpu_load_and_decode_s": 18.575739949010313,
+    "match_wall_s": 1.9914160990156233
+  },
+  "22s1500": {
+    "n": 100,
+    "reasonable": 96,
+    "unique": 96,
+    "novel": 95,
+    "exposure": {
+      "train": 1.0,
+      "val": 1.0,
+      "test": 0.0,
+      "pretrain_known": 1.0,
+      "old1903": 1.0,
+      "union23583": 1.0
+    },
+    "duplicate_pp": 0.0,
+    "statuses": {
+      "FULL_ENDPOINT": 96,
+      "RECONSTRUCTION_FAIL": 4
+    },
+    "mean_tokens": 148.46,
+    "composition_count": 96,
+    "diag": {
+      "e2_parseable": 96,
+      "e2_unique": 96,
+      "e3_unique": 96,
+      "e3_repeat_classes": 0,
+      "geometry_mean": 0.36023966501453936,
+      "geometry_n": 96,
+      "train_exact_token_rows": 0,
+      "train_match_witness_graphs": {
+        "EQUAL": 1
+      },
+      "local_match_unresolved": 0,
+      "e2_unresolved": 0
+    },
+    "metrics": {
+      "ALIGNN": {
+        "novel": 95.0,
+        "joint": 49.0,
+        "unique": 96.0,
+        "hits": 50.0,
+        "reasonable": 96.0,
+        "expanded_novel": 95.0,
+        "expanded_joint": 49.0,
+        "funnel": {
+          "r": 0.96,
+          "u": 1.0,
+          "n": 0.9895833333333334,
+          "h": 0.5157894736842106
+        },
+        "valid": 96,
+        "mae": 0.3961321252087752
+      },
+      "P0": {
+        "novel": 95.0,
+        "joint": 27.0,
+        "unique": 96.0,
+        "hits": 28.0,
+        "reasonable": 96.0,
+        "expanded_novel": 95.0,
+        "expanded_joint": 27.0,
+        "funnel": {
+          "r": 0.96,
+          "u": 1.0,
+          "n": 0.9895833333333334,
+          "h": 0.28421052631578947
+        },
+        "valid": 96,
+        "mae": 0.5542250681646091
+      }
+    },
+    "exposed_matches_pct": 0.0,
+    "cpu_worker_s": 321.5147018969999,
+    "gpu_decode_s": 10.805459941271693,
+    "gpu_event_s": 10.787019042968751,
+    "gpu_load_and_decode_s": 11.862937844358385,
+    "match_wall_s": 2.0778896170668304
+  },
+  "22s2000": {
+    "n": 100,
+    "reasonable": 94,
+    "unique": 94,
+    "novel": 94,
+    "exposure": {
+      "train": 0.0,
+      "val": 1.0,
+      "test": 0.0,
+      "pretrain_known": 0.0,
+      "old1903": 0.0,
+      "union23583": 1.0
+    },
+    "duplicate_pp": 0.0,
+    "statuses": {
+      "FULL_ENDPOINT": 94,
+      "RECONSTRUCTION_FAIL": 3,
+      "NATIVE_GRAPH_REJECTED": 2,
+      "SYNTAX_FAIL": 1
+    },
+    "mean_tokens": 151.13,
+    "composition_count": 94,
+    "diag": {
+      "e2_parseable": 94,
+      "e2_unique": 94,
+      "e3_unique": 94,
+      "e3_repeat_classes": 0,
+      "geometry_mean": 0.378748403457035,
+      "geometry_n": 94,
+      "train_exact_token_rows": 0,
+      "train_match_witness_graphs": {},
+      "local_match_unresolved": 0,
+      "e2_unresolved": 0
+    },
+    "metrics": {
+      "ALIGNN": {
+        "novel": 94.0,
+        "joint": 42.0,
+        "unique": 94.0,
+        "hits": 42.0,
+        "reasonable": 94.0,
+        "expanded_novel": 93.0,
+        "expanded_joint": 42.0,
+        "funnel": {
+          "r": 0.94,
+          "u": 1.0,
+          "n": 1.0,
+          "h": 0.44680851063829785
+        },
+        "valid": 94,
+        "mae": 0.42836629535923615
+      },
+      "P0": {
+        "novel": 94.0,
+        "joint": 24.0,
+        "unique": 94.0,
+        "hits": 24.0,
+        "reasonable": 94.0,
+        "expanded_novel": 93.0,
+        "expanded_joint": 24.0,
+        "funnel": {
+          "r": 0.94,
+          "u": 1.0,
+          "n": 1.0,
+          "h": 0.2553191489361702
+        },
+        "valid": 94,
+        "mae": 0.5761826497402559
+      }
+    },
+    "exposed_matches_pct": 0.0,
+    "cpu_worker_s": 295.7196210489999,
+    "gpu_decode_s": 10.846244952175766,
+    "gpu_event_s": 10.827573242187501,
+    "gpu_load_and_decode_s": 11.915828589349985,
+    "match_wall_s": 2.09674975881353
+  },
+  "23s0250": {
+    "n": 100,
+    "reasonable": 96,
+    "unique": 96,
+    "novel": 96,
+    "exposure": {
+      "train": 0.0,
+      "val": 0.0,
+      "test": 0.0,
+      "pretrain_known": 0.0,
+      "old1903": 0.0,
+      "union23583": 1.0
+    },
+    "duplicate_pp": 0.0,
+    "statuses": {
+      "FULL_ENDPOINT": 96,
+      "SYNTAX_FAIL": 2,
+      "RECONSTRUCTION_FAIL": 2
+    },
+    "mean_tokens": 186.94,
+    "composition_count": 96,
+    "diag": {
+      "e2_parseable": 96,
+      "e2_unique": 96,
+      "e3_unique": 96,
+      "e3_repeat_classes": 0,
+      "geometry_mean": 0.3880729426938094,
+      "geometry_n": 96,
+      "train_exact_token_rows": 0,
+      "train_match_witness_graphs": {},
+      "local_match_unresolved": 0,
+      "e2_unresolved": 0
+    },
+    "metrics": {
+      "ALIGNN": {
+        "novel": 96.0,
+        "joint": 48.0,
+        "unique": 96.0,
+        "hits": 48.0,
+        "reasonable": 96.0,
+        "expanded_novel": 95.0,
+        "expanded_joint": 48.0,
+        "funnel": {
+          "r": 0.96,
+          "u": 1.0,
+          "n": 1.0,
+          "h": 0.5
+        },
+        "valid": 96,
+        "mae": 0.41034004651010036
+      },
+      "P0": {
+        "novel": 96.0,
+        "joint": 28.0,
+        "unique": 96.0,
+        "hits": 28.0,
+        "reasonable": 96.0,
+        "expanded_novel": 95.0,
+        "expanded_joint": 28.0,
+        "funnel": {
+          "r": 0.96,
+          "u": 1.0,
+          "n": 1.0,
+          "h": 0.2916666666666667
+        },
+        "valid": 96,
+        "mae": 0.5785502494518008
+      }
+    },
+    "exposed_matches_pct": 0.0,
+    "cpu_worker_s": 349.4790565199997,
+    "gpu_decode_s": 17.08776696724817,
+    "gpu_event_s": 17.066944580078125,
+    "gpu_load_and_decode_s": 18.78838362218812,
+    "match_wall_s": 2.115746157243848
+  },
+  "23s0500": {
+    "n": 100,
+    "reasonable": 87,
+    "unique": 87,
+    "novel": 86,
+    "exposure": {
+      "train": 1.0,
+      "val": 0.0,
+      "test": 0.0,
+      "pretrain_known": 1.0,
+      "old1903": 1.0,
+      "union23583": 1.0
+    },
+    "duplicate_pp": 0.0,
+    "statuses": {
+      "FULL_ENDPOINT": 87,
+      "RECONSTRUCTION_FAIL": 9,
+      "NATIVE_GRAPH_REJECTED": 2,
+      "NO_REFINED_ENDPOINT": 1,
+      "SYNTAX_FAIL": 1
+    },
+    "mean_tokens": 173.36,
+    "composition_count": 87,
+    "diag": {
+      "e2_parseable": 87,
+      "e2_unique": 87,
+      "e3_unique": 87,
+      "e3_repeat_classes": 0,
+      "geometry_mean": 0.38079699557418983,
+      "geometry_n": 87,
+      "train_exact_token_rows": 1,
+      "train_match_witness_graphs": {
+        "EQUAL": 1
+      },
+      "local_match_unresolved": 0,
+      "e2_unresolved": 0
+    },
+    "metrics": {
+      "ALIGNN": {
+        "novel": 86.0,
+        "joint": 47.0,
+        "unique": 87.0,
+        "hits": 47.0,
+        "reasonable": 87.0,
+        "expanded_novel": 86.0,
+        "expanded_joint": 47.0,
+        "funnel": {
+          "r": 0.87,
+          "u": 1.0,
+          "n": 0.9885057471264368,
+          "h": 0.5465116279069767
+        },
+        "valid": 87,
+        "mae": 0.3922862844734356
+      },
+      "P0": {
+        "novel": 86.0,
+        "joint": 22.0,
+        "unique": 87.0,
+        "hits": 22.0,
+        "reasonable": 87.0,
+        "expanded_novel": 86.0,
+        "expanded_joint": 22.0,
+        "funnel": {
+          "r": 0.87,
+          "u": 1.0,
+          "n": 0.9885057471264368,
+          "h": 0.2558139534883721
+        },
+        "valid": 87,
+        "mae": 0.5648193858270941
+      }
+    },
+    "exposed_matches_pct": 1.0,
+    "cpu_worker_s": 329.2583104549998,
+    "gpu_decode_s": 11.069617852568626,
+    "gpu_event_s": 11.049684814453125,
+    "gpu_load_and_decode_s": 12.494553584139794,
+    "match_wall_s": 2.0102879810146987
+  },
+  "23s1000": {
+    "n": 100,
+    "reasonable": 97,
+    "unique": 97,
+    "novel": 93,
+    "exposure": {
+      "train": 4.0,
+      "val": 0.0,
+      "test": 0.0,
+      "pretrain_known": 4.0,
+      "old1903": 4.0,
+      "union23583": 4.0
+    },
+    "duplicate_pp": 0.0,
+    "statuses": {
+      "FULL_ENDPOINT": 98,
+      "NATIVE_GRAPH_REJECTED": 1,
+      "RECONSTRUCTION_FAIL": 1
+    },
+    "mean_tokens": 159.81,
+    "composition_count": 94,
+    "diag": {
+      "e2_parseable": 97,
+      "e2_unique": 97,
+      "e3_unique": 97,
+      "e3_repeat_classes": 0,
+      "geometry_mean": 0.3764729391071372,
+      "geometry_n": 97,
+      "train_exact_token_rows": 2,
+      "train_match_witness_graphs": {
+        "EQUAL": 3,
+        "DIFFERENT": 1
+      },
+      "local_match_unresolved": 0,
+      "e2_unresolved": 0
+    },
+    "metrics": {
+      "ALIGNN": {
+        "novel": 93.0,
+        "joint": 44.0,
+        "unique": 97.0,
+        "hits": 47.0,
+        "reasonable": 97.0,
+        "expanded_novel": 93.0,
+        "expanded_joint": 44.0,
+        "funnel": {
+          "r": 0.97,
+          "u": 1.0,
+          "n": 0.9587628865979382,
+          "h": 0.4731182795698925
+        },
+        "valid": 97,
+        "mae": 0.3923782762332061
+      },
+      "P0": {
+        "novel": 93.0,
+        "joint": 31.0,
+        "unique": 97.0,
+        "hits": 34.0,
+        "reasonable": 97.0,
+        "expanded_novel": 93.0,
+        "expanded_joint": 31.0,
+        "funnel": {
+          "r": 0.97,
+          "u": 1.0,
+          "n": 0.9587628865979382,
+          "h": 0.3333333333333333
+        },
+        "valid": 97,
+        "mae": 0.5063074305771352
+      }
+    },
+    "exposed_matches_pct": 4.0,
+    "cpu_worker_s": 346.81245113499983,
+    "gpu_decode_s": 17.09515978116542,
+    "gpu_event_s": 17.076150390625003,
+    "gpu_load_and_decode_s": 18.85427774814889,
+    "match_wall_s": 2.1415573144331574
+  },
+  "23s1500": {
+    "n": 100,
+    "reasonable": 95,
+    "unique": 95,
+    "novel": 87,
+    "exposure": {
+      "train": 8.0,
+      "val": 0.0,
+      "test": 0.0,
+      "pretrain_known": 8.0,
+      "old1903": 8.0,
+      "union23583": 8.0
+    },
+    "duplicate_pp": 0.0,
+    "statuses": {
+      "FULL_ENDPOINT": 95,
+      "RECONSTRUCTION_FAIL": 3,
+      "SYNTAX_FAIL": 1,
+      "NATIVE_GRAPH_REJECTED": 1
+    },
+    "mean_tokens": 156.02,
+    "composition_count": 93,
+    "diag": {
+      "e2_parseable": 95,
+      "e2_unique": 95,
+      "e3_unique": 95,
+      "e3_repeat_classes": 0,
+      "geometry_mean": 0.3862270222876747,
+      "geometry_n": 95,
+      "train_exact_token_rows": 5,
+      "train_match_witness_graphs": {
+        "EQUAL": 6,
+        "DIFFERENT": 2
+      },
+      "local_match_unresolved": 0,
+      "e2_unresolved": 0
+    },
+    "metrics": {
+      "ALIGNN": {
+        "novel": 87.0,
+        "joint": 63.0,
+        "unique": 95.0,
+        "hits": 67.0,
+        "reasonable": 95.0,
+        "expanded_novel": 87.0,
+        "expanded_joint": 63.0,
+        "funnel": {
+          "r": 0.95,
+          "u": 1.0,
+          "n": 0.9157894736842105,
+          "h": 0.7241379310344828
+        },
+        "valid": 95,
+        "mae": 0.27595050272188687
+      },
+      "P0": {
+        "novel": 87.0,
+        "joint": 39.0,
+        "unique": 95.0,
+        "hits": 44.0,
+        "reasonable": 95.0,
+        "expanded_novel": 87.0,
+        "expanded_joint": 39.0,
+        "funnel": {
+          "r": 0.95,
+          "u": 1.0,
+          "n": 0.9157894736842105,
+          "h": 0.4482758620689655
+        },
+        "valid": 95,
+        "mae": 0.4333604381123412
+      }
+    },
+    "exposed_matches_pct": 8.0,
+    "cpu_worker_s": 319.3763864040001,
+    "gpu_decode_s": 10.695598864927888,
+    "gpu_event_s": 10.676771728515625,
+    "gpu_load_and_decode_s": 12.207408824935555,
+    "match_wall_s": 2.332968001253903
+  },
+  "23s2000": {
+    "n": 100,
+    "reasonable": 96,
+    "unique": 96,
+    "novel": 90,
+    "exposure": {
+      "train": 6.0,
+      "val": 0.0,
+      "test": 0.0,
+      "pretrain_known": 6.0,
+      "old1903": 6.0,
+      "union23583": 7.0
+    },
+    "duplicate_pp": 0.0,
+    "statuses": {
+      "FULL_ENDPOINT": 98,
+      "NATIVE_GRAPH_REJECTED": 1,
+      "RECONSTRUCTION_FAIL": 1
+    },
+    "mean_tokens": 152.16,
+    "composition_count": 93,
+    "diag": {
+      "e2_parseable": 96,
+      "e2_unique": 96,
+      "e3_unique": 96,
+      "e3_repeat_classes": 0,
+      "geometry_mean": 0.374349169721366,
+      "geometry_n": 96,
+      "train_exact_token_rows": 4,
+      "train_match_witness_graphs": {
+        "EQUAL": 5,
+        "DIFFERENT": 1
+      },
+      "local_match_unresolved": 0,
+      "e2_unresolved": 0
+    },
+    "metrics": {
+      "ALIGNN": {
+        "novel": 90.0,
+        "joint": 40.0,
+        "unique": 96.0,
+        "hits": 44.0,
+        "reasonable": 96.0,
+        "expanded_novel": 89.0,
+        "expanded_joint": 40.0,
+        "funnel": {
+          "r": 0.96,
+          "u": 1.0,
+          "n": 0.9375,
+          "h": 0.4444444444444444
+        },
+        "valid": 96,
+        "mae": 0.3602251454722136
+      },
+      "P0": {
+        "novel": 90.0,
+        "joint": 25.0,
+        "unique": 96.0,
+        "hits": 30.0,
+        "reasonable": 96.0,
+        "expanded_novel": 89.0,
+        "expanded_joint": 25.0,
+        "funnel": {
+          "r": 0.96,
+          "u": 1.0,
+          "n": 0.9375,
+          "h": 0.2777777777777778
+        },
+        "valid": 96,
+        "mae": 0.5169667420082075
+      }
+    },
+    "exposed_matches_pct": 6.0,
+    "cpu_worker_s": 393.546301947,
+    "gpu_decode_s": 10.722507716156542,
+    "gpu_event_s": 10.704020507812501,
+    "gpu_load_and_decode_s": 12.136577626224607,
+    "match_wall_s": 2.2529207980260253
+  },
+  "31s0250": {
+    "n": 100,
+    "reasonable": 96,
+    "unique": 96,
+    "novel": 94,
+    "exposure": {
+      "train": 2.0,
+      "val": 0.0,
+      "test": 1.0,
+      "pretrain_known": 2.0,
+      "old1903": 2.0,
+      "union23583": 3.0
+    },
+    "duplicate_pp": 0.0,
+    "statuses": {
+      "FULL_ENDPOINT": 96,
+      "NATIVE_GRAPH_REJECTED": 3,
+      "RECONSTRUCTION_FAIL": 1
+    },
+    "mean_tokens": 159.93,
+    "composition_count": 95,
+    "diag": {
+      "e2_parseable": 96,
+      "e2_unique": 96,
+      "e3_unique": 96,
+      "e3_repeat_classes": 0,
+      "geometry_mean": 0.3405932075503847,
+      "geometry_n": 96,
+      "train_exact_token_rows": 2,
+      "train_match_witness_graphs": {
+        "EQUAL": 2
+      },
+      "local_match_unresolved": 0,
+      "e2_unresolved": 0
+    },
+    "metrics": {
+      "ALIGNN": {
+        "novel": 94.0,
+        "joint": 50.0,
+        "unique": 96.0,
+        "hits": 51.0,
+        "reasonable": 96.0,
+        "expanded_novel": 93.0,
+        "expanded_joint": 50.0,
+        "funnel": {
+          "r": 0.96,
+          "u": 1.0,
+          "n": 0.9791666666666666,
+          "h": 0.5319148936170213
+        },
+        "valid": 96,
+        "mae": 0.3567994498492529
+      },
+      "P0": {
+        "novel": 94.0,
+        "joint": 31.0,
+        "unique": 96.0,
+        "hits": 32.0,
+        "reasonable": 96.0,
+        "expanded_novel": 93.0,
+        "expanded_joint": 31.0,
+        "funnel": {
+          "r": 0.96,
+          "u": 1.0,
+          "n": 0.9791666666666666,
+          "h": 0.32978723404255317
+        },
+        "valid": 96,
+        "mae": 0.5293769926193552
+      }
+    },
+    "exposed_matches_pct": 1.0,
+    "cpu_worker_s": 310.526309507,
+    "gpu_decode_s": 14.446150344330817,
+    "gpu_event_s": 14.427117675781249,
+    "gpu_load_and_decode_s": 16.133630055002868,
+    "match_wall_s": 2.109791369177401
+  },
+  "31s0500": {
+    "n": 100,
+    "reasonable": 97,
+    "unique": 94,
+    "novel": 85,
+    "exposure": {
+      "train": 11.0,
+      "val": 0.0,
+      "test": 0.0,
+      "pretrain_known": 11.0,
+      "old1903": 11.0,
+      "union23583": 11.0
+    },
+    "duplicate_pp": 3.0,
+    "statuses": {
+      "FULL_ENDPOINT": 97,
+      "NATIVE_GRAPH_REJECTED": 2,
+      "RECONSTRUCTION_FAIL": 1
+    },
+    "mean_tokens": 139.66,
+    "composition_count": 90,
+    "diag": {
+      "e2_parseable": 97,
+      "e2_unique": 94,
+      "e3_unique": 94,
+      "e3_repeat_classes": 3,
+      "geometry_mean": 0.3834142259003938,
+      "geometry_n": 94,
+      "train_exact_token_rows": 3,
+      "train_match_witness_graphs": {
+        "DIFFERENT": 4,
+        "EQUAL": 7
+      },
+      "local_match_unresolved": 0,
+      "e2_unresolved": 0
+    },
+    "metrics": {
+      "ALIGNN": {
+        "novel": 85.0,
+        "joint": 42.0,
+        "unique": 94.0,
+        "hits": 51.0,
+        "reasonable": 97.0,
+        "expanded_novel": 85.0,
+        "expanded_joint": 42.0,
+        "funnel": {
+          "r": 0.97,
+          "u": 0.9690721649484536,
+          "n": 0.9042553191489362,
+          "h": 0.49411764705882355
+        },
+        "valid": 97,
+        "mae": 0.3698563339169492
+      },
+      "P0": {
+        "novel": 85.0,
+        "joint": 20.0,
+        "unique": 94.0,
+        "hits": 28.0,
+        "reasonable": 97.0,
+        "expanded_novel": 85.0,
+        "expanded_joint": 20.0,
+        "funnel": {
+          "r": 0.97,
+          "u": 0.9690721649484536,
+          "n": 0.9042553191489362,
+          "h": 0.23529411764705882
+        },
+        "valid": 97,
+        "mae": 0.5525330133913009
+      }
+    },
+    "exposed_matches_pct": 9.0,
+    "cpu_worker_s": 286.6704886730004,
+    "gpu_decode_s": 10.478210806380957,
+    "gpu_event_s": 10.46052294921875,
+    "gpu_load_and_decode_s": 11.869764441158623,
+    "match_wall_s": 2.2627688637003303
+  },
+  "31s1000": {
+    "n": 100,
+    "reasonable": 97,
+    "unique": 82,
+    "novel": 62,
+    "exposure": {
+      "train": 31.0,
+      "val": 0.0,
+      "test": 0.0,
+      "pretrain_known": 31.0,
+      "old1903": 31.0,
+      "union23583": 32.0
+    },
+    "duplicate_pp": 15.0,
+    "statuses": {
+      "FULL_ENDPOINT": 97,
+      "RECONSTRUCTION_FAIL": 3
+    },
+    "mean_tokens": 134.24,
+    "composition_count": 78,
+    "diag": {
+      "e2_parseable": 97,
+      "e2_unique": 83,
+      "e3_unique": 82,
+      "e3_repeat_classes": 12,
+      "geometry_mean": 0.3974686364466192,
+      "geometry_n": 82,
+      "train_exact_token_rows": 26,
+      "train_match_witness_graphs": {
+        "EQUAL": 27,
+        "DIFFERENT": 4
+      },
+      "local_match_unresolved": 0,
+      "e2_unresolved": 0
+    },
+    "metrics": {
+      "ALIGNN": {
+        "novel": 62.0,
+        "joint": 43.0,
+        "unique": 82.0,
+        "hits": 76.0,
+        "reasonable": 97.0,
+        "expanded_novel": 61.0,
+        "expanded_joint": 43.0,
+        "funnel": {
+          "r": 0.97,
+          "u": 0.845360824742268,
+          "n": 0.7560975609756098,
+          "h": 0.6935483870967742
+        },
+        "valid": 97,
+        "mae": 0.24385447615815192
+      },
+      "P0": {
+        "novel": 62.0,
+        "joint": 22.0,
+        "unique": 82.0,
+        "hits": 47.0,
+        "reasonable": 97.0,
+        "expanded_novel": 61.0,
+        "expanded_joint": 22.0,
+        "funnel": {
+          "r": 0.97,
+          "u": 0.845360824742268,
+          "n": 0.7560975609756098,
+          "h": 0.3548387096774194
+        },
+        "valid": 97,
+        "mae": 0.40389283459531483
+      }
+    },
+    "exposed_matches_pct": 31.0,
+    "cpu_worker_s": 320.6580814020001,
+    "gpu_decode_s": 14.282723406795412,
+    "gpu_event_s": 14.265497802734375,
+    "gpu_load_and_decode_s": 16.068121165968478,
+    "match_wall_s": 2.7740396172739565
+  },
+  "31s1500": {
+    "n": 100,
+    "reasonable": 99,
+    "unique": 65,
+    "novel": 38,
+    "exposure": {
+      "train": 56.0,
+      "val": 0.0,
+      "test": 0.0,
+      "pretrain_known": 56.0,
+      "old1903": 56.0,
+      "union23583": 57.0
+    },
+    "duplicate_pp": 34.0,
+    "statuses": {
+      "FULL_ENDPOINT": 99,
+      "RECONSTRUCTION_FAIL": 1
+    },
+    "mean_tokens": 135.84,
+    "composition_count": 61,
+    "diag": {
+      "e2_parseable": 99,
+      "e2_unique": 67,
+      "e3_unique": 65,
+      "e3_repeat_classes": 18,
+      "geometry_mean": 0.41606077282697757,
+      "geometry_n": 65,
+      "train_exact_token_rows": 48,
+      "train_match_witness_graphs": {
+        "EQUAL": 51,
+        "DIFFERENT": 5
+      },
+      "local_match_unresolved": 0,
+      "e2_unresolved": 0
+    },
+    "metrics": {
+      "ALIGNN": {
+        "novel": 38.0,
+        "joint": 23.0,
+        "unique": 65.0,
+        "hits": 78.0,
+        "reasonable": 99.0,
+        "expanded_novel": 37.0,
+        "expanded_joint": 22.0,
+        "funnel": {
+          "r": 0.99,
+          "u": 0.6565656565656566,
+          "n": 0.5846153846153846,
+          "h": 0.6052631578947368
+        },
+        "valid": 99,
+        "mae": 0.20229019239695387
+      },
+      "P0": {
+        "novel": 38.0,
+        "joint": 14.0,
+        "unique": 65.0,
+        "hits": 60.0,
+        "reasonable": 99.0,
+        "expanded_novel": 37.0,
+        "expanded_joint": 14.0,
+        "funnel": {
+          "r": 0.99,
+          "u": 0.6565656565656566,
+          "n": 0.5846153846153846,
+          "h": 0.3684210526315789
+        },
+        "valid": 99,
+        "mae": 0.31666694691976405
+      }
+    },
+    "exposed_matches_pct": 54.0,
+    "cpu_worker_s": 312.8623580839999,
+    "gpu_decode_s": 10.543385370634496,
+    "gpu_event_s": 10.525651367187498,
+    "gpu_load_and_decode_s": 12.086614637169987,
+    "match_wall_s": 3.461584815289825
+  },
+  "31s2000": {
+    "n": 100,
+    "reasonable": 100,
+    "unique": 63,
+    "novel": 30,
+    "exposure": {
+      "train": 52.0,
+      "val": 0.0,
+      "test": 0.0,
+      "pretrain_known": 52.0,
+      "old1903": 52.0,
+      "union23583": 52.0
+    },
+    "duplicate_pp": 37.0,
+    "statuses": {
+      "FULL_ENDPOINT": 100
+    },
+    "mean_tokens": 141.49,
+    "composition_count": 60,
+    "diag": {
+      "e2_parseable": 100,
+      "e2_unique": 65,
+      "e3_unique": 63,
+      "e3_repeat_classes": 20,
+      "geometry_mean": 0.43339361606157206,
+      "geometry_n": 63,
+      "train_exact_token_rows": 48,
+      "train_match_witness_graphs": {
+        "EQUAL": 51,
+        "DIFFERENT": 1
+      },
+      "local_match_unresolved": 0,
+      "e2_unresolved": 0
+    },
+    "metrics": {
+      "ALIGNN": {
+        "novel": 30.0,
+        "joint": 17.0,
+        "unique": 63.0,
+        "hits": 83.0,
+        "reasonable": 100.0,
+        "expanded_novel": 30.0,
+        "expanded_joint": 17.0,
+        "funnel": {
+          "r": 1.0,
+          "u": 0.63,
+          "n": 0.47619047619047616,
+          "h": 0.5666666666666667
+        },
+        "valid": 100,
+        "mae": 0.1964859911799431
+      },
+      "P0": {
+        "novel": 30.0,
+        "joint": 13.0,
+        "unique": 63.0,
+        "hits": 64.0,
+        "reasonable": 100.0,
+        "expanded_novel": 30.0,
+        "expanded_joint": 13.0,
+        "funnel": {
+          "r": 1.0,
+          "u": 0.63,
+          "n": 0.47619047619047616,
+          "h": 0.43333333333333335
+        },
+        "valid": 100,
+        "mae": 0.30502767609102455
+      }
+    },
+    "exposed_matches_pct": 51.0,
+    "cpu_worker_s": 292.02059395,
+    "gpu_decode_s": 16.567935235332698,
+    "gpu_event_s": 16.53720458984375,
+    "gpu_load_and_decode_s": 17.94901563366875,
+    "match_wall_s": 3.9266793080605567
+  },
+  "32s0250": {
+    "n": 100,
+    "reasonable": 95,
+    "unique": 95,
+    "novel": 95,
+    "exposure": {
+      "train": 0.0,
+      "val": 0.0,
+      "test": 0.0,
+      "pretrain_known": 0.0,
+      "old1903": 0.0,
+      "union23583": 0.0
+    },
+    "duplicate_pp": 0.0,
+    "statuses": {
+      "FULL_ENDPOINT": 95,
+      "RECONSTRUCTION_FAIL": 5
+    },
+    "mean_tokens": 146.16,
+    "composition_count": 94,
+    "diag": {
+      "e2_parseable": 95,
+      "e2_unique": 95,
+      "e3_unique": 95,
+      "e3_repeat_classes": 0,
+      "geometry_mean": 0.3740032678707331,
+      "geometry_n": 95,
+      "train_exact_token_rows": 0,
+      "train_match_witness_graphs": {},
+      "local_match_unresolved": 0,
+      "e2_unresolved": 0
+    },
+    "metrics": {
+      "ALIGNN": {
+        "novel": 95.0,
+        "joint": 41.0,
+        "unique": 95.0,
+        "hits": 41.0,
+        "reasonable": 95.0,
+        "expanded_novel": 95.0,
+        "expanded_joint": 41.0,
+        "funnel": {
+          "r": 0.95,
+          "u": 1.0,
+          "n": 1.0,
+          "h": 0.43157894736842106
+        },
+        "valid": 95,
+        "mae": 0.4327519779926852
+      },
+      "P0": {
+        "novel": 95.0,
+        "joint": 29.0,
+        "unique": 95.0,
+        "hits": 29.0,
+        "reasonable": 95.0,
+        "expanded_novel": 95.0,
+        "expanded_joint": 29.0,
+        "funnel": {
+          "r": 0.95,
+          "u": 1.0,
+          "n": 1.0,
+          "h": 0.30526315789473685
+        },
+        "valid": 95,
+        "mae": 0.5997285237120831
+      }
+    },
+    "exposed_matches_pct": 0.0,
+    "cpu_worker_s": 297.38181929299964,
+    "gpu_decode_s": 14.386743724811822,
+    "gpu_event_s": 14.368651367187502,
+    "gpu_load_and_decode_s": 15.752364898100495,
+    "match_wall_s": 1.844242281280458
+  },
+  "32s0500": {
+    "n": 100,
+    "reasonable": 95,
+    "unique": 95,
+    "novel": 95,
+    "exposure": {
+      "train": 0.0,
+      "val": 0.0,
+      "test": 0.0,
+      "pretrain_known": 0.0,
+      "old1903": 0.0,
+      "union23583": 0.0
+    },
+    "duplicate_pp": 0.0,
+    "statuses": {
+      "FULL_ENDPOINT": 95,
+      "NO_REFINED_ENDPOINT": 1,
+      "NATIVE_GRAPH_REJECTED": 2,
+      "RECONSTRUCTION_FAIL": 2
+    },
+    "mean_tokens": 150.0,
+    "composition_count": 94,
+    "diag": {
+      "e2_parseable": 95,
+      "e2_unique": 95,
+      "e3_unique": 95,
+      "e3_repeat_classes": 0,
+      "geometry_mean": 0.38136086965425503,
+      "geometry_n": 95,
+      "train_exact_token_rows": 0,
+      "train_match_witness_graphs": {},
+      "local_match_unresolved": 0,
+      "e2_unresolved": 0
+    },
+    "metrics": {
+      "ALIGNN": {
+        "novel": 95.0,
+        "joint": 42.0,
+        "unique": 95.0,
+        "hits": 42.0,
+        "reasonable": 95.0,
+        "expanded_novel": 95.0,
+        "expanded_joint": 42.0,
+        "funnel": {
+          "r": 0.95,
+          "u": 1.0,
+          "n": 1.0,
+          "h": 0.4421052631578947
+        },
+        "valid": 95,
+        "mae": 0.43176925213713396
+      },
+      "P0": {
+        "novel": 95.0,
+        "joint": 29.0,
+        "unique": 95.0,
+        "hits": 29.0,
+        "reasonable": 95.0,
+        "expanded_novel": 95.0,
+        "expanded_joint": 29.0,
+        "funnel": {
+          "r": 0.95,
+          "u": 1.0,
+          "n": 1.0,
+          "h": 0.30526315789473685
+        },
+        "valid": 95,
+        "mae": 0.590944436219868
+      }
+    },
+    "exposed_matches_pct": 0.0,
+    "cpu_worker_s": 305.90885683,
+    "gpu_decode_s": 10.749140854459256,
+    "gpu_event_s": 10.73055029296875,
+    "gpu_load_and_decode_s": 12.268745205830783,
+    "match_wall_s": 1.731640846002847
+  },
+  "32s1000": {
+    "n": 100,
+    "reasonable": 91,
+    "unique": 90,
+    "novel": 89,
+    "exposure": {
+      "train": 1.0,
+      "val": 0.0,
+      "test": 0.0,
+      "pretrain_known": 1.0,
+      "old1903": 1.0,
+      "union23583": 1.0
+    },
+    "duplicate_pp": 1.0,
+    "statuses": {
+      "FULL_ENDPOINT": 91,
+      "RECONSTRUCTION_FAIL": 9
+    },
+    "mean_tokens": 143.34,
+    "composition_count": 90,
+    "diag": {
+      "e2_parseable": 91,
+      "e2_unique": 90,
+      "e3_unique": 90,
+      "e3_repeat_classes": 1,
+      "geometry_mean": 0.40186651065611056,
+      "geometry_n": 90,
+      "train_exact_token_rows": 1,
+      "train_match_witness_graphs": {
+        "EQUAL": 1
+      },
+      "local_match_unresolved": 0,
+      "e2_unresolved": 0
+    },
+    "metrics": {
+      "ALIGNN": {
+        "novel": 89.0,
+        "joint": 46.0,
+        "unique": 90.0,
+        "hits": 48.0,
+        "reasonable": 91.0,
+        "expanded_novel": 89.0,
+        "expanded_joint": 46.0,
+        "funnel": {
+          "r": 0.91,
+          "u": 0.989010989010989,
+          "n": 0.9888888888888889,
+          "h": 0.5168539325842697
+        },
+        "valid": 91,
+        "mae": 0.411811752469985
+      },
+      "P0": {
+        "novel": 89.0,
+        "joint": 27.0,
+        "unique": 90.0,
+        "hits": 29.0,
+        "reasonable": 91.0,
+        "expanded_novel": 89.0,
+        "expanded_joint": 27.0,
+        "funnel": {
+          "r": 0.91,
+          "u": 0.989010989010989,
+          "n": 0.9888888888888889,
+          "h": 0.30337078651685395
+        },
+        "valid": 91,
+        "mae": 0.5811843341420386
+      }
+    },
+    "exposed_matches_pct": 0.0,
+    "cpu_worker_s": 275.5706472980003,
+    "gpu_decode_s": 14.396882651839405,
+    "gpu_event_s": 14.37895068359375,
+    "gpu_load_and_decode_s": 15.71779047884047,
+    "match_wall_s": 1.6535349739715457
+  },
+  "32s1500": {
+    "n": 100,
+    "reasonable": 91,
+    "unique": 90,
+    "novel": 88,
+    "exposure": {
+      "train": 2.0,
+      "val": 0.0,
+      "test": 0.0,
+      "pretrain_known": 2.0,
+      "old1903": 2.0,
+      "union23583": 2.0
+    },
+    "duplicate_pp": 1.0,
+    "statuses": {
+      "FULL_ENDPOINT": 91,
+      "RECONSTRUCTION_FAIL": 7,
+      "NO_REFINED_ENDPOINT": 1,
+      "NATIVE_GRAPH_REJECTED": 1
+    },
+    "mean_tokens": 144.22,
+    "composition_count": 90,
+    "diag": {
+      "e2_parseable": 91,
+      "e2_unique": 90,
+      "e3_unique": 90,
+      "e3_repeat_classes": 1,
+      "geometry_mean": 0.39384427140803974,
+      "geometry_n": 90,
+      "train_exact_token_rows": 1,
+      "train_match_witness_graphs": {
+        "EQUAL": 1,
+        "DIFFERENT": 1
+      },
+      "local_match_unresolved": 0,
+      "e2_unresolved": 0
+    },
+    "metrics": {
+      "ALIGNN": {
+        "novel": 88.0,
+        "joint": 41.0,
+        "unique": 90.0,
+        "hits": 44.0,
+        "reasonable": 91.0,
+        "expanded_novel": 88.0,
+        "expanded_joint": 41.0,
+        "funnel": {
+          "r": 0.91,
+          "u": 0.989010989010989,
+          "n": 0.9777777777777777,
+          "h": 0.4659090909090909
+        },
+        "valid": 91,
+        "mae": 0.4026653586508154
+      },
+      "P0": {
+        "novel": 88.0,
+        "joint": 25.0,
+        "unique": 90.0,
+        "hits": 28.0,
+        "reasonable": 91.0,
+        "expanded_novel": 88.0,
+        "expanded_joint": 25.0,
+        "funnel": {
+          "r": 0.91,
+          "u": 0.989010989010989,
+          "n": 0.9777777777777777,
+          "h": 0.2840909090909091
+        },
+        "valid": 91,
+        "mae": 0.5702900971137067
+      }
+    },
+    "exposed_matches_pct": 0.0,
+    "cpu_worker_s": 291.08344698499974,
+    "gpu_decode_s": 10.575130626559258,
+    "gpu_event_s": 10.557022949218752,
+    "gpu_load_and_decode_s": 11.62947886576876,
+    "match_wall_s": 1.7079276968725026
+  },
+  "32s2000": {
+    "n": 100,
+    "reasonable": 95,
+    "unique": 94,
+    "novel": 92,
+    "exposure": {
+      "train": 2.0,
+      "val": 0.0,
+      "test": 0.0,
+      "pretrain_known": 2.0,
+      "old1903": 2.0,
+      "union23583": 2.0
+    },
+    "duplicate_pp": 1.0,
+    "statuses": {
+      "FULL_ENDPOINT": 95,
+      "RECONSTRUCTION_FAIL": 3,
+      "NATIVE_GRAPH_REJECTED": 1,
+      "NO_REFINED_ENDPOINT": 1
+    },
+    "mean_tokens": 145.52,
+    "composition_count": 94,
+    "diag": {
+      "e2_parseable": 95,
+      "e2_unique": 94,
+      "e3_unique": 94,
+      "e3_repeat_classes": 1,
+      "geometry_mean": 0.3986986436950737,
+      "geometry_n": 94,
+      "train_exact_token_rows": 1,
+      "train_match_witness_graphs": {
+        "EQUAL": 1,
+        "DIFFERENT": 1
+      },
+      "local_match_unresolved": 0,
+      "e2_unresolved": 0
+    },
+    "metrics": {
+      "ALIGNN": {
+        "novel": 92.0,
+        "joint": 40.0,
+        "unique": 94.0,
+        "hits": 43.0,
+        "reasonable": 95.0,
+        "expanded_novel": 92.0,
+        "expanded_joint": 40.0,
+        "funnel": {
+          "r": 0.95,
+          "u": 0.9894736842105263,
+          "n": 0.9787234042553191,
+          "h": 0.43478260869565216
+        },
+        "valid": 95,
+        "mae": 0.42746449520713403
+      },
+      "P0": {
+        "novel": 92.0,
+        "joint": 26.0,
+        "unique": 94.0,
+        "hits": 29.0,
+        "reasonable": 95.0,
+        "expanded_novel": 92.0,
+        "expanded_joint": 26.0,
+        "funnel": {
+          "r": 0.95,
+          "u": 0.9894736842105263,
+          "n": 0.9787234042553191,
+          "h": 0.2826086956521739
+        },
+        "valid": 95,
+        "mae": 0.5861626016897094
+      }
+    },
+    "exposed_matches_pct": 0.0,
+    "cpu_worker_s": 285.5368877510003,
+    "gpu_decode_s": 10.544590030796826,
+    "gpu_event_s": 10.526280029296874,
+    "gpu_load_and_decode_s": 11.652742065954953,
+    "match_wall_s": 1.7310394453816116
+  },
+  "33s0250": {
+    "n": 100,
+    "reasonable": 94,
+    "unique": 93,
+    "novel": 92,
+    "exposure": {
+      "train": 1.0,
+      "val": 0.0,
+      "test": 0.0,
+      "pretrain_known": 1.0,
+      "old1903": 1.0,
+      "union23583": 2.0
+    },
+    "duplicate_pp": 1.0,
+    "statuses": {
+      "FULL_ENDPOINT": 94,
+      "NATIVE_GRAPH_REJECTED": 3,
+      "RECONSTRUCTION_FAIL": 2,
+      "NO_REFINED_ENDPOINT": 1
+    },
+    "mean_tokens": 158.29,
+    "composition_count": 93,
+    "diag": {
+      "e2_parseable": 94,
+      "e2_unique": 93,
+      "e3_unique": 93,
+      "e3_repeat_classes": 1,
+      "geometry_mean": 0.35015475128932355,
+      "geometry_n": 93,
+      "train_exact_token_rows": 0,
+      "train_match_witness_graphs": {
+        "EQUAL": 1
+      },
+      "local_match_unresolved": 0,
+      "e2_unresolved": 0
+    },
+    "metrics": {
+      "ALIGNN": {
+        "novel": 92.0,
+        "joint": 42.0,
+        "unique": 93.0,
+        "hits": 43.0,
+        "reasonable": 94.0,
+        "expanded_novel": 91.0,
+        "expanded_joint": 42.0,
+        "funnel": {
+          "r": 0.94,
+          "u": 0.9893617021276596,
+          "n": 0.989247311827957,
+          "h": 0.45652173913043476
+        },
+        "valid": 94,
+        "mae": 0.4143178573948272
+      },
+      "P0": {
+        "novel": 92.0,
+        "joint": 25.0,
+        "unique": 93.0,
+        "hits": 26.0,
+        "reasonable": 94.0,
+        "expanded_novel": 91.0,
+        "expanded_joint": 25.0,
+        "funnel": {
+          "r": 0.94,
+          "u": 0.9893617021276596,
+          "n": 0.989247311827957,
+          "h": 0.2717391304347826
+        },
+        "valid": 94,
+        "mae": 0.6031893181935977
+      }
+    },
+    "exposed_matches_pct": 1.0,
+    "cpu_worker_s": 291.7358643490002,
+    "gpu_decode_s": 14.439945071469992,
+    "gpu_event_s": 14.420936523437499,
+    "gpu_load_and_decode_s": 15.999118782114238,
+    "match_wall_s": 1.7864205311052501
+  },
+  "33s0500": {
+    "n": 100,
+    "reasonable": 93,
+    "unique": 93,
+    "novel": 92,
+    "exposure": {
+      "train": 1.0,
+      "val": 0.0,
+      "test": 0.0,
+      "pretrain_known": 1.0,
+      "old1903": 1.0,
+      "union23583": 1.0
+    },
+    "duplicate_pp": 0.0,
+    "statuses": {
+      "FULL_ENDPOINT": 95,
+      "NATIVE_GRAPH_REJECTED": 1,
+      "RECONSTRUCTION_FAIL": 4
+    },
+    "mean_tokens": 172.05,
+    "composition_count": 92,
+    "diag": {
+      "e2_parseable": 93,
+      "e2_unique": 93,
+      "e3_unique": 93,
+      "e3_repeat_classes": 0,
+      "geometry_mean": 0.39101805227921616,
+      "geometry_n": 93,
+      "train_exact_token_rows": 0,
+      "train_match_witness_graphs": {
+        "EQUAL": 1
+      },
+      "local_match_unresolved": 0,
+      "e2_unresolved": 0
+    },
+    "metrics": {
+      "ALIGNN": {
+        "novel": 92.0,
+        "joint": 41.0,
+        "unique": 93.0,
+        "hits": 42.0,
+        "reasonable": 93.0,
+        "expanded_novel": 92.0,
+        "expanded_joint": 41.0,
+        "funnel": {
+          "r": 0.93,
+          "u": 1.0,
+          "n": 0.989247311827957,
+          "h": 0.44565217391304346
+        },
+        "valid": 93,
+        "mae": 0.40309408162870713
+      },
+      "P0": {
+        "novel": 92.0,
+        "joint": 21.0,
+        "unique": 93.0,
+        "hits": 22.0,
+        "reasonable": 93.0,
+        "expanded_novel": 92.0,
+        "expanded_joint": 21.0,
+        "funnel": {
+          "r": 0.93,
+          "u": 1.0,
+          "n": 0.989247311827957,
+          "h": 0.22826086956521738
+        },
+        "valid": 93,
+        "mae": 0.5866933130026664
+      }
+    },
+    "exposed_matches_pct": 1.0,
+    "cpu_worker_s": 326.53331563899957,
+    "gpu_decode_s": 10.519985049962997,
+    "gpu_event_s": 10.500217041015624,
+    "gpu_load_and_decode_s": 11.931775730103254,
+    "match_wall_s": 1.732685153838247
+  },
+  "33s1000": {
+    "n": 100,
+    "reasonable": 96,
+    "unique": 96,
+    "novel": 94,
+    "exposure": {
+      "train": 2.0,
+      "val": 0.0,
+      "test": 0.0,
+      "pretrain_known": 2.0,
+      "old1903": 2.0,
+      "union23583": 3.0
+    },
+    "duplicate_pp": 0.0,
+    "statuses": {
+      "FULL_ENDPOINT": 96,
+      "RECONSTRUCTION_FAIL": 4
+    },
+    "mean_tokens": 155.61,
+    "composition_count": 95,
+    "diag": {
+      "e2_parseable": 96,
+      "e2_unique": 96,
+      "e3_unique": 96,
+      "e3_repeat_classes": 0,
+      "geometry_mean": 0.3848990098193334,
+      "geometry_n": 96,
+      "train_exact_token_rows": 1,
+      "train_match_witness_graphs": {
+        "EQUAL": 2
+      },
+      "local_match_unresolved": 0,
+      "e2_unresolved": 0
+    },
+    "metrics": {
+      "ALIGNN": {
+        "novel": 94.0,
+        "joint": 52.0,
+        "unique": 96.0,
+        "hits": 54.0,
+        "reasonable": 96.0,
+        "expanded_novel": 93.0,
+        "expanded_joint": 52.0,
+        "funnel": {
+          "r": 0.96,
+          "u": 1.0,
+          "n": 0.9791666666666666,
+          "h": 0.5531914893617021
+        },
+        "valid": 96,
+        "mae": 0.3846063236705959
+      },
+      "P0": {
+        "novel": 94.0,
+        "joint": 31.0,
+        "unique": 96.0,
+        "hits": 33.0,
+        "reasonable": 96.0,
+        "expanded_novel": 93.0,
+        "expanded_joint": 31.0,
+        "funnel": {
+          "r": 0.96,
+          "u": 1.0,
+          "n": 0.9791666666666666,
+          "h": 0.32978723404255317
+        },
+        "valid": 96,
+        "mae": 0.536408068474793
+      }
+    },
+    "exposed_matches_pct": 2.0,
+    "cpu_worker_s": 326.1355607260003,
+    "gpu_decode_s": 14.29124101344496,
+    "gpu_event_s": 14.271840087890626,
+    "gpu_load_and_decode_s": 15.934632639866322,
+    "match_wall_s": 1.8263902277685702
+  },
+  "33s1500": {
+    "n": 100,
+    "reasonable": 91,
+    "unique": 91,
+    "novel": 89,
+    "exposure": {
+      "train": 2.0,
+      "val": 0.0,
+      "test": 0.0,
+      "pretrain_known": 2.0,
+      "old1903": 2.0,
+      "union23583": 5.0
+    },
+    "duplicate_pp": 0.0,
+    "statuses": {
+      "FULL_ENDPOINT": 93,
+      "RECONSTRUCTION_FAIL": 5,
+      "NATIVE_GRAPH_REJECTED": 2
+    },
+    "mean_tokens": 157.89,
+    "composition_count": 88,
+    "diag": {
+      "e2_parseable": 91,
+      "e2_unique": 91,
+      "e3_unique": 91,
+      "e3_repeat_classes": 0,
+      "geometry_mean": 0.3889685149166671,
+      "geometry_n": 91,
+      "train_exact_token_rows": 1,
+      "train_match_witness_graphs": {
+        "EQUAL": 2
+      },
+      "local_match_unresolved": 0,
+      "e2_unresolved": 0
+    },
+    "metrics": {
+      "ALIGNN": {
+        "novel": 89.0,
+        "joint": 53.0,
+        "unique": 91.0,
+        "hits": 53.0,
+        "reasonable": 91.0,
+        "expanded_novel": 85.0,
+        "expanded_joint": 51.0,
+        "funnel": {
+          "r": 0.91,
+          "u": 1.0,
+          "n": 0.978021978021978,
+          "h": 0.5955056179775281
+        },
+        "valid": 91,
+        "mae": 0.34872813539190606
+      },
+      "P0": {
+        "novel": 89.0,
+        "joint": 31.0,
+        "unique": 91.0,
+        "hits": 31.0,
+        "reasonable": 91.0,
+        "expanded_novel": 85.0,
+        "expanded_joint": 29.0,
+        "funnel": {
+          "r": 0.91,
+          "u": 1.0,
+          "n": 0.978021978021978,
+          "h": 0.34831460674157305
+        },
+        "valid": 91,
+        "mae": 0.5035703357820903
+      }
+    },
+    "exposed_matches_pct": 2.0,
+    "cpu_worker_s": 311.71456380299975,
+    "gpu_decode_s": 10.511424581054598,
+    "gpu_event_s": 10.4923505859375,
+    "gpu_load_and_decode_s": 11.972356375306845,
+    "match_wall_s": 1.885149760171771
+  },
+  "33s2000": {
+    "n": 100,
+    "reasonable": 97,
+    "unique": 96,
+    "novel": 91,
+    "exposure": {
+      "train": 5.0,
+      "val": 0.0,
+      "test": 0.0,
+      "pretrain_known": 5.0,
+      "old1903": 5.0,
+      "union23583": 8.0
+    },
+    "duplicate_pp": 1.0,
+    "statuses": {
+      "FULL_ENDPOINT": 98,
+      "NO_REFINED_ENDPOINT": 1,
+      "RECONSTRUCTION_FAIL": 1
+    },
+    "mean_tokens": 149.08,
+    "composition_count": 88,
+    "diag": {
+      "e2_parseable": 97,
+      "e2_unique": 97,
+      "e3_unique": 96,
+      "e3_repeat_classes": 1,
+      "geometry_mean": 0.39721890411593574,
+      "geometry_n": 96,
+      "train_exact_token_rows": 5,
+      "train_match_witness_graphs": {
+        "EQUAL": 5
+      },
+      "local_match_unresolved": 0,
+      "e2_unresolved": 0
+    },
+    "metrics": {
+      "ALIGNN": {
+        "novel": 91.0,
+        "joint": 55.0,
+        "unique": 96.0,
+        "hits": 59.0,
+        "reasonable": 97.0,
+        "expanded_novel": 88.0,
+        "expanded_joint": 55.0,
+        "funnel": {
+          "r": 0.97,
+          "u": 0.9896907216494846,
+          "n": 0.9479166666666666,
+          "h": 0.6043956043956044
+        },
+        "valid": 97,
+        "mae": 0.3474790517663218
+      },
+      "P0": {
+        "novel": 91.0,
+        "joint": 34.0,
+        "unique": 96.0,
+        "hits": 38.0,
+        "reasonable": 97.0,
+        "expanded_novel": 88.0,
+        "expanded_joint": 34.0,
+        "funnel": {
+          "r": 0.97,
+          "u": 0.9896907216494846,
+          "n": 0.9479166666666666,
+          "h": 0.37362637362637363
+        },
+        "valid": 97,
+        "mae": 0.5242691774659003
+      }
+    },
+    "exposed_matches_pct": 5.0,
+    "cpu_worker_s": 315.33915559700006,
+    "gpu_decode_s": 10.781653193756938,
+    "gpu_event_s": 10.763326171875,
+    "gpu_load_and_decode_s": 12.339014612138271,
+    "match_wall_s": 2.3701756400987506
+  }
+}

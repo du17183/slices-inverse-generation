@@ -1,0 +1,222 @@
+{
+  "input_sha256": "42393c136b6886b39fc317b0f9996a30aeae5ff0a851fbe1936f4aa11c0e38b9",
+  "graph_cert_sha256": "754aaa26a1e53b1a6b1641239068eb6170164330ed11edb9d7e7088d0e626dd0",
+  "native_pass": true,
+  "matrix_constructed": true,
+  "matrix_solved": true,
+  "geometry_endpoint": false,
+  "cif": null,
+  "cif_sha256": null,
+  "family": null,
+  "diagnostics": {
+    "exact_rank": 25,
+    "incidence_rank": 11,
+    "edge_residual": 1.1102230246251565e-15,
+    "system_residual": 4.440892098500626e-16,
+    "residual_limit": 2e-09,
+    "scalar_vertex_nullity": 1,
+    "construct_s": 0.0010393583215773106,
+    "solve_s": 0.0005246056243777275,
+    "component_diagnostics": [
+      {
+        "nodes": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "edge_slots": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24
+        ],
+        "rank": 25,
+        "incidence_rank": 11,
+        "internal_scalar_nullity": 1,
+        "condition": 6.509377598307302
+      }
+    ],
+    "legacy_parser_certificate": "754aaa26a1e53b1a6b1641239068eb6170164330ed11edb9d7e7088d0e626dd0",
+    "phase_seconds": {
+      "get_inner_p_target": 0,
+      "get_metric_tensor": 0,
+      "lbfgsb": 0,
+      "relax": 0,
+      "relax_large_cell1": 0,
+      "relax_large_cell2": 0
+    },
+    "legacy_status": "RECONSTRUCTION_FAIL",
+    "legacy_error": "MissingLatticeBasis('The frozen initializer returned no integer lattice basis')",
+    "legacy_traceback": "Traceback (most recent call last):\n  File \"@PROJECT_ROOT@/scripts/evaluate.py\", line 90, in calculate\n    stages,energy=DECODER.to_structures()\n  File \"@PROJECT_ROOT@/experiments/P95_reconstruction_property_bottleneck_attribution/src/replay95.py\", line 141, in to\n    try: return self.span(\"to_structures\",old_to,*x,**kw)\n  File \"@PROJECT_ROOT@/experiments/P95_reconstruction_property_bottleneck_attribution/src/replay95.py\", line 110, in span\n    out=fn(*args,**kwargs)\n  File \"@PROJECT_ROOT@/repositories/SLICES-v4.0.2/src/slices/core.py\", line 1810, in to_structures\n    net.get_lattice_basis()\n  File \"@PROJECT_ROOT@/experiments/P96_component_aware_backend_repair/src/reconstruction_backend.py\", line 41, in certified\n    raise MissingLatticeBasis(\"The frozen initializer returned no integer lattice basis\")\nstatus_contract.MissingLatticeBasis: The frozen initializer returned no integer lattice basis\n",
+    "relax_converged": null,
+    "relax_ran": false,
+    "L_BFGS_B": null,
+    "legacy_lattice_return": -1,
+    "worker_log": "@PROJECT_ROOT@/experiments/P96_component_aware_backend_repair/data/panel_cpu/db5b4019c0ad204c4c2a/worker_logs/0007.log"
+  },
+  "final_energy_evaluated": false,
+  "components": [
+    [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ]
+  ],
+  "periodic_lift": 1,
+  "voltage_subgroups": [
+    {
+      "nodes": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "cycles": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "voltage_generators": [
+        [
+          -1,
+          2,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          -1,
+          1,
+          1
+        ],
+        [
+          -1,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          -1
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          -1
+        ],
+        [
+          -1,
+          1,
+          1
+        ],
+        [
+          -1,
+          0,
+          1
+        ],
+        [
+          -1,
+          1,
+          2
+        ],
+        [
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          2,
+          0
+        ]
+      ],
+      "smith_invariants": [
+        1,
+        1,
+        1
+      ],
+      "rank": 3,
+      "lift_components": 1,
+      "free_quotient_rank": 0
+    }
+  ],
+  "status": "NUMERIC_FAILURE",
+  "reason": "Numerical or nonidentifiable initializer failure, see evidence",
+  "wall_s": 0.057705075945705175
+}

@@ -1,0 +1,18 @@
+{
+  "folds": {
+    "train": 1903,
+    "val": 238,
+    "test": 238
+  },
+  "total": 2379,
+  "inputs": {
+    "@DIAGNOSTIC_ROOT@/upstream/MatterGPT/0_dataset/cifs_filtered.json": "33d467d00c0478a9f8dacccb2551d7c322dec6186ebe5ea61ac0fcf6bafcdda5",
+    "@DIAGNOSTIC_ROOT@/upstream/MatterGPT/1_train_generate/model/eform_bandgap_vocab.json": "a01c4b8c2ed84f92291fd7e23195e0113f66b1a62ba9f56b8f7c12921c65b357",
+    "@DIAGNOSTIC_ROOT@/p15_20261120/configs/split_manifest_v2.json": "2e330bf90597b4a4057d9b4bd24164ee10655574d674deb9b99089264716fe5a",
+    "@DIAGNOSTIC_ROOT@/p15_20261120/configs/train.csv": "e6f32d6e900c2895e92f205cc818d2e56622ee48e41a210e805d981955006a77",
+    "@DIAGNOSTIC_ROOT@/p15_20261120/configs/val.csv": "e232bec03542f5714547d9aac4c1efd2d0954ff269cdd30f9f61a5db06cef880",
+    "@DIAGNOSTIC_ROOT@/p15_20261120/configs/test.csv": "8f983b8e358fb86d116a26be897e5a8c1299ae92927dc44af75d54f1aa75c502"
+  },
+  "networkx": "3.4.2",
+  "source": "94ef8e079b69c37138159805e3c701b8df87a5d7"
+}

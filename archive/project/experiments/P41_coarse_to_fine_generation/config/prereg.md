@@ -1,0 +1,9 @@
+# P41 冻结执行与统计合同
+
+P41 以可部署结构计划改善 SLICES 闭合为主，属性作控制和辅助。P26 A/P27 认证 Train 1847 和 Validation 238 与 P40 SHA 对齐。Test 仅读组身份/哈希以验证隔离，禁止访问其内容用于拟合或挑选。原生 MatterGPT seed42 与 C2 资产保持不变。沿用 P40 的 N、E_raw=count(completed edge triplets)，D=E_raw/N；节点桶 [6,11,16]、密度 [3,4,5]，用 searchsorted left。无向周期唯一边 (u,v,t) 与 (v,u,-t) 等价，主计划按原始完整记录数，另报重复、自环、非零平移。CIF 用 EconNN 与 SLICES v4.0.2 的 primitive fallback 编码，比较 N/E/D，记录原胞处理、平移、重复及身份未知的差异。字符串与 P40 逐条一致为硬门；CIF 重编码至少 95% 在 N/E_raw 精确一致，余者逐条登记。置换节点、边顺序和反向标识的计数须不变。跨超胞不要求相同计数。
+
+P0–P7 照附件。P8 是可部署的形成能+给定晶系。特征为归一元素计数、晶系 one-hot、形成能、长度，按 Train 标准化。固定 seed 41032，logistic C=1、Ridge α=1、小 MLP 单层 24 宽、L2 .01、Adam、上限350次。主比较用 Logistic 的链式联合 p(N)p(D|N)，真实 N 仅在训练用于联合分布因子；在部署边际化 N。MLP 同结构辅助。统计基线加一平滑；回归报告实际连续 N、D。Crystal Group 配对百分位 bootstrap 10,000 次；能量分层以 Train 四分位数和七晶系。报告 ACC、Macro-F1、NLL、MAE、Brier、ECE、90% 预测集合覆盖/大小、连续回归 90% split conformal 覆盖/宽度。P8 相对 P3 joint NLL 改善≥.02 nat 且 CI 上界<0，Brier 不恶化。独立增量采用交集判定，P5−P4 与 P7−P6 的 joint NLL 均需改善≥.02 且配对 CI 上界<0，至少一个边际区间同向，另一个无 >.02 退化。报告 L=H+N+3E 共线关系。
+
+P30 Route B 9 个形成能子臂的 C2 为历史训练，Route A C2 形成能 100 请求为固定独立历史验证。生成数据没有官方监督 Crystal Group ID。合理端点用双向 StructureMatcher 按约简配方分桶，失败按完全相同的已提交图序列身份合并。跨 Route 相同结构组从训练侧去掉；无端点的跨表示等价未核查。F0–F3 用完整输出作描述性关联。按 32/64/128 token landmarks（尚未 EOS）另做因果可见前缀重放，加预测计划与交互诊断。固定 L2 Logistic，主终点为 frozen reasonable，另报 C2 合法 EOS、覆盖、原生图与重构。前缀 F2−F1 NLL 改善≥.02 nat 且组级 CI 上界<0 才具前缀价值。结构长度分组 Train P33/P67/P80，未来 Pilot 按参考真实序列长度做干预前分组，另报生成长度后分层。
+
+M0 为新只读诊断。状态在节点声明和周期边三元组提交时更新。Φ=|N−n*|/max(1,n*) + .25|E/max(N,1)−d*|/max(1,d*)，λ=.75，目标为 Train 桶中位数。边标签同为 +1，势是共同平移。合法 EOS 完整终止事件可有有符号增量 .25(d*−E/N)/max(1,d*)，密度不足时抑制 EOS，不改 EOS 合法性。不预支未来边，无计划或 λ=0 逐位 bypass，保存所有真正跨 Token 对比的位置。不改 C0、C2 合法集、Checkpoint 和 Tokenizer。M1/M2 静态。A 标签、B 部署及独立增量、C 前缀、E 工程均通过才启动 GPU。先验证 G1 Oracle 对 G0，再执行 G2 与 G3；所有计划用同 M0。G4 如与 G2 实现一致仅作别名。每臂128，配对采样，保留全部。Pilot 合理唯一/分钟提高≥10%且区间下界>0，长序列闭合差的下界>0；合理率下界≥−5 pp、几何≥90%、训练集外合理唯一不明显下降。等候选、等 Token、等墙钟均报；硬上限在生成前锁定。任何 CPU 必需门失败即 STOP。P40 物性门失败保留。无 DFT、无主干/AdaLN 训练。

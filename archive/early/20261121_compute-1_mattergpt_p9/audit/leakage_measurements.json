@@ -1,0 +1,103 @@
+{
+  "cif_sha256": {
+    "total_pairs": 0,
+    "pair_counts": {},
+    "test_rows_with_train": 0
+  },
+  "slices_sha256": {
+    "total_pairs": 0,
+    "pair_counts": {},
+    "test_rows_with_train": 0
+  },
+  "reduced_formula": {
+    "total_pairs": 39,
+    "pair_counts": {
+      "train/train": 30,
+      "train/val": 2,
+      "test/train": 7
+    },
+    "test_rows_with_train": 6
+  },
+  "prototype_proxy": {
+    "total_pairs": 38264,
+    "pair_counts": {
+      "train/train": 25807,
+      "train/val": 5325,
+      "test/train": 5943,
+      "val/val": 258,
+      "test/val": 615,
+      "test/test": 316
+    },
+    "test_rows_with_train": 160
+  },
+  "chem_system": {
+    "total_pairs": 278,
+    "pair_counts": {
+      "train/train": 188,
+      "test/train": 41,
+      "train/val": 40,
+      "test/val": 7,
+      "val/val": 1,
+      "test/test": 1
+    },
+    "test_rows_with_train": 24
+  },
+  "order_invariance_12": 12,
+  "matches_standard": [],
+  "matches_loose": [
+    {
+      "id_a": 80,
+      "id_b": 1822,
+      "split_a": "train",
+      "split_b": "train",
+      "formula": "LaOsN3",
+      "match": false,
+      "match_loose": true
+    },
+    {
+      "id_a": 441,
+      "id_b": 1910,
+      "split_a": "train",
+      "split_b": "train",
+      "formula": "BaSr2I6",
+      "match": false,
+      "match_loose": true
+    },
+    {
+      "id_a": 658,
+      "id_b": 907,
+      "split_a": "train",
+      "split_b": "test",
+      "formula": "ZnS",
+      "match": false,
+      "match_loose": true
+    },
+    {
+      "id_a": 1175,
+      "id_b": 340,
+      "split_a": "train",
+      "split_b": "test",
+      "formula": "Bi",
+      "match": false,
+      "match_loose": true
+    },
+    {
+      "id_a": 1596,
+      "id_b": 1720,
+      "split_a": "train",
+      "split_b": "train",
+      "formula": "Sr2CaWO6",
+      "match": false,
+      "match_loose": true
+    },
+    {
+      "id_a": 2035,
+      "id_b": 1402,
+      "split_a": "train",
+      "split_b": "test",
+      "formula": "NdAu",
+      "match": false,
+      "match_loose": true
+    }
+  ]
+}

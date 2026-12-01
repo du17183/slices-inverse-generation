@@ -1,0 +1,7 @@
+# Reliability figure
+
+The diagonal represents equality between confidence and exact-reference token accuracy. A point is a populated confidence bin, its area increases with its token count, and three marker shapes identify the three frozen M1 teachers. The held-out panel includes 123 crystal groups per seed and 17,183 non-singleton token positions per seed. Confidence bins are ten equal-width bins. Exact-reference Token correctness is an engineering diagnostic for calibration. The bars give 95% percentile intervals from 2,000 whole-group resamples for each seed. Empty bootstrap bins have undefined accuracy and their excluded counts are saved. The intervals describe reference correctness in this validation set. The Group ID split, 852 excluded singleton positions for each seed, and calibration curves are archived in the source JSON. Quantitative single-panel figure, no raster image manipulation.
+
+[Source data](../data/adaptive_reliability.json) · [Token source](../data/adaptive_calibration_tokens.csv)
+
+The editable PDF text audit and manual visual review passed. The automated PDF collision audit could not run because the optional PyMuPDF wheel download timed out. The markers intentionally overlap where seed-wise points agree. The source preflight flags the bootstrap resampler as simulated data, although it resamples only recorded validation groups. The PNG is a 600 dpi preview and the PDF/SVG are the vector outputs.

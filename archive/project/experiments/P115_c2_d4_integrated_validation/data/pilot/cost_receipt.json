@@ -1,0 +1,153 @@
+{
+  "C0_new_lease": {
+    "status": "PASS",
+    "stage": "pilot",
+    "host": "compute-1",
+    "card": {
+      "index": 5,
+      "uuid": "GPU-REDACTED",
+      "name": "NVIDIA H20",
+      "used_mib": 4,
+      "free_mib": 97619,
+      "utilization": 0
+    },
+    "seconds": 43.450059042312205,
+    "gpu_h": 0.012069460845086723,
+    "cap_s": 240,
+    "reason": null,
+    "returncode": 0,
+    "device_released": true,
+    "pre": [],
+    "all_preflight_apps": [
+      {
+        "uuid": "GPU-REDACTED",
+        "pid": 2609642,
+        "mib": 77780
+      },
+      {
+        "uuid": "GPU-REDACTED",
+        "pid": 4048896,
+        "mib": 5554
+      },
+      {
+        "uuid": "GPU-REDACTED",
+        "pid": 1383989,
+        "mib": 5074
+      },
+      {
+        "uuid": "GPU-REDACTED",
+        "pid": 2609643,
+        "mib": 77322
+      },
+      {
+        "uuid": "GPU-REDACTED",
+        "pid": 2609644,
+        "mib": 77262
+      },
+      {
+        "uuid": "GPU-REDACTED",
+        "pid": 2609645,
+        "mib": 77238
+      },
+      {
+        "uuid": "GPU-REDACTED",
+        "pid": 3575308,
+        "mib": 81976
+      },
+      {
+        "uuid": "GPU-REDACTED",
+        "pid": 3575309,
+        "mib": 81980
+      }
+    ],
+    "after": [],
+    "begin": "2026-12-01T03:15:32.816856+00:00",
+    "end": "2026-12-01T03:16:16.266915+00:00"
+  },
+  "C2_historical_full_lease": {
+    "stage": "pilot",
+    "status": "PASS",
+    "returncode": 0,
+    "reason": null,
+    "seconds": 195.18246987089515,
+    "gpu_h": 0.05421735274191532,
+    "card": {
+      "index": 1,
+      "uuid": "GPU-REDACTED",
+      "name": "NVIDIA H20",
+      "used_mib": 4,
+      "free_mib": 97619,
+      "utilization": 0
+    },
+    "device_released": true,
+    "pre": [
+      {
+        "uuid": "GPU-REDACTED",
+        "pid": 2045021,
+        "mib": 322
+      },
+      {
+        "uuid": "GPU-REDACTED",
+        "pid": 2514654,
+        "mib": 322
+      },
+      {
+        "uuid": "GPU-REDACTED",
+        "pid": 3366759,
+        "mib": 90232
+      },
+      {
+        "uuid": "GPU-REDACTED",
+        "pid": 3366760,
+        "mib": 87338
+      }
+    ],
+    "after": [
+      {
+        "uuid": "GPU-REDACTED",
+        "pid": 2045021,
+        "mib": 322
+      },
+      {
+        "uuid": "GPU-REDACTED",
+        "pid": 2514654,
+        "mib": 322
+      },
+      {
+        "uuid": "GPU-REDACTED",
+        "pid": 3366759,
+        "mib": 96450
+      },
+      {
+        "uuid": "GPU-REDACTED",
+        "pid": 3366760,
+        "mib": 87290
+      }
+    ],
+    "begin": "2026-11-30T13:52:59.816479+00:00",
+    "end": "2026-11-30T13:56:14.998976+00:00",
+    "cmd": [
+      "src/generate113.py",
+      "pilot"
+    ]
+  },
+  "C2_mle_proportional_gpu_h": 0.012931047275208524,
+  "historical_c2_cpu_attribution": {
+    "full_s": 367.6710876878351,
+    "allocated_s": 91.91777192195877,
+    "source_path": "@PROJECT_ROOT@/experiments/P113_pra_k2_d4_triple_combination/data/pilot",
+    "p96_s": 258.4480424961075,
+    "eval_critical_s": 86.14860753994435,
+    "fingerprints_s": 23.074437651783228
+  },
+  "new_c0_cpu": {
+    "full_s": 233.72817384032533,
+    "allocated_s": 233.72817384032533,
+    "source_path": "@PROJECT_ROOT@/experiments/P115_c2_d4_integrated_validation/data/pilot",
+    "p96_s": 115.10567396273836,
+    "eval_critical_s": 115.45000876626,
+    "fingerprints_s": 3.1724911113269627
+  },
+  "timing_causal_comparison_supported": false,
+  "reason": "different hosts and lease windows; exact K/R and decoding RNG supported"
+}

@@ -1,0 +1,99 @@
+{
+  "hits": {
+    "0.01": [
+      12,
+      8,
+      8,
+      8
+    ],
+    "0.05": [
+      12,
+      11,
+      11,
+      11
+    ],
+    "0.1": [
+      12,
+      12,
+      13,
+      13
+    ],
+    "0.2": [
+      12,
+      12,
+      13,
+      13
+    ]
+  },
+  "losses": [
+    {
+      "candidate_id": "M0-0006",
+      "group": "M0",
+      "tolerance_A": "0.01",
+      "target": "cubic",
+      "encoded_group": "225",
+      "before_hit": "True",
+      "after_hit": "False",
+      "lattice_only_system": "cubic",
+      "site_only_system": "monoclinic",
+      "lattice_only_hit": "True",
+      "site_only_hit": "False",
+      "counterfactual_attribution": "site_change_sufficient"
+    },
+    {
+      "candidate_id": "M0-0146",
+      "group": "M0",
+      "tolerance_A": "0.01",
+      "target": "cubic",
+      "encoded_group": "225",
+      "before_hit": "True",
+      "after_hit": "False",
+      "lattice_only_system": "cubic",
+      "site_only_system": "monoclinic",
+      "lattice_only_hit": "True",
+      "site_only_hit": "False",
+      "counterfactual_attribution": "site_change_sufficient"
+    },
+    {
+      "candidate_id": "M1-0069",
+      "group": "M1",
+      "tolerance_A": "0.01",
+      "target": "cubic",
+      "encoded_group": "225",
+      "before_hit": "True",
+      "after_hit": "False",
+      "lattice_only_system": "cubic",
+      "site_only_system": "monoclinic",
+      "lattice_only_hit": "True",
+      "site_only_hit": "False",
+      "counterfactual_attribution": "site_change_sufficient"
+    },
+    {
+      "candidate_id": "M1-0104",
+      "group": "M1",
+      "tolerance_A": "0.01",
+      "target": "cubic",
+      "encoded_group": "225",
+      "before_hit": "True",
+      "after_hit": "False",
+      "lattice_only_system": "cubic",
+      "site_only_system": "tetragonal",
+      "lattice_only_hit": "True",
+      "site_only_hit": "False",
+      "counterfactual_attribution": "site_change_sufficient"
+    }
+  ],
+  "loss_cause": {
+    "site_change_sufficient": 4
+  },
+  "initial_metric_fit_miss": [],
+  "physical": {
+    "PASS": 195,
+    "GEOMETRIC_GUARD_BEFORE_MLIP": 25
+  },
+  "verified_steps": {
+    "S1": 3,
+    "S2": 0,
+    "S3": 0
+  }
+}

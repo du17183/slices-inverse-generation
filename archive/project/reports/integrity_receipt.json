@@ -1,0 +1,126 @@
+{
+  "repositories_clean": true,
+  "input_manifests": "PASS",
+  "per_run": [
+    {
+      "run": "baseline_eform_seed42",
+      "status": "PASS",
+      "all_raw": 100,
+      "output_status": {
+        "NATIVE_GRAPH_REJECTED": 47,
+        "FULL_ENDPOINT": 34,
+        "PARSER_FAIL": 10,
+        "SYNTAX_FAIL": 7,
+        "RECONSTRUCTION_FAIL": 2
+      },
+      "vocab": 183,
+      "checkpoint_bytes": 216658089
+    },
+    {
+      "run": "baseline_eform_seed43",
+      "status": "PASS",
+      "all_raw": 100,
+      "output_status": {
+        "PARSER_FAIL": 8,
+        "NATIVE_GRAPH_REJECTED": 53,
+        "FULL_ENDPOINT": 36,
+        "SYNTAX_FAIL": 3
+      },
+      "vocab": 183,
+      "checkpoint_bytes": 216658089
+    },
+    {
+      "run": "baseline_eform_seed44",
+      "status": "PASS",
+      "all_raw": 100,
+      "output_status": {
+        "NATIVE_GRAPH_REJECTED": 29,
+        "FULL_ENDPOINT": 37,
+        "SYNTAX_FAIL": 12,
+        "PARSER_FAIL": 22
+      },
+      "vocab": 183,
+      "checkpoint_bytes": 216658089
+    },
+    {
+      "run": "baseline_bandgap_seed42",
+      "status": "PASS",
+      "all_raw": 100,
+      "output_status": {
+        "FULL_ENDPOINT": 36,
+        "NATIVE_GRAPH_REJECTED": 40,
+        "PARSER_FAIL": 14,
+        "SYNTAX_FAIL": 10
+      },
+      "vocab": 183,
+      "checkpoint_bytes": 216658089
+    },
+    {
+      "run": "baseline_bandgap_seed43",
+      "status": "PASS",
+      "all_raw": 100,
+      "output_status": {
+        "FULL_ENDPOINT": 35,
+        "SYNTAX_FAIL": 3,
+        "NATIVE_GRAPH_REJECTED": 54,
+        "PARSER_FAIL": 8
+      },
+      "vocab": 183,
+      "checkpoint_bytes": 216658089
+    },
+    {
+      "run": "baseline_bandgap_seed44",
+      "status": "PASS",
+      "all_raw": 100,
+      "output_status": {
+        "NATIVE_GRAPH_REJECTED": 46,
+        "FULL_ENDPOINT": 40,
+        "PARSER_FAIL": 10,
+        "SYNTAX_FAIL": 4
+      },
+      "vocab": 183,
+      "checkpoint_bytes": 216658089
+    },
+    {
+      "run": "baseline_joint_seed42",
+      "status": "PASS",
+      "all_raw": 100,
+      "output_status": {
+        "NATIVE_GRAPH_REJECTED": 46,
+        "PARSER_FAIL": 16,
+        "FULL_ENDPOINT": 35,
+        "SYNTAX_FAIL": 3
+      },
+      "vocab": 183,
+      "checkpoint_bytes": 216660137
+    },
+    {
+      "run": "baseline_joint_seed43",
+      "status": "PASS",
+      "all_raw": 100,
+      "output_status": {
+        "NATIVE_GRAPH_REJECTED": 52,
+        "PARSER_FAIL": 15,
+        "FULL_ENDPOINT": 31,
+        "SYNTAX_FAIL": 2
+      },
+      "vocab": 183,
+      "checkpoint_bytes": 216660137
+    },
+    {
+      "run": "baseline_joint_seed44",
+      "status": "PASS",
+      "all_raw": 100,
+      "output_status": {
+        "NATIVE_GRAPH_REJECTED": 41,
+        "PARSER_FAIL": 19,
+        "FULL_ENDPOINT": 38,
+        "SYNTAX_FAIL": 2
+      },
+      "vocab": 183,
+      "checkpoint_bytes": 216660137
+    }
+  ],
+  "raw_request_count": 900,
+  "formal_validated": 9
+}

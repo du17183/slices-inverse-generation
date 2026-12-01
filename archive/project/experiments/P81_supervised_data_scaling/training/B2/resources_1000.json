@@ -1,0 +1,27 @@
+{
+  "total": 0.8310092687606812,
+  "generation": 0.781791627407074,
+  "auxiliary": 0.8802269101142883,
+  "gradient_norm": 1.9774047136306763,
+  "gpu_event_s": 0.05281158447265625,
+  "step_wall_s": 0.05576005997136235,
+  "tokens": 4769,
+  "auxiliary_tokens": 4737,
+  "step": 1000,
+  "totals": {
+    "gpu_event_s": 58.82285166168216,
+    "step_wall_s": 62.10061248019338,
+    "tokens": 4621711,
+    "auxiliary_tokens": 4589711,
+    "exposures": 32000
+  },
+  "peak_allocated": 6008170496,
+  "peak_reserved": 11278483456,
+  "snapshot_wall_s": 83.92135965079069,
+  "validation": {
+    "nll": 0.9546270917801758,
+    "wrong_nll": 1.0362029157161825,
+    "condition_delta": 0.08157582393600668,
+    "valid_tokens": 34152
+  }
+}

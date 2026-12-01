@@ -1,0 +1,44 @@
+{
+  "label_pair_rule": "round formation energy and band gap to 8 decimals",
+  "cifs_within_split_inferred_from_labels": {
+    "train": 1906,
+    "val": 477
+  },
+  "no_unique_csv_to_cif_identity": [
+    {
+      "label": [
+        0.0,
+        0.0
+      ],
+      "reason": "individual row pairing ambiguous, split uniquely inferred",
+      "csv_rows": [
+        [
+          "train",
+          373
+        ],
+        [
+          "train",
+          632
+        ],
+        [
+          "train",
+          1163
+        ]
+      ],
+      "cif_rows": [
+        520,
+        1175,
+        1460
+      ]
+    }
+  ],
+  "parse_failures": [],
+  "cross_split_same_composition_pairs": 15,
+  "cross_split_structural_matches": [
+    {
+      "train_cif_index": 1806,
+      "val_cif_index": 1999,
+      "reduced_formula": "NaV2O4"
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+stage,metric,result,contrast,estimate,ci_low,ci_high,n,evidence
+G1,A roundtrip,PASS,exact,2141,,,2141,manifests/events_summary.json
+G1,B parsed and serialized,PASS,exact,24668,,,24668,manifests/event_manifest.csv
+G1,B event reduction percent,PASS,vs token,56.96707558284797,,,24668,manifests/events_summary.json
+G2,sequence_exact_flat,DESCRIPTIVE,B_external_validation,0.0,0.0,0.0,1141,manifests/event_probe.json
+G2,sequence_exact_event,DESCRIPTIVE,B_external_validation,0.0,0.0,0.0,1141,manifests/event_probe.json
+G2,base_type_correct,DESCRIPTIVE,B_external_validation,0.9634644838246691,0.9623737766640906,0.9645887207585003,1141,manifests/event_probe.json
+G2,hier_type_correct,DESCRIPTIVE,B_external_validation,0.9633865409619837,0.9622848488973905,0.9645377132432309,1141,manifests/event_probe.json
+G2,base_type_nll,DESCRIPTIVE,B_external_validation,0.10722341397244561,0.1035983396641045,0.11076794740796532,1141,manifests/event_probe.json
+G2,hier_type_nll,DESCRIPTIVE,B_external_validation,0.10737564393132583,0.10369887922068351,0.11092939652058567,1141,manifests/event_probe.json
+G2,hier_nll_first,DESCRIPTIVE,B_external_validation,1.1257386331415193,1.1001264769270407,1.1513377918489534,1141,manifests/event_probe.json
+G2,flat_nll_first,DESCRIPTIVE,B_external_validation,1.125586403182639,1.0999625394581904,1.1511897958109427,1141,manifests/event_probe.json
+G2,base_event_exact,DESCRIPTIVE,B_external_validation,0.2921532736868247,0.286236307180924,0.29814536689120336,1141,manifests/event_probe.json
+G2,hier_event_exact,DESCRIPTIVE,B_external_validation,0.29209497838744974,0.28622978948274286,0.2980066290568905,1141,manifests/event_probe.json
+G2,payload_exact_given_type,DESCRIPTIVE,B_external_validation,0.31212360092779806,0.306022178395607,0.31816401399014255,1141,manifests/event_probe.json
+G2,marginal_type_accuracy,DESCRIPTIVE,B_external_validation,0.96128022373287,0.960017865172198,0.9626102394984548,1141,manifests/event_probe.json
+G2,token_accuracy,DESCRIPTIVE,B_external_validation,0.46192528858429593,0.4548472541595562,0.46912077632845783,1141,manifests/event_probe.json
+G2,token_nll,DESCRIPTIVE,B_external_validation,1.5957721693844167,1.5728431268002037,1.6187801144860994,1141,manifests/event_probe.json
+G2,base_edge_exact,DESCRIPTIVE,B_external_validation,0.06587198317942242,0.06103809903573863,0.07088046243903037,1141,manifests/event_probe.json
+G2,hier_edge_exact,DESCRIPTIVE,B_external_validation,0.06488766690527087,0.06016076425248774,0.06975963424122521,1141,manifests/event_probe.json
+G2,delta_nll,FAIL_GATE,B_external_validation,0.00015222995888022144,5.7113382097054145e-05,0.0002771392977914888,1141,manifests/event_probe.json
+G2,delta_exact,DESCRIPTIVE,B_external_validation,-5.829529937494263e-05,-0.0006728032383243231,0.000573465631042949,1141,manifests/event_probe.json
+G4,nll,PASS,B_external_validation:D3-D2,-0.28025565787934953,-0.2967584126706062,-0.26340261499194867,1141,manifests/denoise_probe.json
+G4,edge_exact,PASS,B_external_validation:D3-D2,0.061531595025398095,0.05576069131175883,0.06758681443865666,1141,manifests/denoise_probe.json
+G4,full_exact,PASS,B_external_validation:D3-D2,0.007011393514460999,0.004732690622261174,0.009465381244522349,1141,manifests/denoise_probe.json
+G4,parse,PASS,B_external_validation:D3-D2,0.05013146362839615,0.043996494303242775,0.05591586327782647,1141,manifests/denoise_probe.json
+G4,nll,FAIL,B_external_validation:D4-D2,0.09194063900217972,0.08165094304732469,0.1021473781380266,1141,manifests/denoise_probe.json
+G4,edge_exact,FAIL,B_external_validation:D4-D2,0.0018859462518433627,-0.00036611298873922004,0.004118321880837449,1141,manifests/denoise_probe.json
+G4,full_exact,FAIL,B_external_validation:D4-D2,0.0,-0.0007011393514460999,0.0007011393514460999,1141,manifests/denoise_probe.json
+G4,parse,FAIL,B_external_validation:D4-D2,0.019456617002629274,0.015249780893952672,0.023838737949167396,1141,manifests/denoise_probe.json
+G4,nll,PASS,B_external_validation:D5-D2,-0.339857647187075,-0.3577222211997245,-0.32127420816121643,1141,manifests/denoise_probe.json
+G4,edge_exact,PASS,B_external_validation:D5-D2,0.05359771607478339,0.04781898564829842,0.05972537066285108,1141,manifests/denoise_probe.json
+G4,full_exact,PASS,B_external_validation:D5-D2,0.005083260297984225,0.002979842243645925,0.007537248028045575,1141,manifests/denoise_probe.json
+G4,parse,PASS,B_external_validation:D5-D2,0.046801051709027174,0.04066608238387379,0.05293602103418055,1141,manifests/denoise_probe.json
+G2,sequence_exact_flat,DESCRIPTIVE,A_val,0.0,0.0,0.0,238,manifests/event_probe.json
+G2,sequence_exact_event,DESCRIPTIVE,A_val,0.0,0.0,0.0,238,manifests/event_probe.json
+G2,base_type_correct,DESCRIPTIVE,A_val,0.965381922877313,0.9630466030796909,0.9675537000907634,238,manifests/event_probe.json
+G2,hier_type_correct,DESCRIPTIVE,A_val,0.9651992411089534,0.9628187427423823,0.9673976025208368,238,manifests/event_probe.json
+G2,base_type_nll,DESCRIPTIVE,A_val,0.10663878599987524,0.09964894764961738,0.11409508859930065,238,manifests/event_probe.json
+G2,hier_type_nll,DESCRIPTIVE,A_val,0.10695092059552404,0.09985487718466622,0.11460565108220522,238,manifests/event_probe.json
+G2,hier_nll_first,DESCRIPTIVE,A_val,1.140472634559737,1.0868590014620363,1.1926973644549184,238,manifests/event_probe.json
+G2,flat_nll_first,DESCRIPTIVE,A_val,1.1401604999640882,1.0865884975050004,1.1925879680362714,238,manifests/event_probe.json
+G2,base_event_exact,DESCRIPTIVE,A_val,0.3009068452951212,0.2873711462252718,0.3150558738512742,238,manifests/event_probe.json
+G2,hier_event_exact,DESCRIPTIVE,A_val,0.3014299616265185,0.2883797850833075,0.3149344487361151,238,manifests/event_probe.json
+G2,payload_exact_given_type,DESCRIPTIVE,A_val,0.32074921375662047,0.30737250940243455,0.3349410751359276,238,manifests/event_probe.json
+G2,marginal_type_accuracy,DESCRIPTIVE,A_val,0.9610794858127031,0.9582217288489954,0.9637938024456923,238,manifests/event_probe.json
+G2,token_accuracy,DESCRIPTIVE,A_val,0.46577472705286416,0.44904284263207017,0.48259686386727824,238,manifests/event_probe.json
+G2,token_nll,DESCRIPTIVE,A_val,1.609621266990995,1.559517154597472,1.6597157421490978,238,manifests/event_probe.json
+G2,base_edge_exact,DESCRIPTIVE,A_val,0.07010244743993135,0.056599790842251106,0.08431482129230629,238,manifests/event_probe.json
+G2,hier_edge_exact,DESCRIPTIVE,A_val,0.06976133877424286,0.05648336539388021,0.08363611227480688,238,manifests/event_probe.json
+G2,delta_nll,FAIL_GATE,A_val,0.0003121345956488073,3.4113772455258215e-05,0.0007917070644386148,238,manifests/event_probe.json
+G2,delta_exact,DESCRIPTIVE,A_val,0.0005231163313972214,-0.0009429571186664232,0.0019374626244268557,238,manifests/event_probe.json
+G4,nll,PASS,A_val:D3-D2,-0.3139236479222973,-0.35060993967226955,-0.2766853921614355,238,manifests/denoise_probe.json
+G4,edge_exact,PASS,A_val:D3-D2,0.06026378371076759,0.048135687804157175,0.0729273017215659,238,manifests/denoise_probe.json
+G4,full_exact,PASS,A_val:D3-D2,0.009243697478991597,0.004201680672268907,0.015966386554621848,238,manifests/denoise_probe.json
+G4,parse,PASS,A_val:D3-D2,0.051260504201680684,0.037815126050420166,0.06554621848739495,238,manifests/denoise_probe.json
+G4,nll,FAIL,A_val:D4-D2,0.0780381941872205,0.05090005697950938,0.10218174873136368,238,manifests/denoise_probe.json
+G4,edge_exact,FAIL,A_val:D4-D2,0.0037027255388371776,-0.0019759344938008955,0.00984463507154255,238,manifests/denoise_probe.json
+G4,full_exact,FAIL,A_val:D4-D2,0.0008403361344537816,0.0,0.002521008403361345,238,manifests/denoise_probe.json
+G4,parse,FAIL,A_val:D4-D2,0.022689075630252103,0.013445378151260505,0.03277310924369748,238,manifests/denoise_probe.json
+G4,nll,PASS,A_val:D5-D2,-0.373525297892822,-0.4112689473669328,-0.33369745733811534,238,manifests/denoise_probe.json
+G4,edge_exact,PASS,A_val:D5-D2,0.057514114772197526,0.045117948019955695,0.07039587341238478,238,manifests/denoise_probe.json
+G4,full_exact,PASS,A_val:D5-D2,0.009243697478991597,0.004201680672268907,0.015126050420168067,238,manifests/denoise_probe.json
+G4,parse,PASS,A_val:D5-D2,0.04705882352941177,0.03361344537815126,0.06134453781512605,238,manifests/denoise_probe.json
+F,causal packing rows,PASS,checkpoint-compatible shapes,5705,,,5705,manifests/checkpoint_and_packing.json
+K,P43 final decision,GO-B,CPU admits D3 P44,0,,,,reports/P43_decision.md

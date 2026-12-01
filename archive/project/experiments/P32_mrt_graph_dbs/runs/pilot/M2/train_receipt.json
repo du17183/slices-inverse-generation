@@ -1,0 +1,58 @@
+{
+  "weight_sha": "0d57733cff35f6eb168512766ae766386de5f33a406553b2f746ce1592d73246",
+  "updates": 200,
+  "num_targets": 531190,
+  "rows": 2980,
+  "train_and_guard_s": 12.119105389341712,
+  "steps": [
+    {
+      "step": 0,
+      "nll": 1.1331212250849603,
+      "eos_nll": 0.855759229980597,
+      "candidate_risk": 0.5265353283491628,
+      "val_tokens": 34152,
+      "val_rows": 238
+    },
+    {
+      "step": 40,
+      "nll": 1.1640183177813068,
+      "eos_nll": 0.8386752625473407,
+      "candidate_risk": 0.5286997047991588,
+      "val_tokens": 34152,
+      "val_rows": 238
+    },
+    {
+      "step": 80,
+      "nll": 1.1938027841867789,
+      "eos_nll": 0.9005730452657748,
+      "candidate_risk": 0.528905946889828,
+      "val_tokens": 34152,
+      "val_rows": 238
+    },
+    {
+      "step": 120,
+      "nll": 1.2104918747323545,
+      "eos_nll": 0.8900499203625847,
+      "candidate_risk": 0.5286238794696743,
+      "val_tokens": 34152,
+      "val_rows": 238
+    },
+    {
+      "step": 160,
+      "nll": 1.2252199696165305,
+      "eos_nll": 0.8047353239620433,
+      "candidate_risk": 0.5307682215653616,
+      "val_tokens": 34152,
+      "val_rows": 238
+    },
+    {
+      "step": 200,
+      "nll": 1.2484428707792095,
+      "eos_nll": 0.8485427123157918,
+      "candidate_risk": 0.5287926746853466,
+      "val_tokens": 34152,
+      "val_rows": 238
+    }
+  ],
+  "training_seed": 42
+}

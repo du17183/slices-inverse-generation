@@ -1,0 +1,139 @@
+{
+  "path": "@DIAGNOSTIC_ROOT@/upstream",
+  "tag": "v4.0.2",
+  "commit": "94ef8e079b69c37138159805e3c701b8df87a5d7",
+  "status": "",
+  "history": [
+    {
+      "path": "@EARLY_EXPERIMENTS_ROOT@/20261121_compute-1_sli2cry_p6/FILES_SHA256SUMS",
+      "sha256": "63ff0bcd3db5926e9443b8760d620051189055248e5b4967db2cc4231b4c7174",
+      "entries": 91,
+      "exit": 0,
+      "stderr": ""
+    },
+    {
+      "path": "@EARLY_EXPERIMENTS_ROOT@/20261121_compute-1_sli2cry_p7/FILES_SHA256SUMS",
+      "sha256": "bf2f851dd76979fe009eb6dd9094c09e46d990bc56f904f95be25304f3f8d4b2",
+      "entries": 105,
+      "exit": 0,
+      "stderr": ""
+    }
+  ],
+  "inputs": [
+    {
+      "path": "@EARLY_EXPERIMENTS_ROOT@/20261121_compute-1_sli2cry_p7/root_cause/summary.json",
+      "bytes": 91905,
+      "sha256": "15a23b4884045f604ee97389e263b87e8258754f40f97d4bfa2dae86e79f559e"
+    },
+    {
+      "path": "@EARLY_EXPERIMENTS_ROOT@/20261121_compute-1_sli2cry_p7/root_cause/saddle_and_cutoff_audit.json",
+      "bytes": 34920,
+      "sha256": "647f1cfbd838488b1af9f15168b5cb9f0ce41c2dde8f8b3f584ba09c61aea963"
+    },
+    {
+      "path": "@EARLY_EXPERIMENTS_ROOT@/20261121_compute-1_sli2cry_p7/root_cause/safeguard_controls.json",
+      "bytes": 2574006,
+      "sha256": "16f8916807c26ef907219bf5db600935b6c6a87e08602fd177ff769d15e410a3"
+    },
+    {
+      "path": "@EARLY_EXPERIMENTS_ROOT@/20261121_compute-1_sli2cry_p7/calibration/cohort_manifest.json",
+      "bytes": 73515,
+      "sha256": "49720a597845f42b0e18fd0e1dc2d6c069e14c5e6eff6dc8590c2e2d1f5c027f"
+    },
+    {
+      "path": "@EARLY_EXPERIMENTS_ROOT@/20261121_compute-1_sli2cry_p7/calibration/threshold_lock.json",
+      "bytes": 21730,
+      "sha256": "381ac16e121fd1a498aff42ed8ab98181f4d5279ab3aa13b4826da2f9d53fef1"
+    },
+    {
+      "path": "@EARLY_EXPERIMENTS_ROOT@/20261121_compute-1_sli2cry_p7/calibration/calibration_contexts.jsonl.gz",
+      "bytes": 372393,
+      "sha256": "bf851d024e3828d2f38e14926ec16a95b65f6398e002110195f2dcf203f41521"
+    },
+    {
+      "path": "@EARLY_EXPERIMENTS_ROOT@/20261121_compute-1_sli2cry_p7/calibration/validation_contexts.jsonl.gz",
+      "bytes": 270899,
+      "sha256": "ef2e8358e26526815454140c4003b5c955ed5bd6d9a85485557941c1348c3522"
+    },
+    {
+      "path": "@EARLY_EXPERIMENTS_ROOT@/20261121_compute-1_sli2cry_p7/paired_48/paired_48_contexts.jsonl.gz",
+      "bytes": 640914,
+      "sha256": "ae9247df4fedc9a76d2933b25ede8d0c5db14c7307cae19da9bcd85742f681e5"
+    },
+    {
+      "path": "@EARLY_EXPERIMENTS_ROOT@/20261121_compute-1_sli2cry_p7/independent_hard_cases/independent_hard_contexts.jsonl.gz",
+      "bytes": 675867,
+      "sha256": "71422ac5b75c79c3261ae4bde012a9b3983db4013d4764ecf41c3af67fcb1d39"
+    },
+    {
+      "path": "@EARLY_EXPERIMENTS_ROOT@/20261121_compute-1_sli2cry_p6/profiling/input_manifest.json",
+      "bytes": 271302,
+      "sha256": "d81692584ccc03fc5604d5dba39c751012100619d3b3f8f298b60127ef17ea42"
+    },
+    {
+      "path": "@EARLY_EXPERIMENTS_ROOT@/20261121_compute-1_sli2cry_p6/profiling/baseline_raw.jsonl",
+      "bytes": 694877,
+      "sha256": "dba55b09b84d4466f6940e308004d1a7cdacc96347302015b4ae1c2ddac17912"
+    },
+    {
+      "path": "@EARLY_EXPERIMENTS_ROOT@/20261121_compute-1_sli2cry_p6/profiling/solver_inputs.jsonl.gz",
+      "bytes": 605215,
+      "sha256": "102f24d65c01f2bdecdb682103edb69ad25b6a407e4f95b9f38715137d08230d"
+    },
+    {
+      "path": "@EARLY_EXPERIMENTS_ROOT@/20261121_compute-1_sli2cry_p6/src/geometry.py",
+      "bytes": 7911,
+      "sha256": "5500bf3f771840d8bfd3d95abf8761f35724bfdb9ebbbd50fd22bee119496c6a"
+    },
+    {
+      "path": "@EARLY_EXPERIMENTS_ROOT@/20261121_compute-1_sli2cry_p6/src/profile_stage2.py",
+      "bytes": 10532,
+      "sha256": "25ccc38bf9d1d3c1d9f7b839659d2fa6b90facc1ca92bf657453dbd27ab4acac"
+    },
+    {
+      "path": "@EARLY_EXPERIMENTS_ROOT@/20261121_compute-1_sli2cry_p7/sgal/src/p7_common.py",
+      "bytes": 7437,
+      "sha256": "a0903bf6616fc765c9bb943884d85a209836d616c729291e7e64394ff7d3ad46"
+    },
+    {
+      "path": "@EARLY_EXPERIMENTS_ROOT@/20261121_compute-1_sli2cry_p7/sgal/src/root_cause.py",
+      "bytes": 10518,
+      "sha256": "c10cfd77023d09af2c2e0257e1be0cc9dc775d91e66af0b4b259cf50d47f8cff"
+    },
+    {
+      "path": "@EARLY_EXPERIMENTS_ROOT@/20261121_compute-1_sli2cry_p7/sgal/src/optimizer.py",
+      "bytes": 17564,
+      "sha256": "fba594eb7f5c5fb1b5ff3dccb7f3a4fb434f42bad56cb10eb037f049a27df12f"
+    },
+    {
+      "path": "@EARLY_EXPERIMENTS_ROOT@/20261120_compute-1_pgcd_amfr_p0/amfr/profiling/cohort.jsonl",
+      "bytes": 941745,
+      "sha256": "e3245837d9bf42fd9742e6ff6737de8ea9a1558b44b75396696a90673d1edd47"
+    },
+    {
+      "path": "@EARLY_EXPERIMENTS_ROOT@/20261120_compute-1_pgcd_amfr_p0/amfr/profiling/full_stage12.jsonl",
+      "bytes": 4091216,
+      "sha256": "47dc972273be6e57c85a4dbbdeb8c36e4e9c48fca69ea44a29aa85606590eef9"
+    },
+    {
+      "path": "@DIAGNOSTIC_ROOT@/upstream/src/slices/core.py",
+      "bytes": 102916,
+      "sha256": "62355c448989d174af7075ce867aadeeb4089edd0395597946b1831c67a52cd3"
+    },
+    {
+      "path": "@DIAGNOSTIC_ROOT@/upstream/src/slices/gfnff_helper.py",
+      "bytes": 6361,
+      "sha256": "b979e606b522c4ad183f2688a7d45d85925441015f60bc7a3019223f90d17441"
+    },
+    {
+      "path": "@DIAGNOSTIC_ROOT@/upstream/src/slices/_vendor/gfnff/libgfnff.so.0.1.1",
+      "bytes": 2818881,
+      "sha256": "8d77a4d8044064ea5a78187cf6666c7daa2d0a89504ac53e8e6fe7be33ff161b"
+    },
+    {
+      "path": "@DIAGNOSTIC_ROOT@/upstream/src/slices/_vendor/gfnff_extra/param_gfnff_legacy86.xtb",
+      "bytes": 10664,
+      "sha256": "5cf2d1259dd3c65aa9594ea32a0c9a21bb819b6e16b81521888c5a3a1ec513e8"
+    }
+  ]
+}

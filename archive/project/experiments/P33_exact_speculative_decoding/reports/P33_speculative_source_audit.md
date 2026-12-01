@@ -1,0 +1,7 @@
+# P33｜原始方法审计
+
+【已直接核查，访问 2026-11-22】Leviathan 等 ICML 2023 算法 1 令廉价模型提议连续 Token，并在昂贵模型中并行打分。按目标与草稿概率比裁决，首次拒绝由正部差分抽取修正，整块接受时追加目标 Token。其正确性在目标和草稿概率均已经确定时成立，速度取决于每轮验收成本与重叠率。Chen 等 arXiv:2302.01318 §4.1–4.2、附录 A 同样给出条件批打分、修正抽样和计入硬件数值误差的证明。两篇对 p/q 的命名不同，这里 p 统一代表目标，q 代表草稿。 [Leviathan 等](https://proceedings.mlr.press/v202/leviathan23a.html) · [Chen 等 §4 与附录](https://arxiv.org/html/2302.01318)
+
+【已直接核查，访问 2026-11-22】XGrammar 0.2.9 的引擎教程包含逐草稿位置 bitmask、链/树遍历、matcher fork/rollback 及 CPU 掩码与 GPU 验证重叠。EAGLE-3 使用训练的多层特征融合草稿；作者项目提供相应训练和推理代码。此次使用固定 checkpoint 和训练数据上的频数表。 [XGrammar 代码](https://github.com/mlc-ai/xgrammar) · [引擎集成](https://xgrammar.mlc.ai/docs/latest/using_xgrammar/engine_integration.html#speculative-decoding) · [EAGLE-3](https://arxiv.org/abs/2503.01840) · [EAGLE 源码](https://github.com/SafeAILab/EAGLE)
+
+【已直接核查，访问 2026-11-22】SGLang 已覆盖多个 Draft/Verify 模式、XGrammar 后端和基于最近接受长度的自适应步数。约束支持随模式而变。vLLM 结构化输出源码按计划的投机 Token 构造 bitmask，并为额外 Token 预留行。其标准拒绝采样与 synthetic/FLy 等模式应分开。 [SGLang 投机](https://docs.sglang.io/docs/advanced_features/speculative_decoding) · [SGLang 结构化输出](https://docs.sglang.io/docs/advanced_features/structured_outputs) · [SGLang 自适应](https://docs.sglang.io/docs/advanced_features/adaptive_speculative_decoding) · [vLLM 采样方式](https://docs.vllm.ai/en/latest/features/speculative_decoding/) · [vLLM grammar_bitmask](https://docs.vllm.ai/en/latest/api/vllm/v1/structured_output/#vllm.v1.structured_output.StructuredOutputManager.grammar_bitmask)

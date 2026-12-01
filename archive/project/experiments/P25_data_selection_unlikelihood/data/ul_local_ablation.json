@@ -1,0 +1,151 @@
+{
+  "n_train": 64,
+  "n_val": 64,
+  "step_size": 5e-05,
+  "baseline_validation": 1.1414333581924438,
+  "rows": [
+    {
+      "weight": 0.0,
+      "cap": 0,
+      "normalization": "real_targets",
+      "negative_positions": 0,
+      "divisor": 8641,
+      "grad_norm": 0.11917473375797272,
+      "validation_after": 1.1414337158203125,
+      "validation_delta": 3.5762786865234375e-07,
+      "candidate_prob_delta": null
+    },
+    {
+      "weight": 0.125,
+      "cap": 2,
+      "normalization": "real_targets",
+      "negative_positions": 128,
+      "divisor": 8641,
+      "grad_norm": 0.11919037997722626,
+      "validation_after": 1.141433596611023,
+      "validation_delta": 2.384185791015625e-07,
+      "candidate_prob_delta": -3.8169105209817644e-08
+    },
+    {
+      "weight": 0.125,
+      "cap": 2,
+      "normalization": "negative_candidates",
+      "negative_positions": 128,
+      "divisor": 128,
+      "grad_norm": 0.1229744479060173,
+      "validation_after": 1.1414337158203125,
+      "validation_delta": 3.5762786865234375e-07,
+      "candidate_prob_delta": -2.341295157748391e-07
+    },
+    {
+      "weight": 0.125,
+      "cap": 4,
+      "normalization": "real_targets",
+      "negative_positions": 256,
+      "divisor": 8641,
+      "grad_norm": 0.11919693648815155,
+      "validation_after": 1.141433596611023,
+      "validation_delta": 2.384185791015625e-07,
+      "candidate_prob_delta": -3.0149649887789565e-08
+    },
+    {
+      "weight": 0.125,
+      "cap": 4,
+      "normalization": "negative_candidates",
+      "negative_positions": 256,
+      "divisor": 256,
+      "grad_norm": 0.1209612488746643,
+      "validation_after": 1.1414337158203125,
+      "validation_delta": 3.5762786865234375e-07,
+      "candidate_prob_delta": -1.0683531570521154e-07
+    },
+    {
+      "weight": 0.125,
+      "cap": 8,
+      "normalization": "real_targets",
+      "negative_positions": 512,
+      "divisor": 8641,
+      "grad_norm": 0.1192079409956932,
+      "validation_after": 1.141433596611023,
+      "validation_delta": 2.384185791015625e-07,
+      "candidate_prob_delta": -2.434210344404164e-08
+    },
+    {
+      "weight": 0.125,
+      "cap": 8,
+      "normalization": "negative_candidates",
+      "negative_positions": 512,
+      "divisor": 512,
+      "grad_norm": 0.12012508511543274,
+      "validation_after": 1.141433596611023,
+      "validation_delta": 2.384185791015625e-07,
+      "candidate_prob_delta": -5.518617385291691e-08
+    },
+    {
+      "weight": 0.25,
+      "cap": 2,
+      "normalization": "real_targets",
+      "negative_positions": 128,
+      "divisor": 8641,
+      "grad_norm": 0.1192072331905365,
+      "validation_after": 1.1414337158203125,
+      "validation_delta": 3.5762786865234375e-07,
+      "candidate_prob_delta": -3.9972178456082474e-08
+    },
+    {
+      "weight": 0.25,
+      "cap": 2,
+      "normalization": "negative_candidates",
+      "negative_positions": 128,
+      "divisor": 128,
+      "grad_norm": 0.13190941512584686,
+      "validation_after": 1.1414337158203125,
+      "validation_delta": 3.5762786865234375e-07,
+      "candidate_prob_delta": -4.2276997191947885e-07
+    },
+    {
+      "weight": 0.25,
+      "cap": 4,
+      "normalization": "real_targets",
+      "negative_positions": 256,
+      "divisor": 8641,
+      "grad_norm": 0.119221031665802,
+      "validation_after": 1.1414337158203125,
+      "validation_delta": 3.5762786865234375e-07,
+      "candidate_prob_delta": -3.418155358758668e-08
+    },
+    {
+      "weight": 0.25,
+      "cap": 4,
+      "normalization": "negative_candidates",
+      "negative_positions": 256,
+      "divisor": 256,
+      "grad_norm": 0.12480674684047699,
+      "validation_after": 1.1414337158203125,
+      "validation_delta": 3.5762786865234375e-07,
+      "candidate_prob_delta": -1.860254741359313e-07
+    },
+    {
+      "weight": 0.25,
+      "cap": 8,
+      "normalization": "real_targets",
+      "negative_positions": 512,
+      "divisor": 8641,
+      "grad_norm": 0.11924407631158829,
+      "validation_after": 1.1414337158203125,
+      "validation_delta": 3.5762786865234375e-07,
+      "candidate_prob_delta": -2.6398527808169092e-08
+    },
+    {
+      "weight": 0.25,
+      "cap": 8,
+      "normalization": "negative_candidates",
+      "negative_positions": 512,
+      "divisor": 512,
+      "grad_norm": 0.12188979238271713,
+      "validation_after": 1.1414337158203125,
+      "validation_delta": 3.5762786865234375e-07,
+      "candidate_prob_delta": -8.755501568202817e-08
+    }
+  ]
+}

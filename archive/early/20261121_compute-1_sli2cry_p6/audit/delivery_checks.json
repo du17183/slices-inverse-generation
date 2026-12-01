@@ -1,0 +1,29 @@
+{
+  "host": "compute-1",
+  "baseline_n": 500,
+  "solver_events": 22009,
+  "prototype_n": 48,
+  "paired_arms": 6,
+  "gradient_rows": 576,
+  "integrated_pairs": 48,
+  "isolated_output": true,
+  "scope": {
+    "cpu_only": true,
+    "gpu_access": false,
+    "model_training": false,
+    "generation": false,
+    "stage3_mlip": false,
+    "dft": false
+  },
+  "source_hashes": "PASS",
+  "markdown_links": "PASS",
+  "historical_hash_count": 443,
+  "source_AST": "PASS",
+  "diagnostic_logs_retained": true,
+  "known_exploratory_exceptions": {
+    "pre_Stage2_failures": 2,
+    "nonsmooth_gradient_points": 2,
+    "empty_history_training_bin_slots": 24,
+    "B2_objective_guard_regression": "mp-998786"
+  }
+}

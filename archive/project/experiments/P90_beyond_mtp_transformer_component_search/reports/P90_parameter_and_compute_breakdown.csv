@@ -1,0 +1,8 @@
+module,parameters,share_pct,inference_linear_FLOPs_per_token,note
+Attention,16809984,32.7230323024329,33554432,Attention adds approximately 4·D·(T+1)/2 per stream block in causal average forward; exclude elementwise ops and FLOPs for loading
+FFN,33595392,65.39822391436516,67108864,Attention adds approximately 4·D·(T+1)/2 per stream block in causal average forward; exclude elementwise ops and FLOPs for loading
+Norm,33792,0.06578094943837022,0,Attention adds approximately 4·D·(T+1)/2 per stream block in causal average forward; exclude elementwise ops and FLOPs for loading
+Condition,5120,0.009966810520965185,8192,Attention adds approximately 4·D·(T+1)/2 per stream block in causal average forward; exclude elementwise ops and FLOPs for loading
+Embedding,307712,0.5990053123100076,0,Attention adds approximately 4·D·(T+1)/2 per stream block in causal average forward; exclude elementwise ops and FLOPs for loading
+Fusion,524800,1.0215980783989316,1048576,Attention adds approximately 4·D·(T+1)/2 per stream block in causal average forward; exclude elementwise ops and FLOPs for loading
+Output,93696,0.1823926325336629,187392,Attention adds approximately 4·D·(T+1)/2 per stream block in causal average forward; exclude elementwise ops and FLOPs for loading

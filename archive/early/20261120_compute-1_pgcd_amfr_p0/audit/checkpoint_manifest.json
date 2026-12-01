@@ -1,0 +1,82 @@
+{
+  "PGCD_formal_checkpoint": null,
+  "version_matched_author_checkpoint_status": "NOT_FOUND",
+  "author_HF": {
+    "url": "https://huggingface.co/xiaohang07/MatterGPT/blob/main/config.json",
+    "architecture": "GPT",
+    "vocab": 132,
+    "block_size": 397,
+    "n_layer": 12,
+    "n_embd": 768
+  },
+  "required_config": {
+    "path": "@DIAGNOSTIC_ROOT@/upstream/MatterGPT/1_train_generate/model/eform_bandgap.ini",
+    "bytes": 115,
+    "sha256": "16df0d5f35f9a225f9c97602575adbd99e99da6d18e2fb7c66a2c972e7537bb4"
+  },
+  "required_vocab": {
+    "path": "@DIAGNOSTIC_ROOT@/upstream/MatterGPT/1_train_generate/model/eform_bandgap_vocab.json",
+    "bytes": 5672,
+    "sha256": "a01c4b8c2ed84f92291fd7e23195e0113f66b1a62ba9f56b8f7c12921c65b357"
+  },
+  "local_reference": {
+    "path": "@DIAGNOSTIC_ROOT@/results/baseline/formal_train/model/eform_bandgap.pt",
+    "bytes": 216661587,
+    "sha256": "b531efb0f3299df92dca3eab3334b8a5d5f65046b58a588de33b97cd6d476599"
+  },
+  "local_reference_origin": "project retraining from scratch on the upstream mini data, not an author-published checkpoint",
+  "nequip_packages": [
+    {
+      "path": "@DIAGNOSTIC_ROOT@/runtime/cache/nequip/b39e883d722e2108867a0b8028e90beeccf2e50c944c9063ef511711984a17fe.nequip.zip",
+      "bytes": 5638676,
+      "sha256": "63d4bafd872850a014fd21dedeea416b61173a17750dee0b2b8dd2b126f407aa"
+    },
+    {
+      "path": "@DIAGNOSTIC_ROOT@/runtime/assets/NequIP-OAM-L-0.1.nequip.zip",
+      "bytes": 78464590,
+      "sha256": "5d01a4fab228abb3cdb6ace0033f93993729956bca6a42234a2a8816825b9a0f"
+    }
+  ],
+  "sources": [
+    {
+      "path": "@DIAGNOSTIC_ROOT@/upstream/MatterGPT/1_train_generate/model.py",
+      "bytes": 17974,
+      "sha256": "706e9651c0bf704d001d508593deec5cb0b85416605f2553738e3bf7745464cc"
+    },
+    {
+      "path": "@DIAGNOSTIC_ROOT@/upstream/MatterGPT/1_train_generate/dataset.py",
+      "bytes": 3262,
+      "sha256": "33f745fd176c33846ed81b6608ae2c2d2022e832afb373c0f8f146e5bcce5567"
+    },
+    {
+      "path": "@DIAGNOSTIC_ROOT@/upstream/MatterGPT/1_train_generate/generate.py",
+      "bytes": 9157,
+      "sha256": "fd4d989a437928a9243827463112a5921732e7613c70555690c23a7d5556c32d"
+    },
+    {
+      "path": "@DIAGNOSTIC_ROOT@/upstream/MatterGPT/1_train_generate/train.py",
+      "bytes": 7157,
+      "sha256": "93b395fafd4d82a6257deecdba2b660f50af9003dff247e5d40d21d24206ba32"
+    },
+    {
+      "path": "@DIAGNOSTIC_ROOT@/upstream/MatterGPT/1_train_generate/trainer.py",
+      "bytes": 10137,
+      "sha256": "0bcad557c10349d17e0b5bcc70a1cc0376d3a951764b161459b2d4d98826836a"
+    },
+    {
+      "path": "@DIAGNOSTIC_ROOT@/upstream/src/slices/core.py",
+      "bytes": 102916,
+      "sha256": "62355c448989d174af7075ce867aadeeb4089edd0395597946b1831c67a52cd3"
+    },
+    {
+      "path": "@DIAGNOSTIC_ROOT@/upstream/src/slices/relax_backends.py",
+      "bytes": 26363,
+      "sha256": "d4508c0710734942f23d0fd77f4fa0479b02ecc9ebfad83b890b673600d16ba9"
+    },
+    {
+      "path": "@DIAGNOSTIC_ROOT@/upstream/MatterGPT/2_decode/workflow/script.py",
+      "bytes": 3498,
+      "sha256": "19eaa93cb778be8b090cc9b118200cd3aacce212394eb48d834d11ce81290513"
+    }
+  ]
+}

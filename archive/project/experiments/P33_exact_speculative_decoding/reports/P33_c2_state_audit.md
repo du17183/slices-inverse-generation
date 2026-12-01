@@ -1,0 +1,11 @@
+# P33｜冻结 C2 与模型接口
+
+【已直接核查】目标权重为 P17 eform M1 Seed 42。该 checkpoint 有 51,370,496 个参数，两个各 8 层的 Transformer 流分别以前置属性 Token、前置晶系 Token 为上下文，隐维 512，每流 8 个头。两流输出经线性合并与 LayerNorm 后进入原生无偏置 LM Head。SLICES v4.0.2 使用空格切词，词表为冻结的 183 个 Token，窗口 415。原始 ID 来自 split manifest 和训练 provenance。边端点是 0–19；策略 4 的平移边标签是三字符组合。实测参考例的 BOS/EOS、ID 和权重见身份清单。 [原生模型](../../../repositories/SLICES-v4.0.2/MatterGPT/1_train_generate/model.py#L268) · [权重回执](../data/cpu_gate.json)
+
+【已直接核查】冻结 C2 用 header→atoms→second→image→edge→ended 的状态更新结构。可重放的字段包括晶系 header、已声明节点、覆盖集合、部分边端点、已提交周期边和重复计数。词表限制节点数，引用只能指向已声明节点。预算依赖剩余 Token 数和尚未覆盖的节点数，完整边最多覆盖两个新节点。EOS 只在完整边后且全节点覆盖时允许。C2 终止时按该规则判断，原生周期图检查在后续评价阶段，C3 才额外用它限制 EOS。P30 的区间/LRU 实现加速同一合法集合。P18 的因果图证据用于参照。新 Cursor 持有同一个冻结状态和已声明元素身份，边提交前保留部分状态。 [C2 原始状态机](../../../p15_20261122/src/constraints.py#L72) · [P30 增量合法性](../../P30_constrained_curriculum/src/mask30.py#L11) · [P18 因果审计](../../P18_graph_attention_cpu/reports/P18_causality_audit.md)
+
+【已直接核查】对固定窗口 \(H=415\)，合法集合是 \(M(s_{<t},H-t)\)。温度 0.9 → 置非法为 −∞ → Top-k 50（阈值并列保留）→ Top-p 0.9（包含首次跨过阈值的 Token）→ softmax。调用冻结 P15 filter。正常结束后停止计算并补相同 EOS，保留 P28 首 EOS 读出。满窗缺 EOS 仍由 P28 判为失败。历史 C2 在异常死前缀上记录失败并写 EOS 哨兵，P33 遇到空集合立即显式报错。支持集验证覆盖当前真实回放和小词表，极端死前缀并未作为正常概率行采样。 [采样顺序](../../P30_constrained_curriculum/src/sample30.py#L13) · [冻结滤波](../../../p15_20261122/src/infer.py#L28) · [P28 读出](../../P28_fudge_mbr/reports/P28_P27_C0_readout_reaudit.md)
+
+【已直接核查】原 KVDecoder 每次消费一个新 Token，两流条件占缓存位置 0，BOS 从缓存位置 1 起。新验证器在同一次前向处理当前尾 Token 与提议块，显式按绝对位置掩盖未来。P30 每生成步还要把抽样/状态更新值取回 CPU，已有 GPU 2×2 消融显示合并 D2H 和合法区间一起降低典型微基准时间。P33 每轮一次取回该轮所需概率行，包含较多数据。端点走同一 CPU NequIP/StructureMatcher，P30 24-worker C2 历史值 173.9 合理唯一/分钟，不能移植为 P33 的端到端实测。 [原缓存](../../P17_cross_attention/src/kv.py#L6) · [P30 掩码耗时](../../P30_constrained_curriculum/reports/P30_incremental_parser_performance.md) · [P30 并发吞吐](../../P30_constrained_curriculum/reports/P30_parallel_throughput.md)
+
+【已直接核查】P16 确认固定权重上 C2 提高合理结构产出，原统一放行因服务吞吐失败为 INCONCLUSIVE。P30 同时记录到结构多样性代价。P32 仍把 C2 保留为固定强对照，图签名未达到实验门。P33 沿用同一个 C2 目标分布。 [P16](../../P16_constraint_validation/reports/P16_decision.md) · [P30 主对照](../../P30_constrained_curriculum/reports/P30_constrained_decoding_comparison.md) · [P32](../../P32_mrt_graph_dbs/reports/P32_decision.md)

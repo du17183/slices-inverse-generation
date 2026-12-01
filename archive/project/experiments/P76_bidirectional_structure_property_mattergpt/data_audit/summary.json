@@ -1,0 +1,92 @@
+{
+  "split": {
+    "train": {
+      "rows": 1903,
+      "eform": 1903,
+      "gap": 1903,
+      "zero_gap": 1223
+    },
+    "val": {
+      "rows": 238,
+      "eform": 238,
+      "gap": 238,
+      "zero_gap": 133
+    },
+    "test": {
+      "rows": 238,
+      "eform": 238,
+      "gap": 238,
+      "zero_gap": 150
+    }
+  },
+  "manifest_rows": 2379,
+  "manifest_split_counts": {
+    "train": 1903,
+    "val": 238,
+    "test": 238
+  },
+  "manifest_method_status": {
+    "false": 2379
+  },
+  "intersplit_group": 0,
+  "intersplit_cif": 0,
+  "intersplit_text": 0,
+  "intersplit_formula": 8,
+  "external_P26_B": {
+    "rows": 24668,
+    "fields": [
+      "Dataset_ID",
+      "Structure_ID",
+      "SLICES",
+      "Composition",
+      "Group_ID",
+      "Split",
+      "Source_Material_ID",
+      "Source_CIF_Path",
+      "Source_Row_0Based",
+      "Source_CIF_SHA256",
+      "Source_Split",
+      "Dataset_Version",
+      "Source_Relation_To_A",
+      "Group_Members",
+      "SLICES_Tokens",
+      "Compatible_183_415",
+      "Native_Sequence_Check"
+    ],
+    "eform": 0,
+    "gap": 0
+  },
+  "P26_C": {
+    "rows": 284473,
+    "fields": [
+      "Dataset_ID",
+      "row_id",
+      "source_path",
+      "source_row_0based",
+      "rejection",
+      "error",
+      "exact_text_sha",
+      "conflict_id",
+      "band_gap_eV",
+      "test_graph_alert",
+      "structure_equivalence",
+      "vocab_compatible",
+      "protected_test_groups",
+      "evidence_ref",
+      "admission"
+    ],
+    "eform": 0,
+    "gap": 0
+  },
+  "independent_QE_P12": {
+    "rows": 4,
+    "eform": 0,
+    "gap": 3
+  },
+  "holdout_status": {
+    "ELIGIBLE": 2978,
+    "NO_COMPARABLE_PARTNER": 143,
+    "OVERLAP_OR_DUPLICATE": 253,
+    "AMBIGUOUS_DIRECTION": 9
+  }
+}

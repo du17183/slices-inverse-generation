@@ -1,0 +1,50 @@
+{
+  "status": "PASS",
+  "requests": 256,
+  "generated_sha256": "eb41ac794cad94e4ebe2c0ce9db06d21e0aef7d934087d8b9734e52a19cb1e85",
+  "sampling_seconds": 30.146155863068998,
+  "full_runner_wall_s": 33.832406394183636,
+  "timings": [
+    {
+      "model": {
+        "training_seed": 9301,
+        "method": "MLE",
+        "path": "@PROJECT_ROOT@/experiments/P93_pra_k2_synergy_validation/runs/9301/training/MLE/step_2000.pt",
+        "sha256": "f3714a035ae043cdc678cd1d0579df5e3428f235eb08acc64dcdc170bb14d191",
+        "step": 2000,
+        "tokens": 9203010,
+        "auxiliary_tokens": 0,
+        "exposures": 64000,
+        "gpu_event_s": 109.85175063705445,
+        "step_wall_s": 116.40852920943871
+      },
+      "requests": 256,
+      "chunks": [
+        {
+          "n": 208,
+          "sampling_seconds": 26.883075532037765,
+          "parity": {
+            "points": 35,
+            "max_abs": 2.86102294921875e-06
+          },
+          "trace_sha256": "1f3a809e193eb72c43536b48fa96824fc4bab9853e761fad443253e469507c6a",
+          "token_iterations": 1326,
+          "physical_rows": 25300
+        },
+        {
+          "n": 48,
+          "sampling_seconds": 3.263080331031233,
+          "parity": null,
+          "trace_sha256": null,
+          "token_iterations": 330,
+          "physical_rows": 5187
+        }
+      ],
+      "wall_s": 33.63592567993328,
+      "peak_allocated_bytes": 1362699264,
+      "peak_reserved_bytes": 1509949440
+    }
+  ],
+  "decode": "C0: full vocabulary",
+  "device": "GPU-REDACTED"
+}

@@ -1,0 +1,551 @@
+{
+  "inputs": {
+    "Si": {
+      "formula": "Si",
+      "origin_raw_cif": "@EARLY_EXPERIMENTS_ROOT@/20261121_compute-1_mattergpt_p11/dft_protocol/pilot_1_Si.cif",
+      "source_id": "mp-149-GGA",
+      "input_cif_sha256": "7c36fbef49042c6a927e915238d1eb741ebc85d724007482bc0aec47fb672cf9",
+      "raw_descriptor": {
+        "volume_A3": 40.88829274510336,
+        "cell_condition": 2.0000000000000004,
+        "lattice_a_b_c_A": [
+          3.86697465,
+          3.86697465,
+          3.86697465
+        ],
+        "angles_deg": [
+          59.99999999999999,
+          59.99999999999999,
+          59.99999999999999
+        ],
+        "min_periodic_distance_A": 2.368028685194392,
+        "nearest_distance_by_pair_A": {
+          "Si-Si": 2.368028685194392
+        },
+        "first_shell_10pct_neighbors": [
+          {
+            "site": 0,
+            "element": "Si",
+            "first_shell_cutoff_A": 2.6048315537138316,
+            "neighbor_count": 4,
+            "species_counts": {
+              "Si": 4
+            }
+          },
+          {
+            "site": 1,
+            "element": "Si",
+            "first_shell_cutoff_A": 2.6048315537138316,
+            "neighbor_count": 4,
+            "species_counts": {
+              "Si": 4
+            }
+          }
+        ],
+        "spacegroup": "Fd-3m",
+        "spacegroup_number": 227,
+        "formula": "Si",
+        "n": 2,
+        "state_sha256": "7cffba280b7b7daf0411afe56d374b2862bc6d9417c2b39abfaf89f61216d358"
+      },
+      "dft_final_exists": true,
+      "dft_workflow_pass": true,
+      "pbe_indirect_gap_eV": 0.6124695366820285,
+      "pbe_direct_gap_eV": 2.55441918589847,
+      "pbe_spectrum_source": "@EARLY_EXPERIMENTS_ROOT@/20261121_compute-1_mattergpt_p12/calculations/NSCF/Si_uniform_2/status.json"
+    },
+    "NaCl": {
+      "formula": "NaCl",
+      "origin_raw_cif": "@EARLY_EXPERIMENTS_ROOT@/20261121_compute-1_mattergpt_p11/dft_protocol/pilot_2_NaCl.cif",
+      "source_id": "mp-22862-GGA",
+      "input_cif_sha256": "0f9dd590521373742634317f0242fc559e7999857c25412d93135e6516e2c468",
+      "raw_descriptor": {
+        "volume_A3": 46.03262080819479,
+        "cell_condition": 2.0000000000000004,
+        "lattice_a_b_c_A": [
+          4.02278572,
+          4.02278572,
+          4.02278572
+        ],
+        "angles_deg": [
+          59.99999999999999,
+          59.99999999999999,
+          59.99999999999999
+        ],
+        "min_periodic_distance_A": 2.8445390618724073,
+        "nearest_distance_by_pair_A": {
+          "Cl-Na": 2.8445390618724073,
+          "Na-Na": 4.02278572,
+          "Cl-Cl": 4.02278572
+        },
+        "first_shell_10pct_neighbors": [
+          {
+            "site": 0,
+            "element": "Na",
+            "first_shell_cutoff_A": 3.128992968059648,
+            "neighbor_count": 6,
+            "species_counts": {
+              "Cl": 6
+            }
+          },
+          {
+            "site": 1,
+            "element": "Cl",
+            "first_shell_cutoff_A": 3.128992968059648,
+            "neighbor_count": 6,
+            "species_counts": {
+              "Na": 6
+            }
+          }
+        ],
+        "spacegroup": "Fm-3m",
+        "spacegroup_number": 225,
+        "formula": "NaCl",
+        "n": 2,
+        "state_sha256": "5141cd455e1df71db40801e5f4dd37b3b769fc1c640938a9dc4ac7c69c15a204"
+      },
+      "dft_final_exists": true,
+      "dft_workflow_pass": true,
+      "pbe_indirect_gap_eV": 5.007228817888249,
+      "pbe_direct_gap_eV": 5.007228817888249,
+      "pbe_spectrum_source": "@EARLY_EXPERIMENTS_ROOT@/20261121_compute-1_mattergpt_p12/calculations/NSCF/NaCl_uniform_2/status.json"
+    },
+    "BaS": {
+      "formula": "BaS",
+      "origin_raw_cif": "@DIAGNOSTIC_ROOT@/results/baseline/decode_pilot/structures/SP-0627_stage3.cif",
+      "source_id": "historical_legacy_1000/SP-0627",
+      "input_cif_sha256": "5c51be1eb2e0d1624c3d2c58d17868e496f0e65e74cfe0e8993855cb50a7ba4f",
+      "raw_descriptor": {
+        "volume_A3": 64.64659359465091,
+        "cell_condition": 2.0000000636445354,
+        "lattice_a_b_c_A": [
+          4.50491777,
+          4.50491798,
+          4.50491797
+        ],
+        "angles_deg": [
+          59.9999969,
+          60.000001520000005,
+          60.00000153
+        ],
+        "min_periodic_distance_A": 3.185457836467359,
+        "nearest_distance_by_pair_A": {
+          "Ba-Ba": 4.504917763915383,
+          "Ba-S": 3.185457836467359,
+          "S-S": 4.504917763915383
+        },
+        "first_shell_10pct_neighbors": [
+          {
+            "site": 0,
+            "element": "Ba",
+            "first_shell_cutoff_A": 3.504003620114095,
+            "neighbor_count": 6,
+            "species_counts": {
+              "S": 6
+            }
+          },
+          {
+            "site": 1,
+            "element": "S",
+            "first_shell_cutoff_A": 3.504003620114095,
+            "neighbor_count": 6,
+            "species_counts": {
+              "Ba": 6
+            }
+          }
+        ],
+        "spacegroup": "Fm-3m",
+        "spacegroup_number": 225,
+        "formula": "BaS",
+        "n": 2,
+        "state_sha256": "3414a389095af43946ac306ebfd6f093d66950969dc1d3d31d16d91ab184e54b"
+      },
+      "dft_final_exists": true,
+      "dft_workflow_pass": true,
+      "pbe_indirect_gap_eV": 2.2427675105248364,
+      "pbe_direct_gap_eV": 2.361276046078115,
+      "pbe_spectrum_source": "@EARLY_EXPERIMENTS_ROOT@/20261121_compute-1_mattergpt_p12/calculations/NSCF/BaS_uniform_2/status.json",
+      "historical": {
+        "request_id": "historical_legacy_1000/SP-0627",
+        "final_cif": "@DIAGNOSTIC_ROOT@/results/baseline/decode_pilot/structures/SP-0627_stage3.cif",
+        "final_cif_sha256": "5c51be1eb2e0d1624c3d2c58d17868e496f0e65e74cfe0e8993855cb50a7ba4f",
+        "terminal_formation_energy_ml_eV_atom": "-2.0701457912806576",
+        "terminal_bandgap_alignn_eV": "1.8963804244995117",
+        "decode_receipt_source": "@DIAGNOSTIC_ROOT@/results/baseline/decode_all/decode_progress.jsonl",
+        "stage_paths_json": "[\"@DIAGNOSTIC_ROOT@/results/baseline/decode_pilot/structures/SP-0627_stage1.cif\", \"@DIAGNOSTIC_ROOT@/results/baseline/decode_pilot/structures/SP-0627_stage2.cif\", \"@DIAGNOSTIC_ROOT@/results/baseline/decode_pilot/structures/SP-0627_stage3.cif\"]",
+        "decoder_backend": "nequip-s+l",
+        "matched_historical_reference": "True",
+        "reconstruction_status": "FULL_STRUCTURE_RETURNED",
+        "legacy_matched_reference_id": "1519",
+        "calculation_records": []
+      }
+    },
+    "Ag2S2": {
+      "formula": "Ag2S2",
+      "origin_raw_cif": "@DIAGNOSTIC_ROOT@/results/baseline/decode_all/structures/SP-0386_stage3.cif",
+      "source_id": "historical_legacy_1000/SP-0386",
+      "input_cif_sha256": "58c7de925f10fe8209e553f2cebae66bcf7ae8d7eb581da88b02bad74a67f90f",
+      "raw_descriptor": {
+        "volume_A3": 84.91836496382442,
+        "cell_condition": 3.8422841602040987,
+        "lattice_a_b_c_A": [
+          6.195453840000001,
+          6.19545317,
+          6.90666622
+        ],
+        "angles_deg": [
+          35.347359709999985,
+          35.34734249,
+          40.32877362
+        ],
+        "min_periodic_distance_A": 2.117781470302386,
+        "nearest_distance_by_pair_A": {
+          "Ag-Ag": 2.9821022518599634,
+          "Ag-S": 2.555480631192451,
+          "S-S": 2.117781470302386
+        },
+        "first_shell_10pct_neighbors": [
+          {
+            "site": 0,
+            "element": "Ag",
+            "first_shell_cutoff_A": 2.8110286943116964,
+            "neighbor_count": 3,
+            "species_counts": {
+              "S": 3
+            }
+          },
+          {
+            "site": 1,
+            "element": "Ag",
+            "first_shell_cutoff_A": 2.8317738736020748,
+            "neighbor_count": 3,
+            "species_counts": {
+              "S": 3
+            }
+          },
+          {
+            "site": 2,
+            "element": "S",
+            "first_shell_cutoff_A": 2.3295596173326247,
+            "neighbor_count": 1,
+            "species_counts": {
+              "S": 1
+            }
+          },
+          {
+            "site": 3,
+            "element": "S",
+            "first_shell_cutoff_A": 2.3295596173326247,
+            "neighbor_count": 1,
+            "species_counts": {
+              "S": 1
+            }
+          }
+        ],
+        "spacegroup": "Cm",
+        "spacegroup_number": 8,
+        "formula": "AgS",
+        "n": 4,
+        "state_sha256": "b301d5d647e759955ea262e0ca212add2d0be9985b1b16bee28f3d26af03951d"
+      },
+      "dft_final_exists": false,
+      "dft_workflow_pass": false,
+      "historical": {
+        "request_id": "historical_legacy_1000/SP-0386",
+        "final_cif": "@DIAGNOSTIC_ROOT@/results/baseline/decode_all/structures/SP-0386_stage3.cif",
+        "final_cif_sha256": "58c7de925f10fe8209e553f2cebae66bcf7ae8d7eb581da88b02bad74a67f90f",
+        "terminal_formation_energy_ml_eV_atom": "0.12714545995763382",
+        "terminal_bandgap_alignn_eV": "0.22690817713737488",
+        "decode_receipt_source": "@DIAGNOSTIC_ROOT@/results/baseline/decode_all/decode_progress.jsonl",
+        "stage_paths_json": "[\"@DIAGNOSTIC_ROOT@/results/baseline/decode_all/structures/SP-0386_stage1.cif\", \"@DIAGNOSTIC_ROOT@/results/baseline/decode_all/structures/SP-0386_stage2.cif\", \"@DIAGNOSTIC_ROOT@/results/baseline/decode_all/structures/SP-0386_stage3.cif\"]",
+        "decoder_backend": "nequip-s+l",
+        "matched_historical_reference": "False",
+        "reconstruction_status": "FULL_STRUCTURE_RETURNED",
+        "legacy_matched_reference_id": "",
+        "calculation_records": []
+      }
+    }
+  },
+  "sources": [
+    {
+      "path": "@EARLY_EXPERIMENTS_ROOT@/20261121_compute-1_mattergpt_p12/structures/Si/input.cif",
+      "sha256": "7c36fbef49042c6a927e915238d1eb741ebc85d724007482bc0aec47fb672cf9",
+      "copied_to": "structures/Si/input.cif"
+    },
+    {
+      "path": "@EARLY_EXPERIMENTS_ROOT@/20261121_compute-1_mattergpt_p12/structures/Si/normalized.json",
+      "sha256": "e1b204b1c72e0608cb33cea4e4f862ed5fd515f3ec28009f8ae25de43ae502cf",
+      "copied_to": "structures/Si/normalized.json"
+    },
+    {
+      "path": "@EARLY_EXPERIMENTS_ROOT@/20261121_compute-1_mattergpt_p12/structures/Si/identity.json",
+      "sha256": "27ba879ca324d547adf172d27f62bbbae324c818f80f35671fb0a176ff9cd7c5",
+      "copied_to": "structures/Si/identity.json"
+    },
+    {
+      "path": "@EARLY_EXPERIMENTS_ROOT@/20261121_compute-1_mattergpt_p12/structures/Si/workflow_status.json",
+      "sha256": "a378bbb2d9f8bc70a94e7ab854bacbf945014072484a9d631d5cb7cabbedc509",
+      "copied_to": "structures/Si/workflow_status.json"
+    },
+    {
+      "path": "@EARLY_EXPERIMENTS_ROOT@/20261121_compute-1_mattergpt_p12/calculations/Relax/Si_cell_ions/endpoint.cif",
+      "sha256": "f0f5d012d3588efaaf2d1bfadcf4de3a6b9aaf7f842f488acc615a8232612fcc",
+      "copied_to": "structures/Si/pbe_final.cif"
+    },
+    {
+      "path": "@EARLY_EXPERIMENTS_ROOT@/20261121_compute-1_mattergpt_p12/calculations/Relax/Si_cell_ions/endpoint.json",
+      "sha256": "4f31624c8c128c18c178ca53fcc5bef2d13e8bc6a378404d9febb400bce30a0a",
+      "copied_to": "structures/Si/pbe_relax_endpoint.json"
+    },
+    {
+      "path": "@EARLY_EXPERIMENTS_ROOT@/20261121_compute-1_mattergpt_p12/calculations/SCF/Si_final/input.json",
+      "sha256": "4f31624c8c128c18c178ca53fcc5bef2d13e8bc6a378404d9febb400bce30a0a",
+      "copied_to": "structures/Si/pbe_final.json"
+    },
+    {
+      "path": "@EARLY_EXPERIMENTS_ROOT@/20261121_compute-1_mattergpt_p12/calculations/NSCF/Si_uniform_2/status.json",
+      "sha256": "895671874d63f44aa672f0e47b8530ceaf0dd9c205819bd84cd17d6e0827b49e",
+      "copied_to": "structures/Si/pbe_spectrum_status.json"
+    },
+    {
+      "path": "@EARLY_EXPERIMENTS_ROOT@/20261121_compute-1_mattergpt_p12/calculations/SCF/Si_kpoint_dense/input.in",
+      "sha256": "d0b39c000267a9e6a59a096a55cdf14c2d552da7594699813906217c8571d210",
+      "copied_to": "structures/Si/pbe_input_input.in"
+    },
+    {
+      "path": "@EARLY_EXPERIMENTS_ROOT@/20261121_compute-1_mattergpt_p12/calculations/SCF/Si_kpoint_dense/status.json",
+      "sha256": "9334b3818504424b6f6559866128a4888d81a4ce4c68fe71c152f388a42c1268",
+      "copied_to": "structures/Si/pbe_input_status.json"
+    },
+    {
+      "path": "@EARLY_EXPERIMENTS_ROOT@/20261121_compute-1_mattergpt_p12/calculations/SCF/Si_kpoint_dense/stdout.log",
+      "sha256": "924487b6863adc427e57c7a6cc09909a599096c1f5c4d0b3374ca15b5085cc32",
+      "copied_to": "structures/Si/pbe_input_stdout.log"
+    },
+    {
+      "path": "@EARLY_EXPERIMENTS_ROOT@/20261121_compute-1_mattergpt_p12/calculations/SCF/Si_final/input.in",
+      "sha256": "498ff626bcd7151c292346c21ee525b4dd731c017c856168c9199d5a66e3c15f",
+      "copied_to": "structures/Si/pbe_pbe_final_input.in"
+    },
+    {
+      "path": "@EARLY_EXPERIMENTS_ROOT@/20261121_compute-1_mattergpt_p12/calculations/SCF/Si_final/status.json",
+      "sha256": "3a059b3b432c0c6f070257d7fc5d7c0a951b90de993a316e8a25bc98b0630424",
+      "copied_to": "structures/Si/pbe_pbe_final_status.json"
+    },
+    {
+      "path": "@EARLY_EXPERIMENTS_ROOT@/20261121_compute-1_mattergpt_p12/calculations/SCF/Si_final/stdout.log",
+      "sha256": "2c65fc6a6b7610c918eb7880a9be6e12981014866c632de611cbd257e9a38238",
+      "copied_to": "structures/Si/pbe_pbe_final_stdout.log"
+    },
+    {
+      "path": "@EARLY_EXPERIMENTS_ROOT@/20261121_compute-1_mattergpt_p12/structures/NaCl/input.cif",
+      "sha256": "0f9dd590521373742634317f0242fc559e7999857c25412d93135e6516e2c468",
+      "copied_to": "structures/NaCl/input.cif"
+    },
+    {
+      "path": "@EARLY_EXPERIMENTS_ROOT@/20261121_compute-1_mattergpt_p12/structures/NaCl/normalized.json",
+      "sha256": "f8ddcd75918b85c1d819ccf3f6f6c18285ab10652f72813691649470a323754d",
+      "copied_to": "structures/NaCl/normalized.json"
+    },
+    {
+      "path": "@EARLY_EXPERIMENTS_ROOT@/20261121_compute-1_mattergpt_p12/structures/NaCl/identity.json",
+      "sha256": "39dcb18206a2c93d7d93fd8e610c6ab226eec43442ceb20b600041425c9f4cd6",
+      "copied_to": "structures/NaCl/identity.json"
+    },
+    {
+      "path": "@EARLY_EXPERIMENTS_ROOT@/20261121_compute-1_mattergpt_p12/structures/NaCl/workflow_status.json",
+      "sha256": "9afb5ffa0061ea40c6cc82b5e312d76626166c9584e08c2a339ba33fba7bc7f3",
+      "copied_to": "structures/NaCl/workflow_status.json"
+    },
+    {
+      "path": "@EARLY_EXPERIMENTS_ROOT@/20261121_compute-1_mattergpt_p12/calculations/Relax/NaCl_cell_ions/endpoint.cif",
+      "sha256": "ce3f25e2f41e11bebfed5900e8bdb5430d7ce701d6c49a5b346ced6b967dfdd5",
+      "copied_to": "structures/NaCl/pbe_final.cif"
+    },
+    {
+      "path": "@EARLY_EXPERIMENTS_ROOT@/20261121_compute-1_mattergpt_p12/calculations/Relax/NaCl_cell_ions/endpoint.json",
+      "sha256": "d88a2213a029857a229e82c28346414a5f7f12668aa6c31b6bce0103505a5c80",
+      "copied_to": "structures/NaCl/pbe_relax_endpoint.json"
+    },
+    {
+      "path": "@EARLY_EXPERIMENTS_ROOT@/20261121_compute-1_mattergpt_p12/calculations/SCF/NaCl_final/input.json",
+      "sha256": "d88a2213a029857a229e82c28346414a5f7f12668aa6c31b6bce0103505a5c80",
+      "copied_to": "structures/NaCl/pbe_final.json"
+    },
+    {
+      "path": "@EARLY_EXPERIMENTS_ROOT@/20261121_compute-1_mattergpt_p12/calculations/NSCF/NaCl_uniform_2/status.json",
+      "sha256": "ce7519759cdda0912606f0cf178684c148768f6d9bae0b292627dc1a4780f21f",
+      "copied_to": "structures/NaCl/pbe_spectrum_status.json"
+    },
+    {
+      "path": "@EARLY_EXPERIMENTS_ROOT@/20261121_compute-1_mattergpt_p12/calculations/SCF/NaCl_kpoint_dense/input.in",
+      "sha256": "bcdabad1294954d08abbf573f7b583283451d77ec68b40a4ebabcc24b16b4ceb",
+      "copied_to": "structures/NaCl/pbe_input_input.in"
+    },
+    {
+      "path": "@EARLY_EXPERIMENTS_ROOT@/20261121_compute-1_mattergpt_p12/calculations/SCF/NaCl_kpoint_dense/status.json",
+      "sha256": "01aa63e5430f7ec59e0d3a192050021c8a178bf8c28c59ae022aa701c21e524e",
+      "copied_to": "structures/NaCl/pbe_input_status.json"
+    },
+    {
+      "path": "@EARLY_EXPERIMENTS_ROOT@/20261121_compute-1_mattergpt_p12/calculations/SCF/NaCl_kpoint_dense/stdout.log",
+      "sha256": "8e75cffd26d69e0ca9b9412e35de9daec20e3b3dda134268f8263b2227eb0e67",
+      "copied_to": "structures/NaCl/pbe_input_stdout.log"
+    },
+    {
+      "path": "@EARLY_EXPERIMENTS_ROOT@/20261121_compute-1_mattergpt_p12/calculations/SCF/NaCl_final/input.in",
+      "sha256": "5ed9af61eb7beafdf329b02dfb31b02a3b95544b69e98df9f10a753a3c60f161",
+      "copied_to": "structures/NaCl/pbe_pbe_final_input.in"
+    },
+    {
+      "path": "@EARLY_EXPERIMENTS_ROOT@/20261121_compute-1_mattergpt_p12/calculations/SCF/NaCl_final/status.json",
+      "sha256": "c2c030b00821f98910c18276528600dcf73591b1bc4618992d3c5c18e516c683",
+      "copied_to": "structures/NaCl/pbe_pbe_final_status.json"
+    },
+    {
+      "path": "@EARLY_EXPERIMENTS_ROOT@/20261121_compute-1_mattergpt_p12/calculations/SCF/NaCl_final/stdout.log",
+      "sha256": "529a5bcaabb9858c6e51bd7c010c3779073bf532c6e98837cd28a0bf837f0625",
+      "copied_to": "structures/NaCl/pbe_pbe_final_stdout.log"
+    },
+    {
+      "path": "@EARLY_EXPERIMENTS_ROOT@/20261121_compute-1_mattergpt_p12/structures/BaS/input.cif",
+      "sha256": "5c51be1eb2e0d1624c3d2c58d17868e496f0e65e74cfe0e8993855cb50a7ba4f",
+      "copied_to": "structures/BaS/input.cif"
+    },
+    {
+      "path": "@EARLY_EXPERIMENTS_ROOT@/20261121_compute-1_mattergpt_p12/structures/BaS/normalized.json",
+      "sha256": "701a5f9fc94aadf1345bf540e1ef1ccc2b66a52df2414c9d36684be9f8c51799",
+      "copied_to": "structures/BaS/normalized.json"
+    },
+    {
+      "path": "@EARLY_EXPERIMENTS_ROOT@/20261121_compute-1_mattergpt_p12/structures/BaS/identity.json",
+      "sha256": "ffda3cce617ce485608ed470c9e19961e3e4f106dc33db33748196b2c05b2c7d",
+      "copied_to": "structures/BaS/identity.json"
+    },
+    {
+      "path": "@EARLY_EXPERIMENTS_ROOT@/20261121_compute-1_mattergpt_p12/structures/BaS/workflow_status.json",
+      "sha256": "26a946b796aa04caaa618be4e32bd60740b6a280a6b8c5df69173ea2d92c96c2",
+      "copied_to": "structures/BaS/workflow_status.json"
+    },
+    {
+      "path": "@EARLY_EXPERIMENTS_ROOT@/20261121_compute-1_mattergpt_p12/calculations/Relax/BaS_cell_ions/endpoint.cif",
+      "sha256": "816961362de7dbc55f6933c84a30f74c87c4417b1233c4292dc0fd5066998cc3",
+      "copied_to": "structures/BaS/pbe_final.cif"
+    },
+    {
+      "path": "@EARLY_EXPERIMENTS_ROOT@/20261121_compute-1_mattergpt_p12/calculations/Relax/BaS_cell_ions/endpoint.json",
+      "sha256": "c1ffc7d79ab2b2192c720c2cf75f0302f7cdf7c83464949add73dfb825e3fa0c",
+      "copied_to": "structures/BaS/pbe_relax_endpoint.json"
+    },
+    {
+      "path": "@EARLY_EXPERIMENTS_ROOT@/20261121_compute-1_mattergpt_p12/calculations/SCF/BaS_final/input.json",
+      "sha256": "c1ffc7d79ab2b2192c720c2cf75f0302f7cdf7c83464949add73dfb825e3fa0c",
+      "copied_to": "structures/BaS/pbe_final.json"
+    },
+    {
+      "path": "@EARLY_EXPERIMENTS_ROOT@/20261121_compute-1_mattergpt_p12/calculations/NSCF/BaS_uniform_2/status.json",
+      "sha256": "658be5e50ed6fe6cc5253a0ef29962b4bf38a3992aeb483fcbe9011f2eaab8aa",
+      "copied_to": "structures/BaS/pbe_spectrum_status.json"
+    },
+    {
+      "path": "@EARLY_EXPERIMENTS_ROOT@/20261121_compute-1_mattergpt_p12/calculations/SCF/BaS_kpoint_dense/input.in",
+      "sha256": "812c3e6092a3629882bfb2cca787178b51e9cd4fe1d289b979ea4645737d75ae",
+      "copied_to": "structures/BaS/pbe_input_input.in"
+    },
+    {
+      "path": "@EARLY_EXPERIMENTS_ROOT@/20261121_compute-1_mattergpt_p12/calculations/SCF/BaS_kpoint_dense/status.json",
+      "sha256": "87bf97afbf67c75b948e01df5bb258b31fe1730692747b23bd964afba35f92e6",
+      "copied_to": "structures/BaS/pbe_input_status.json"
+    },
+    {
+      "path": "@EARLY_EXPERIMENTS_ROOT@/20261121_compute-1_mattergpt_p12/calculations/SCF/BaS_kpoint_dense/stdout.log",
+      "sha256": "e033666efc4d436f40676179f995744b8ca2b47619f13518a0049d1359572d45",
+      "copied_to": "structures/BaS/pbe_input_stdout.log"
+    },
+    {
+      "path": "@EARLY_EXPERIMENTS_ROOT@/20261121_compute-1_mattergpt_p12/calculations/SCF/BaS_final/input.in",
+      "sha256": "668d6bceeebb0ac3678262e9a90d9491d5c0495940d229f5927fc6f69e3e6911",
+      "copied_to": "structures/BaS/pbe_pbe_final_input.in"
+    },
+    {
+      "path": "@EARLY_EXPERIMENTS_ROOT@/20261121_compute-1_mattergpt_p12/calculations/SCF/BaS_final/status.json",
+      "sha256": "a701bc772e0361af65ef0066f866026442d6b56931356688b2098d376aeeb2fa",
+      "copied_to": "structures/BaS/pbe_pbe_final_status.json"
+    },
+    {
+      "path": "@EARLY_EXPERIMENTS_ROOT@/20261121_compute-1_mattergpt_p12/calculations/SCF/BaS_final/stdout.log",
+      "sha256": "4cc0955407d34d066615c07c5cf7e1063c7a20e6e3e9681a94643cb0eebd5aba",
+      "copied_to": "structures/BaS/pbe_pbe_final_stdout.log"
+    },
+    {
+      "path": "@EARLY_EXPERIMENTS_ROOT@/20261121_compute-1_mattergpt_p12/structures/AgS/input.cif",
+      "sha256": "58c7de925f10fe8209e553f2cebae66bcf7ae8d7eb581da88b02bad74a67f90f",
+      "copied_to": "structures/Ag2S2/input.cif"
+    },
+    {
+      "path": "@EARLY_EXPERIMENTS_ROOT@/20261121_compute-1_mattergpt_p12/structures/AgS/normalized.json",
+      "sha256": "1b6460364b5fa2734da2ba048e537c5252d880d591a96b57e3b8b754dc4cf75b",
+      "copied_to": "structures/Ag2S2/normalized.json"
+    },
+    {
+      "path": "@EARLY_EXPERIMENTS_ROOT@/20261121_compute-1_mattergpt_p12/structures/AgS/identity.json",
+      "sha256": "d7adaf33e64381306f7c2bb661f83adafec28728ce5902c04a3da0a95dd9931c",
+      "copied_to": "structures/Ag2S2/identity.json"
+    },
+    {
+      "path": "@EARLY_EXPERIMENTS_ROOT@/20261121_compute-1_mattergpt_p12/structures/AgS/workflow_status.json",
+      "sha256": "0bf0384556e0fffa62453cea01fe20335373a417560ff934ab00a6480058d007",
+      "copied_to": "structures/Ag2S2/workflow_status.json"
+    },
+    {
+      "path": "@EARLY_EXPERIMENTS_ROOT@/20261121_compute-1_mattergpt_p12/calculations/SCF/AgS_cutoff_base/input.in",
+      "sha256": "2e8884d4a647a97a97be1d857618014129ed26c7dc52aaed96d76d7db90ed1c6",
+      "copied_to": "structures/Ag2S2/pbe_input_input.in"
+    },
+    {
+      "path": "@EARLY_EXPERIMENTS_ROOT@/20261121_compute-1_mattergpt_p12/calculations/SCF/AgS_cutoff_base/status.json",
+      "sha256": "cadfb0d2fa7764d39defd58c0e4d1e8dca3a0b1785bf2a1b70f2f2c9697e6e96",
+      "copied_to": "structures/Ag2S2/pbe_input_status.json"
+    },
+    {
+      "path": "@EARLY_EXPERIMENTS_ROOT@/20261121_compute-1_mattergpt_p12/calculations/SCF/AgS_cutoff_base/stdout.log",
+      "sha256": "c823e7c783059c3b3f9d5e896173e429480738d4e3f577b2ebd1050e884ddd99",
+      "copied_to": "structures/Ag2S2/pbe_input_stdout.log"
+    },
+    {
+      "label": "P11 master",
+      "path": "@EARLY_EXPERIMENTS_ROOT@/20261121_compute-1_mattergpt_p11/audit/Candidate_Master_Table.csv",
+      "sha256": "75efdd5cf1653ecd5644c37cb418b3735d9f02493b30e0ed6df011bee379bfb0"
+    },
+    {
+      "label": "P11 calculation receipts",
+      "path": "@EARLY_EXPERIMENTS_ROOT@/20261121_compute-1_mattergpt_p11/audit/Historical_Calculation_Records.csv",
+      "sha256": "d8d5847ef608f08b3338c92e7b7810715193592539d5b786fa1e06450212b04b"
+    },
+    {
+      "label": "P11 manifest",
+      "path": "@EARLY_EXPERIMENTS_ROOT@/20261121_compute-1_mattergpt_p11/FILES_SHA256SUMS",
+      "sha256": "7ea1195ac8b2c89560794a745ca9ee79e80af74a3b178731fdf6938091e56a47"
+    },
+    {
+      "label": "P12 manifest",
+      "path": "@EARLY_EXPERIMENTS_ROOT@/20261121_compute-1_mattergpt_p12/FILES_SHA256SUMS",
+      "sha256": "39fe8ac9daea628f61f3b18f33c8204c18eb75159d1d9f01983a468d3c3a8e42"
+    },
+    {
+      "label": "P6 source coverage",
+      "path": "@EARLY_EXPERIMENTS_ROOT@/20261121_compute-1_sli2cry_p6/README.md",
+      "sha256": "a3f2ff176b1f775d930d23c3ead64daa4450bbd68d2b828949cf0f04994827e8"
+    },
+    {
+      "label": "P7 source coverage",
+      "path": "@EARLY_EXPERIMENTS_ROOT@/20261121_compute-1_sli2cry_p7/README.md",
+      "sha256": "9ffe886748b7f76813f6d7e83b422525239e5401994339ed805993a145c42854"
+    },
+    {
+      "label": "P8 source coverage",
+      "path": "@EARLY_EXPERIMENTS_ROOT@/20261121_compute-1_sli2cry_p8/README.md",
+      "sha256": "048e3493fe33565a59c24d18b43eb1826f90113f18691947de014bd487174530"
+    }
+  ]
+}

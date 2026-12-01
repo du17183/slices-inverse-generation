@@ -1,0 +1,1620 @@
+{
+  "counts": {
+    "structures_read": 921,
+    "matcher_pairs": 567,
+    "exceptions": [],
+    "split_shared_train_rows": [
+      "B:43:S0:C2:090",
+      "B:43:S1:C2:090",
+      "B:43:S2:C2:090"
+    ],
+    "validation_groups": 99
+  },
+  "endpoint": {
+    "train_n": 897,
+    "val_n": 100,
+    "by_model": {
+      "F0": {
+        "n": 100,
+        "successes": 91,
+        "nll": {
+          "point": 0.3100320434003475,
+          "ci": [
+            0.18078128019672965,
+            0.4651836464541518
+          ]
+        },
+        "brier": {
+          "point": 0.08289421453008965,
+          "ci": [
+            0.03991853531254133,
+            0.13494155660259868
+          ]
+        },
+        "ece10": 0.014482499456787706,
+        "auroc": {
+          "point": 0.33089133089133094,
+          "ci": [
+            0.09892213781877372,
+            0.6058887884527089
+          ]
+        },
+        "average_precision": {
+          "point": 0.8442854125086477,
+          "ci": [
+            0.7504379569120095,
+            0.9507977688678297
+          ]
+        },
+        "bootstrap_rank_used": 2000,
+        "reliability": [
+          {
+            "n": 0,
+            "forecast": null,
+            "observed": null
+          },
+          {
+            "n": 0,
+            "forecast": null,
+            "observed": null
+          },
+          {
+            "n": 0,
+            "forecast": null,
+            "observed": null
+          },
+          {
+            "n": 0,
+            "forecast": null,
+            "observed": null
+          },
+          {
+            "n": 0,
+            "forecast": null,
+            "observed": null
+          },
+          {
+            "n": 0,
+            "forecast": null,
+            "observed": null
+          },
+          {
+            "n": 0,
+            "forecast": null,
+            "observed": null
+          },
+          {
+            "n": 0,
+            "forecast": null,
+            "observed": null
+          },
+          {
+            "n": 0,
+            "forecast": null,
+            "observed": null
+          },
+          {
+            "n": 100,
+            "forecast": 0.9244824994567878,
+            "observed": 0.91
+          }
+        ],
+        "coefs": {
+          "length": 0.06664334686841716
+        }
+      },
+      "F1": {
+        "n": 100,
+        "successes": 91,
+        "nll": {
+          "point": 0.32084509542903006,
+          "ci": [
+            0.18198163088843874,
+            0.4881461798801466
+          ]
+        },
+        "brier": {
+          "point": 0.08401494155788493,
+          "ci": [
+            0.04014058973902371,
+            0.13685745123441242
+          ]
+        },
+        "ece10": 0.029431559565397315,
+        "auroc": {
+          "point": 0.384004884004884,
+          "ci": [
+            0.15156694621168304,
+            0.6252215526409074
+          ]
+        },
+        "average_precision": {
+          "point": 0.8608262357372511,
+          "ci": [
+            0.769539667020114,
+            0.9575720295140017
+          ]
+        },
+        "bootstrap_rank_used": 2000,
+        "reliability": [
+          {
+            "n": 0,
+            "forecast": null,
+            "observed": null
+          },
+          {
+            "n": 0,
+            "forecast": null,
+            "observed": null
+          },
+          {
+            "n": 0,
+            "forecast": null,
+            "observed": null
+          },
+          {
+            "n": 0,
+            "forecast": null,
+            "observed": null
+          },
+          {
+            "n": 0,
+            "forecast": null,
+            "observed": null
+          },
+          {
+            "n": 0,
+            "forecast": null,
+            "observed": null
+          },
+          {
+            "n": 0,
+            "forecast": null,
+            "observed": null
+          },
+          {
+            "n": 0,
+            "forecast": null,
+            "observed": null
+          },
+          {
+            "n": 5,
+            "forecast": 0.8896252270086142,
+            "observed": 1.0
+          },
+          {
+            "n": 95,
+            "forecast": 0.9304345483324507,
+            "observed": 0.9052631578947369
+          }
+        ],
+        "coefs": {
+          "length": 0.2722944727816579,
+          "n": -0.2950539873219406
+        }
+      },
+      "F2": {
+        "n": 100,
+        "successes": 91,
+        "nll": {
+          "point": 0.3095025772309044,
+          "ci": [
+            0.17491267285630882,
+            0.47174868184425317
+          ]
+        },
+        "brier": {
+          "point": 0.08237519966507519,
+          "ci": [
+            0.03939226690285779,
+            0.13416131934657666
+          ]
+        },
+        "ece10": 0.01962881258949811,
+        "auroc": {
+          "point": 0.5140415140415141,
+          "ci": [
+            0.29889555921052624,
+            0.7282724329324699
+          ]
+        },
+        "average_precision": {
+          "point": 0.9180736298097566,
+          "ci": [
+            0.8414655275726584,
+            0.9774012772402246
+          ]
+        },
+        "bootstrap_rank_used": 2000,
+        "reliability": [
+          {
+            "n": 0,
+            "forecast": null,
+            "observed": null
+          },
+          {
+            "n": 0,
+            "forecast": null,
+            "observed": null
+          },
+          {
+            "n": 0,
+            "forecast": null,
+            "observed": null
+          },
+          {
+            "n": 0,
+            "forecast": null,
+            "observed": null
+          },
+          {
+            "n": 0,
+            "forecast": null,
+            "observed": null
+          },
+          {
+            "n": 0,
+            "forecast": null,
+            "observed": null
+          },
+          {
+            "n": 0,
+            "forecast": null,
+            "observed": null
+          },
+          {
+            "n": 0,
+            "forecast": null,
+            "observed": null
+          },
+          {
+            "n": 9,
+            "forecast": 0.8792867531388425,
+            "observed": 0.8888888888888888
+          },
+          {
+            "n": 91,
+            "forecast": 0.9327083740351583,
+            "observed": 0.9120879120879121
+          }
+        ],
+        "coefs": {
+          "length": -0.4014371233906169,
+          "n": 0.39046061979010016,
+          "d": 0.6593063179763947
+        }
+      },
+      "F3": {
+        "n": 100,
+        "successes": 91,
+        "nll": {
+          "point": 0.3095025772309044,
+          "ci": [
+            0.17491267285630882,
+            0.47174868184425317
+          ]
+        },
+        "brier": {
+          "point": 0.08237519966507519,
+          "ci": [
+            0.03939226690285779,
+            0.13416131934657666
+          ]
+        },
+        "ece10": 0.01962881258949811,
+        "auroc": {
+          "point": 0.5140415140415141,
+          "ci": [
+            0.29889555921052624,
+            0.7282724329324699
+          ]
+        },
+        "average_precision": {
+          "point": 0.9180736298097566,
+          "ci": [
+            0.8414655275726584,
+            0.9774012772402246
+          ]
+        },
+        "bootstrap_rank_used": 2000,
+        "reliability": [
+          {
+            "n": 0,
+            "forecast": null,
+            "observed": null
+          },
+          {
+            "n": 0,
+            "forecast": null,
+            "observed": null
+          },
+          {
+            "n": 0,
+            "forecast": null,
+            "observed": null
+          },
+          {
+            "n": 0,
+            "forecast": null,
+            "observed": null
+          },
+          {
+            "n": 0,
+            "forecast": null,
+            "observed": null
+          },
+          {
+            "n": 0,
+            "forecast": null,
+            "observed": null
+          },
+          {
+            "n": 0,
+            "forecast": null,
+            "observed": null
+          },
+          {
+            "n": 0,
+            "forecast": null,
+            "observed": null
+          },
+          {
+            "n": 9,
+            "forecast": 0.8792867531388425,
+            "observed": 0.8888888888888888
+          },
+          {
+            "n": 91,
+            "forecast": 0.9327083740351583,
+            "observed": 0.9120879120879121
+          }
+        ],
+        "coefs": {
+          "length": -0.40143712339061705,
+          "n": 0.39046061979010027,
+          "d": 0.6593063179763949,
+          "e": 0.0
+        }
+      },
+      "F2_interaction": {
+        "n": 100,
+        "successes": 91,
+        "nll": {
+          "point": 0.3066046559414463,
+          "ci": [
+            0.1742357667429007,
+            0.4663144422957832
+          ]
+        },
+        "brier": {
+          "point": 0.08203817905137832,
+          "ci": [
+            0.039335152799402834,
+            0.13346888941881815
+          ]
+        },
+        "ece10": 0.01894229365327167,
+        "auroc": {
+          "point": 0.540903540903541,
+          "ci": [
+            0.32434854724319384,
+            0.7491485072065888
+          ]
+        },
+        "average_precision": {
+          "point": 0.9252882019359263,
+          "ci": [
+            0.8516467269208001,
+            0.9800609219827642
+          ]
+        },
+        "bootstrap_rank_used": 2000,
+        "reliability": [
+          {
+            "n": 0,
+            "forecast": null,
+            "observed": null
+          },
+          {
+            "n": 0,
+            "forecast": null,
+            "observed": null
+          },
+          {
+            "n": 0,
+            "forecast": null,
+            "observed": null
+          },
+          {
+            "n": 0,
+            "forecast": null,
+            "observed": null
+          },
+          {
+            "n": 0,
+            "forecast": null,
+            "observed": null
+          },
+          {
+            "n": 0,
+            "forecast": null,
+            "observed": null
+          },
+          {
+            "n": 0,
+            "forecast": null,
+            "observed": null
+          },
+          {
+            "n": 0,
+            "forecast": null,
+            "observed": null
+          },
+          {
+            "n": 9,
+            "forecast": 0.8786575647858013,
+            "observed": 0.8888888888888888
+          },
+          {
+            "n": 91,
+            "forecast": 0.9318917302021908,
+            "observed": 0.9120879120879121
+          }
+        ],
+        "coefs": {
+          "length": 0.17090832187876,
+          "n": 0.41931694141528214,
+          "d": 0.6956428940692061,
+          "interaction": -0.6137923596113484
+        }
+      },
+      "F1_plus_plan": {
+        "n": 100,
+        "successes": 91,
+        "nll": {
+          "point": 0.3151528556346291,
+          "ci": [
+            0.18183581425212345,
+            0.47630280126408353
+          ]
+        },
+        "brier": {
+          "point": 0.083646325220854,
+          "ci": [
+            0.04069791385006045,
+            0.13599362369669496
+          ]
+        },
+        "ece10": 0.03810541794510005,
+        "auroc": {
+          "point": 0.47496947496947495,
+          "ci": [
+            0.27417381606039803,
+            0.6785808270676692
+          ]
+        },
+        "average_precision": {
+          "point": 0.911461373562681,
+          "ci": [
+            0.8386484719302635,
+            0.9737654768936581
+          ]
+        },
+        "bootstrap_rank_used": 2000,
+        "reliability": [
+          {
+            "n": 0,
+            "forecast": null,
+            "observed": null
+          },
+          {
+            "n": 0,
+            "forecast": null,
+            "observed": null
+          },
+          {
+            "n": 0,
+            "forecast": null,
+            "observed": null
+          },
+          {
+            "n": 0,
+            "forecast": null,
+            "observed": null
+          },
+          {
+            "n": 0,
+            "forecast": null,
+            "observed": null
+          },
+          {
+            "n": 0,
+            "forecast": null,
+            "observed": null
+          },
+          {
+            "n": 0,
+            "forecast": null,
+            "observed": null
+          },
+          {
+            "n": 0,
+            "forecast": null,
+            "observed": null
+          },
+          {
+            "n": 26,
+            "forecast": 0.8768463799398525,
+            "observed": 0.9230769230769231
+          },
+          {
+            "n": 74,
+            "forecast": 0.9406560496344077,
+            "observed": 0.9054054054054054
+          }
+        ],
+        "coefs": {
+          "length": -0.03635898675848931,
+          "n": 0.21514623345823358,
+          "plan_n": -0.06002187788483774,
+          "plan_d": 0.5042844282680561
+        }
+      },
+      "F2_plus_plan": {
+        "n": 100,
+        "successes": 91,
+        "nll": {
+          "point": 0.3054115693904689,
+          "ci": [
+            0.17555616444744812,
+            0.46194817806574257
+          ]
+        },
+        "brier": {
+          "point": 0.08197695493526722,
+          "ci": [
+            0.03977596773811992,
+            0.13302446279353733
+          ]
+        },
+        "ece10": 0.014000001154963443,
+        "auroc": {
+          "point": 0.5836385836385836,
+          "ci": [
+            0.3786450785024154,
+            0.7949104770531397
+          ]
+        },
+        "average_precision": {
+          "point": 0.9368188667985136,
+          "ci": [
+            0.8752034417962744,
+            0.9831105446230727
+          ]
+        },
+        "bootstrap_rank_used": 2000,
+        "reliability": [
+          {
+            "n": 0,
+            "forecast": null,
+            "observed": null
+          },
+          {
+            "n": 0,
+            "forecast": null,
+            "observed": null
+          },
+          {
+            "n": 0,
+            "forecast": null,
+            "observed": null
+          },
+          {
+            "n": 0,
+            "forecast": null,
+            "observed": null
+          },
+          {
+            "n": 0,
+            "forecast": null,
+            "observed": null
+          },
+          {
+            "n": 0,
+            "forecast": null,
+            "observed": null
+          },
+          {
+            "n": 0,
+            "forecast": null,
+            "observed": null
+          },
+          {
+            "n": 0,
+            "forecast": null,
+            "observed": null
+          },
+          {
+            "n": 27,
+            "forecast": 0.873216213294753,
+            "observed": 0.8518518518518519
+          },
+          {
+            "n": 73,
+            "forecast": 0.9427830459799726,
+            "observed": 0.9315068493150684
+          }
+        ],
+        "coefs": {
+          "length": -0.5727208386637922,
+          "n": 0.7264419592459115,
+          "d": 0.5633501319612418,
+          "plan_n": -0.026743688758412296,
+          "plan_d": 0.45597658963084425
+        }
+      }
+    },
+    "nll_changes": {
+      "F1_minus_F0": {
+        "point": 0.010813052028682506,
+        "ci": [
+          -0.0023020845595349954,
+          0.028549213874480558
+        ]
+      },
+      "F2_minus_F1": {
+        "point": -0.011342518198125569,
+        "ci": [
+          -0.028295775539143756,
+          0.00493823024419369
+        ]
+      },
+      "F3_minus_F2": {
+        "point": 2.42861286636753e-19,
+        "ci": [
+          -5.572142074349744e-18,
+          5.2388648974499575e-18
+        ]
+      },
+      "F2_interaction_minus_F2": {
+        "point": -0.002897921289458173,
+        "ci": [
+          -0.006450987192778451,
+          -3.4613119812989664e-05
+        ]
+      },
+      "F1_plus_plan_minus_F1": {
+        "point": -0.00569223979440091,
+        "ci": [
+          -0.036353515783530216,
+          0.022050649215433715
+        ]
+      },
+      "F2_plus_plan_minus_F2": {
+        "point": -0.004091007840435604,
+        "ci": [
+          -0.03025274056147145,
+          0.019910207704330864
+        ]
+      }
+    }
+  },
+  "prefix": {
+    "train_n": 2135,
+    "val_n": 267,
+    "by_model": {
+      "F0": {
+        "n": 267,
+        "successes": 243,
+        "nll": {
+          "point": 0.3029712036640671,
+          "ci": [
+            0.17397085240214902,
+            0.45459992894744833
+          ]
+        },
+        "brier": {
+          "point": 0.08191248623889529,
+          "ci": [
+            0.037665880242702135,
+            0.13389180880673268
+          ]
+        },
+        "ece10": 0.010828152271349829,
+        "auroc": {
+          "point": 0.508659122085048,
+          "ci": [
+            0.44886716918527064,
+            0.5428779406265026
+          ]
+        },
+        "average_precision": {
+          "point": 0.9112120903292653,
+          "ci": [
+            0.8505126803814481,
+            0.9616412403688821
+          ]
+        },
+        "bootstrap_rank_used": 2000,
+        "reliability": [
+          {
+            "n": 0,
+            "forecast": null,
+            "observed": null
+          },
+          {
+            "n": 0,
+            "forecast": null,
+            "observed": null
+          },
+          {
+            "n": 0,
+            "forecast": null,
+            "observed": null
+          },
+          {
+            "n": 0,
+            "forecast": null,
+            "observed": null
+          },
+          {
+            "n": 0,
+            "forecast": null,
+            "observed": null
+          },
+          {
+            "n": 0,
+            "forecast": null,
+            "observed": null
+          },
+          {
+            "n": 0,
+            "forecast": null,
+            "observed": null
+          },
+          {
+            "n": 0,
+            "forecast": null,
+            "observed": null
+          },
+          {
+            "n": 0,
+            "forecast": null,
+            "observed": null
+          },
+          {
+            "n": 267,
+            "forecast": 0.9209405118219116,
+            "observed": 0.9101123595505618
+          }
+        ],
+        "coefs": {
+          "length": -0.028734764172776688
+        }
+      },
+      "F1": {
+        "n": 267,
+        "successes": 243,
+        "nll": {
+          "point": 0.29983726194098353,
+          "ci": [
+            0.1738516440665547,
+            0.44798032484160016
+          ]
+        },
+        "brier": {
+          "point": 0.0814435867190942,
+          "ci": [
+            0.03768072221838198,
+            0.13273816819548687
+          ]
+        },
+        "ece10": 0.008939170241314385,
+        "auroc": {
+          "point": 0.6430898491083676,
+          "ci": [
+            0.42830318213783397,
+            0.826773847772604
+          ]
+        },
+        "average_precision": {
+          "point": 0.9460330834247047,
+          "ci": [
+            0.892259150899485,
+            0.9831397001493408
+          ]
+        },
+        "bootstrap_rank_used": 2000,
+        "reliability": [
+          {
+            "n": 0,
+            "forecast": null,
+            "observed": null
+          },
+          {
+            "n": 0,
+            "forecast": null,
+            "observed": null
+          },
+          {
+            "n": 0,
+            "forecast": null,
+            "observed": null
+          },
+          {
+            "n": 0,
+            "forecast": null,
+            "observed": null
+          },
+          {
+            "n": 0,
+            "forecast": null,
+            "observed": null
+          },
+          {
+            "n": 0,
+            "forecast": null,
+            "observed": null
+          },
+          {
+            "n": 0,
+            "forecast": null,
+            "observed": null
+          },
+          {
+            "n": 0,
+            "forecast": null,
+            "observed": null
+          },
+          {
+            "n": 0,
+            "forecast": null,
+            "observed": null
+          },
+          {
+            "n": 267,
+            "forecast": 0.9190515297918762,
+            "observed": 0.9101123595505618
+          }
+        ],
+        "coefs": {
+          "length": -0.007943559489399227,
+          "n": -0.08777124221058011
+        }
+      },
+      "F2": {
+        "n": 267,
+        "successes": 243,
+        "nll": {
+          "point": 0.3008228137424757,
+          "ci": [
+            0.1741871976099968,
+            0.4494594158475512
+          ]
+        },
+        "brier": {
+          "point": 0.08158956962655459,
+          "ci": [
+            0.03777951471347014,
+            0.13300996646315616
+          ]
+        },
+        "ece10": 0.010690368408593564,
+        "auroc": {
+          "point": 0.5646433470507545,
+          "ci": [
+            0.35038213691796016,
+            0.7527548658352227
+          ]
+        },
+        "average_precision": {
+          "point": 0.9293307661619071,
+          "ci": [
+            0.8680810207787715,
+            0.9765767494557049
+          ]
+        },
+        "bootstrap_rank_used": 2000,
+        "reliability": [
+          {
+            "n": 0,
+            "forecast": null,
+            "observed": null
+          },
+          {
+            "n": 0,
+            "forecast": null,
+            "observed": null
+          },
+          {
+            "n": 0,
+            "forecast": null,
+            "observed": null
+          },
+          {
+            "n": 0,
+            "forecast": null,
+            "observed": null
+          },
+          {
+            "n": 0,
+            "forecast": null,
+            "observed": null
+          },
+          {
+            "n": 0,
+            "forecast": null,
+            "observed": null
+          },
+          {
+            "n": 0,
+            "forecast": null,
+            "observed": null
+          },
+          {
+            "n": 0,
+            "forecast": null,
+            "observed": null
+          },
+          {
+            "n": 2,
+            "forecast": 0.875119963947441,
+            "observed": 1.0
+          },
+          {
+            "n": 265,
+            "forecast": 0.9192625218603372,
+            "observed": 0.909433962264151
+          }
+        ],
+        "coefs": {
+          "length": 0.16877755946432993,
+          "n": -0.23082935905664828,
+          "d": -0.22428686768293024
+        }
+      },
+      "F3": {
+        "n": 267,
+        "successes": 243,
+        "nll": {
+          "point": 0.3008228137424757,
+          "ci": [
+            0.17418719760999685,
+            0.449459415847551
+          ]
+        },
+        "brier": {
+          "point": 0.08158956962655456,
+          "ci": [
+            0.03777951471347016,
+            0.1330099664631561
+          ]
+        },
+        "ece10": 0.010690368408593422,
+        "auroc": {
+          "point": 0.5646433470507545,
+          "ci": [
+            0.35038213691796016,
+            0.7527548658352227
+          ]
+        },
+        "average_precision": {
+          "point": 0.9293307661619071,
+          "ci": [
+            0.8680810207787715,
+            0.9765767494557049
+          ]
+        },
+        "bootstrap_rank_used": 2000,
+        "reliability": [
+          {
+            "n": 0,
+            "forecast": null,
+            "observed": null
+          },
+          {
+            "n": 0,
+            "forecast": null,
+            "observed": null
+          },
+          {
+            "n": 0,
+            "forecast": null,
+            "observed": null
+          },
+          {
+            "n": 0,
+            "forecast": null,
+            "observed": null
+          },
+          {
+            "n": 0,
+            "forecast": null,
+            "observed": null
+          },
+          {
+            "n": 0,
+            "forecast": null,
+            "observed": null
+          },
+          {
+            "n": 0,
+            "forecast": null,
+            "observed": null
+          },
+          {
+            "n": 0,
+            "forecast": null,
+            "observed": null
+          },
+          {
+            "n": 2,
+            "forecast": 0.8751199639474387,
+            "observed": 1.0
+          },
+          {
+            "n": 265,
+            "forecast": 0.9192625218603371,
+            "observed": 0.909433962264151
+          }
+        ],
+        "coefs": {
+          "length": 0.16877755946433703,
+          "n": -0.2308293590566548,
+          "d": -0.2242868676829378,
+          "e": 0.0
+        }
+      },
+      "F2_interaction": {
+        "n": 267,
+        "successes": 243,
+        "nll": {
+          "point": 0.30311478435027894,
+          "ci": [
+            0.1734012589492042,
+            0.45541095809397225
+          ]
+        },
+        "brier": {
+          "point": 0.08193823895011032,
+          "ci": [
+            0.037709613540685624,
+            0.13395578244231474
+          ]
+        },
+        "ece10": 0.011798699606535143,
+        "auroc": {
+          "point": 0.5277777777777778,
+          "ci": [
+            0.3185055683806263,
+            0.7308590505873239
+          ]
+        },
+        "average_precision": {
+          "point": 0.9208377957882815,
+          "ci": [
+            0.8505323606350109,
+            0.9772315145886227
+          ]
+        },
+        "bootstrap_rank_used": 2000,
+        "reliability": [
+          {
+            "n": 0,
+            "forecast": null,
+            "observed": null
+          },
+          {
+            "n": 0,
+            "forecast": null,
+            "observed": null
+          },
+          {
+            "n": 0,
+            "forecast": null,
+            "observed": null
+          },
+          {
+            "n": 0,
+            "forecast": null,
+            "observed": null
+          },
+          {
+            "n": 0,
+            "forecast": null,
+            "observed": null
+          },
+          {
+            "n": 0,
+            "forecast": null,
+            "observed": null
+          },
+          {
+            "n": 0,
+            "forecast": null,
+            "observed": null
+          },
+          {
+            "n": 0,
+            "forecast": null,
+            "observed": null
+          },
+          {
+            "n": 11,
+            "forecast": 0.8943592681746008,
+            "observed": 0.9090909090909091
+          },
+          {
+            "n": 256,
+            "forecast": 0.9218289247846309,
+            "observed": 0.91015625
+          }
+        ],
+        "coefs": {
+          "length": 1.6405152516562789,
+          "n": -0.3308041057807234,
+          "d": -0.15818300659767912,
+          "interaction": -1.5103760277231495
+        }
+      },
+      "F1_plus_plan": {
+        "n": 267,
+        "successes": 243,
+        "nll": {
+          "point": 0.3201160528789659,
+          "ci": [
+            0.17760260517701962,
+            0.49001813104803643
+          ]
+        },
+        "brier": {
+          "point": 0.08418409068248835,
+          "ci": [
+            0.03853704014287813,
+            0.138056372879983
+          ]
+        },
+        "ece10": 0.04996577739549493,
+        "auroc": {
+          "point": 0.40997942386831276,
+          "ci": [
+            0.21906650802613534,
+            0.6161598368299867
+          ]
+        },
+        "average_precision": {
+          "point": 0.8899251374015659,
+          "ci": [
+            0.7957331687115073,
+            0.9696572338835008
+          ]
+        },
+        "bootstrap_rank_used": 2000,
+        "reliability": [
+          {
+            "n": 0,
+            "forecast": null,
+            "observed": null
+          },
+          {
+            "n": 0,
+            "forecast": null,
+            "observed": null
+          },
+          {
+            "n": 0,
+            "forecast": null,
+            "observed": null
+          },
+          {
+            "n": 0,
+            "forecast": null,
+            "observed": null
+          },
+          {
+            "n": 0,
+            "forecast": null,
+            "observed": null
+          },
+          {
+            "n": 0,
+            "forecast": null,
+            "observed": null
+          },
+          {
+            "n": 0,
+            "forecast": null,
+            "observed": null
+          },
+          {
+            "n": 0,
+            "forecast": null,
+            "observed": null
+          },
+          {
+            "n": 65,
+            "forecast": 0.8825146508158158,
+            "observed": 0.9538461538461539
+          },
+          {
+            "n": 202,
+            "forecast": 0.9391302716219068,
+            "observed": 0.8960396039603961
+          }
+        ],
+        "coefs": {
+          "length": -0.046024649171817894,
+          "n": 0.20737430998094153,
+          "plan_n": -0.0884747068865542,
+          "plan_d": 0.42996676576971904
+        }
+      },
+      "F2_plus_plan": {
+        "n": 267,
+        "successes": 243,
+        "nll": {
+          "point": 0.3209337630050533,
+          "ci": [
+            0.1779890654009343,
+            0.49123726549849434
+          ]
+        },
+        "brier": {
+          "point": 0.08429599255183283,
+          "ci": [
+            0.0386884944999577,
+            0.13816257346616287
+          ]
+        },
+        "ece10": 0.04907149144057339,
+        "auroc": {
+          "point": 0.4119513031550069,
+          "ci": [
+            0.2253036894404032,
+            0.6135396141215101
+          ]
+        },
+        "average_precision": {
+          "point": 0.895954167217772,
+          "ci": [
+            0.8073050425297486,
+            0.9689810818128802
+          ]
+        },
+        "bootstrap_rank_used": 2000,
+        "reliability": [
+          {
+            "n": 0,
+            "forecast": null,
+            "observed": null
+          },
+          {
+            "n": 0,
+            "forecast": null,
+            "observed": null
+          },
+          {
+            "n": 0,
+            "forecast": null,
+            "observed": null
+          },
+          {
+            "n": 0,
+            "forecast": null,
+            "observed": null
+          },
+          {
+            "n": 0,
+            "forecast": null,
+            "observed": null
+          },
+          {
+            "n": 0,
+            "forecast": null,
+            "observed": null
+          },
+          {
+            "n": 0,
+            "forecast": null,
+            "observed": null
+          },
+          {
+            "n": 0,
+            "forecast": null,
+            "observed": null
+          },
+          {
+            "n": 63,
+            "forecast": 0.8803049113026855,
+            "observed": 0.9523809523809523
+          },
+          {
+            "n": 204,
+            "forecast": 0.9390259687583447,
+            "observed": 0.8970588235294118
+          }
+        ],
+        "coefs": {
+          "length": 0.108353803671545,
+          "n": 0.08183563782718196,
+          "d": -0.19461782548798423,
+          "plan_n": -0.08959030064326963,
+          "plan_d": 0.4269044474344689
+        }
+      }
+    },
+    "nll_changes": {
+      "F1_minus_F0": {
+        "point": -0.003133941723083565,
+        "ci": [
+          -0.00890005636479801,
+          0.0016455142571110872
+        ]
+      },
+      "F2_minus_F1": {
+        "point": 0.000985551801492201,
+        "ci": [
+          -0.001483806174309068,
+          0.0036749822710823153
+        ]
+      },
+      "F3_minus_F2": {
+        "point": -3.087417961738497e-17,
+        "ci": [
+          -2.369270920785273e-16,
+          1.3722526392837856e-16
+        ]
+      },
+      "F2_interaction_minus_F2": {
+        "point": 0.0022919706078032348,
+        "ci": [
+          -0.0040969184979667795,
+          0.010231299618963356
+        ]
+      },
+      "F1_plus_plan_minus_F1": {
+        "point": 0.020278790937982346,
+        "ci": [
+          -0.0055649230695614706,
+          0.05247373814671035
+        ]
+      },
+      "F2_plus_plan_minus_F2": {
+        "point": 0.020110949262577574,
+        "ci": [
+          -0.005426734784228522,
+          0.05207601218117967
+        ]
+      }
+    }
+  },
+  "conditions": [
+    -1.0
+  ],
+  "historical_val_by_length": {
+    "short": {
+      "n": 21,
+      "stats": {
+        "coverage_success": {
+          "events": 21,
+          "ci": [
+            0.8453561767357979,
+            0.9999999999999999
+          ]
+        },
+        "edge_closed": {
+          "events": 21,
+          "ci": [
+            0.8453561767357979,
+            0.9999999999999999
+          ]
+        },
+        "legal_eos": {
+          "events": 21,
+          "ci": [
+            0.8453561767357979,
+            0.9999999999999999
+          ]
+        },
+        "parse": {
+          "events": 21,
+          "ci": [
+            0.8453561767357979,
+            0.9999999999999999
+          ]
+        },
+        "native": {
+          "events": 20,
+          "ci": [
+            0.7733018341376452,
+            0.9915442305280766
+          ]
+        },
+        "reconstruction": {
+          "events": 20,
+          "ci": [
+            0.7733018341376452,
+            0.9915442305280766
+          ]
+        },
+        "reasonable": {
+          "events": 20,
+          "ci": [
+            0.7733018341376452,
+            0.9915442305280766
+          ]
+        }
+      }
+    },
+    "medium": {
+      "n": 21,
+      "stats": {
+        "coverage_success": {
+          "events": 21,
+          "ci": [
+            0.8453561767357979,
+            0.9999999999999999
+          ]
+        },
+        "edge_closed": {
+          "events": 21,
+          "ci": [
+            0.8453561767357979,
+            0.9999999999999999
+          ]
+        },
+        "legal_eos": {
+          "events": 21,
+          "ci": [
+            0.8453561767357979,
+            0.9999999999999999
+          ]
+        },
+        "parse": {
+          "events": 21,
+          "ci": [
+            0.8453561767357979,
+            0.9999999999999999
+          ]
+        },
+        "native": {
+          "events": 20,
+          "ci": [
+            0.7733018341376452,
+            0.9915442305280766
+          ]
+        },
+        "reconstruction": {
+          "events": 19,
+          "ci": [
+            0.7108541613925933,
+            0.9734817912030528
+          ]
+        },
+        "reasonable": {
+          "events": 19,
+          "ci": [
+            0.7108541613925933,
+            0.9734817912030528
+          ]
+        }
+      }
+    },
+    "long": {
+      "n": 14,
+      "stats": {
+        "coverage_success": {
+          "events": 14,
+          "ci": [
+            0.7846829880728186,
+            1.0
+          ]
+        },
+        "edge_closed": {
+          "events": 14,
+          "ci": [
+            0.7846829880728186,
+            1.0
+          ]
+        },
+        "legal_eos": {
+          "events": 14,
+          "ci": [
+            0.7846829880728186,
+            1.0
+          ]
+        },
+        "parse": {
+          "events": 14,
+          "ci": [
+            0.7846829880728186,
+            1.0
+          ]
+        },
+        "native": {
+          "events": 14,
+          "ci": [
+            0.7846829880728186,
+            1.0
+          ]
+        },
+        "reconstruction": {
+          "events": 14,
+          "ci": [
+            0.7846829880728186,
+            1.0
+          ]
+        },
+        "reasonable": {
+          "events": 14,
+          "ci": [
+            0.7846829880728186,
+            1.0
+          ]
+        }
+      }
+    },
+    "longest_20pct": {
+      "n": 44,
+      "stats": {
+        "coverage_success": {
+          "events": 44,
+          "ci": [
+            0.9197016822179859,
+            0.9999999999999999
+          ]
+        },
+        "edge_closed": {
+          "events": 44,
+          "ci": [
+            0.9197016822179859,
+            0.9999999999999999
+          ]
+        },
+        "legal_eos": {
+          "events": 42,
+          "ci": [
+            0.8486472847469684,
+            0.9874451536330189
+          ]
+        },
+        "parse": {
+          "events": 42,
+          "ci": [
+            0.8486472847469684,
+            0.9874451536330189
+          ]
+        },
+        "native": {
+          "events": 41,
+          "ci": [
+            0.8177467866338279,
+            0.9765410298271597
+          ]
+        },
+        "reconstruction": {
+          "events": 38,
+          "ci": [
+            0.7329026247825904,
+            0.9359713259213994
+          ]
+        },
+        "reasonable": {
+          "events": 38,
+          "ci": [
+            0.7329026247825904,
+            0.9359713259213994
+          ]
+        }
+      }
+    }
+  },
+  "cutoffs": [
+    103.0,
+    157.0,
+    195.0
+  ],
+  "validation_length_nodes_rho": 0.8023828478284624,
+  "gate": false,
+  "seconds": 63.85387636302039
+}

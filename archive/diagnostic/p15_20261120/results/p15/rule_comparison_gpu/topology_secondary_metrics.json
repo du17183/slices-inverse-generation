@@ -1,0 +1,46 @@
+{
+  "pair_diagnostics_only": true,
+  "delta_pp_95CI": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "failure_reasons": [
+    {
+      "candidate_id": "M1-0084",
+      "decode_status": "FAILED",
+      "failure_stage": "topological_embedding",
+      "failure": "TypeError: unsupported operand type(s) for *: 'NoneType' and 'float'",
+      "exceptions": [
+        {
+          "stage": "topological_embedding",
+          "exception": "TypeError: unsupported operand type(s) for *: 'NoneType' and 'float'"
+        }
+      ]
+    },
+    {
+      "candidate_id": "M1-0135",
+      "decode_status": "REFINEMENT_FAILED",
+      "failure_stage": "native_refinement",
+      "failure": null,
+      "exceptions": [
+        {
+          "stage": "optimizer_run",
+          "exception": "CellCollapse: cell collapsed to 0.57 A^3/atom"
+        },
+        {
+          "stage": "optimizer_run",
+          "exception": "CellCollapse: cell collapsed to 0.58 A^3/atom"
+        },
+        {
+          "stage": "relaxer",
+          "exception": "CellCollapse: cell collapsed to 0.58 A^3/atom"
+        },
+        {
+          "stage": "native_refinement",
+          "exception": "CellCollapse: cell collapsed to 0.58 A^3/atom"
+        }
+      ]
+    }
+  ]
+}

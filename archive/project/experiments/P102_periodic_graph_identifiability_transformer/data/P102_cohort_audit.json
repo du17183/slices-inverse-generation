@@ -1,0 +1,92 @@
+[
+  {
+    "cohort": "P96_P92",
+    "n": 2100,
+    "valid_graph": 2035,
+    "structures_linked_within_split": 11,
+    "by_status": {
+      "UNIQUE_CIF": 1932,
+      "PARAMETERIZED_FAMILY": 89,
+      "NUMERIC_FAILURE": 10,
+      "INVALID_STRUCTURE": 65,
+      "GEOMETRY_REJECTED": 2,
+      "CELL_COLLAPSE": 2
+    },
+    "parse": {
+      "EDGES_RESTORED": 2070,
+      "NO_INPUT": 30
+    },
+    "train_overlap": {
+      "OUTSIDE_D20000_COMPOSITION": 1682,
+      "SAME_COMPOSITION_ONLY": 365,
+      "EXACT_SLICES": 23,
+      "UNKNOWN": 30
+    },
+    "structure_split_group_counts": [
+      643,
+      242,
+      201
+    ],
+    "ci_conditioned_on_fitted_model": true
+  },
+  {
+    "cohort": "P96_P93",
+    "n": 6000,
+    "valid_graph": 5864,
+    "structures_linked_within_split": 128,
+    "by_status": {
+      "PARAMETERIZED_FAMILY": 199,
+      "UNIQUE_CIF": 5616,
+      "INVALID_STRUCTURE": 136,
+      "NUMERIC_FAILURE": 45,
+      "GEOMETRY_REJECTED": 3,
+      "TIMEOUT": 1
+    },
+    "parse": {
+      "EDGES_RESTORED": 5965,
+      "NO_INPUT": 35
+    },
+    "train_overlap": {
+      "OUTSIDE_D20000_COMPOSITION": 4810,
+      "SAME_COMPOSITION_ONLY": 1093,
+      "UNKNOWN": 35,
+      "EXACT_SLICES": 62
+    },
+    "structure_split_group_counts": [
+      1670,
+      579,
+      562
+    ],
+    "ci_conditioned_on_fitted_model": true
+  },
+  {
+    "cohort": "P101",
+    "n": 7500,
+    "valid_graph": 7382,
+    "structures_linked_within_split": 163,
+    "by_status": {
+      "UNIQUE_CIF": 6908,
+      "PARAMETERIZED_FAMILY": 406,
+      "INVALID_STRUCTURE": 118,
+      "NUMERIC_FAILURE": 61,
+      "GEOMETRY_REJECTED": 6,
+      "CELL_COLLAPSE": 1
+    },
+    "parse": {
+      "EDGES_RESTORED": 7441,
+      "NO_INPUT": 59
+    },
+    "train_overlap": {
+      "OUTSIDE_D20000_COMPOSITION": 6167,
+      "SAME_COMPOSITION_ONLY": 1171,
+      "EXACT_SLICES": 103,
+      "UNKNOWN": 59
+    },
+    "structure_split_group_counts": [
+      1402,
+      479,
+      467
+    ],
+    "ci_conditioned_on_fitted_model": true
+  }
+]

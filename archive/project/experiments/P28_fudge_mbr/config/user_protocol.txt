@@ -1,0 +1,889 @@
+# P28：FUDGE 未来判别器引导生成与 Diverse MBR 多样化候选选择研究
+
+## 一、研究目标
+
+项目目录：
+
+`@PROJECT_ROOT@`
+
+本阶段研究两个来自 NLP 领域的成熟生成算法：
+
+### 创新候选一：FUDGE（Future Discriminator Guided Generation）
+
+原始论文：
+
+FUDGE: Controlled Text Generation With Future Discriminators
+
+NAACL 2021。
+
+论文：
+https://aclanthology.org/2021.naacl-main.276/
+
+GitHub：
+https://github.com/yangkevin2/naacl-2021-fudge-controlled-generation
+
+研究目标：
+
+训练一个独立的前缀属性判别器，预测当前部分 SLICES 最终能够达到的材料属性，通过判别器引导 MatterGPT 的 Token 概率分布，提高连续属性条件控制能力。
+
+### 创新候选二：Diverse MBR（Minimum Bayes Risk Decoding）
+
+原始论文：
+
+Generating Diverse and High-Quality Texts by Minimum Bayes Risk Decoding
+
+Findings of ACL 2024。
+
+论文：
+https://aclanthology.org/2024.findings-acl.503/
+
+GitHub：
+https://github.com/CyberAgentAILab/diverse-mbr/
+
+研究目标：
+
+从 MatterGPT 生成的多个候选 SLICES 中，综合考虑目标属性、结构有效性、模型生成概率和结构多样性，选择质量更高的候选集合。
+
+### 本阶段原则
+
+不修改 MatterGPT Transformer 主体。
+
+不重新训练生成模型。
+
+不增加 Cross-Attention、Graph Bias、RBF、MoE 或其他内部网络模块。
+
+优先使用已有 Checkpoint、属性代理模型和结构重构工具。
+
+先完成 CPU 分析和小规模推理验证，再决定是否进入 GPU Pilot。
+
+FUDGE 和 MBR 必须分别验证，不允许一开始组合。
+
+---
+
+# 二、P28-A：修复 P27 的 C0 生成评价
+
+这是本阶段最高优先级的前置工作。
+
+P27 曾出现：
+
+- C0 各实验臂合理结构数均为 0。
+- 部分生成序列在首个 EOS 前已经通过词法检查。
+- EOS 后仍存在额外续写 Token。
+- C0 读出程序可能未正确截断首个 EOS。
+
+必须重新检查 P27 的全部 560 条请求。
+
+涉及：
+
+- T0 Direct Training。
+- T1 Pretraining + Full Fine-tuning。
+- T2 Frozen Backbone。
+- T3 Partial Fine-tuning。
+- T0equal Equal Compute。
+
+### 1. 读取原始 Token ID
+
+必须使用保存的原始 Token ID，而不是已经解码并修正过的文本。
+
+对每条序列：
+
+1. 定位第一个 EOS。
+2. 保留 EOS 之前的有效 Token。
+3. 按官方 SLICES 解码接口要求处理 EOS。
+4. 删除 EOS 后的续写 Token。
+5. 删除 Padding。
+6. 检查起始 Token。
+7. 检查 Token ID 与词表的对应关系。
+
+注意：
+
+不能简单删除所有特殊 Token。
+
+必须核实 SLICES Parser 对 BOS、EOS 和其他特殊 Token 的真实处理方式。
+
+### 2. 重新执行结构评价
+
+对五个实验臂统一执行：
+
+- Token Readout。
+- Syntax Validation。
+- SLICES Parsing。
+- Periodic Graph Validation。
+- CIF Reconstruction。
+- StructureMatcher。
+- Reasonable Structure Evaluation。
+
+所有结果写入独立目录：
+
+`experiments/P28_fudge_mbr/p27_readout_reaudit/`
+
+不得覆盖 P27 原始结果。
+
+### 3. 对账
+
+必须保证：
+
+\[
+N_{\mathrm{total}}=560
+\]
+
+所有请求都具有唯一 Sample ID。
+
+分别报告修复前和修复后的：
+
+- C0 结构解析成功率。
+- 合理结构率。
+- 合理且唯一结构数量。
+- 失败原因。
+
+C2 结果保持不变，除非发现独立的 C2 读出 Bug。
+
+如果 C0 修复后结果发生明显变化，必须重新评估 P27 的结论。
+
+如果首 EOS 截断后仍然全部失败，继续检查其他原因，不允许假定问题已经解决。
+
+交付：
+
+`reports/P28_P27_C0_readout_reaudit.md`
+
+---
+
+# 三、P28-B：形成能代理模型可靠性审计
+
+FUDGE 和 MBR 都可能依赖属性预测器。
+
+如果代理模型不可靠，这两种算法都可能优化错误的目标。
+
+因此必须先审计现有形成能代理模型。
+
+读取：
+
+- `reports/baseline_report.md`
+- `experiments/P26_dataset_reconstruction/reports/P26_property_distribution.md`
+- `experiments/P27_pretrain_transfer/reports/P27_C0_C2_generation_results.md`
+
+### 1. 数据来源
+
+使用 P26 审计后的结构—形成能数据。
+
+必须明确：
+
+当前逐标签核实计算任务、方法与修正的样本为 0。
+
+因此属性标签属于可追溯数据库快照标签，不能称为逐条 DFT 核验结果。
+
+### 2. 代理模型评价
+
+在独立结构分组的验证集上检查：
+
+- MAE。
+- RMSE。
+- \(R^2\)。
+- Spearman Correlation。
+- 不同形成能区间的误差。
+- 不同元素组成的误差。
+- 预测不确定性。
+- 区间覆盖率。
+
+特别检查目标形成能附近的预测误差。
+
+不能只报告整个测试范围的平均 MAE。
+
+### 3. 建立预测器对照
+
+至少比较：
+
+P0：当前冻结属性代理模型。
+
+P1：简单组成特征预测器。
+
+P2：序列长度、元素计数和基础 SLICES 特征预测器。
+
+如果 P0 不能明显优于简单基线，必须谨慎使用其预测结果作为生成引导信号。
+
+### 4. 不确定性估计
+
+如果当前代理模型没有可靠的不确定性估计，可以考虑：
+
+- Deep Ensemble。
+- 多个独立 Seed。
+- Bootstrap Ensemble。
+
+不能直接把模型输出的一个数值当作确定的形成能。
+
+输出：
+
+`reports/P28_property_predictor_audit.md`
+
+---
+
+# 四、P28-C：FUDGE 算法源码复现与迁移
+
+## C1. 先核查原始 FUDGE
+
+实际检查官方论文和 GitHub。
+
+重点核查：
+
+1. Future Discriminator 的训练目标。
+2. 判别器如何使用部分序列。
+3. 判别器的条件标签。
+4. 生成时如何更新 Token 概率。
+5. 原始方法的概率校正公式。
+6. 判别器的训练和验证划分。
+7. 不同前缀长度的处理。
+8. 判别器校准方法。
+9. 推理时间复杂度。
+
+必须按照原论文和源码复现其核心算法。
+
+不能把简单的：
+
+\[
+z'_v=z_v+\alpha\log D_\phi(c|s_{<t},v)
+\]
+
+直接称为完整 FUDGE。
+
+应核查原论文使用的概率校正方式。对于标准未来属性判别引导，应重点检查其条件概率比值：
+
+\[
+P(y_t|s_{<t},c)
+\propto
+P_{\mathrm{LM}}(y_t|s_{<t})
+\frac{
+D_\phi(c|s_{<t},y_t)
+}{
+D_\phi(c|s_{<t})
+}
+\]
+
+实际实现以官方论文和代码为准。
+
+---
+
+## C2. 首先确认生成模型是否适合作为 FUDGE 基础模型
+
+这是一个特别重要的问题。
+
+MatterGPT 本身已经是属性条件生成模型。
+
+如果在已经输入形成能条件的 MatterGPT 上，再增加同一个形成能目标的 FUDGE 判别器，可能造成条件信息重复计算。
+
+因此先审计已有 Checkpoint：
+
+- P14 原始 MatterGPT。
+- P17 M1。
+- P27 Stage 1 无条件预训练 Checkpoint。
+- P27 T0。
+- P27 T1。
+- P27 T2。
+- P27 T3。
+
+### 优先方案
+
+如果 P27 Stage 1 无条件预训练 Checkpoint 存在，并且可以正常生成合法 SLICES：
+
+优先使用它作为 FUDGE 的基础生成模型。
+
+这样：
+
+\[
+P_{\mathrm{LM}}(S)
+\]
+
+负责生成通用 SLICES 序列。
+
+FUDGE Discriminator：
+
+\[
+D_\phi(E_f|S_{<t})
+\]
+
+负责引导形成能目标。
+
+### 备选方案
+
+如果无条件模型无法生成有效 SLICES：
+
+可以研究已有条件 MatterGPT 上的残差引导。
+
+但必须验证是否存在条件重复计算。
+
+不能直接将原始条件概率与同一个条件的判别器概率相乘，而不检查概率校正。
+
+如果无法解决重复条件问题，标记 BLOCKED。
+
+不得为了完成 FUDGE 实验而随意选择不合适的 Checkpoint。
+
+---
+
+## C3. 训练 Future Discriminator
+
+目标：
+
+给定一个 SLICES 前缀，预测最终完整晶体的形成能分布。
+
+\[
+D_\phi(E_f|S_{<t})
+\]
+
+### 数据构造
+
+对于每个形成能训练结构，生成多个前缀：
+
+- 25%。
+- 50%。
+- 75%。
+- 90%。
+
+每个前缀对应同一个完整晶体的形成能标签。
+
+例如：
+
+```text
+完整 SLICES
+     │
+     ├── Prefix 25% → Formation Energy
+     ├── Prefix 50% → Formation Energy
+     ├── Prefix 75% → Formation Energy
+     └── Prefix 90% → Formation Energy
+```
+
+必须保证：
+
+- 前缀中不包含未来 Token。
+- 不使用完整晶体图作为判别器输入。
+- 不使用未来生成信息。
+- 同一个 Crystal Group 的所有前缀只能属于一个数据集合。
+
+### 判别器架构
+
+优先尝试轻量模型：
+
+- GRU。
+- 小型 Transformer Encoder。
+- 冻结 MatterGPT Backbone + Regression Head。
+
+不需要直接训练大型判别模型。
+
+建议先用冻结预训练序列编码器提取前缀特征，再训练一个轻量属性预测头。
+
+### 输出形式
+
+优先研究连续分布预测：
+
+\[
+E_f|S_{<t}
+\sim
+\mathcal N(\mu_t,\sigma_t^2)
+\]
+
+也可以使用分位数回归或混合密度网络。
+
+但第一版只选择一种主要实现，不同时堆叠多个输出头。
+
+### 训练目标
+
+如果采用高斯分布：
+
+\[
+L_{\mathrm{disc}}
+=
+\frac12
+\left[
+\log\sigma_t^2+
+\frac{(E_f-\mu_t)^2}{\sigma_t^2}
+\right]
+\]
+
+检查不同 Prefix 长度下：
+
+- MAE。
+- NLL。
+- 区间覆盖率。
+- Calibration。
+- 不确定性变化。
+
+特别关注：
+
+Prefix 越长，属性预测是否变得更加可靠。
+
+### 必须设置的简单基线
+
+D0：仅元素计数。
+
+D1：元素计数 + 序列长度。
+
+D2：GRU Prefix Discriminator。
+
+D3：冻结 Transformer Prefix Discriminator。
+
+只有 D2 或 D3 明显优于简单特征基线，才继续 FUDGE。
+
+---
+
+## C4. 连续目标引导
+
+目标形成能使用已有正式评价协议中的目标窗口。
+
+对于目标区间：
+
+\[
+I=[E_{\min},E_{\max}]
+\]
+
+计算：
+
+\[
+D_\phi(I|s_{<t})
+=
+P(E_f\in I|s_{<t})
+\]
+
+生成时根据候选 Token 更新：
+
+\[
+s_{<t}\rightarrow s_{<t}+v
+\]
+
+计算每个候选 Token 对最终形成能目标概率的影响。
+
+采用经过校准的 FUDGE 概率引导。
+
+引导强度：
+
+\[
+\alpha\in\{0,0.5,1.0,2.0\}
+\]
+
+具体范围可以在验证集上调整。
+
+测试集不得参与选择引导强度。
+
+### 采样约束
+
+必须同时支持：
+
+- C0 原始采样。
+- C2 结构约束采样。
+
+C2 规则保持完全不变。
+
+不得把 FUDGE 额外施加的结构约束与 C2 的收益混在一起。
+
+### 对照实验
+
+F0：原始生成模型。
+
+F1：FUDGE 引导。
+
+F2：不同引导强度。
+
+F3：未经概率校正的简单 Logit Guidance。
+
+F4：只使用判别器进行候选重排序。
+
+F4 用于判断真正收益来自逐 Token 引导，还是仅仅来自生成后挑选。
+
+所有对照尽量使用相同的 Checkpoint、目标条件和 Sampling Seed。
+
+---
+
+# 五、P28-D：Diverse MBR 多样化候选选择
+
+## D1. 原始方法审计
+
+实际检查：
+
+https://github.com/CyberAgentAILab/diverse-mbr/
+
+重点研究：
+
+- Minimum Bayes Risk。
+- Expected Utility。
+- Candidate Distribution。
+- Diversity-aware Selection。
+- k-Medoids MBR。
+- Greedy Selection。
+- Candidate Budget。
+
+必须区分原始 DMBR、KMBR 与我们为材料生成设计的适配算法。
+
+不能把简单的 Top-k + 去重称为 MBR。
+
+## D2. 建立固定候选池
+
+对同一个目标形成能条件，使用同一个冻结 MatterGPT Checkpoint 生成候选。
+
+每个条件建议：
+
+\[
+K=128
+\]
+
+如果 128 条成本过高，先使用 64 条 Pilot。
+
+所有选择算法必须使用完全相同的候选池。
+
+每个候选保留：
+
+- Sample ID。
+- 原始 Token。
+- 首 EOS 截断后的 SLICES。
+- 模型 Log Probability。
+- C0 / C2 状态。
+- 结构解析状态。
+- CIF。
+- Structure Group ID。
+- 属性代理预测。
+- 属性预测不确定性。
+- 结构相似度特征。
+
+候选池必须独立生成一次并保存，所有 MBR 方法从同一候选池选择。
+
+## D3. 建立候选质量函数
+
+候选质量由以下部分构成：
+
+### 结构有效性
+
+无效结构不能与有效结构获得相同评分。
+
+### 属性匹配
+
+\[
+R_{\mathrm{prop}}(S_i)
+=
+-\frac{
+|\hat E_f(S_i)-E_f^{target}|
+}{\tau}
+\]
+
+### 预测不确定性
+
+\[
+R_{\mathrm{uncertainty}}(S_i)
+=
+-\sigma_i
+\]
+
+### 生成概率
+
+记录：
+
+\[
+\log P_\theta(S_i|c)
+\]
+
+但不能认为模型概率越高，材料性质一定越好。
+
+### 结构相似度
+
+使用标准化晶体结构的指纹或 StructureMatcher 结果。
+
+不能仅使用化学式相同就判断结构相同。
+
+## D4. 建立 MBR 风险函数
+
+对候选池：
+
+\[
+\mathcal Y=\{S_1,\ldots,S_K\}
+\]
+
+根据模型生成概率计算候选权重：
+
+\[
+w_j=
+\frac{
+\exp(\log P_\theta(S_j|c)/T)
+}{
+\sum_k\exp(\log P_\theta(S_k|c)/T)
+}
+\]
+
+设计材料生成适配的风险：
+
+\[
+R(S_i)
+=
+\lambda_pL_{\mathrm{property}}(S_i)
++
+\lambda_vL_{\mathrm{validity}}(S_i)
++
+\lambda_uL_{\mathrm{uncertainty}}(S_i)
++
+\lambda_d
+\sum_jw_j
+\operatorname{Sim}(S_i,S_j)
+\]
+
+其中：
+
+- 属性损失衡量目标属性误差。
+- 有效性损失惩罚不合理结构。
+- 不确定性损失惩罚不可靠预测。
+- 相似度风险惩罚与高概率候选过度相似的结构。
+
+这里是针对材料生成设计的 MBR 适配目标，不是原始 DMBR 的公式。
+
+需要单独分析每项权重的影响。
+
+## D5. 比较不同选择算法
+
+设置：
+
+| 方法 | 选择策略 |
+|---|---|
+| M0 | 随机选择 |
+| M1 | MatterGPT Log Probability 排序 |
+| M2 | 代理属性误差排序 |
+| M3 | Best-of-N |
+| M4 | Greedy Diversity Selection |
+| M5 | Diverse MBR |
+| M6 | k-Medoids MBR |
+| M7 | Uncertainty-aware Diverse MBR |
+
+每种方法从相同候选池选择相同数量的输出。
+
+建议分别输出：
+
+- Top 1。
+- Top 5。
+- Top 10。
+
+不能只评价单个最佳结构。
+
+## D6. 防止代理模型奖励投机
+
+这一点非常重要。
+
+用于候选选择的代理模型不能同时作为唯一最终评价模型。
+
+优先采用：
+
+- 独立训练的两个属性预测器。
+- 不同架构的预测器。
+- Ensemble 预测。
+- 独立留出结构评价。
+
+如果无法获得独立评价器：
+
+必须明确将结果标记为代理模型内部评价。
+
+不能宣称真实形成能命中率提高。
+
+如果预测器误差过大，停止基于属性奖励的 MBR，只保留结构有效性和多样性研究。
+
+---
+
+# 六、P28-E：FUDGE 与 MBR 的公平实验
+
+两种方法必须独立比较。
+
+### FUDGE
+
+主要比较：
+
+- 原始 MatterGPT。
+- FUDGE 引导 MatterGPT。
+- 不同引导强度。
+- 判别器直接重排序。
+
+### MBR
+
+主要比较：
+
+- 随机。
+- Log Probability。
+- Best-of-N。
+- Diverse MBR。
+- k-Medoids MBR。
+
+两种方法不能一开始组合。
+
+只有两者分别通过后，才研究：
+
+FUDGE 生成候选 + Diverse MBR 选择候选。
+
+### 统一评价
+
+所有方法必须报告：
+
+1. C0 合理结构率。
+2. C2 合理结构率。
+3. 合理且唯一结构数量。
+4. 形成能代理 MAE。
+5. 目标窗口命中率。
+6. 合理结构中的属性命中率。
+7. 结构多样性。
+8. 结构新颖性。
+9. 每分钟有效且唯一结构产出。
+10. 每个有效结构的总计算成本。
+
+所有模型使用相同的目标形成能条件、晶系条件、重构后端和结构匹配规则。
+
+不同算法的候选生成数量必须一致。
+
+对于 MBR，额外报告候选生成成本和选择成本。
+
+对于 FUDGE，额外报告判别器每 Token 评分耗时。
+
+---
+
+# 七、P28-F：执行顺序
+
+本阶段不进行大规模生成模型训练。
+
+按以下顺序：
+
+### 第一阶段：评价修复
+
+完成 P27 的 560 条 C0 首 EOS 重新评价。
+
+如果发现新的读出 Bug，先修复并单元测试。
+
+### 第二阶段：属性代理审计
+
+确认形成能预测器是否能够支持目标引导。
+
+如果代理模型不合格，FUDGE 和属性驱动 MBR 均标记 BLOCKED。
+
+### 第三阶段：FUDGE CPU Pilot
+
+完成：
+
+- 源码复现。
+- Checkpoint 兼容性。
+- Prefix Discriminator。
+- 条件概率校准。
+- 候选 Token 引导公式。
+- 小规模离线评分。
+
+### 第四阶段：MBR CPU Pilot
+
+使用固定候选池。
+
+完成：
+
+- 结构相似度矩阵。
+- 属性效用。
+- MBR 风险。
+- k-Medoids。
+- 多样性评价。
+
+### 第五阶段：单 Seed GPU Pilot
+
+只有 CPU 阶段通过后，才使用空闲 GPU。
+
+FUDGE 优先测试生成引导。
+
+MBR 不需要训练生成模型，可以直接使用已有候选池完成。
+
+### 第六阶段：独立决策
+
+分别判断：
+
+- FUDGE：GO / CONDITIONAL GO / STOP。
+- Diverse MBR：GO / CONDITIONAL GO / STOP。
+
+不要强行要求两个方向都通过。
+
+---
+
+# 八、明确放行标准
+
+## FUDGE GO
+
+必须满足：
+
+1. Prefix Discriminator 优于简单组成和长度基线。
+2. 不同前缀长度下预测具有合理校准。
+3. FUDGE 引导后，目标属性命中率出现可重复改善。
+4. 合理结构率没有不可接受的下降。
+5. 多样性没有明显下降。
+6. C0 和 C2 至少一个有明确收益，另一个没有严重退化。
+7. 增益不是来自增加候选数量。
+8. 计算开销具有实际价值。
+
+如果判别器预测不可靠，STOP。
+
+如果条件模型与 FUDGE 重复计算同一条件，不能直接采用，先解决概率校正问题。
+
+## Diverse MBR GO
+
+必须满足：
+
+1. 相同候选池下优于简单概率排序。
+2. 相同候选池下优于 Best-of-N。
+3. 能够改善 Top-k 输出的质量—多样性权衡。
+4. 属性代理不确定性得到控制。
+5. 结构去重和相似度评价可靠。
+6. 固定候选预算下具有实际收益。
+7. 不能仅通过降低结构质量换取多样性。
+
+如果 MBR 只优于随机选择，却不优于 Best-of-N，不放行。
+
+---
+
+# 九、P28 交付物
+
+建立：
+
+`experiments/P28_fudge_mbr/`
+
+生成：
+
+1. `reports/P28_P27_C0_readout_reaudit.md`
+2. `reports/P28_property_predictor_audit.md`
+3. `reports/P28_fudge_source_audit.md`
+4. `reports/P28_fudge_discriminator_results.md`
+5. `reports/P28_fudge_guidance_results.md`
+6. `reports/P28_mbr_source_audit.md`
+7. `reports/P28_candidate_pool_audit.md`
+8. `reports/P28_mbr_selection_results.md`
+9. `reports/P28_C0_C2_comparison.md`
+10. `reports/P28_algorithm_comparison.md`
+11. `reports/P28_decision.md`
+12. `reports/P28_experiment_summary.csv`
+
+最终必须明确回答：
+
+1. P27 的 C0 结果是否存在读出错误？
+2. 修复后 P27 的结论是否变化？
+3. 形成能代理模型是否具备可靠的引导能力？
+4. FUDGE 是否优于原始条件生成？
+5. FUDGE 是否优于简单候选重排序？
+6. Diverse MBR 是否优于 Best-of-N？
+7. Diverse MBR 是否真正改善质量与多样性的平衡？
+8. 两种方法的计算成本是否合理？
+9. 哪个方法值得进入三个 Seed 正式实验？
+10. 哪两个算法最适合成为毕业论文的计算机方向核心创新？
+
+---
+
+# 十、执行纪律
+
+本阶段：
+
+- 优先 CPU。
+- 允许必要的 GPU 推理。
+- 不重新训练 MatterGPT。
+- 不覆盖 P27 历史 Checkpoint。
+- 不修改 C0/C2 原始规则。
+- 不使用未经认证的 280,033 行旧 Alex 数据。
+- 不将代理预测标记为 DFT。
+- 不用同一个代理模型产生奖励并作为唯一最终评价依据。
+- 不将原始 FUDGE 或 DMBR 直接宣称为原创。
+- 不把 Top-k 去重冒充 MBR。
+- 不在判别器预测不可靠时启动 FUDGE 引导。
+- 不在候选池质量不足时启动 MBR 正式评价。
+
+如果任何一项前置条件失败，明确标记 BLOCKED 或 STOP。
+
+不得为了获得 GO 结果修改预注册指标。
+
+**本阶段最高优先级：先修复 C0 评价，再验证 FUDGE 的连续属性引导能力和 Diverse MBR 的候选选择能力。两个方向必须独立证明收益。**
+
+现在开始执行 P28。

@@ -1,0 +1,29 @@
+{
+  "A": {
+    "status": "STOP",
+    "gates": {
+      "structure": true,
+      "all_seeds": true,
+      "all_tasks": true,
+      "throughput": true,
+      "diversity": false,
+      "exact_mask": true,
+      "workers_no_change": true
+    }
+  },
+  "B": {
+    "status": "STOP",
+    "gates": {
+      "better_random": false,
+      "better_length": false,
+      "pooled_both": false,
+      "hard": false,
+      "sequence": true,
+      "premature": false,
+      "C2": false,
+      "diversity": true
+    }
+  },
+  "joint_executed": false,
+  "gpu_hours_successful": 0.31331920885856057
+}

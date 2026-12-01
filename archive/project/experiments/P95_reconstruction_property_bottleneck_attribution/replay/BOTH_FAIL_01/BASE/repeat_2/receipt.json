@@ -1,0 +1,118 @@
+{
+  "status": "RECONSTRUCTION_FAIL",
+  "generation_row": "P92:9201:test:MLE-u2000:0221",
+  "parser_sha256": "32e4abeaf983b8672c3e3592ec1d9049820b9c1275c8169ff1620384796857fd",
+  "original_recon_rng": 1907013157,
+  "input_sha256": "8737356d190d9664098168482e92864b715231be4ba167f6105370229593723e",
+  "repeat_folder": "@PROJECT_ROOT@/experiments/P95_reconstruction_property_bottleneck_attribution/replay/BOTH_FAIL_01/BASE/repeat_2",
+  "P0_evaluation": "DISABLED_AFTER_GEOMETRY",
+  "internal_phases": [
+    {
+      "stage": "from_SLICES",
+      "outcome": "PASS",
+      "seconds": 0.004305308684706688
+    },
+    {
+      "stage": "from_SLICES",
+      "outcome": "PASS",
+      "seconds": 0.0025108507834374905
+    },
+    {
+      "stage": "native_check",
+      "outcome": "PASS",
+      "seconds": 0.13437930680811405
+    },
+    {
+      "stage": "from_SLICES",
+      "outcome": "PASS",
+      "seconds": 0.003089296165853739
+    },
+    {
+      "stage": "simple_cycle_basis",
+      "outcome": "PASS",
+      "seconds": 0.008753754198551178
+    },
+    {
+      "stage": "get_lattice_basis",
+      "outcome": "PASS",
+      "seconds": 0.11308730486780405
+    },
+    {
+      "stage": "get_cocycle_basis",
+      "outcome": "PASS",
+      "seconds": 0.0047606793232262135
+    },
+    {
+      "stage": "get_inner_p_target",
+      "outcome": "PASS",
+      "seconds": 2.578015479259193
+    },
+    {
+      "stage": "get_metric_tensor",
+      "outcome": "PASS",
+      "seconds": 0.04074891470372677
+    },
+    {
+      "stage": "lattice_arcs",
+      "outcome": "EXCEPTION",
+      "error": "ValueError('shapes (97,97) and (98,3) not aligned: 97 (dim 1) != 98 (dim 0)')",
+      "seconds": 0.00041263503953814507
+    },
+    {
+      "stage": "to_structures",
+      "outcome": "EXCEPTION",
+      "error": "ValueError('shapes (97,97) and (98,3) not aligned: 97 (dim 1) != 98 (dim 0)')",
+      "seconds": 2.7471949248574674
+    }
+  ],
+  "native_certificate": true,
+  "native_lattice_basis_status": 1,
+  "matrix": {
+    "A_shape": [
+      97,
+      97
+    ],
+    "rhs_shape": [
+      98,
+      3
+    ],
+    "corrected_rhs_shape": [
+      97,
+      3
+    ],
+    "matrix_sha": "d15b28d1c0999219edcc5e63d3082ee8d1de202e37807bc0bcfe1a8f9ee4747c",
+    "same_shape_as_original": false,
+    "rank": 97,
+    "condition": 7.5719629129905295,
+    "FP32": {
+      "status": "PASS",
+      "relative_residual": 3.656648183299935e-08
+    },
+    "FP64": {
+      "status": "PASS",
+      "relative_residual": 9.187722918352335e-16
+    },
+    "max_abs_arc_difference": 5.8516751666459754e-08
+  },
+  "cif_sha256": null,
+  "cif_file": null,
+  "reasonable": false,
+  "relax_converged": null,
+  "full_cif": false,
+  "geometry": {
+    "minimum_periodic_distance_A": null,
+    "volume_per_atom_A3": null,
+    "lattice_condition": null,
+    "collision": null
+  },
+  "error": "ValueError('shapes (97,97) and (98,3) not aligned: 97 (dim 1) != 98 (dim 0)')",
+  "traceback": "Traceback (most recent call last):\n  File \"@PROJECT_ROOT@/scripts/evaluate.py\", line 90, in calculate\n    stages,energy=DECODER.to_structures()\n  File \"@PROJECT_ROOT@/experiments/P95_reconstruction_property_bottleneck_attribution/src/replay95.py\", line 141, in to\n    try: return self.span(\"to_structures\",old_to,*x,**kw)\n  File \"@PROJECT_ROOT@/experiments/P95_reconstruction_property_bottleneck_attribution/src/replay95.py\", line 110, in span\n    out=fn(*args,**kwargs)\n  File \"@PROJECT_ROOT@/repositories/SLICES-v4.0.2/src/slices/core.py\", line 1827, in to_structures\n    arc_coord_std=net.lattice_arcs\n  File \"@PROJECT_ROOT@/experiments/P95_reconstruction_property_bottleneck_attribution/src/replay95.py\", line 160, in lattice\n    if self.active:return self.span(\"lattice_arcs\",fn,n)\n  File \"@PROJECT_ROOT@/experiments/P95_reconstruction_property_bottleneck_attribution/src/replay95.py\", line 110, in span\n    out=fn(*args,**kwargs)\n  File \"@PROJECT_ROOT@/repositories/SLICES-v4.0.2/src/slices/tobascco_net.py\", line 969, in lattice_arcs\n    return np.dot(self.cycle_cocycle_I, self.periodic_rep)\nValueError: shapes (97,97) and (98,3) not aligned: 97 (dim 1) != 98 (dim 0)\n",
+  "worker_log": "@PROJECT_ROOT@/experiments/P95_reconstruction_property_bottleneck_attribution/replay/BOTH_FAIL_01/BASE/repeat_2/worker_logs/0221.log",
+  "python_cpu_s": 2.893629479000005,
+  "worker_wall_s": 2.930617114994675,
+  "P75": {
+    "status": "PARAMETERIZED_RECONSTRUCTION",
+    "relative_translation_dof": 3,
+    "unique_CIF": false
+  }
+}

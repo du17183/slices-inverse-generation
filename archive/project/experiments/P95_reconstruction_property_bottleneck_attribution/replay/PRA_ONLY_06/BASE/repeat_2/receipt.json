@@ -1,0 +1,83 @@
+{
+  "status": "RECONSTRUCTION_FAIL",
+  "generation_row": "P93:9301:test:MLE-u2000:0467",
+  "parser_sha256": "c0001abd9d1392cf95fd1e5f0cd787c164c09b22e54334c0737b83b49e1858ac",
+  "original_recon_rng": 3845797673,
+  "input_sha256": "130d8033fdef5cdefea7f4af9a2357ee1b9bf96e5650f289a8499cd5a7e77762",
+  "repeat_folder": "@PROJECT_ROOT@/experiments/P95_reconstruction_property_bottleneck_attribution/replay/PRA_ONLY_06/BASE/repeat_2",
+  "P0_evaluation": "DISABLED_AFTER_GEOMETRY",
+  "internal_phases": [
+    {
+      "stage": "from_SLICES",
+      "outcome": "PASS",
+      "seconds": 0.004646580666303635
+    },
+    {
+      "stage": "from_SLICES",
+      "outcome": "PASS",
+      "seconds": 0.0035006869584321976
+    },
+    {
+      "stage": "native_check",
+      "outcome": "PASS",
+      "seconds": 0.11162279034033418
+    },
+    {
+      "stage": "from_SLICES",
+      "outcome": "PASS",
+      "seconds": 0.004013014957308769
+    },
+    {
+      "stage": "simple_cycle_basis",
+      "outcome": "PASS",
+      "seconds": 0.009006961714476347
+    },
+    {
+      "stage": "get_lattice_basis",
+      "outcome": "PASS",
+      "seconds": 0.08918985724449158
+    },
+    {
+      "stage": "get_cocycle_basis",
+      "outcome": "PASS",
+      "seconds": 0.007030422333627939
+    },
+    {
+      "stage": "get_inner_p_target",
+      "outcome": "PASS",
+      "seconds": 5.076178399845958
+    },
+    {
+      "stage": "to_structures",
+      "outcome": "EXCEPTION",
+      "error": "TypeError('cannot unpack non-iterable NoneType object')",
+      "seconds": 5.182059281039983
+    }
+  ],
+  "native_certificate": true,
+  "native_lattice_basis_status": 1,
+  "matrix": {
+    "status": "NOT AVAILABLE"
+  },
+  "cif_sha256": null,
+  "cif_file": null,
+  "reasonable": false,
+  "relax_converged": null,
+  "full_cif": false,
+  "geometry": {
+    "minimum_periodic_distance_A": null,
+    "volume_per_atom_A3": null,
+    "lattice_condition": null,
+    "collision": null
+  },
+  "error": "TypeError('cannot unpack non-iterable NoneType object')",
+  "traceback": "Traceback (most recent call last):\n  File \"@PROJECT_ROOT@/scripts/evaluate.py\", line 90, in calculate\n    stages,energy=DECODER.to_structures()\n  File \"@PROJECT_ROOT@/experiments/P95_reconstruction_property_bottleneck_attribution/src/replay95.py\", line 141, in to\n    try: return self.span(\"to_structures\",old_to,*x,**kw)\n  File \"@PROJECT_ROOT@/experiments/P95_reconstruction_property_bottleneck_attribution/src/replay95.py\", line 110, in span\n    out=fn(*args,**kwargs)\n  File \"@PROJECT_ROOT@/repositories/SLICES-v4.0.2/src/slices/core.py\", line 1816, in to_structures\n    inner_p_target, colattice_inds, colattice_weights = self.get_inner_p_target(bond_scaling)\nTypeError: cannot unpack non-iterable NoneType object\n",
+  "worker_log": "@PROJECT_ROOT@/experiments/P95_reconstruction_property_bottleneck_attribution/replay/PRA_ONLY_06/BASE/repeat_2/worker_logs/0467.log",
+  "python_cpu_s": 5.303758991000002,
+  "worker_wall_s": 5.324252047110349,
+  "P75": {
+    "status": "PARAMETERIZED_RECONSTRUCTION",
+    "relative_translation_dof": 6,
+    "unique_CIF": false
+  }
+}

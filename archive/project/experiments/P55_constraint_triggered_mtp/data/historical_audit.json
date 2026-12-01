@@ -1,0 +1,199 @@
+{
+  "source_files": 150,
+  "p46_sealed_input_matches": 116,
+  "common_backbone": "ec952a4de9e207b4686e3ae16f195243f64dc3b0f88ebe1108aa63aaa8f5230e",
+  "design": {
+    "split_sizes": [
+      1847,
+      238,
+      238
+    ],
+    "schedules": {
+      "42": {
+        "sha": "4edbc82c09e1132ce11ef6f06e231d85768cdf52b530e0100fe66b75a0fdf217",
+        "effective_input_tokens": 9266069,
+        "future_labels_k2": 9202069
+      },
+      "43": {
+        "sha": "45184ba2e3ccf6f3de9287eef940bd292ae860b4b78cb349a1c7effcc23d82be",
+        "effective_input_tokens": 9269183,
+        "future_labels_k2": 9205183
+      },
+      "44": {
+        "sha": "fd608de18b630f2af07256b572ebe63636d4465cb4034960097034ce8000a805",
+        "effective_input_tokens": 9266706,
+        "future_labels_k2": 9202706
+      }
+    },
+    "roster_sha": "7794a88eff2dfc5f26479b50976b76fac2875c3d3c9ce5783e8bc6d3720b170f",
+    "order_sha": "48c97d22917f5c11b914560a056d1dff0343f494a1f12604731f915e5261bd4a"
+  },
+  "plan": {
+    "seeds": [
+      42,
+      43,
+      44
+    ],
+    "arms": [
+      "M0",
+      "M1",
+      "M2",
+      "M3"
+    ],
+    "auxiliary_arm": "M3T",
+    "updates": 2000,
+    "milestones": [
+      500,
+      1000,
+      2000
+    ],
+    "smoke_updates": 24,
+    "batch": 32,
+    "lr": 0.0001,
+    "betas": [
+      0.9,
+      0.95
+    ],
+    "weight_decay": 0.1,
+    "gradient_clip": 1.0,
+    "gen_count": 500,
+    "gen_batch": 20,
+    "requests_per_group": 10,
+    "timing_blocks": 3,
+    "timing_requests": 100,
+    "cpu_workers": 24,
+    "cpu_core_offset": 12,
+    "gpu_cap_s": 10800,
+    "target": -1.0,
+    "proxy_window": 0.35,
+    "long_tokens": 240,
+    "bootstrap": 5000,
+    "geo_bootstrap": 3000,
+    "c2_min_pp": 5.0,
+    "harm_pp": -5.0,
+    "geometry_min_ratio": 0.9,
+    "proxy_margin": 0.05,
+    "proxy_min_coverage": 0.9,
+    "throughput_min_ratio": 0.9,
+    "geo_cluster_at": 0.1,
+    "fingerprint_cutoffs": [
+      0.1,
+      0.3
+    ],
+    "bootstrap_seed": 460042,
+    "generation_policy_seed": 461625,
+    "tape_seed_label": "SLICES-P46-v1"
+  },
+  "weights": {
+    "42": {
+      "M1": {
+        "seed": 42,
+        "arm": "M1",
+        "model_sha": "8fe1aac809b2990b5c3f6b685f1273e26d44f30207d9f5be6a364012cb7f3f58",
+        "init_sha": "ec952a4de9e207b4686e3ae16f195243f64dc3b0f88ebe1108aa63aaa8f5230e",
+        "order_sha": "4edbc82c09e1132ce11ef6f06e231d85768cdf52b530e0100fe66b75a0fdf217",
+        "model_path": "experiments/P46_mtp_k2_replication/runs/seed_42/M1/step_2000/model.pt",
+        "NTP_tokens": 9266069,
+        "H2_tokens": 0,
+        "steps": 2000,
+        "batch": 32,
+        "lr": 0.0001,
+        "initial_nll": 1.1330899852699965,
+        "parameters": 51370496,
+        "training_rng": 45042,
+        "aux_rng": null
+      },
+      "M3": {
+        "seed": 42,
+        "arm": "M3",
+        "model_sha": "255ba6b7ba3f53b73b5db9fbc19ef11fea4a2b3b129eef31a4ddbae8d65cd22c",
+        "init_sha": "ec952a4de9e207b4686e3ae16f195243f64dc3b0f88ebe1108aa63aaa8f5230e",
+        "order_sha": "4edbc82c09e1132ce11ef6f06e231d85768cdf52b530e0100fe66b75a0fdf217",
+        "model_path": "experiments/P46_mtp_k2_replication/runs/seed_42/M3/step_2000/model.pt",
+        "NTP_tokens": 9266069,
+        "H2_tokens": 9202069,
+        "steps": 2000,
+        "batch": 32,
+        "lr": 0.0001,
+        "initial_nll": 1.1330899852699965,
+        "parameters": 54522880,
+        "training_rng": 45042,
+        "aux_rng": 450423
+      }
+    },
+    "43": {
+      "M1": {
+        "seed": 43,
+        "arm": "M1",
+        "model_sha": "d091b5a2a4465ae6e4da1173d1a55ebb53f695b53790d7f9ccd6d12103a0dbf3",
+        "init_sha": "ec952a4de9e207b4686e3ae16f195243f64dc3b0f88ebe1108aa63aaa8f5230e",
+        "order_sha": "45184ba2e3ccf6f3de9287eef940bd292ae860b4b78cb349a1c7effcc23d82be",
+        "model_path": "experiments/P46_mtp_k2_replication/runs/seed_43/M1/step_2000/model.pt",
+        "NTP_tokens": 9269183,
+        "H2_tokens": 0,
+        "steps": 2000,
+        "batch": 32,
+        "lr": 0.0001,
+        "initial_nll": 1.1330899852699965,
+        "parameters": 51370496,
+        "training_rng": 46051,
+        "aux_rng": null
+      },
+      "M3": {
+        "seed": 43,
+        "arm": "M3",
+        "model_sha": "3548f8ae98f80abb353a995e05cddfa3c9063fe336486cc2159fc0a7287b67f8",
+        "init_sha": "ec952a4de9e207b4686e3ae16f195243f64dc3b0f88ebe1108aa63aaa8f5230e",
+        "order_sha": "45184ba2e3ccf6f3de9287eef940bd292ae860b4b78cb349a1c7effcc23d82be",
+        "model_path": "experiments/P46_mtp_k2_replication/runs/seed_43/M3/step_2000/model.pt",
+        "NTP_tokens": 9269183,
+        "H2_tokens": 9205183,
+        "steps": 2000,
+        "batch": 32,
+        "lr": 0.0001,
+        "initial_nll": 1.1330899852699965,
+        "parameters": 54522880,
+        "training_rng": 46051,
+        "aux_rng": 451432
+      }
+    },
+    "44": {
+      "M1": {
+        "seed": 44,
+        "arm": "M1",
+        "model_sha": "ffb016a7114f82f7ffa1ebc8a20835bb4c2a7ab755ae98d54e4625e716e09d7f",
+        "init_sha": "ec952a4de9e207b4686e3ae16f195243f64dc3b0f88ebe1108aa63aaa8f5230e",
+        "order_sha": "fd608de18b630f2af07256b572ebe63636d4465cb4034960097034ce8000a805",
+        "model_path": "experiments/P46_mtp_k2_replication/runs/seed_44/M1/step_2000/model.pt",
+        "NTP_tokens": 9266706,
+        "H2_tokens": 0,
+        "steps": 2000,
+        "batch": 32,
+        "lr": 0.0001,
+        "initial_nll": 1.1330899852699965,
+        "parameters": 51370496,
+        "training_rng": 47060,
+        "aux_rng": null
+      },
+      "M3": {
+        "seed": 44,
+        "arm": "M3",
+        "model_sha": "cbba403cc4670aa67b4ebeec74da91de6de38a9820faed4baf29d7b47c2c0659",
+        "init_sha": "ec952a4de9e207b4686e3ae16f195243f64dc3b0f88ebe1108aa63aaa8f5230e",
+        "order_sha": "fd608de18b630f2af07256b572ebe63636d4465cb4034960097034ce8000a805",
+        "model_path": "experiments/P46_mtp_k2_replication/runs/seed_44/M3/step_2000/model.pt",
+        "NTP_tokens": 9266706,
+        "H2_tokens": 9202706,
+        "steps": 2000,
+        "batch": 32,
+        "lr": 0.0001,
+        "initial_nll": 1.1330899852699965,
+        "parameters": 54522880,
+        "training_rng": 47060,
+        "aux_rng": 452441
+      }
+    }
+  },
+  "historical_position_data": "B",
+  "searched": "P46 runs, generation samples, validation, and P47 A_train/A_val observations; P47 uses M0 only and one historical K2; no matched full logits"
+}

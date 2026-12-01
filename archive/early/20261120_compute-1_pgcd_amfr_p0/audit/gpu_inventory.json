@@ -1,0 +1,35 @@
+{
+  "preflight": "2026-11-20T23:50:43+08:00",
+  "records": [
+    {
+      "index": 3,
+      "uuid": "GPU-REDACTED",
+      "pci": "00000000:67:03.0",
+      "name": "NVIDIA H20",
+      "memory_used": "0 MiB",
+      "memory_total": "97871 MiB",
+      "utilization": "0 %",
+      "power": "73.96 W",
+      "mode": "Exclusive_Process",
+      "active_processes": []
+    },
+    {
+      "index": 4,
+      "uuid": "GPU-REDACTED",
+      "pci": "00000000:69:02.0",
+      "name": "NVIDIA H20",
+      "memory_used": "0 MiB",
+      "memory_total": "97871 MiB",
+      "utilization": "0 %",
+      "power": "74.68 W",
+      "mode": "Exclusive_Process",
+      "active_processes": []
+    }
+  ],
+  "assignments": {
+    "3": "PGCD",
+    "4": "AMFR"
+  },
+  "process_mapping": "CUDA_DEVICE_ORDER=PCI_BUS_ID, CUDA_VISIBLE_DEVICES=3 or 4; one logical cuda:0",
+  "raw": "gpu_host_preflight.txt"
+}

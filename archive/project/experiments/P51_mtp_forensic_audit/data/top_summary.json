@@ -1,0 +1,169 @@
+{
+  "runs": {
+    "A_train": {
+      "rows": 1847,
+      "labels": 267455,
+      "stats": {
+        "finite_items": 5294456,
+        "finite_tied_items": 1910147,
+        "tied_pairs": 1048858,
+        "strict_pairs": 58642320,
+        "rank_levels_sum": 4308121,
+        "absent": 43649809,
+        "natural_absent_pairs": 3548979443,
+        "positions": 267455,
+        "real_true_top_ties_fp32": 0,
+        "fp16_top_ties": 251575,
+        "kendall_tau_b_finite_pooled": 0.9910168091801147
+      },
+      "metric": {
+        "fp32_v2_max_abs": 1.1920928955078125e-07,
+        "nearest5_den": 1318104,
+        "entropy0": 241731.76169828817,
+        "nearest5_n0": 1290917,
+        "recall5_n0": 1318104,
+        "nearest_prob0": 131522.9252241552,
+        "top1_vocab_first0": 160297,
+        "entropy1": 238153.77499176943,
+        "nearest5_n1": 1318104,
+        "recall5_n1": 1318104,
+        "nearest_prob1": 178523.51049888134,
+        "top1_vocab_first1": 267455,
+        "entropy2": 238153.7754835073,
+        "nearest5_n2": 1318104,
+        "recall5_n2": 1318104,
+        "nearest_prob2": 178523.5114415288,
+        "top1_vocab_first2": 267455,
+        "tv_sum": 57025.514690280215,
+        "random_tie_exact_top1": 141667.5
+      },
+      "roles": {
+        "ALL": {
+          "positions": 267455,
+          "top_tied": 251575,
+          "two_or_more": 265608,
+          "absent_top_count": 0
+        },
+        "HEADER": {
+          "positions": 17832,
+          "top_tied": 17832,
+          "two_or_more": 17832,
+          "absent_top_count": 0
+        },
+        "NODE": {
+          "positions": 18942,
+          "top_tied": 5581,
+          "two_or_more": 18942,
+          "absent_top_count": 0
+        },
+        "U": {
+          "positions": 76278,
+          "top_tied": 75606,
+          "two_or_more": 76278,
+          "absent_top_count": 0
+        },
+        "V": {
+          "positions": 76278,
+          "top_tied": 76278,
+          "two_or_more": 76278,
+          "absent_top_count": 0
+        },
+        "PERIOD": {
+          "positions": 76278,
+          "top_tied": 76278,
+          "two_or_more": 76278,
+          "absent_top_count": 0
+        },
+        "EOS": {
+          "positions": 1847,
+          "top_tied": 0,
+          "two_or_more": 0,
+          "absent_top_count": 0
+        }
+      }
+    },
+    "A_val": {
+      "rows": 238,
+      "labels": 34152,
+      "stats": {
+        "finite_items": 678793,
+        "finite_tied_items": 250328,
+        "tied_pairs": 137992,
+        "strict_pairs": 7551042,
+        "rank_levels_sum": 549353,
+        "absent": 5571023,
+        "natural_absent_pairs": 452743972,
+        "positions": 34152,
+        "real_true_top_ties_fp32": 0,
+        "fp16_top_ties": 31949,
+        "kendall_tau_b_finite_pooled": 0.9908205872099946
+      },
+      "metric": {
+        "fp32_v2_max_abs": 1.1920928955078125e-07,
+        "nearest5_den": 168272,
+        "entropy0": 30744.8182089479,
+        "nearest5_n0": 164715,
+        "recall5_n0": 168272,
+        "nearest_prob0": 16879.62454506755,
+        "top1_vocab_first0": 20345,
+        "entropy1": 30300.405456614215,
+        "nearest5_n1": 168272,
+        "recall5_n1": 168272,
+        "nearest_prob1": 22846.151450693607,
+        "top1_vocab_first1": 34152,
+        "entropy2": 30300.405516272207,
+        "nearest5_n2": 168272,
+        "recall5_n2": 168272,
+        "nearest_prob2": 22846.151560246944,
+        "top1_vocab_first2": 34152,
+        "tv_sum": 7244.060701016974,
+        "random_tie_exact_top1": 18177.5
+      },
+      "roles": {
+        "ALL": {
+          "positions": 34152,
+          "top_tied": 31949,
+          "two_or_more": 33914,
+          "absent_top_count": 0
+        },
+        "HEADER": {
+          "positions": 2258,
+          "top_tied": 2258,
+          "two_or_more": 2258,
+          "absent_top_count": 0
+        },
+        "NODE": {
+          "positions": 2577,
+          "top_tied": 721,
+          "two_or_more": 2577,
+          "absent_top_count": 0
+        },
+        "U": {
+          "positions": 9693,
+          "top_tied": 9584,
+          "two_or_more": 9693,
+          "absent_top_count": 0
+        },
+        "V": {
+          "positions": 9693,
+          "top_tied": 9693,
+          "two_or_more": 9693,
+          "absent_top_count": 0
+        },
+        "PERIOD": {
+          "positions": 9693,
+          "top_tied": 9693,
+          "two_or_more": 9693,
+          "absent_top_count": 0
+        },
+        "EOS": {
+          "positions": 238,
+          "top_tied": 0,
+          "two_or_more": 0,
+          "absent_top_count": 0
+        }
+      }
+    }
+  },
+  "edge_cases_pass": 13
+}

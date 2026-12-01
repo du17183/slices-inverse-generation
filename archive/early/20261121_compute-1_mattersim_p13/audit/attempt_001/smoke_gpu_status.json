@@ -1,0 +1,5 @@
+{
+  "status": "STOP",
+  "error": "RuntimeError('Error(s) in loading state_dict for M3Gnet:\\n\\tMissing key(s) in state_dict: \"sbf.coef\". ')",
+  "traceback": "Traceback (most recent call last):\n  File \"@EARLY_EXPERIMENTS_ROOT@/20261121_compute-1_mattersim_p13/src/paired_evaluation.py\", line 334, in main\n    smoke(arm,plan,lock,monitor)\n  File \"@EARLY_EXPERIMENTS_ROOT@/20261121_compute-1_mattersim_p13/src/paired_evaluation.py\", line 245, in smoke\n    calc,identity=load_arm(arm,lock)\n  File \"@EARLY_EXPERIMENTS_ROOT@/20261121_compute-1_mattersim_p13/src/paired_evaluation.py\", line 235, in load_arm\n    calc,identity=make_calculator(rec[\"path\"],rec[\"sha256\"],\"cuda:0\")\n  File \"@EARLY_EXPERIMENTS_ROOT@/20261121_compute-1_mattersim_p13/src/mattersim_evaluator.py\", line 23, in make_calculator\n    checked = potential.model.load_state_dict(checkpoint[\"model\"], strict=True)\n  File \"@WORKSPACE@/alm/.venv/lib/python3.10/site-packages/torch/nn/modules/module.py\", line 2629, in load_state_dict\n    raise RuntimeError(\nRuntimeError: Error(s) in loading state_dict for M3Gnet:\n\tMissing key(s) in state_dict: \"sbf.coef\". \n"
+}

@@ -1,0 +1,285 @@
+{
+  "n_all": 3180,
+  "n_c0": 1260,
+  "source_counts": {
+    "P14:C0": {
+      "REASONABLE": 318,
+      "EARLY_EOS_UNCOVERED": 269,
+      "OTHER_PARSE": 140,
+      "GEOMETRY_FAIL": 4,
+      "OTHER_NATIVE_GRAPH": 11,
+      "ABOVE_NODE_CAP": 156,
+      "RECONSTRUCTION_FAIL": 2
+    },
+    "P15:C0": {
+      "EARLY_EOS_UNCOVERED": 21,
+      "ABOVE_NODE_CAP": 8,
+      "REASONABLE": 17,
+      "OTHER_PARSE": 13,
+      "OTHER_NATIVE_GRAPH": 1
+    },
+    "P15:E1": {
+      "ABOVE_NODE_CAP": 19,
+      "EARLY_EOS_UNCOVERED": 21,
+      "REASONABLE": 5,
+      "OTHER_PARSE": 12,
+      "OTHER_NATIVE_GRAPH": 3
+    },
+    "P15:E2": {
+      "EARLY_EOS_UNCOVERED": 21,
+      "ABOVE_NODE_CAP": 18,
+      "REASONABLE": 16,
+      "OTHER_PARSE": 1,
+      "OTHER_NATIVE_GRAPH": 3,
+      "GEOMETRY_FAIL": 1
+    },
+    "P15:E3": {
+      "EARLY_EOS_UNCOVERED": 19,
+      "REASONABLE": 19,
+      "ABOVE_NODE_CAP": 6,
+      "OTHER_PARSE": 14,
+      "RECONSTRUCTION_FAIL": 1,
+      "OTHER_NATIVE_GRAPH": 1
+    },
+    "P15:E4": {
+      "EARLY_EOS_UNCOVERED": 21,
+      "ABOVE_NODE_CAP": 14,
+      "REASONABLE": 16,
+      "OTHER_PARSE": 5,
+      "OTHER_NATIVE_GRAPH": 4
+    },
+    "P15:C1": {
+      "OTHER_PARSE": 26,
+      "REASONABLE": 24,
+      "ABOVE_NODE_CAP": 8,
+      "RECONSTRUCTION_FAIL": 1,
+      "OTHER_NATIVE_GRAPH": 1
+    },
+    "P15:C2": {
+      "REASONABLE": 50,
+      "RECONSTRUCTION_FAIL": 7,
+      "OTHER_NATIVE_GRAPH": 3
+    },
+    "P15:C3": {
+      "REASONABLE": 53,
+      "RECONSTRUCTION_FAIL": 7
+    },
+    "P16:C0": {
+      "REASONABLE": 101,
+      "EARLY_EOS_UNCOVERED": 91,
+      "ABOVE_NODE_CAP": 45,
+      "OTHER_PARSE": 56,
+      "RECONSTRUCTION_FAIL": 3,
+      "OTHER_NATIVE_GRAPH": 3,
+      "GEOMETRY_FAIL": 1
+    },
+    "P16:C1": {
+      "REASONABLE": 144,
+      "RECONSTRUCTION_FAIL": 5,
+      "ABOVE_NODE_CAP": 45,
+      "OTHER_PARSE": 100,
+      "OTHER_NATIVE_GRAPH": 5,
+      "GEOMETRY_FAIL": 1
+    },
+    "P16:N1": {
+      "REASONABLE": 110,
+      "EARLY_EOS_UNCOVERED": 118,
+      "OTHER_PARSE": 64,
+      "RECONSTRUCTION_FAIL": 3,
+      "OTHER_NATIVE_GRAPH": 4,
+      "GEOMETRY_FAIL": 1
+    },
+    "P16:N2": {
+      "REASONABLE": 156,
+      "RECONSTRUCTION_FAIL": 6,
+      "OTHER_PARSE": 130,
+      "OTHER_NATIVE_GRAPH": 7,
+      "GEOMETRY_FAIL": 1
+    },
+    "P16:C2": {
+      "REASONABLE": 244,
+      "RECONSTRUCTION_FAIL": 44,
+      "OTHER_NATIVE_GRAPH": 11,
+      "GEOMETRY_FAIL": 1
+    },
+    "P16:C3": {
+      "REASONABLE": 253,
+      "RECONSTRUCTION_FAIL": 46,
+      "GEOMETRY_FAIL": 1
+    }
+  },
+  "prefix_coverage": {
+    "20": {
+      "n": 1259,
+      "out_of": 1260,
+      "failure": 823,
+      "per_stage": {
+        "P14": 899,
+        "P15": 60,
+        "P16": 300
+      }
+    },
+    "40": {
+      "n": 1249,
+      "out_of": 1260,
+      "failure": 817,
+      "per_stage": {
+        "P14": 891,
+        "P15": 59,
+        "P16": 299
+      }
+    },
+    "60": {
+      "n": 1221,
+      "out_of": 1260,
+      "failure": 794,
+      "per_stage": {
+        "P14": 875,
+        "P15": 58,
+        "P16": 288
+      }
+    }
+  },
+  "primary_step": 40,
+  "replay_overlap": {
+    "tally": {
+      "P14:C0": 900,
+      "P15:C0": 60,
+      "P15:E1": 60,
+      "P15:E2": 60,
+      "P15:E3": 60,
+      "P15:E4": 60,
+      "P15:C1": 60,
+      "P15:C2": 60,
+      "P15:C3": 60,
+      "P16:C0": 300,
+      "P16:C1": 300,
+      "P16:N1": 300,
+      "P16:N2": 300,
+      "P16:C2": 300,
+      "P16:C3": 300
+    },
+    "p15_audit_rows_linked_to_p14": 900,
+    "text_hash_cross_request_collisions": 25
+  },
+  "fixed_properties_within_task": true,
+  "metrics": {
+    "unreasonable": {
+      "n": 1249,
+      "cases": 817,
+      "auc": {
+        "P0": 0.7175727594179246,
+        "P1": 0.8468793916315336,
+        "P2": 0.8640478376172991
+      },
+      "contrast": {
+        "point": 0.14647507819937444,
+        "ci95": [
+          0.12157859864533659,
+          0.17158908425821356
+        ],
+        "valid_repetitions": 10000,
+        "groups": 75
+      },
+      "inner_C": {
+        "P0": [
+          0.1,
+          0.1,
+          0.1,
+          0.1,
+          0.1
+        ],
+        "P1": [
+          0.1,
+          0.1,
+          0.1,
+          0.1,
+          0.1
+        ],
+        "P2": [
+          0.1,
+          0.1,
+          0.1,
+          0.1,
+          0.1
+        ]
+      },
+      "P14": {
+        "P0": 0.6966021825396824,
+        "P1": 0.8467069003527337,
+        "P2": 0.861794532627866
+      },
+      "P15": {
+        "P0": 0.6947674418604651,
+        "P1": 0.7906976744186046,
+        "P2": 0.8255813953488372
+      },
+      "P16": {
+        "P0": 0.7748524852485248,
+        "P1": 0.8560606060606061,
+        "P2": 0.8766126612661266
+      },
+      "diagnostic_without_final_length": {
+        "P0": 0.6610340450609729,
+        "P2": 0.8468793916315336,
+        "delta": 0.18584534657056073
+      }
+    },
+    "early_eos": {
+      "n": 1249,
+      "cases": 380,
+      "auc": {
+        "P0": 0.621485676215856,
+        "P1": 0.8287384168130337,
+        "P2": 0.8738886197080734
+      },
+      "contrast": {
+        "point": 0.25240294349221737,
+        "ci95": [
+          0.22355973815533284,
+          0.28127435738175494
+        ],
+        "valid_repetitions": 10000,
+        "groups": 75
+      },
+      "inner_C": {
+        "P0": [
+          0.1,
+          1,
+          0.1,
+          0.1,
+          1
+        ],
+        "P1": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "P2": [
+          10,
+          1,
+          10,
+          1,
+          10
+        ]
+      },
+      "P14": {
+        "P0": 0.6364395917682854,
+        "P1": 0.8315954337461967,
+        "P2": 0.8764044943820225
+      },
+      "P15": {
+        "P0": 0.5877192982456141,
+        "P1": 0.8571428571428571,
+        "P2": 0.8959899749373432
+      },
+      "P16": {
+        "P0": 0.5782702874049027,
+        "P1": 0.814164201183432,
+        "P2": 0.862188292476754
+      }
+    }
+  }
+}

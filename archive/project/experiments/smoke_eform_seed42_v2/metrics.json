@@ -1,0 +1,29 @@
+{
+  "seed": 42,
+  "objective": "eform",
+  "smoke": true,
+  "params": {
+    "n_layer": 8,
+    "n_head": 8,
+    "n_embd": 512,
+    "sym_dim": 7,
+    "vocab_size": 183,
+    "block_size": 415,
+    "num_props": 1
+  },
+  "parameters": 51370496,
+  "scope": "Repository development corpus, original implementation of the v4.0.2 variant. Full paper cohort separately gated by exact author archive.",
+  "smoke_epochs": 220,
+  "gpu": "3",
+  "gpu_uuid": "2039727b-863c-3e9b-1afd-e86dcf85faa3",
+  "torch": "2.9.0+cu128",
+  "causal_prefix_max_difference": 0.0,
+  "precision": "FP32",
+  "train_seconds": 33.83359739370644,
+  "generate_seconds": 50.38924331497401,
+  "count": 100,
+  "samples_per_second": 1.9845505393863163,
+  "peak_allocated_MiB": 1578.0546875,
+  "peak_reserved_MiB": 3710.0,
+  "elapsed_seconds": 84.86399771180004
+}

@@ -1,0 +1,417 @@
+{
+  "input_sha256": "3f67d516d2ac3d90f39ff44787f247dfe9e43acf0ee1c3f6712731ff88a555ae",
+  "graph_cert_sha256": "b7e9f94aec0b32aa32ccb4b1b22ba8355830c24d5dc424fcd6ebedae58fbab69",
+  "native_pass": true,
+  "matrix_constructed": true,
+  "matrix_solved": true,
+  "geometry_endpoint": false,
+  "cif": null,
+  "cif_sha256": null,
+  "family": null,
+  "diagnostics": {
+    "exact_rank": 52,
+    "incidence_rank": 9,
+    "edge_residual": 8.951173136040325e-16,
+    "system_residual": 8.326672684688674e-16,
+    "residual_limit": 2e-09,
+    "scalar_vertex_nullity": 1,
+    "construct_s": 0.0018876711837947369,
+    "solve_s": 0.0006726356223225594,
+    "component_diagnostics": [
+      {
+        "nodes": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "edge_slots": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51
+        ],
+        "rank": 52,
+        "incidence_rank": 9,
+        "internal_scalar_nullity": 1,
+        "condition": 5.865918721590186
+      }
+    ],
+    "legacy_parser_certificate": "b7e9f94aec0b32aa32ccb4b1b22ba8355830c24d5dc424fcd6ebedae58fbab69",
+    "phase_seconds": {
+      "get_inner_p_target": 1.907988466322422,
+      "get_metric_tensor": 0,
+      "lbfgsb": 0,
+      "relax": 0,
+      "relax_large_cell1": 0,
+      "relax_large_cell2": 0
+    },
+    "legacy_status": "RECONSTRUCTION_FAIL",
+    "legacy_error": "TargetFailure('Missing GFN-FF bond for slot 43')",
+    "legacy_traceback": "Traceback (most recent call last):\n  File \"@PROJECT_ROOT@/experiments/P96_component_aware_backend_repair/src/numerical_guards.py\", line 50, in protected\n    radial,angular=records(captured[0],bonds)\n  File \"@PROJECT_ROOT@/experiments/P75_component_aware_reconstruction/gfnff_patch/guarded_targets.py\", line 42, in records\n    raise TargetDomainError(f\"Missing GFN-FF bond for slot {i}\")\nguarded_targets.TargetDomainError: Missing GFN-FF bond for slot 43\n\nThe above exception was the direct cause of the following exception:\n\nTraceback (most recent call last):\n  File \"@PROJECT_ROOT@/scripts/evaluate.py\", line 90, in calculate\n    stages,energy=DECODER.to_structures()\n  File \"@PROJECT_ROOT@/experiments/P95_reconstruction_property_bottleneck_attribution/src/replay95.py\", line 141, in to\n    try: return self.span(\"to_structures\",old_to,*x,**kw)\n  File \"@PROJECT_ROOT@/experiments/P95_reconstruction_property_bottleneck_attribution/src/replay95.py\", line 110, in span\n    out=fn(*args,**kwargs)\n  File \"@PROJECT_ROOT@/repositories/SLICES-v4.0.2/src/slices/core.py\", line 1816, in to_structures\n    inner_p_target, colattice_inds, colattice_weights = self.get_inner_p_target(bond_scaling)\n  File \"@PROJECT_ROOT@/experiments/P96_component_aware_backend_repair/src/numerical_guards.py\", line 56, in protected\n    raise TargetFailure(str(exc)) from exc\nstatus_contract.TargetFailure: Missing GFN-FF bond for slot 43\n",
+    "relax_converged": null,
+    "relax_ran": false,
+    "L_BFGS_B": null,
+    "legacy_lattice_return": 1,
+    "worker_log": "@PROJECT_ROOT@/experiments/P96_component_aware_backend_repair/data/older_p73_failures/f0c951df65f5e115b752/worker_logs/0001.log"
+  },
+  "final_energy_evaluated": false,
+  "components": [
+    [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ]
+  ],
+  "periodic_lift": 1,
+  "voltage_subgroups": [
+    {
+      "nodes": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "cycles": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42
+      ],
+      "voltage_generators": [
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          -1,
+          1
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          -1,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          -1,
+          1
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          -1,
+          1
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          -1,
+          -1,
+          0
+        ],
+        [
+          -1,
+          0,
+          0
+        ],
+        [
+          -1,
+          -1,
+          0
+        ],
+        [
+          0,
+          -1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          -1,
+          1
+        ],
+        [
+          -1,
+          -1,
+          1
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          -1,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          -1,
+          1
+        ],
+        [
+          1,
+          -1,
+          1
+        ],
+        [
+          0,
+          0,
+          -1
+        ],
+        [
+          1,
+          0,
+          -1
+        ],
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          -1
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          -1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          -2,
+          -2,
+          1
+        ],
+        [
+          -1,
+          -1,
+          1
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "smith_invariants": [
+        1,
+        1,
+        1
+      ],
+      "rank": 3,
+      "lift_components": 1,
+      "free_quotient_rank": 0
+    }
+  ],
+  "status": "NUMERIC_FAILURE",
+  "reason": "Numerical or nonidentifiable initializer failure, see evidence",
+  "wall_s": 2.1872524861246347
+}

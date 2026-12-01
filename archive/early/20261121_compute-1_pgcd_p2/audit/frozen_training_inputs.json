@@ -1,0 +1,57 @@
+{
+  "vocab_identity": true,
+  "block_size": 415,
+  "splits": {
+    "train": {
+      "path": "@DIAGNOSTIC_ROOT@/p15_20261120/configs/train.csv",
+      "sha256": "e6f32d6e900c2895e92f205cc818d2e56622ee48e41a210e805d981955006a77",
+      "rows": 1903,
+      "unique_exact_strings": 1903,
+      "max_content_tokens": 414,
+      "zero_bandgap": 1223,
+      "crystal_systems": {
+        "monoclinic": 280,
+        "tetragonal": 299,
+        "cubic": 467,
+        "orthorhombic": 390,
+        "hexagonal": 186,
+        "triclinic": 95,
+        "trigonal": 186
+      }
+    },
+    "val": {
+      "path": "@DIAGNOSTIC_ROOT@/p15_20261120/configs/val.csv",
+      "sha256": "e232bec03542f5714547d9aac4c1efd2d0954ff269cdd30f9f61a5db06cef880",
+      "rows": 238,
+      "unique_exact_strings": 238,
+      "max_content_tokens": 381,
+      "zero_bandgap": 133,
+      "crystal_systems": {
+        "cubic": 54,
+        "monoclinic": 45,
+        "trigonal": 27,
+        "tetragonal": 42,
+        "orthorhombic": 45,
+        "hexagonal": 18,
+        "triclinic": 7
+      }
+    },
+    "test": {
+      "path": "@DIAGNOSTIC_ROOT@/p15_20261120/configs/test.csv",
+      "sha256": "8f983b8e358fb86d116a26be897e5a8c1299ae92927dc44af75d54f1aa75c502",
+      "rows": 238,
+      "unique_exact_strings": 238,
+      "max_content_tokens": 371,
+      "zero_bandgap": 150,
+      "crystal_systems": {
+        "hexagonal": 26,
+        "cubic": 62,
+        "tetragonal": 37,
+        "trigonal": 25,
+        "orthorhombic": 41,
+        "monoclinic": 36,
+        "triclinic": 11
+      }
+    }
+  }
+}

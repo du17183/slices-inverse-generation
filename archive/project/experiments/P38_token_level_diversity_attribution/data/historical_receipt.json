@@ -1,0 +1,133 @@
+{
+  "counts": [
+    {
+      "arm": "C0",
+      "requests": 300,
+      "syntax_valid": 286,
+      "parse_ok": 244,
+      "native_graph_ok": 84,
+      "full_reconstruction": 83,
+      "reasonable": 83,
+      "failures": {
+        "NATIVE_GRAPH_REJECTED": 160,
+        "SYNTAX_FAIL": 13,
+        "FULL_ENDPOINT": 83,
+        "PARSER_FAIL": 42,
+        "RECONSTRUCTION_FAIL": 1,
+        "EOS_MISSING": 1
+      },
+      "mean_tokens": 162.50666666666666,
+      "mean_first_eos": 160.66220735785953
+    },
+    {
+      "arm": "C1",
+      "requests": 300,
+      "syntax_valid": 208,
+      "parse_ok": 155,
+      "native_graph_ok": 143,
+      "full_reconstruction": 134,
+      "reasonable": 134,
+      "failures": {
+        "SYNTAX_FAIL": 87,
+        "FULL_ENDPOINT": 134,
+        "EOS_MISSING": 5,
+        "PARSER_FAIL": 53,
+        "NATIVE_GRAPH_REJECTED": 12,
+        "RECONSTRUCTION_FAIL": 8,
+        "NO_REFINED_ENDPOINT": 1
+      },
+      "mean_tokens": 204.29666666666665,
+      "mean_first_eos": 199.72542372881355
+    },
+    {
+      "arm": "N1",
+      "requests": 300,
+      "syntax_valid": 285,
+      "parse_ok": 243,
+      "native_graph_ok": 96,
+      "full_reconstruction": 95,
+      "reasonable": 95,
+      "failures": {
+        "NATIVE_GRAPH_REJECTED": 147,
+        "FULL_ENDPOINT": 95,
+        "SYNTAX_FAIL": 14,
+        "PARSER_FAIL": 42,
+        "RECONSTRUCTION_FAIL": 1,
+        "EOS_MISSING": 1
+      },
+      "mean_tokens": 160.49666666666667,
+      "mean_first_eos": 158.64548494983276
+    },
+    {
+      "arm": "N2",
+      "requests": 300,
+      "syntax_valid": 228,
+      "parse_ok": 175,
+      "native_graph_ok": 163,
+      "full_reconstruction": 153,
+      "reasonable": 153,
+      "failures": {
+        "SYNTAX_FAIL": 69,
+        "FULL_ENDPOINT": 153,
+        "PARSER_FAIL": 53,
+        "NATIVE_GRAPH_REJECTED": 12,
+        "RECONSTRUCTION_FAIL": 8,
+        "EOS_MISSING": 3,
+        "NO_REFINED_ENDPOINT": 2
+      },
+      "mean_tokens": 196.65666666666667,
+      "mean_first_eos": 193.45117845117846
+    },
+    {
+      "arm": "C2",
+      "requests": 300,
+      "syntax_valid": 294,
+      "parse_ok": 294,
+      "native_graph_ok": 280,
+      "full_reconstruction": 247,
+      "reasonable": 247,
+      "failures": {
+        "FULL_ENDPOINT": 247,
+        "RECONSTRUCTION_FAIL": 31,
+        "EOS_MISSING": 6,
+        "NATIVE_GRAPH_REJECTED": 14,
+        "NO_REFINED_ENDPOINT": 2
+      },
+      "mean_tokens": 208.43,
+      "mean_first_eos": 203.21428571428572
+    },
+    {
+      "arm": "C3",
+      "requests": 300,
+      "syntax_valid": 293,
+      "parse_ok": 293,
+      "native_graph_ok": 293,
+      "full_reconstruction": 258,
+      "reasonable": 258,
+      "failures": {
+        "FULL_ENDPOINT": 258,
+        "RECONSTRUCTION_FAIL": 33,
+        "EOS_MISSING": 6,
+        "CONSTRAINT_DEAD_END": 1,
+        "NO_REFINED_ENDPOINT": 2
+      },
+      "mean_tokens": 210.72,
+      "mean_first_eos": 205.55102040816325
+    }
+  ],
+  "events": {
+    "C0": 48752,
+    "C2": 62529
+  },
+  "verified_positions": 648,
+  "verified_detail": {
+    "atoms": 52,
+    "complete_native": 538,
+    "image": 171,
+    "unknown": 47,
+    "second": 176,
+    "edge": 167,
+    "header": 35
+  },
+  "p28_disagreements": 0
+}

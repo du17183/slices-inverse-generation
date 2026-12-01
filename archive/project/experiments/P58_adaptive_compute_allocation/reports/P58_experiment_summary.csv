@@ -1,0 +1,10 @@
+component,result,scope,status
+P56 identity,144/144 replay metrics recomputed,cpu service only,PASS
+P46/P55 joins,3000/3000,one historical path per request,PASS
+P39 natural branches,256 in 128 prefixes,only two native draws,PASS_LIMITED
+P39 direct matcher,"127 same-composition pairs, 46 matches, 0 mismatches",native B1 only,PASS
+Candidate active GPU time,0 metered candidates,not identified,STOP
+CPU fixed candidates C2 B5 vs B3,185 vs 185,50% CPU budget,DESCRIPTIVE
+P39 native C2 B5 vs B3,12 vs 11,50% suffix positions conditional on cached prefix,DESCRIPTIVE
+P39 native C2 B5 vs B3,26 vs 32,50% worker CPU service,DESCRIPTIVE
+Formal P58 decision,STOP,"no P59/any GPU run, no generation",STOP

@@ -1,0 +1,38 @@
+{
+  "decision": "STOP_AFTER_PILOT",
+  "P36_Hard_GO": false,
+  "P36_Soft_GO": false,
+  "hard_gates": {
+    "K1": {
+      "sufficient_unique": false,
+      "reasonable_positive": false,
+      "diversity": true,
+      "property_guard": true,
+      "validation_nll": true
+    },
+    "K2": {
+      "sufficient_unique": false,
+      "reasonable_positive": false,
+      "diversity": true,
+      "property_guard": true,
+      "validation_nll": true
+    }
+  },
+  "soft_gates": {
+    "sufficient_unique": false,
+    "reasonable_positive": false,
+    "diversity": true,
+    "property_guard": false,
+    "validation_nll": true,
+    "illegal_probability_reduced_both": true
+  },
+  "can_replace_C2": false,
+  "replace_C2_gates": {
+    "noninferiority": false,
+    "diversity": true,
+    "end_to_end_throughput": false
+  },
+  "joint_unlocked": false,
+  "adaptive_trained": false,
+  "formal_multiseed": false
+}

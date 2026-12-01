@@ -1,0 +1,1517 @@
+{
+  "F0": {
+    "n": 160,
+    "arm": "F0",
+    "step": 0,
+    "metrics": {
+      "ALIGNN": {
+        "novel": 81.875,
+        "joint": 65.0,
+        "unique": 87.5,
+        "hits": 70.0,
+        "reasonable": 87.5,
+        "coverage": 87.5,
+        "mae": 0.23081838600337506,
+        "valid_hit_pct": 80.0
+      },
+      "P0": {
+        "novel": 81.875,
+        "joint": 43.75,
+        "unique": 87.5,
+        "hits": 48.75,
+        "reasonable": 87.5,
+        "coverage": 87.5,
+        "mae": 0.3258801344223245,
+        "valid_hit_pct": 55.714285714285715
+      }
+    },
+    "historical": {
+      "ALIGNN": {
+        "supervised": {
+          "novel": 85.0,
+          "joint": 68.125,
+          "unique": 87.5,
+          "hits": 70.0,
+          "reasonable": 87.5
+        },
+        "union": {
+          "novel": 81.875,
+          "joint": 65.0,
+          "unique": 87.5,
+          "hits": 70.0,
+          "reasonable": 87.5
+        }
+      },
+      "P0": {
+        "supervised": {
+          "novel": 85.0,
+          "joint": 46.875,
+          "unique": 87.5,
+          "hits": 48.75,
+          "reasonable": 87.5
+        },
+        "union": {
+          "novel": 81.875,
+          "joint": 43.75,
+          "unique": 87.5,
+          "hits": 48.75,
+          "reasonable": 87.5
+        }
+      }
+    },
+    "own_train_match": 0.0,
+    "duplicate_pp": 0.0,
+    "common_reference_unknown": 0,
+    "graph": {
+      "e2_parseable": 140,
+      "e2_unique": 140,
+      "e3_unique": 140,
+      "e3_repeat_classes": 0,
+      "geometry_mean": 0.38877395821705457,
+      "geometry_n": 140,
+      "train_exact_token_rows": 0,
+      "train_match_witness_graphs": {
+        "EQUAL": 3,
+        "DIFFERENT": 5
+      },
+      "local_match_unresolved": 0,
+      "e2_unresolved": 0
+    },
+    "response": {
+      "window_summary": {
+        "-0.5": {
+          "n": 160,
+          "reasonable": 87.5,
+          "composition_unique": 140,
+          "composition_most_common": [
+            [
+              "Mg3Cd2Te",
+              1
+            ],
+            [
+              "Ce5Ge9",
+              1
+            ],
+            [
+              "Nd2Fe3",
+              1
+            ],
+            [
+              "Cr",
+              1
+            ],
+            [
+              "Zr8Sn9",
+              1
+            ],
+            [
+              "Nd13Lu5",
+              1
+            ],
+            [
+              "Nd4Ni3",
+              1
+            ],
+            [
+              "Sm4In3",
+              1
+            ],
+            [
+              "CaCo2Ge",
+              1
+            ],
+            [
+              "YLuZnRh",
+              1
+            ],
+            [
+              "CaYCu2",
+              1
+            ],
+            [
+              "TmGaNi2",
+              1
+            ]
+          ],
+          "oxygenated_fraction": 0.0,
+          "ALIGNN": {
+            "count": 140,
+            "mean": -0.3156747721667801,
+            "mae": 0.23081838600337506,
+            "hits": 112,
+            "valid_hit_frac": 0.8
+          },
+          "P0": {
+            "count": 140,
+            "mean": -0.1866003326132215,
+            "mae": 0.3258801344223245,
+            "hits": 78,
+            "valid_hit_frac": 0.5571428571428572
+          },
+          "Ridge": {
+            "count": 140,
+            "mean": -0.5007648819977082,
+            "mae": 0.2311509553090441,
+            "hits": 113,
+            "valid_hit_frac": 0.8071428571428572
+          }
+        }
+      },
+      "slope": {}
+    },
+    "status_counts": {
+      "FULL_ENDPOINT": 140,
+      "RECONSTRUCTION_FAIL": 18,
+      "SYNTAX_FAIL": 2
+    },
+    "decode_s": 16.65002783667296,
+    "cpu_worker_s": 617.765803948
+  },
+  "F1": {
+    "n": 160,
+    "arm": "F1",
+    "step": 0,
+    "metrics": {
+      "ALIGNN": {
+        "novel": 89.375,
+        "joint": 71.25,
+        "unique": 91.875,
+        "hits": 73.125,
+        "reasonable": 91.875,
+        "coverage": 91.875,
+        "mae": 0.2347597474244987,
+        "valid_hit_pct": 79.59183673469387
+      },
+      "P0": {
+        "novel": 89.375,
+        "joint": 50.625,
+        "unique": 91.875,
+        "hits": 52.5,
+        "reasonable": 91.875,
+        "coverage": 91.875,
+        "mae": 0.3228096612743158,
+        "valid_hit_pct": 57.142857142857146
+      }
+    },
+    "historical": {
+      "ALIGNN": {
+        "supervised": {
+          "novel": 90.625,
+          "joint": 72.5,
+          "unique": 91.875,
+          "hits": 73.125,
+          "reasonable": 91.875
+        },
+        "union": {
+          "novel": 89.375,
+          "joint": 71.25,
+          "unique": 91.875,
+          "hits": 73.125,
+          "reasonable": 91.875
+        }
+      },
+      "P0": {
+        "supervised": {
+          "novel": 90.625,
+          "joint": 51.875,
+          "unique": 91.875,
+          "hits": 52.5,
+          "reasonable": 91.875
+        },
+        "union": {
+          "novel": 89.375,
+          "joint": 50.625,
+          "unique": 91.875,
+          "hits": 52.5,
+          "reasonable": 91.875
+        }
+      }
+    },
+    "own_train_match": 0.0,
+    "duplicate_pp": 0.0,
+    "common_reference_unknown": 0,
+    "graph": {
+      "e2_parseable": 147,
+      "e2_unique": 147,
+      "e3_unique": 147,
+      "e3_repeat_classes": 0,
+      "geometry_mean": 0.38638740768636054,
+      "geometry_n": 147,
+      "train_exact_token_rows": 0,
+      "train_match_witness_graphs": {
+        "EQUAL": 2,
+        "DIFFERENT": 2
+      },
+      "local_match_unresolved": 0,
+      "e2_unresolved": 0
+    },
+    "response": {
+      "window_summary": {
+        "-0.5": {
+          "n": 160,
+          "reasonable": 91.875,
+          "composition_unique": 147,
+          "composition_most_common": [
+            [
+              "MgNi2",
+              1
+            ],
+            [
+              "Ce5Ge9",
+              1
+            ],
+            [
+              "KSmIn4",
+              1
+            ],
+            [
+              "CrSb2",
+              1
+            ],
+            [
+              "Dy2(AlFe)5",
+              1
+            ],
+            [
+              "Zr8Sn9",
+              1
+            ],
+            [
+              "Nd11Mg2Ag3",
+              1
+            ],
+            [
+              "Lu5In",
+              1
+            ],
+            [
+              "Sm4CdPt",
+              1
+            ],
+            [
+              "Ca(CoRu)2",
+              1
+            ],
+            [
+              "YLuZnRh",
+              1
+            ],
+            [
+              "CaYCu2",
+              1
+            ]
+          ],
+          "oxygenated_fraction": 0.006802721088435374,
+          "ALIGNN": {
+            "count": 147,
+            "mean": -0.364921934902668,
+            "mae": 0.2347597474244987,
+            "hits": 117,
+            "valid_hit_frac": 0.7959183673469388
+          },
+          "P0": {
+            "count": 147,
+            "mean": -0.21859435869351576,
+            "mae": 0.3228096612743158,
+            "hits": 84,
+            "valid_hit_frac": 0.5714285714285714
+          },
+          "Ridge": {
+            "count": 147,
+            "mean": -0.5062816522344868,
+            "mae": 0.2187896842410625,
+            "hits": 118,
+            "valid_hit_frac": 0.8027210884353742
+          }
+        }
+      },
+      "slope": {}
+    },
+    "status_counts": {
+      "FULL_ENDPOINT": 147,
+      "RECONSTRUCTION_FAIL": 13
+    },
+    "decode_s": 16.339212140068412,
+    "cpu_worker_s": 479.904780277
+  },
+  "A2-821s0250": {
+    "n": 160,
+    "arm": "A2-821",
+    "step": 250,
+    "metrics": {
+      "ALIGNN": {
+        "novel": 84.375,
+        "joint": 71.875,
+        "unique": 88.75,
+        "hits": 75.625,
+        "reasonable": 89.375,
+        "coverage": 89.375,
+        "mae": 0.20659320410731788,
+        "valid_hit_pct": 84.61538461538461
+      },
+      "P0": {
+        "novel": 84.375,
+        "joint": 56.25,
+        "unique": 88.75,
+        "hits": 60.0,
+        "reasonable": 89.375,
+        "coverage": 89.375,
+        "mae": 0.28305670727916843,
+        "valid_hit_pct": 67.13286713286713
+      }
+    },
+    "historical": {
+      "ALIGNN": {
+        "supervised": {
+          "novel": 85.0,
+          "joint": 72.5,
+          "unique": 88.75,
+          "hits": 75.625,
+          "reasonable": 89.375
+        },
+        "union": {
+          "novel": 84.375,
+          "joint": 71.875,
+          "unique": 88.75,
+          "hits": 75.625,
+          "reasonable": 89.375
+        }
+      },
+      "P0": {
+        "supervised": {
+          "novel": 85.0,
+          "joint": 56.875,
+          "unique": 88.75,
+          "hits": 60.0,
+          "reasonable": 89.375
+        },
+        "union": {
+          "novel": 84.375,
+          "joint": 56.25,
+          "unique": 88.75,
+          "hits": 60.0,
+          "reasonable": 89.375
+        }
+      }
+    },
+    "own_train_match": 3.75,
+    "duplicate_pp": 0.625,
+    "common_reference_unknown": 0,
+    "graph": {
+      "e2_parseable": 143,
+      "e2_unique": 143,
+      "e3_unique": 142,
+      "e3_repeat_classes": 1,
+      "geometry_mean": 0.3732600912535919,
+      "geometry_n": 142,
+      "train_exact_token_rows": 2,
+      "train_match_witness_graphs": {
+        "EQUAL": 5,
+        "DIFFERENT": 1
+      },
+      "local_match_unresolved": 0,
+      "e2_unresolved": 0
+    },
+    "response": {
+      "window_summary": {
+        "-0.5": {
+          "n": 160,
+          "reasonable": 89.375,
+          "composition_unique": 140,
+          "composition_most_common": [
+            [
+              "Tb2Ge3",
+              2
+            ],
+            [
+              "BaSi",
+              2
+            ],
+            [
+              "Ni2Sn",
+              2
+            ],
+            [
+              "Zr4Ni7",
+              1
+            ],
+            [
+              "Sr2Cd4Te5",
+              1
+            ],
+            [
+              "NdAl3In2",
+              1
+            ],
+            [
+              "CrAu",
+              1
+            ],
+            [
+              "Dy2Al5Fe13",
+              1
+            ],
+            [
+              "NdIn2",
+              1
+            ],
+            [
+              "Nd4Ni3",
+              1
+            ],
+            [
+              "Sm2Cd2Pt",
+              1
+            ],
+            [
+              "Ca2InAu",
+              1
+            ]
+          ],
+          "oxygenated_fraction": 0.0,
+          "ALIGNN": {
+            "count": 143,
+            "mean": -0.3729094643067647,
+            "mae": 0.20659320410731788,
+            "hits": 121,
+            "valid_hit_frac": 0.8461538461538461
+          },
+          "P0": {
+            "count": 143,
+            "mean": -0.25058863348207683,
+            "mae": 0.28305670727916843,
+            "hits": 96,
+            "valid_hit_frac": 0.6713286713286714
+          },
+          "Ridge": {
+            "count": 143,
+            "mean": -0.5126266649342323,
+            "mae": 0.20145364449566455,
+            "hits": 123,
+            "valid_hit_frac": 0.8601398601398601
+          }
+        }
+      },
+      "slope": {}
+    },
+    "status_counts": {
+      "FULL_ENDPOINT": 143,
+      "RECONSTRUCTION_FAIL": 13,
+      "NATIVE_GRAPH_REJECTED": 2,
+      "NO_REFINED_ENDPOINT": 1,
+      "SYNTAX_FAIL": 1
+    },
+    "decode_s": 16.50334225129336,
+    "cpu_worker_s": 515.9251969729999
+  },
+  "A4-821s2000": {
+    "n": 160,
+    "arm": "A4-821",
+    "step": 2000,
+    "metrics": {
+      "ALIGNN": {
+        "novel": 86.875,
+        "joint": 80.0,
+        "unique": 90.625,
+        "hits": 83.75,
+        "reasonable": 90.625,
+        "coverage": 90.625,
+        "mae": 0.16428845915301094,
+        "valid_hit_pct": 92.41379310344827
+      },
+      "P0": {
+        "novel": 86.875,
+        "joint": 55.0,
+        "unique": 90.625,
+        "hits": 58.75,
+        "reasonable": 90.625,
+        "coverage": 90.625,
+        "mae": 0.29118781584261333,
+        "valid_hit_pct": 64.82758620689656
+      }
+    },
+    "historical": {
+      "ALIGNN": {
+        "supervised": {
+          "novel": 90.0,
+          "joint": 83.125,
+          "unique": 90.625,
+          "hits": 83.75,
+          "reasonable": 90.625
+        },
+        "union": {
+          "novel": 86.875,
+          "joint": 80.0,
+          "unique": 90.625,
+          "hits": 83.75,
+          "reasonable": 90.625
+        }
+      },
+      "P0": {
+        "supervised": {
+          "novel": 90.0,
+          "joint": 58.125,
+          "unique": 90.625,
+          "hits": 58.75,
+          "reasonable": 90.625
+        },
+        "union": {
+          "novel": 86.875,
+          "joint": 55.0,
+          "unique": 90.625,
+          "hits": 58.75,
+          "reasonable": 90.625
+        }
+      }
+    },
+    "own_train_match": 3.125,
+    "duplicate_pp": 0.0,
+    "common_reference_unknown": 0,
+    "graph": {
+      "e2_parseable": 145,
+      "e2_unique": 145,
+      "e3_unique": 145,
+      "e3_repeat_classes": 0,
+      "geometry_mean": 0.36649000260712283,
+      "geometry_n": 145,
+      "train_exact_token_rows": 1,
+      "train_match_witness_graphs": {
+        "DIFFERENT": 3,
+        "EQUAL": 2
+      },
+      "local_match_unresolved": 0,
+      "e2_unresolved": 0
+    },
+    "response": {
+      "window_summary": {
+        "-0.5": {
+          "n": 160,
+          "reasonable": 90.625,
+          "composition_unique": 144,
+          "composition_most_common": [
+            [
+              "Ca2Pb",
+              2
+            ],
+            [
+              "SnBiTe2",
+              1
+            ],
+            [
+              "Sr2(In2Rh)3",
+              1
+            ],
+            [
+              "Bi10Se9O",
+              1
+            ],
+            [
+              "DyAl5",
+              1
+            ],
+            [
+              "Zr4Sn5",
+              1
+            ],
+            [
+              "Lu5Si2",
+              1
+            ],
+            [
+              "Sm3In",
+              1
+            ],
+            [
+              "YLuHg2",
+              1
+            ],
+            [
+              "YbGa",
+              1
+            ],
+            [
+              "TmCd",
+              1
+            ],
+            [
+              "ErTmRu2",
+              1
+            ]
+          ],
+          "oxygenated_fraction": 0.006896551724137931,
+          "ALIGNN": {
+            "count": 145,
+            "mean": -0.37200834833342455,
+            "mae": 0.16428845915301094,
+            "hits": 134,
+            "valid_hit_frac": 0.9241379310344827
+          },
+          "P0": {
+            "count": 145,
+            "mean": -0.21557531583468648,
+            "mae": 0.29118781584261333,
+            "hits": 94,
+            "valid_hit_frac": 0.6482758620689655
+          },
+          "Ridge": {
+            "count": 145,
+            "mean": -0.5940332944808088,
+            "mae": 0.1879027942809546,
+            "hits": 119,
+            "valid_hit_frac": 0.8206896551724138
+          }
+        }
+      },
+      "slope": {}
+    },
+    "status_counts": {
+      "FULL_ENDPOINT": 145,
+      "SYNTAX_FAIL": 4,
+      "RECONSTRUCTION_FAIL": 7,
+      "NATIVE_GRAPH_REJECTED": 4
+    },
+    "decode_s": 16.708870413247496,
+    "cpu_worker_s": 709.8837369029999
+  },
+  "A3-822s2000": {
+    "n": 160,
+    "arm": "A3-822",
+    "step": 2000,
+    "metrics": {
+      "ALIGNN": {
+        "novel": 83.75,
+        "joint": 68.75,
+        "unique": 86.875,
+        "hits": 71.875,
+        "reasonable": 86.875,
+        "coverage": 86.875,
+        "mae": 0.1975937440133781,
+        "valid_hit_pct": 82.73381294964028
+      },
+      "P0": {
+        "novel": 83.75,
+        "joint": 48.75,
+        "unique": 86.875,
+        "hits": 51.875,
+        "reasonable": 86.875,
+        "coverage": 86.875,
+        "mae": 0.3074441687625585,
+        "valid_hit_pct": 59.71223021582734
+      }
+    },
+    "historical": {
+      "ALIGNN": {
+        "supervised": {
+          "novel": 86.25,
+          "joint": 71.25,
+          "unique": 86.875,
+          "hits": 71.875,
+          "reasonable": 86.875
+        },
+        "union": {
+          "novel": 84.375,
+          "joint": 69.375,
+          "unique": 86.875,
+          "hits": 71.875,
+          "reasonable": 86.875
+        }
+      },
+      "P0": {
+        "supervised": {
+          "novel": 86.25,
+          "joint": 51.25,
+          "unique": 86.875,
+          "hits": 51.875,
+          "reasonable": 86.875
+        },
+        "union": {
+          "novel": 84.375,
+          "joint": 49.375,
+          "unique": 86.875,
+          "hits": 51.875,
+          "reasonable": 86.875
+        }
+      }
+    },
+    "own_train_match": 2.5,
+    "duplicate_pp": 0.0,
+    "common_reference_unknown": 0,
+    "graph": {
+      "e2_parseable": 139,
+      "e2_unique": 139,
+      "e3_unique": 139,
+      "e3_repeat_classes": 0,
+      "geometry_mean": 0.3625449202431997,
+      "geometry_n": 139,
+      "train_exact_token_rows": 0,
+      "train_match_witness_graphs": {
+        "DIFFERENT": 3,
+        "EQUAL": 1
+      },
+      "local_match_unresolved": 0,
+      "e2_unresolved": 0
+    },
+    "response": {
+      "window_summary": {
+        "-0.5": {
+          "n": 160,
+          "reasonable": 86.875,
+          "composition_unique": 139,
+          "composition_most_common": [
+            [
+              "SnPb5",
+              1
+            ],
+            [
+              "KLi3(InTe2)2",
+              1
+            ],
+            [
+              "Bi5Te11",
+              1
+            ],
+            [
+              "ZrCuGe",
+              1
+            ],
+            [
+              "Nd2Pt",
+              1
+            ],
+            [
+              "Lu5Si4",
+              1
+            ],
+            [
+              "SmSn",
+              1
+            ],
+            [
+              "Ca3In",
+              1
+            ],
+            [
+              "CaHg",
+              1
+            ],
+            [
+              "CaYCu2",
+              1
+            ],
+            [
+              "TmAl",
+              1
+            ],
+            [
+              "YbEuHg2",
+              1
+            ]
+          ],
+          "oxygenated_fraction": 0.02158273381294964,
+          "ALIGNN": {
+            "count": 139,
+            "mean": -0.38722472209081377,
+            "mae": 0.1975937440133781,
+            "hits": 115,
+            "valid_hit_frac": 0.8273381294964028
+          },
+          "P0": {
+            "count": 139,
+            "mean": -0.21691140310686832,
+            "mae": 0.3074441687625585,
+            "hits": 83,
+            "valid_hit_frac": 0.5971223021582733
+          },
+          "Ridge": {
+            "count": 139,
+            "mean": -0.6219255710970654,
+            "mae": 0.22959024278087925,
+            "hits": 112,
+            "valid_hit_frac": 0.8057553956834532
+          }
+        }
+      },
+      "slope": {}
+    },
+    "status_counts": {
+      "FULL_ENDPOINT": 139,
+      "RECONSTRUCTION_FAIL": 15,
+      "NATIVE_GRAPH_REJECTED": 4,
+      "SYNTAX_FAIL": 2
+    },
+    "decode_s": 19.569157376419753,
+    "cpu_worker_s": 681.4122689340002
+  },
+  "A4-822s2000": {
+    "n": 160,
+    "arm": "A4-822",
+    "step": 2000,
+    "metrics": {
+      "ALIGNN": {
+        "novel": 87.5,
+        "joint": 73.75,
+        "unique": 89.375,
+        "hits": 75.625,
+        "reasonable": 89.375,
+        "coverage": 89.375,
+        "mae": 0.19149308917405722,
+        "valid_hit_pct": 84.61538461538461
+      },
+      "P0": {
+        "novel": 87.5,
+        "joint": 54.375,
+        "unique": 89.375,
+        "hits": 56.25,
+        "reasonable": 89.375,
+        "coverage": 89.375,
+        "mae": 0.31827772826933143,
+        "valid_hit_pct": 62.93706293706294
+      }
+    },
+    "historical": {
+      "ALIGNN": {
+        "supervised": {
+          "novel": 88.75,
+          "joint": 75.0,
+          "unique": 89.375,
+          "hits": 75.625,
+          "reasonable": 89.375
+        },
+        "union": {
+          "novel": 87.5,
+          "joint": 73.75,
+          "unique": 89.375,
+          "hits": 75.625,
+          "reasonable": 89.375
+        }
+      },
+      "P0": {
+        "supervised": {
+          "novel": 88.75,
+          "joint": 55.625,
+          "unique": 89.375,
+          "hits": 56.25,
+          "reasonable": 89.375
+        },
+        "union": {
+          "novel": 87.5,
+          "joint": 54.375,
+          "unique": 89.375,
+          "hits": 56.25,
+          "reasonable": 89.375
+        }
+      }
+    },
+    "own_train_match": 1.25,
+    "duplicate_pp": 0.0,
+    "common_reference_unknown": 0,
+    "graph": {
+      "e2_parseable": 143,
+      "e2_unique": 143,
+      "e3_unique": 143,
+      "e3_repeat_classes": 0,
+      "geometry_mean": 0.36762417665929337,
+      "geometry_n": 143,
+      "train_exact_token_rows": 0,
+      "train_match_witness_graphs": {
+        "DIFFERENT": 1,
+        "EQUAL": 1
+      },
+      "local_match_unresolved": 0,
+      "e2_unresolved": 0
+    },
+    "response": {
+      "window_summary": {
+        "-0.5": {
+          "n": 160,
+          "reasonable": 89.375,
+          "composition_unique": 141,
+          "composition_most_common": [
+            [
+              "Ca3In",
+              2
+            ],
+            [
+              "Ga(CuS)3",
+              2
+            ],
+            [
+              "SnBi(TeRh)8",
+              1
+            ],
+            [
+              "Sr3Sn6Au",
+              1
+            ],
+            [
+              "KLi3In2As3",
+              1
+            ],
+            [
+              "BiSb4Te10As",
+              1
+            ],
+            [
+              "DyAl7",
+              1
+            ],
+            [
+              "ZrCuGe",
+              1
+            ],
+            [
+              "Nd2Zn5Ge4",
+              1
+            ],
+            [
+              "Nd7Rh3",
+              1
+            ],
+            [
+              "Sm3Rh2",
+              1
+            ],
+            [
+              "CaYGa2",
+              1
+            ]
+          ],
+          "oxygenated_fraction": 0.0,
+          "ALIGNN": {
+            "count": 143,
+            "mean": -0.3397666809858976,
+            "mae": 0.19149308917405722,
+            "hits": 121,
+            "valid_hit_frac": 0.8461538461538461
+          },
+          "P0": {
+            "count": 143,
+            "mean": -0.19072007521778847,
+            "mae": 0.31827772826933143,
+            "hits": 90,
+            "valid_hit_frac": 0.6293706293706294
+          },
+          "Ridge": {
+            "count": 143,
+            "mean": -0.558303095395127,
+            "mae": 0.2051750981294151,
+            "hits": 114,
+            "valid_hit_frac": 0.7972027972027972
+          }
+        }
+      },
+      "slope": {}
+    },
+    "status_counts": {
+      "FULL_ENDPOINT": 143,
+      "NATIVE_GRAPH_REJECTED": 4,
+      "RECONSTRUCTION_FAIL": 8,
+      "SYNTAX_FAIL": 5
+    },
+    "decode_s": 18.09976540133357,
+    "cpu_worker_s": 808.6524750460001
+  },
+  "A2-823s0250": {
+    "n": 160,
+    "arm": "A2-823",
+    "step": 250,
+    "metrics": {
+      "ALIGNN": {
+        "novel": 84.375,
+        "joint": 70.0,
+        "unique": 88.125,
+        "hits": 72.5,
+        "reasonable": 88.125,
+        "coverage": 88.125,
+        "mae": 0.2059392789576916,
+        "valid_hit_pct": 82.26950354609929
+      },
+      "P0": {
+        "novel": 84.375,
+        "joint": 55.625,
+        "unique": 88.125,
+        "hits": 58.75,
+        "reasonable": 88.125,
+        "coverage": 88.125,
+        "mae": 0.29395599015232515,
+        "valid_hit_pct": 66.66666666666667
+      }
+    },
+    "historical": {
+      "ALIGNN": {
+        "supervised": {
+          "novel": 85.625,
+          "joint": 70.625,
+          "unique": 88.125,
+          "hits": 72.5,
+          "reasonable": 88.125
+        },
+        "union": {
+          "novel": 84.375,
+          "joint": 70.0,
+          "unique": 88.125,
+          "hits": 72.5,
+          "reasonable": 88.125
+        }
+      },
+      "P0": {
+        "supervised": {
+          "novel": 85.625,
+          "joint": 56.875,
+          "unique": 88.125,
+          "hits": 58.75,
+          "reasonable": 88.125
+        },
+        "union": {
+          "novel": 84.375,
+          "joint": 55.625,
+          "unique": 88.125,
+          "hits": 58.75,
+          "reasonable": 88.125
+        }
+      }
+    },
+    "own_train_match": 2.5,
+    "duplicate_pp": 0.0,
+    "common_reference_unknown": 0,
+    "graph": {
+      "e2_parseable": 141,
+      "e2_unique": 141,
+      "e3_unique": 141,
+      "e3_repeat_classes": 0,
+      "geometry_mean": 0.366041731120349,
+      "geometry_n": 141,
+      "train_exact_token_rows": 1,
+      "train_match_witness_graphs": {
+        "EQUAL": 4,
+        "DIFFERENT": 2
+      },
+      "local_match_unresolved": 0,
+      "e2_unresolved": 0
+    },
+    "response": {
+      "window_summary": {
+        "-0.5": {
+          "n": 160,
+          "reasonable": 88.125,
+          "composition_unique": 141,
+          "composition_most_common": [
+            [
+              "Zr4Al5Fe4",
+              1
+            ],
+            [
+              "CeAlPd",
+              1
+            ],
+            [
+              "KSmInCu3Te2",
+              1
+            ],
+            [
+              "Cr7B9Ir4",
+              1
+            ],
+            [
+              "Dy2Al5Fe6",
+              1
+            ],
+            [
+              "Zr2Al",
+              1
+            ],
+            [
+              "Nd11Ag3",
+              1
+            ],
+            [
+              "U4As3",
+              1
+            ],
+            [
+              "Sm4InSi",
+              1
+            ],
+            [
+              "Ca4In4Au",
+              1
+            ],
+            [
+              "CaNdAgOs",
+              1
+            ],
+            [
+              "CaYCu2",
+              1
+            ]
+          ],
+          "oxygenated_fraction": 0.0,
+          "ALIGNN": {
+            "count": 141,
+            "mean": -0.3801623240430304,
+            "mae": 0.2059392789576916,
+            "hits": 116,
+            "valid_hit_frac": 0.8226950354609929
+          },
+          "P0": {
+            "count": 141,
+            "mean": -0.23875658807304143,
+            "mae": 0.29395599015232515,
+            "hits": 94,
+            "valid_hit_frac": 0.6666666666666666
+          },
+          "Ridge": {
+            "count": 141,
+            "mean": -0.5331332937451478,
+            "mae": 0.18667707345153126,
+            "hits": 123,
+            "valid_hit_frac": 0.8723404255319149
+          }
+        }
+      },
+      "slope": {}
+    },
+    "status_counts": {
+      "FULL_ENDPOINT": 141,
+      "RECONSTRUCTION_FAIL": 18,
+      "NO_REFINED_ENDPOINT": 1
+    },
+    "decode_s": 16.521535190287977,
+    "cpu_worker_s": 552.4833654879999
+  },
+  "A3-823s0500": {
+    "n": 160,
+    "arm": "A3-823",
+    "step": 500,
+    "metrics": {
+      "ALIGNN": {
+        "novel": 74.375,
+        "joint": 53.75,
+        "unique": 75.0,
+        "hits": 54.375,
+        "reasonable": 75.0,
+        "coverage": 75.0,
+        "mae": 0.2531255505979061,
+        "valid_hit_pct": 72.5
+      },
+      "P0": {
+        "novel": 74.375,
+        "joint": 35.625,
+        "unique": 75.0,
+        "hits": 36.25,
+        "reasonable": 75.0,
+        "coverage": 75.0,
+        "mae": 0.34970425766468805,
+        "valid_hit_pct": 48.333333333333336
+      }
+    },
+    "historical": {
+      "ALIGNN": {
+        "supervised": {
+          "novel": 75.0,
+          "joint": 54.375,
+          "unique": 75.0,
+          "hits": 54.375,
+          "reasonable": 75.0
+        },
+        "union": {
+          "novel": 74.375,
+          "joint": 53.75,
+          "unique": 75.0,
+          "hits": 54.375,
+          "reasonable": 75.0
+        }
+      },
+      "P0": {
+        "supervised": {
+          "novel": 75.0,
+          "joint": 36.25,
+          "unique": 75.0,
+          "hits": 36.25,
+          "reasonable": 75.0
+        },
+        "union": {
+          "novel": 74.375,
+          "joint": 35.625,
+          "unique": 75.0,
+          "hits": 36.25,
+          "reasonable": 75.0
+        }
+      }
+    },
+    "own_train_match": 0.0,
+    "duplicate_pp": 0.0,
+    "common_reference_unknown": 0,
+    "graph": {
+      "e2_parseable": 120,
+      "e2_unique": 120,
+      "e3_unique": 120,
+      "e3_repeat_classes": 0,
+      "geometry_mean": 0.3834148989582613,
+      "geometry_n": 120,
+      "train_exact_token_rows": 0,
+      "train_match_witness_graphs": {},
+      "local_match_unresolved": 0,
+      "e2_unresolved": 0
+    },
+    "response": {
+      "window_summary": {
+        "-0.5": {
+          "n": 160,
+          "reasonable": 75.0,
+          "composition_unique": 120,
+          "composition_most_common": [
+            [
+              "MgCdPd2",
+              1
+            ],
+            [
+              "Nd2In7Au",
+              1
+            ],
+            [
+              "DyAl7",
+              1
+            ],
+            [
+              "Zr4Sn5",
+              1
+            ],
+            [
+              "Nd2Tl",
+              1
+            ],
+            [
+              "CaCo2Ge",
+              1
+            ],
+            [
+              "YLuCo2",
+              1
+            ],
+            [
+              "CaYCo2",
+              1
+            ],
+            [
+              "TmAl",
+              1
+            ],
+            [
+              "DyAlRu2",
+              1
+            ],
+            [
+              "PrTaAl2",
+              1
+            ],
+            [
+              "Mg2ZnPt",
+              1
+            ]
+          ],
+          "oxygenated_fraction": 0.0,
+          "ALIGNN": {
+            "count": 120,
+            "mean": -0.31504442368944485,
+            "mae": 0.2531255505979061,
+            "hits": 87,
+            "valid_hit_frac": 0.725
+          },
+          "P0": {
+            "count": 120,
+            "mean": -0.17604998355036197,
+            "mae": 0.34970425766468805,
+            "hits": 58,
+            "valid_hit_frac": 0.48333333333333334
+          },
+          "Ridge": {
+            "count": 120,
+            "mean": -0.520646590925929,
+            "mae": 0.2212584894337376,
+            "hits": 94,
+            "valid_hit_frac": 0.7833333333333333
+          }
+        }
+      },
+      "slope": {}
+    },
+    "status_counts": {
+      "FULL_ENDPOINT": 120,
+      "NATIVE_GRAPH_REJECTED": 6,
+      "RECONSTRUCTION_FAIL": 26,
+      "SYNTAX_FAIL": 8
+    },
+    "decode_s": 16.77213436225429,
+    "cpu_worker_s": 751.4666513950001
+  },
+  "A4-823s2000": {
+    "n": 160,
+    "arm": "A4-823",
+    "step": 2000,
+    "metrics": {
+      "ALIGNN": {
+        "novel": 78.75,
+        "joint": 68.125,
+        "unique": 85.0,
+        "hits": 73.75,
+        "reasonable": 85.0,
+        "coverage": 85.0,
+        "mae": 0.19578473872559912,
+        "valid_hit_pct": 86.76470588235294
+      },
+      "P0": {
+        "novel": 78.75,
+        "joint": 48.125,
+        "unique": 85.0,
+        "hits": 53.75,
+        "reasonable": 85.0,
+        "coverage": 85.0,
+        "mae": 0.3250309509234352,
+        "valid_hit_pct": 63.23529411764706
+      }
+    },
+    "historical": {
+      "ALIGNN": {
+        "supervised": {
+          "novel": 84.375,
+          "joint": 73.125,
+          "unique": 85.0,
+          "hits": 73.75,
+          "reasonable": 85.0
+        },
+        "union": {
+          "novel": 78.75,
+          "joint": 68.125,
+          "unique": 85.0,
+          "hits": 73.75,
+          "reasonable": 85.0
+        }
+      },
+      "P0": {
+        "supervised": {
+          "novel": 84.375,
+          "joint": 53.125,
+          "unique": 85.0,
+          "hits": 53.75,
+          "reasonable": 85.0
+        },
+        "union": {
+          "novel": 78.75,
+          "joint": 48.125,
+          "unique": 85.0,
+          "hits": 53.75,
+          "reasonable": 85.0
+        }
+      }
+    },
+    "own_train_match": 5.625,
+    "duplicate_pp": 0.0,
+    "common_reference_unknown": 0,
+    "graph": {
+      "e2_parseable": 136,
+      "e2_unique": 136,
+      "e3_unique": 136,
+      "e3_repeat_classes": 0,
+      "geometry_mean": 0.37082438589688077,
+      "geometry_n": 136,
+      "train_exact_token_rows": 3,
+      "train_match_witness_graphs": {
+        "EQUAL": 5,
+        "DIFFERENT": 4
+      },
+      "local_match_unresolved": 0,
+      "e2_unresolved": 0
+    },
+    "response": {
+      "window_summary": {
+        "-0.5": {
+          "n": 160,
+          "reasonable": 85.0,
+          "composition_unique": 134,
+          "composition_most_common": [
+            [
+              "ErAl9",
+              2
+            ],
+            [
+              "Tb3Al17",
+              2
+            ],
+            [
+              "Sm2Ni11B5",
+              1
+            ],
+            [
+              "SrP6Pd7",
+              1
+            ],
+            [
+              "NdSmGa17",
+              1
+            ],
+            [
+              "Nd(Al2Si3)3",
+              1
+            ],
+            [
+              "Tb5Al4",
+              1
+            ],
+            [
+              "Nd",
+              1
+            ],
+            [
+              "Nd2Ni",
+              1
+            ],
+            [
+              "Sm12In5Bi",
+              1
+            ],
+            [
+              "Ca3In",
+              1
+            ],
+            [
+              "YLuIn2",
+              1
+            ]
+          ],
+          "oxygenated_fraction": 0.0,
+          "ALIGNN": {
+            "count": 136,
+            "mean": -0.3626407298314221,
+            "mae": 0.19578473872559912,
+            "hits": 118,
+            "valid_hit_frac": 0.8676470588235294
+          },
+          "P0": {
+            "count": 136,
+            "mean": -0.20508565128574208,
+            "mae": 0.3250309509234352,
+            "hits": 86,
+            "valid_hit_frac": 0.6323529411764706
+          },
+          "Ridge": {
+            "count": 136,
+            "mean": -0.590875003327678,
+            "mae": 0.16605900843039323,
+            "hits": 117,
+            "valid_hit_frac": 0.8602941176470589
+          }
+        }
+      },
+      "slope": {}
+    },
+    "status_counts": {
+      "FULL_ENDPOINT": 136,
+      "RECONSTRUCTION_FAIL": 18,
+      "SYNTAX_FAIL": 4,
+      "NATIVE_GRAPH_REJECTED": 2
+    },
+    "decode_s": 16.51770873181522,
+    "cpu_worker_s": 689.7224171750003
+  }
+}

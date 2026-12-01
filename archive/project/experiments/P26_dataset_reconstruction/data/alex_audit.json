@@ -1,0 +1,78 @@
+{
+  "rows": 280033,
+  "sha256": "d8ebaded17fbee195349fd91cda2134be178a5fe02c0591115ed7734d639870b",
+  "unique_strings": 265616,
+  "extra_repeat_rows": 14417,
+  "conflict_groups": 9213,
+  "conflict_physical_rows": 23629,
+  "conflict_stats": {
+    "conflict_Δgap_ge_0.01": 9056,
+    "conflict_Δgap_ge_0.1": 7963,
+    "conflict_Δgap_ge_0.35": 6051,
+    "conflict_Δgap_ge_1.0": 3510,
+    "same_text_same_label_groups": 1
+  },
+  "conflict_multiplicity": {
+    "2": 6921,
+    "4": 470,
+    "15": 8,
+    "6": 99,
+    "5": 197,
+    "3": 1320,
+    "8": 42,
+    "10": 22,
+    "12": 12,
+    "22": 2,
+    "102": 2,
+    "7": 60,
+    "17": 2,
+    "14": 8,
+    "18": 5,
+    "16": 5,
+    "36": 1,
+    "9": 17,
+    "11": 11,
+    "13": 2,
+    "34": 1,
+    "21": 1,
+    "28": 3,
+    "70": 1,
+    "19": 1
+  },
+  "gap_span_quantiles": [
+    0.0001,
+    0.0696,
+    0.2203,
+    0.6537,
+    1.5896,
+    2.9338400000000022,
+    7.6445
+  ],
+  "structure_class_counts": {
+    "A": 0,
+    "B": 0,
+    "C": 0,
+    "D": 0,
+    "E": 9213
+  },
+  "overlap_row_count": 43,
+  "overlap_pair_count": 43,
+  "overlap_test_groups": 36,
+  "overlap_unique_rawstrings": 36,
+  "overlap_recovered_identities": 0,
+  "overlap_representations": {
+    "atom_witness_nonidentity": 6,
+    "only_nonidentity_axes": 0,
+    "literal_unheadered_match": 0,
+    "byte_checked_witness": 43,
+    "same_gap_numeric": 0
+  },
+  "other_counts": {
+    "vocab_compat": 280026,
+    "lexically_parseable": 280033,
+    "train_pair_count": 257,
+    "test_pair_count": 43,
+    "val_pair_count": 41
+  },
+  "seconds": 53.52635462395847
+}

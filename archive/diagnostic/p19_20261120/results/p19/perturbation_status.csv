@@ -1,0 +1,389 @@
+unit,candidate_id,cluster,stage,subset,target_system,source,target_mapping,n_atoms,n_periodic_edges,sg,elements,observed_sg,observed_system,status,n_edges_candidates,n_targets,n_valid,n_assignments,elapsed_s,error,traceback
+A-43-Reserve-0007-S0,A-43-Reserve-0007,A-43-Reserve-0007,S0,generated,triclinic,P17_Reserve_43,PROVEN_DECODER_SPANNING_TREE_GAUGE,20,48,1,"['Cr', 'Li', 'Mn', 'O']",1,triclinic,PASS,91,48,100,100,0.4650199441239238,,
+A-43-Reserve-0029-S0,A-43-Reserve-0029,A-43-Reserve-0029,S0,generated,monoclinic,P17_Reserve_43,PROVEN_DECODER_SPANNING_TREE_GAUGE,20,44,9,"['O', 'V']",1,triclinic,PASS,68,44,100,100,0.7540916912257671,,
+A-43-Reserve-0058-S0,A-43-Reserve-0058,A-43-Reserve-0058,S0,generated,orthorhombic,P17_Reserve_43,PROVEN_DECODER_SPANNING_TREE_GAUGE,16,42,62,"['Se', 'Sm']",,,FAIL_BASE,,,,100,0.00995941972360015,ValueError: coincident sites or empty neighborhood before EconNN,"Traceback (most recent call last):
+  File ""@DIAGNOSTIC_ROOT@/p19_20261120/src/coordinate_perturbation.py"", line 133, in one
+    base,radii,initial=readout(geometry,shift,keep_shell=True)
+  File ""@DIAGNOSTIC_ROOT@/p19_20261120/src/econ_vectorized.py"", line 36, in readout
+    raise ValueError(""coincident sites or empty neighborhood before EconNN"")
+ValueError: coincident sites or empty neighborhood before EconNN
+"
+A-43-Reserve-0077-S0,A-43-Reserve-0077,A-43-Reserve-0077,S0,generated,triclinic,P17_Reserve_43,PROVEN_DECODER_SPANNING_TREE_GAUGE,20,108,1,"['Li', 'O', 'V']",1,triclinic,PASS,169,108,100,100,1.9826625161804259,,
+A-43-Reserve-0086-S0,A-43-Reserve-0086,A-43-Reserve-0086,S0,generated,orthorhombic,P17_Reserve_43,PROVEN_DECODER_SPANNING_TREE_GAUGE,6,16,63,"['Ni', 'O']",1,triclinic,PASS,24,16,100,100,0.27505061868578196,,
+A-43-Reserve-0092-S0,A-43-Reserve-0092,A-43-Reserve-0092,S0,generated,monoclinic,P17_Reserve_43,PROVEN_DECODER_SPANNING_TREE_GAUGE,20,75,12,"['Bi', 'Ca', 'Cu', 'O']",1,triclinic,PASS,120,75,100,100,0.8963749869726598,,
+A-43-Reserve-0131-S0,A-43-Reserve-0131,A-43-Reserve-0131,S0,generated,hexagonal,P17_Reserve_43,PROVEN_DECODER_SPANNING_TREE_GAUGE,9,21,187,"['Ag', 'Ga', 'Sn', 'Te']",1,triclinic,PASS,35,21,100,100,0.2604576903395355,,
+A-43-Reserve-0133-S0,A-43-Reserve-0133,A-43-Reserve-0133,S0,generated,triclinic,P17_Reserve_43,PROVEN_DECODER_SPANNING_TREE_GAUGE,6,26,2,"['C', 'Tl']",1,triclinic,PASS,35,26,100,100,0.20607418939471245,,
+A-43-Reserve-0146-S0,A-43-Reserve-0146,A-43-Reserve-0146,S0,generated,cubic,P17_Reserve_43,PROVEN_DECODER_SPANNING_TREE_GAUGE,20,72,220,"['Bi', 'Br', 'Cr']",1,triclinic,PASS,104,72,100,100,0.4716035947203636,,
+A-43-Reserve-0150-S0,A-43-Reserve-0150,A-43-Reserve-0150,S0,generated,tetragonal,P17_Reserve_43,PROVEN_DECODER_SPANNING_TREE_GAUGE,4,16,89,"['As', 'Ga']",1,triclinic,PASS,24,16,100,100,0.1720920680090785,,
+A-43-Reserve-0172-S0,A-43-Reserve-0172,A-43-Reserve-0172,S0,generated,trigonal,P17_Reserve_43,PROVEN_DECODER_SPANNING_TREE_GAUGE,8,18,161,"['C', 'Mg', 'Si']",1,triclinic,PASS,27,18,100,100,0.2390664261765778,,
+A-43-Reserve-0194-S0,A-43-Reserve-0194,A-43-Reserve-0194,S0,generated,hexagonal,P17_Reserve_43,PROVEN_DECODER_SPANNING_TREE_GAUGE,14,38,187,"['Cd', 'Mg', 'S']",,,FAIL_BASE,,,,100,0.00927792303264141,ValueError: coincident sites or empty neighborhood before EconNN,"Traceback (most recent call last):
+  File ""@DIAGNOSTIC_ROOT@/p19_20261120/src/coordinate_perturbation.py"", line 133, in one
+    base,radii,initial=readout(geometry,shift,keep_shell=True)
+  File ""@DIAGNOSTIC_ROOT@/p19_20261120/src/econ_vectorized.py"", line 36, in readout
+    raise ValueError(""coincident sites or empty neighborhood before EconNN"")
+ValueError: coincident sites or empty neighborhood before EconNN
+"
+A-43-Reserve-0226-S0,A-43-Reserve-0226,A-43-Reserve-0226,S0,generated,orthorhombic,P17_Reserve_43,PROVEN_DECODER_SPANNING_TREE_GAUGE,12,50,62,"['Ba', 'Br']",1,triclinic,PASS,73,50,100,100,0.33471755497157574,,
+A-43-Reserve-0256-S0,A-43-Reserve-0256,A-43-Reserve-0256,S0,generated,trigonal,P17_Reserve_43,PROVEN_DECODER_SPANNING_TREE_GAUGE,6,33,166,"['Dy', 'O', 'Te']",1,triclinic,FAIL_BASE,,,,100,0.011129104066640139,ValueError: coincident sites or empty neighborhood before EconNN,"Traceback (most recent call last):
+  File ""@DIAGNOSTIC_ROOT@/p19_20261120/src/coordinate_perturbation.py"", line 133, in one
+    base,radii,initial=readout(geometry,shift,keep_shell=True)
+  File ""@DIAGNOSTIC_ROOT@/p19_20261120/src/econ_vectorized.py"", line 36, in readout
+    raise ValueError(""coincident sites or empty neighborhood before EconNN"")
+ValueError: coincident sites or empty neighborhood before EconNN
+"
+A-43-Reserve-0285-S0,A-43-Reserve-0285,A-43-Reserve-0285,S0,generated,hexagonal,P17_Reserve_43,PROVEN_DECODER_SPANNING_TREE_GAUGE,12,63,189,"['Dy', 'S']",1,triclinic,PASS,86,63,100,100,0.5191974830813706,,
+A-43-Reserve-0301-S0,A-43-Reserve-0301,A-43-Reserve-0301,S0,generated,triclinic,P17_Reserve_43,PROVEN_DECODER_SPANNING_TREE_GAUGE,7,13,1,"['N', 'Na']",,,FAIL_BASE,,,,100,0.0025093513540923595,ValueError: coincident sites or empty neighborhood before EconNN,"Traceback (most recent call last):
+  File ""@DIAGNOSTIC_ROOT@/p19_20261120/src/coordinate_perturbation.py"", line 133, in one
+    base,radii,initial=readout(geometry,shift,keep_shell=True)
+  File ""@DIAGNOSTIC_ROOT@/p19_20261120/src/econ_vectorized.py"", line 36, in readout
+    raise ValueError(""coincident sites or empty neighborhood before EconNN"")
+ValueError: coincident sites or empty neighborhood before EconNN
+"
+A-43-Reserve-0304-S0,A-43-Reserve-0304,A-43-Reserve-0304,S0,generated,tetragonal,P17_Reserve_43,PROVEN_DECODER_SPANNING_TREE_GAUGE,8,13,111,"['Cu', 'In', 'Te']",1,triclinic,PASS,21,13,100,100,0.11707612266764045,,
+A-43-Reserve-0305-S0,A-43-Reserve-0305,A-43-Reserve-0305,S0,generated,trigonal,P17_Reserve_43,PROVEN_DECODER_SPANNING_TREE_GAUGE,16,69,166,"['H', 'Ni']",,,FAIL_BASE,,,,100,0.013750005047768354,ValueError: coincident sites or empty neighborhood before EconNN,"Traceback (most recent call last):
+  File ""@DIAGNOSTIC_ROOT@/p19_20261120/src/coordinate_perturbation.py"", line 133, in one
+    base,radii,initial=readout(geometry,shift,keep_shell=True)
+  File ""@DIAGNOSTIC_ROOT@/p19_20261120/src/econ_vectorized.py"", line 36, in readout
+    raise ValueError(""coincident sites or empty neighborhood before EconNN"")
+ValueError: coincident sites or empty neighborhood before EconNN
+"
+A-43-Reserve-0307-S0,A-43-Reserve-0307,A-43-Reserve-0307,S0,generated,cubic,P17_Reserve_43,PROVEN_DECODER_SPANNING_TREE_GAUGE,2,6,225,"['Mg', 'O']",225,cubic,PASS,6,6,100,120,0.10780768189579248,,
+A-43-Reserve-0328-S0,A-43-Reserve-0328,A-43-Reserve-0328,S0,generated,cubic,P17_Reserve_43,PROVEN_DECODER_SPANNING_TREE_GAUGE,11,29,220,"['N', 'Th']",1,triclinic,PASS,45,29,100,100,0.5150746740400791,,
+A-43-Reserve-0342-S0,A-43-Reserve-0342,A-43-Reserve-0342,S0,generated,cubic,P17_Reserve_43,PROVEN_DECODER_SPANNING_TREE_GAUGE,10,32,216,"['I', 'Si', 'Tl']",1,triclinic,PASS,51,32,100,100,0.28598558297380805,,
+A-43-Reserve-0353-S0,A-43-Reserve-0353,A-43-Reserve-0353,S0,generated,tetragonal,P17_Reserve_43,PROVEN_DECODER_SPANNING_TREE_GAUGE,13,64,121,"['Mg', 'S']",,,FAIL_BASE,,,,100,0.0042429701425135136,ValueError: coincident sites or empty neighborhood before EconNN,"Traceback (most recent call last):
+  File ""@DIAGNOSTIC_ROOT@/p19_20261120/src/coordinate_perturbation.py"", line 133, in one
+    base,radii,initial=readout(geometry,shift,keep_shell=True)
+  File ""@DIAGNOSTIC_ROOT@/p19_20261120/src/econ_vectorized.py"", line 36, in readout
+    raise ValueError(""coincident sites or empty neighborhood before EconNN"")
+ValueError: coincident sites or empty neighborhood before EconNN
+"
+A-43-Reserve-0358-S0,A-43-Reserve-0358,A-43-Reserve-0358,S0,generated,monoclinic,P17_Reserve_43,PROVEN_DECODER_SPANNING_TREE_GAUGE,10,24,15,"['As', 'K', 'Se']",,,FAIL_BASE,,,,100,0.0029563503339886665,ValueError: coincident sites or empty neighborhood before EconNN,"Traceback (most recent call last):
+  File ""@DIAGNOSTIC_ROOT@/p19_20261120/src/coordinate_perturbation.py"", line 133, in one
+    base,radii,initial=readout(geometry,shift,keep_shell=True)
+  File ""@DIAGNOSTIC_ROOT@/p19_20261120/src/econ_vectorized.py"", line 36, in readout
+    raise ValueError(""coincident sites or empty neighborhood before EconNN"")
+ValueError: coincident sites or empty neighborhood before EconNN
+"
+A-43-Reserve-0360-S0,A-43-Reserve-0360,A-43-Reserve-0360,S0,generated,tetragonal,P17_Reserve_43,PROVEN_DECODER_SPANNING_TREE_GAUGE,12,27,122,"['Ga', 'In', 'S']",1,triclinic,PASS,45,27,100,100,0.20336005929857492,,
+A-43-Reserve-0401-S0,A-43-Reserve-0401,A-43-Reserve-0401,S0,generated,orthorhombic,P17_Reserve_43,PROVEN_DECODER_SPANNING_TREE_GAUGE,10,51,40,"['Ce', 'Ge']",1,triclinic,PASS,68,51,100,100,0.426419572904706,,
+A-43-Reserve-0421-S0,A-43-Reserve-0421,A-43-Reserve-0421,S0,generated,monoclinic,P17_Reserve_43,PROVEN_DECODER_SPANNING_TREE_GAUGE,5,25,12,"['Ge', 'Tb']",1,triclinic,PASS,31,25,100,100,0.13918774109333754,,
+A-43-Reserve-0467-S0,A-43-Reserve-0467,A-43-Reserve-0467,S0,generated,hexagonal,P17_Reserve_43,PROVEN_DECODER_SPANNING_TREE_GAUGE,6,27,189,"['Tm', 'Zn']",1,triclinic,PASS,37,27,100,100,0.2260591723024845,,
+A-43-Reserve-0494-S0,A-43-Reserve-0494,A-43-Reserve-0494,S0,generated,trigonal,P17_Reserve_43,PROVEN_DECODER_SPANNING_TREE_GAUGE,16,46,148,"['Fe', 'O', 'Si']",1,triclinic,PASS,77,46,100,100,0.5996384057216346,,
+A-44-Reserve-0040-S0,A-44-Reserve-0040,A-44-Reserve-0040,S0,generated,hexagonal,P17_Reserve_44,PROVEN_DECODER_SPANNING_TREE_GAUGE,14,34,182,"['Dy', 'O', 'V']",1,triclinic,PASS,69,34,100,100,0.5933988769538701,,
+A-44-Reserve-0044-S0,A-44-Reserve-0044,A-44-Reserve-0044,S0,generated,orthorhombic,P17_Reserve_44,PROVEN_DECODER_SPANNING_TREE_GAUGE,12,49,63,"['K', 'O']",1,triclinic,PASS,82,49,100,100,0.3665969208814204,,
+A-44-Reserve-0067-S0,A-44-Reserve-0067,A-44-Reserve-0067,S0,generated,trigonal,P17_Reserve_44,PROVEN_DECODER_SPANNING_TREE_GAUGE,10,22,160,"['O', 'V']",1,triclinic,PASS,39,22,100,100,0.37231743102893233,,
+A-44-Reserve-0068-S0,A-44-Reserve-0068,A-44-Reserve-0068,S0,generated,hexagonal,P17_Reserve_44,PROVEN_DECODER_SPANNING_TREE_GAUGE,12,74,187,"['Ba', 'Pb', 'S']",1,triclinic,PASS,92,74,100,100,0.4720946680754423,,
+A-44-Reserve-0073-S0,A-44-Reserve-0073,A-44-Reserve-0073,S0,generated,tetragonal,P17_Reserve_44,PROVEN_DECODER_SPANNING_TREE_GAUGE,14,36,87,"['O', 'Se', 'U']",1,triclinic,PASS,62,36,100,100,0.45525299524888396,,
+A-44-Reserve-0080-S0,A-44-Reserve-0080,A-44-Reserve-0080,S0,generated,tetragonal,P17_Reserve_44,PROVEN_DECODER_SPANNING_TREE_GAUGE,18,113,141,"['Bi', 'Gd', 'Na', 'O']",1,triclinic,PASS,140,113,100,100,1.8590733711607754,,
+A-44-Reserve-0087-S0,A-44-Reserve-0087,A-44-Reserve-0087,S0,generated,tetragonal,P17_Reserve_44,PROVEN_DECODER_SPANNING_TREE_GAUGE,9,36,115,"['Mn', 'O']",,,FAIL_BASE,,,,100,0.007533207070082426,ValueError: coincident sites or empty neighborhood before EconNN,"Traceback (most recent call last):
+  File ""@DIAGNOSTIC_ROOT@/p19_20261120/src/coordinate_perturbation.py"", line 133, in one
+    base,radii,initial=readout(geometry,shift,keep_shell=True)
+  File ""@DIAGNOSTIC_ROOT@/p19_20261120/src/econ_vectorized.py"", line 36, in readout
+    raise ValueError(""coincident sites or empty neighborhood before EconNN"")
+ValueError: coincident sites or empty neighborhood before EconNN
+"
+A-44-Reserve-0103-S0,A-44-Reserve-0103,A-44-Reserve-0103,S0,generated,hexagonal,P17_Reserve_44,PROVEN_DECODER_SPANNING_TREE_GAUGE,4,18,187,"['Cs', 'Pb']",1,triclinic,PASS,19,18,100,100,0.08655337197706103,,
+A-44-Reserve-0112-S0,A-44-Reserve-0112,A-44-Reserve-0112,S0,generated,triclinic,P17_Reserve_44,PROVEN_DECODER_SPANNING_TREE_GAUGE,20,78,1,"['H', 'P']",1,triclinic,PASS,196,78,100,100,14.371234765741974,,
+A-44-Reserve-0128-S0,A-44-Reserve-0128,A-44-Reserve-0128,S0,generated,orthorhombic,P17_Reserve_44,PROVEN_DECODER_SPANNING_TREE_GAUGE,10,34,37,"['Cs', 'Pb', 'S']",1,triclinic,PASS,55,34,100,100,0.2147077932022512,,
+A-44-Reserve-0134-S0,A-44-Reserve-0134,A-44-Reserve-0134,S0,generated,monoclinic,P17_Reserve_44,PROVEN_DECODER_SPANNING_TREE_GAUGE,14,53,9,"['Na', 'S']",1,triclinic,PASS,90,53,100,100,0.9392814598977566,,
+A-44-Reserve-0147-S0,A-44-Reserve-0147,A-44-Reserve-0147,S0,generated,triclinic,P17_Reserve_44,PROVEN_DECODER_SPANNING_TREE_GAUGE,10,31,1,"['As', 'Ca']",,,FAIL_BASE,,,,100,0.004371760878711939,ValueError: coincident sites or empty neighborhood before EconNN,"Traceback (most recent call last):
+  File ""@DIAGNOSTIC_ROOT@/p19_20261120/src/coordinate_perturbation.py"", line 133, in one
+    base,radii,initial=readout(geometry,shift,keep_shell=True)
+  File ""@DIAGNOSTIC_ROOT@/p19_20261120/src/econ_vectorized.py"", line 36, in readout
+    raise ValueError(""coincident sites or empty neighborhood before EconNN"")
+ValueError: coincident sites or empty neighborhood before EconNN
+"
+A-44-Reserve-0198-S0,A-44-Reserve-0198,A-44-Reserve-0198,S0,generated,orthorhombic,P17_Reserve_44,PROVEN_DECODER_SPANNING_TREE_GAUGE,16,48,35,"['I', 'Mg']",1,triclinic,PASS,72,48,100,100,0.6991504849866033,,
+A-44-Reserve-0199-S0,A-44-Reserve-0199,A-44-Reserve-0199,S0,generated,tetragonal,P17_Reserve_44,PROVEN_DECODER_SPANNING_TREE_GAUGE,4,12,115,"['Ga', 'Pt']",6,monoclinic,PASS,16,12,100,100,0.11751902708783746,,
+A-44-Reserve-0208-S0,A-44-Reserve-0208,A-44-Reserve-0208,S0,generated,hexagonal,P17_Reserve_44,PROVEN_DECODER_SPANNING_TREE_GAUGE,10,30,186,"['Ba', 'Cu', 'O']",1,triclinic,PASS,46,30,100,100,0.320754820946604,,
+A-44-Reserve-0210-S0,A-44-Reserve-0210,A-44-Reserve-0210,S0,generated,triclinic,P17_Reserve_44,PROVEN_DECODER_SPANNING_TREE_GAUGE,10,26,2,"['Bi', 'Li', 'S']",1,triclinic,PASS,34,26,100,100,0.1390495616942644,,
+A-44-Reserve-0230-S0,A-44-Reserve-0230,A-44-Reserve-0230,S0,generated,cubic,P17_Reserve_44,PROVEN_DECODER_SPANNING_TREE_GAUGE,10,36,225,"['Cs', 'F', 'Sc']",1,triclinic,PASS,51,36,100,100,0.45042434986680746,,
+A-44-Reserve-0260-S0,A-44-Reserve-0260,A-44-Reserve-0260,S0,generated,monoclinic,P17_Reserve_44,PROVEN_DECODER_SPANNING_TREE_GAUGE,18,43,9,"['Na', 'O', 'Y']",1,triclinic,PASS,86,43,100,100,0.7332104570232332,,
+A-44-Reserve-0263-S0,A-44-Reserve-0263,A-44-Reserve-0263,S0,generated,trigonal,P17_Reserve_44,PROVEN_DECODER_SPANNING_TREE_GAUGE,16,43,146,"['Li', 'Ni', 'O']",1,triclinic,PASS,74,43,100,100,0.31515559181571007,,
+A-44-Reserve-0298-S0,A-44-Reserve-0298,A-44-Reserve-0298,S0,generated,trigonal,P17_Reserve_44,PROVEN_DECODER_SPANNING_TREE_GAUGE,10,34,160,"['K', 'O', 'Sb']",1,triclinic,PASS,47,34,100,100,0.2831494049169123,,
+A-44-Reserve-0345-S0,A-44-Reserve-0345,A-44-Reserve-0345,S0,generated,orthorhombic,P17_Reserve_44,PROVEN_DECODER_SPANNING_TREE_GAUGE,6,16,36,"['Ag', 'Cl']",,,FAIL_BASE,,,,100,0.0036740778014063835,ValueError: coincident sites or empty neighborhood before EconNN,"Traceback (most recent call last):
+  File ""@DIAGNOSTIC_ROOT@/p19_20261120/src/coordinate_perturbation.py"", line 133, in one
+    base,radii,initial=readout(geometry,shift,keep_shell=True)
+  File ""@DIAGNOSTIC_ROOT@/p19_20261120/src/econ_vectorized.py"", line 36, in readout
+    raise ValueError(""coincident sites or empty neighborhood before EconNN"")
+ValueError: coincident sites or empty neighborhood before EconNN
+"
+A-44-Reserve-0357-S0,A-44-Reserve-0357,A-44-Reserve-0357,S0,generated,triclinic,P17_Reserve_44,PROVEN_DECODER_SPANNING_TREE_GAUGE,20,44,1,"['H', 'Li']",1,triclinic,PASS,100,44,100,100,2.2032529120333493,,
+A-44-Reserve-0370-S0,A-44-Reserve-0370,A-44-Reserve-0370,S0,generated,cubic,P17_Reserve_44,PROVEN_DECODER_SPANNING_TREE_GAUGE,14,40,227,"['As', 'Na']",1,triclinic,PASS,67,40,100,100,0.38467773562297225,,
+A-44-Reserve-0372-S0,A-44-Reserve-0372,A-44-Reserve-0372,S0,generated,monoclinic,P17_Reserve_44,PROVEN_DECODER_SPANNING_TREE_GAUGE,6,20,15,"['As', 'K', 'Na']",1,triclinic,PASS,32,20,100,100,0.18014769814908504,,
+A-44-Reserve-0384-S0,A-44-Reserve-0384,A-44-Reserve-0384,S0,generated,cubic,P17_Reserve_44,PROVEN_DECODER_SPANNING_TREE_GAUGE,14,53,227,"['Al', 'Er', 'H', 'N']",1,triclinic,PASS,77,53,100,100,1.8981937421485782,,
+A-44-Reserve-0426-S0,A-44-Reserve-0426,A-44-Reserve-0426,S0,generated,cubic,P17_Reserve_44,PROVEN_DECODER_SPANNING_TREE_GAUGE,2,6,225,"['Au', 'Th']",225,cubic,PASS,6,6,100,120,0.08936237404122949,,
+A-44-Reserve-0438-S0,A-44-Reserve-0438,A-44-Reserve-0438,S0,generated,trigonal,P17_Reserve_44,PROVEN_DECODER_SPANNING_TREE_GAUGE,14,80,164,"['Ge', 'Y']",1,triclinic,PASS,93,80,100,100,0.31537614902481437,,
+A-44-Reserve-0449-S0,A-44-Reserve-0449,A-44-Reserve-0449,S0,generated,monoclinic,P17_Reserve_44,PROVEN_DECODER_SPANNING_TREE_GAUGE,10,22,8,"['Te', 'V']",1,triclinic,PASS,45,22,100,100,0.29010878736153245,,
+A-45-Reserve-0092-S0,A-45-Reserve-0092,A-45-Reserve-0092,S0,generated,monoclinic,P17_Reserve_45,PROVEN_DECODER_SPANNING_TREE_GAUGE,14,44,12,"['S', 'Tb']",1,triclinic,PASS,66,44,100,100,0.34089216962456703,,
+A-45-Reserve-0166-S0,A-45-Reserve-0166,A-45-Reserve-0166,S0,generated,hexagonal,P17_Reserve_45,PROVEN_DECODER_SPANNING_TREE_GAUGE,16,46,191,"['Br', 'Cs']",,,FAIL_BASE,,,,100,0.004364847671240568,ValueError: coincident sites or empty neighborhood before EconNN,"Traceback (most recent call last):
+  File ""@DIAGNOSTIC_ROOT@/p19_20261120/src/coordinate_perturbation.py"", line 133, in one
+    base,radii,initial=readout(geometry,shift,keep_shell=True)
+  File ""@DIAGNOSTIC_ROOT@/p19_20261120/src/econ_vectorized.py"", line 36, in readout
+    raise ValueError(""coincident sites or empty neighborhood before EconNN"")
+ValueError: coincident sites or empty neighborhood before EconNN
+"
+A-45-Reserve-0274-S0,A-45-Reserve-0274,A-45-Reserve-0274,S0,generated,monoclinic,P17_Reserve_45,PROVEN_DECODER_SPANNING_TREE_GAUGE,12,26,5,"['Na', 'O', 'V']",1,triclinic,PASS,49,26,100,100,0.30809115525335073,,
+A-45-Reserve-0278-S0,A-45-Reserve-0278,A-45-Reserve-0278,S0,generated,hexagonal,P17_Reserve_45,PROVEN_DECODER_SPANNING_TREE_GAUGE,6,18,194,"['Al', 'Ce', 'Se']",1,triclinic,PASS,23,18,100,100,0.17864622687920928,,
+A-45-Reserve-0307-S0,A-45-Reserve-0307,A-45-Reserve-0307,S0,generated,cubic,P17_Reserve_45,PROVEN_DECODER_SPANNING_TREE_GAUGE,20,126,225,"['Br', 'Cs', 'Na', 'S']",,,FAIL_BASE,,,,100,0.011198085267096758,ValueError: coincident sites or empty neighborhood before EconNN,"Traceback (most recent call last):
+  File ""@DIAGNOSTIC_ROOT@/p19_20261120/src/coordinate_perturbation.py"", line 133, in one
+    base,radii,initial=readout(geometry,shift,keep_shell=True)
+  File ""@DIAGNOSTIC_ROOT@/p19_20261120/src/econ_vectorized.py"", line 36, in readout
+    raise ValueError(""coincident sites or empty neighborhood before EconNN"")
+ValueError: coincident sites or empty neighborhood before EconNN
+"
+A-45-Reserve-0342-S0,A-45-Reserve-0342,A-45-Reserve-0342,S0,generated,cubic,P17_Reserve_45,PROVEN_DECODER_SPANNING_TREE_GAUGE,10,36,225,"['Br', 'Cs', 'Ga', 'Na']",225,cubic,PASS,52,36,120,120,0.2848505498841405,,
+A-45-Reserve-0383-S0,A-45-Reserve-0383,A-45-Reserve-0383,S0,generated,hexagonal,P17_Reserve_45,PROVEN_DECODER_SPANNING_TREE_GAUGE,16,50,194,"['Ca', 'Pb', 'S']",1,triclinic,PASS,75,50,100,100,0.4223295571282506,,
+A-45-Reserve-0394-S0,A-45-Reserve-0394,A-45-Reserve-0394,S0,generated,orthorhombic,P17_Reserve_45,PROVEN_DECODER_SPANNING_TREE_GAUGE,10,21,36,"['Al', 'S']",1,triclinic,PASS,25,21,100,100,0.1581486463546753,,
+A-45-Reserve-0414-S0,A-45-Reserve-0414,A-45-Reserve-0414,S0,generated,monoclinic,P17_Reserve_45,PROVEN_DECODER_SPANNING_TREE_GAUGE,10,15,15,"['Cu', 'Mg', 'S']",1,triclinic,PASS,40,15,100,100,0.1858642539009452,,
+A-45-Reserve-0439-S0,A-45-Reserve-0439,A-45-Reserve-0439,S0,generated,hexagonal,P17_Reserve_45,PROVEN_DECODER_SPANNING_TREE_GAUGE,8,39,194,"['Ca', 'Cu', 'Se']",1,triclinic,PASS,44,39,100,100,0.2082422492094338,,
+A-45-Reserve-0464-S0,A-45-Reserve-0464,A-45-Reserve-0464,S0,generated,orthorhombic,P17_Reserve_45,PROVEN_DECODER_SPANNING_TREE_GAUGE,6,36,63,"['Co', 'Ge']",,,FAIL_BASE,,,,100,0.0029881340451538563,ValueError: coincident sites or empty neighborhood before EconNN,"Traceback (most recent call last):
+  File ""@DIAGNOSTIC_ROOT@/p19_20261120/src/coordinate_perturbation.py"", line 133, in one
+    base,radii,initial=readout(geometry,shift,keep_shell=True)
+  File ""@DIAGNOSTIC_ROOT@/p19_20261120/src/econ_vectorized.py"", line 36, in readout
+    raise ValueError(""coincident sites or empty neighborhood before EconNN"")
+ValueError: coincident sites or empty neighborhood before EconNN
+"
+A-45-Reserve-0477-S0,A-45-Reserve-0477,A-45-Reserve-0477,S0,generated,monoclinic,P17_Reserve_45,PROVEN_DECODER_SPANNING_TREE_GAUGE,10,48,12,"['Au', 'Li']",1,triclinic,PASS,62,48,100,100,0.3102900758385658,,
+A-CIF-00-S0,A-CIF-00,A-CIF-00,S0,control,tetragonal,P16_CIF,PROVEN_DECODER_SPANNING_TREE_GAUGE,20,110,127,"['B', 'Ir', 'Mn', 'Sc']",127,tetragonal,PASS,126,110,120,120,0.74486323306337,,
+A-CIF-01-S0,A-CIF-01,A-CIF-01,S0,control,cubic,P16_CIF,PROVEN_DECODER_SPANNING_TREE_GAUGE,4,28,225,"['Ba', 'Eu']",225,cubic,PASS,28,28,100,120,0.14896077197045088,,
+A-CIF-02-S0,A-CIF-02,A-CIF-02,S0,control,orthorhombic,P16_CIF,PROVEN_DECODER_SPANNING_TREE_GAUGE,20,68,62,"['Dy', 'S']",62,orthorhombic,PASS,96,68,120,120,0.7380477688275278,,
+A-CIF-03-S0,A-CIF-03,A-CIF-03,S0,control,cubic,P16_CIF,PROVEN_DECODER_SPANNING_TREE_GAUGE,6,40,227,"['Co', 'Sc']",227,cubic,PASS,40,40,100,100,0.19646820798516273,,
+A-CIF-04-S0,A-CIF-04,A-CIF-04,S0,control,cubic,P16_CIF,PROVEN_DECODER_SPANNING_TREE_GAUGE,6,40,227,"['Os', 'Pr']",227,cubic,PASS,40,40,100,100,0.18221969529986382,,
+A-CIF-05-S0,A-CIF-05,A-CIF-05,S0,control,cubic,P16_CIF,PROVEN_DECODER_SPANNING_TREE_GAUGE,4,28,225,"['Cu', 'La', 'Ru']",225,cubic,PASS,28,28,100,100,0.1531453998759389,,
+A-CIF-06-S0,A-CIF-06,A-CIF-06,S0,control,triclinic,P16_CIF,PROVEN_DECODER_SPANNING_TREE_GAUGE,18,32,2,"['Cu', 'F', 'O']",2,triclinic,PASS,45,32,100,100,0.4402428660541773,,
+A-CIF-07-S0,A-CIF-07,A-CIF-07,S0,control,cubic,P16_CIF,PROVEN_DECODER_SPANNING_TREE_GAUGE,10,36,216,"['Eu', 'Hf', 'Nb', 'O', 'Sr']",216,cubic,PASS,52,36,100,100,0.3099220972508192,,
+A-CIF-08-S0,A-CIF-08,A-CIF-08,S0,control,monoclinic,P16_CIF,PROVEN_DECODER_SPANNING_TREE_GAUGE,20,74,5,"['Cl', 'Cr', 'Rb']",5,monoclinic,PASS,94,74,100,100,0.6127554010599852,,
+A-CIF-09-S0,A-CIF-09,A-CIF-09,S0,control,trigonal,P16_CIF,PROVEN_DECODER_SPANNING_TREE_GAUGE,12,28,146,"['As', 'Ni', 'S']",146,trigonal,PASS,28,28,100,100,0.2638197378255427,,
+A-CIF-10-S0,A-CIF-10,A-CIF-10,S0,control,tetragonal,P16_CIF,PROVEN_DECODER_SPANNING_TREE_GAUGE,3,15,139,"['Au', 'Yb']",69,orthorhombic,PASS,15,15,100,100,0.10550069389864802,,
+A-CIF-11-S0,A-CIF-11,A-CIF-11,S0,control,cubic,P16_CIF,PROVEN_DECODER_SPANNING_TREE_GAUGE,2,4,216,"['Cd', 'Se']",216,cubic,PASS,4,4,100,100,0.06654344033449888,,
+A-CIF-12-S0,A-CIF-12,A-CIF-12,S0,control,orthorhombic,P15_CIF,PROVEN_DECODER_SPANNING_TREE_GAUGE,10,46,36,"['Na', 'Pt', 'S']",36,orthorhombic,PASS,52,46,100,100,0.3101958413608372,,
+A-CIF-13-S0,A-CIF-13,A-CIF-13,S0,control,trigonal,P15_CIF,PROVEN_DECODER_SPANNING_TREE_GAUGE,10,24,167,"['Ag', 'Cl']",167,trigonal,PASS,32,24,100,100,0.19380787992849946,,
+A-CIF-14-S0,A-CIF-14,A-CIF-14,S0,control,cubic,P15_CIF,PROVEN_DECODER_SPANNING_TREE_GAUGE,5,18,221,"['Br', 'Ca', 'Cs']",221,cubic,PASS,26,18,100,100,0.13088764483109117,,
+A-CIF-15-S0,A-CIF-15,A-CIF-15,S0,control,cubic,P15_CIF,PROVEN_DECODER_SPANNING_TREE_GAUGE,16,40,200,"['Na', 'O', 'Pd', 'Yb']",200,cubic,PASS,64,40,100,100,0.32680088886991143,,
+A-CIF-16-S0,A-CIF-16,A-CIF-16,S0,control,orthorhombic,P15_CIF,PROVEN_DECODER_SPANNING_TREE_GAUGE,14,40,63,"['Ba', 'Lu', 'O']",63,orthorhombic,PASS,58,40,100,100,0.4187342133373022,,
+A-CIF-17-S0,A-CIF-17,A-CIF-17,S0,control,cubic,P15_CIF,PROVEN_DECODER_SPANNING_TREE_GAUGE,4,24,221,"['Al', 'Tm']",221,cubic,PASS,24,24,100,100,0.12526906607672572,,
+A-CIF-18-S0,A-CIF-18,A-CIF-18,S0,control,cubic,P15_CIF,PROVEN_DECODER_SPANNING_TREE_GAUGE,4,24,221,"['Ir', 'Os']",221,cubic,PASS,24,24,100,100,0.11928110430017114,,
+A-CIF-19-S0,A-CIF-19,A-CIF-19,S0,control,trigonal,P15_CIF,PROVEN_DECODER_SPANNING_TREE_GAUGE,15,63,148,"['Bi', 'Li', 'S']",148,trigonal,PASS,69,63,100,100,0.406862024217844,,
+M0-0006-S0,M0-0006,M0-0006,S0,generated,cubic,P16_M0,PROVEN_DECODER_SPANNING_TREE_GAUGE,10,36,225,"['Cl', 'Cs', 'Re']",225,cubic,PASS,52,36,120,120,0.3357420419342816,,
+M0-0012-S0,M0-0012,M0-0012,S0,generated,hexagonal,P16_M0,PROVEN_DECODER_SPANNING_TREE_GAUGE,8,23,194,"['Ca', 'O']",1,triclinic,PASS,33,23,100,100,0.21346612693741918,,
+M0-0076-S0,M0-0076,M0-0076,S0,generated,cubic,P16_M0,PROVEN_DECODER_SPANNING_TREE_GAUGE,12,44,221,"['Br', 'Cs', 'In', 'Sc']",1,triclinic,PASS,60,44,100,100,0.2939754812978208,,
+M0-0077-S0,M0-0077,M0-0077,S0,generated,triclinic,P16_M0,PROVEN_DECODER_SPANNING_TREE_GAUGE,20,39,1,"['K', 'S', 'Sb']",1,triclinic,PASS,76,39,100,100,0.3176582371816039,,
+M0-0092-S0,M0-0092,M0-0092,S0,generated,monoclinic,P16_M0,PROVEN_DECODER_SPANNING_TREE_GAUGE,20,57,11,"['Ba', 'Co', 'O']",1,triclinic,PASS,95,57,100,100,0.6150346267968416,,
+M0-0098-S0,M0-0098,M0-0098,S0,generated,triclinic,P16_M0,PROVEN_DECODER_SPANNING_TREE_GAUGE,18,38,1,"['Li', 'O', 'V']",1,triclinic,PASS,66,38,100,100,0.5335782743059099,,
+M0-0117-S0,M0-0117,M0-0117,S0,generated,hexagonal,P16_M0,PROVEN_DECODER_SPANNING_TREE_GAUGE,16,53,194,"['Li', 'O', 'V']",1,triclinic,PASS,97,53,100,100,0.5829302426427603,,
+M0-0128-S0,M0-0128,M0-0128,S0,generated,orthorhombic,P16_M0,PROVEN_DECODER_SPANNING_TREE_GAUGE,20,59,62,"['C', 'Cs', 'H', 'I']",1,triclinic,PASS,107,59,100,100,0.5416612979024649,,
+M0-0146-S0,M0-0146,M0-0146,S0,generated,cubic,P16_M0,PROVEN_DECODER_SPANNING_TREE_GAUGE,10,36,225,"['Cl', 'Cs', 'Sb', 'Tl']",225,cubic,PASS,52,36,120,120,0.29775424487888813,,
+M0-0148-S0,M0-0148,M0-0148,S0,generated,monoclinic,P16_M0,PROVEN_DECODER_SPANNING_TREE_GAUGE,20,75,14,"['B', 'S', 'Tl']",1,triclinic,PASS,114,75,100,100,0.37069134414196014,,
+M0-0153-S0,M0-0153,M0-0153,S0,generated,cubic,P16_M0,PROVEN_DECODER_SPANNING_TREE_GAUGE,20,82,225,"['Bi', 'Rb', 'S', 'Tl']",1,triclinic,PASS,130,82,100,100,0.9898359151557088,,
+M0-0181-S0,M0-0181,M0-0181,S0,generated,cubic,P16_M0,PROVEN_DECODER_SPANNING_TREE_GAUGE,2,6,225,"['Pr', 'Se']",225,cubic,PASS,6,6,100,120,0.08681127708405256,,
+M0-0184-S0,M0-0184,M0-0184,S0,generated,orthorhombic,P16_M0,PROVEN_DECODER_SPANNING_TREE_GAUGE,6,29,38,"['Pt', 'Th']",1,triclinic,PASS,33,29,100,100,0.1328175151720643,,
+M0-0185-S0,M0-0185,M0-0185,S0,generated,tetragonal,P16_M0,PROVEN_DECODER_SPANNING_TREE_GAUGE,10,31,127,"['Pd', 'Sc']",1,triclinic,PASS,38,31,100,100,0.30429113982245326,,
+M0-0186-S0,M0-0186,M0-0186,S0,generated,trigonal,P16_M0,PROVEN_DECODER_SPANNING_TREE_GAUGE,12,58,164,"['Fe', 'Li', 'P']",1,triclinic,PASS,77,58,100,100,0.2635068157687783,,
+M0-0195-S0,M0-0195,M0-0195,S0,generated,cubic,P16_M0,PROVEN_DECODER_SPANNING_TREE_GAUGE,4,28,225,"['Au', 'Li', 'Zn']",216,cubic,PASS,28,28,100,100,0.1484626312740147,,
+M1-0043-S0,M1-0043,M1-0043,S0,generated,monoclinic,P16_M1,PROVEN_DECODER_SPANNING_TREE_GAUGE,20,34,12,"['C', 'Cs', 'O', 'Si']",1,triclinic,PASS,71,34,100,100,0.4349399679340422,,
+M1-0069-S0,M1-0069,M1-0069,S0,generated,cubic,P16_M1,PROVEN_DECODER_SPANNING_TREE_GAUGE,10,36,225,"['Ag', 'Cl', 'Cs', 'Sb']",225,cubic,PASS,52,36,120,120,0.29828998213633895,,
+M1-0076-S0,M1-0076,M0-0076,S0,generated,cubic,P16_M1,PROVEN_DECODER_SPANNING_TREE_GAUGE,12,44,221,"['Br', 'Cs', 'In', 'Sc']",1,triclinic,PASS,60,44,100,100,0.295950710773468,,
+M1-0104-S0,M1-0104,M1-0104,S0,generated,cubic,P16_M1,PROVEN_DECODER_SPANNING_TREE_GAUGE,10,36,225,"['Br', 'Cs', 'Hg']",225,cubic,PASS,52,36,120,120,0.28413358982652426,,
+M1-0117-S0,M1-0117,M1-0117,S0,generated,hexagonal,P16_M1,PROVEN_DECODER_SPANNING_TREE_GAUGE,16,60,194,"['Li', 'O', 'V']",1,triclinic,PASS,101,60,100,100,0.7453819350339472,,
+M1-0121-S0,M1-0121,M1-0121,S0,generated,orthorhombic,P16_M1,PROVEN_DECODER_SPANNING_TREE_GAUGE,18,54,65,"['Cs', 'Hg', 'I']",1,triclinic,PASS,146,54,100,100,0.7862396109849215,,
+M1-0132-S0,M1-0132,M1-0132,S0,generated,cubic,P16_M1,PROVEN_DECODER_SPANNING_TREE_GAUGE,10,36,225,"['Au', 'Cs', 'I']",221,cubic,PASS,52,36,100,100,0.2233666880056262,,
+M1-0133-S0,M1-0133,M1-0133,S0,generated,triclinic,P16_M1,PROVEN_DECODER_SPANNING_TREE_GAUGE,20,41,2,"['Bi', 'Co', 'Li', 'S']",1,triclinic,PASS,70,41,100,100,0.2123673278838396,,
+M1-0136-S0,M1-0136,M1-0136,S0,generated,tetragonal,P16_M1,PROVEN_DECODER_SPANNING_TREE_GAUGE,18,68,123,"['Br', 'Na']",1,triclinic,PASS,101,68,100,100,0.44948880560696125,,
+M1-0144-S0,M1-0144,M1-0144,S0,generated,trigonal,P16_M1,PROVEN_DECODER_SPANNING_TREE_GAUGE,12,32,164,"['K', 'P', 'Se']",1,triclinic,PASS,60,32,100,100,0.3737430330365896,,
+M1-0152-S0,M1-0152,M1-0152,S0,generated,hexagonal,P16_M1,PROVEN_DECODER_SPANNING_TREE_GAUGE,11,49,189,"['As', 'Rb', 'Sb']",,,FAIL_BASE,,,,100,0.003549183253198862,ValueError: coincident sites or empty neighborhood before EconNN,"Traceback (most recent call last):
+  File ""@DIAGNOSTIC_ROOT@/p19_20261120/src/coordinate_perturbation.py"", line 133, in one
+    base,radii,initial=readout(geometry,shift,keep_shell=True)
+  File ""@DIAGNOSTIC_ROOT@/p19_20261120/src/econ_vectorized.py"", line 36, in readout
+    raise ValueError(""coincident sites or empty neighborhood before EconNN"")
+ValueError: coincident sites or empty neighborhood before EconNN
+"
+M1-0162-S0,M1-0162,M1-0162,S0,generated,monoclinic,P16_M1,PROVEN_DECODER_SPANNING_TREE_GAUGE,14,50,12,"['Mg', 'Mn', 'S']",1,triclinic,PASS,77,50,100,100,0.6035819458775222,,
+M1-0170-S0,M1-0170,M1-0170,S0,generated,orthorhombic,P16_M1,PROVEN_DECODER_SPANNING_TREE_GAUGE,19,97,62,"['As', 'Yb']",1,triclinic,PASS,130,97,100,100,0.313229956664145,,
+M1-0174-S0,M1-0174,M1-0174,S0,generated,cubic,P16_M1,PROVEN_DECODER_SPANNING_TREE_GAUGE,5,21,221,"['Nd', 'Pt']",1,triclinic,PASS,28,21,100,100,0.14625424006953835,,
+M1-0181-S0,M1-0181,M0-0181,S0,generated,cubic,P16_M1,PROVEN_DECODER_SPANNING_TREE_GAUGE,2,6,225,"['Pr', 'Se']",225,cubic,PASS,6,6,100,120,0.08684551203623414,,
+M1-0189-S0,M1-0189,M1-0189,S0,generated,triclinic,P16_M1,PROVEN_DECODER_SPANNING_TREE_GAUGE,16,57,2,"['Cu', 'S', 'Ti']",1,triclinic,PASS,78,57,100,100,0.39809879194945097,,
+A-43-Reserve-0007-S1,A-43-Reserve-0007,A-43-Reserve-0007,S1,generated,triclinic,P17_Reserve_43,PROVEN_DECODER_SPANNING_TREE_GAUGE,20,48,1,"['Cr', 'Li', 'Mn', 'O']",1,triclinic,PASS,85,48,100,100,0.6045624790713191,,
+A-43-Reserve-0029-S1,A-43-Reserve-0029,A-43-Reserve-0029,S1,generated,monoclinic,P17_Reserve_43,PROVEN_DECODER_SPANNING_TREE_GAUGE,20,44,9,"['O', 'V']",1,triclinic,PASS,88,44,100,100,0.7545367460697889,,
+A-43-Reserve-0058-S1,A-43-Reserve-0058,A-43-Reserve-0058,S1,generated,orthorhombic,P17_Reserve_43,PROVEN_DECODER_SPANNING_TREE_GAUGE,16,42,62,"['Se', 'Sm']",1,triclinic,PASS,75,42,100,100,0.5867600301280618,,
+A-43-Reserve-0077-S1,A-43-Reserve-0077,A-43-Reserve-0077,S1,generated,triclinic,P17_Reserve_43,PROVEN_DECODER_SPANNING_TREE_GAUGE,20,108,1,"['Li', 'O', 'V']",1,triclinic,PASS,152,108,100,100,1.5977522023022175,,
+A-43-Reserve-0086-S1,A-43-Reserve-0086,A-43-Reserve-0086,S1,generated,orthorhombic,P17_Reserve_43,PROVEN_DECODER_SPANNING_TREE_GAUGE,6,16,63,"['Ni', 'O']",1,triclinic,PASS,25,16,100,100,0.28440833510831,,
+A-43-Reserve-0092-S1,A-43-Reserve-0092,A-43-Reserve-0092,S1,generated,monoclinic,P17_Reserve_43,PROVEN_DECODER_SPANNING_TREE_GAUGE,20,75,12,"['Bi', 'Ca', 'Cu', 'O']",1,triclinic,PASS,94,75,100,100,0.6200950830243528,,
+A-43-Reserve-0131-S1,A-43-Reserve-0131,A-43-Reserve-0131,S1,generated,hexagonal,P17_Reserve_43,PROVEN_DECODER_SPANNING_TREE_GAUGE,9,21,187,"['Ag', 'Ga', 'Sn', 'Te']",1,triclinic,PASS,38,21,100,100,0.2214438896626234,,
+A-43-Reserve-0133-S1,A-43-Reserve-0133,A-43-Reserve-0133,S1,generated,triclinic,P17_Reserve_43,PROVEN_DECODER_SPANNING_TREE_GAUGE,6,26,2,"['C', 'Tl']",1,triclinic,PASS,40,26,100,100,0.26044888282194734,,
+A-43-Reserve-0146-S1,A-43-Reserve-0146,A-43-Reserve-0146,S1,generated,cubic,P17_Reserve_43,PROVEN_DECODER_SPANNING_TREE_GAUGE,20,72,220,"['Bi', 'Br', 'Cr']",1,triclinic,PASS,110,72,100,100,0.5128113338723779,,
+A-43-Reserve-0150-S1,A-43-Reserve-0150,A-43-Reserve-0150,S1,generated,tetragonal,P17_Reserve_43,PROVEN_DECODER_SPANNING_TREE_GAUGE,4,16,89,"['As', 'Ga']",1,triclinic,PASS,23,16,100,100,0.21239826921373606,,
+A-43-Reserve-0172-S1,A-43-Reserve-0172,A-43-Reserve-0172,S1,generated,trigonal,P17_Reserve_43,PROVEN_DECODER_SPANNING_TREE_GAUGE,8,18,161,"['C', 'Mg', 'Si']",1,triclinic,PASS,46,18,100,100,0.3322030669078231,,
+A-43-Reserve-0194-S1,A-43-Reserve-0194,A-43-Reserve-0194,S1,generated,hexagonal,P17_Reserve_43,PROVEN_DECODER_SPANNING_TREE_GAUGE,14,38,187,"['Cd', 'Mg', 'S']",1,triclinic,PASS,68,38,100,100,0.602998408023268,,
+A-43-Reserve-0226-S1,A-43-Reserve-0226,A-43-Reserve-0226,S1,generated,orthorhombic,P17_Reserve_43,PROVEN_DECODER_SPANNING_TREE_GAUGE,12,50,62,"['Ba', 'Br']",1,triclinic,PASS,65,50,100,100,0.2642155969515443,,
+A-43-Reserve-0256-S1,A-43-Reserve-0256,A-43-Reserve-0256,S1,generated,trigonal,P17_Reserve_43,PROVEN_DECODER_SPANNING_TREE_GAUGE,6,33,166,"['Dy', 'O', 'Te']",1,triclinic,PASS,50,33,100,100,0.6961795492097735,,
+A-43-Reserve-0285-S1,A-43-Reserve-0285,A-43-Reserve-0285,S1,generated,hexagonal,P17_Reserve_43,PROVEN_DECODER_SPANNING_TREE_GAUGE,12,63,189,"['Dy', 'S']",1,triclinic,PASS,78,63,100,100,0.4115221807733178,,
+A-43-Reserve-0301-S1,A-43-Reserve-0301,A-43-Reserve-0301,S1,generated,triclinic,P17_Reserve_43,PROVEN_DECODER_SPANNING_TREE_GAUGE,7,13,1,"['N', 'Na']",1,triclinic,PASS,29,13,100,100,0.2724855812266469,,
+A-43-Reserve-0304-S1,A-43-Reserve-0304,A-43-Reserve-0304,S1,generated,tetragonal,P17_Reserve_43,PROVEN_DECODER_SPANNING_TREE_GAUGE,8,13,111,"['Cu', 'In', 'Te']",1,triclinic,PASS,20,13,100,100,0.12552262097597122,,
+A-43-Reserve-0305-S1,A-43-Reserve-0305,A-43-Reserve-0305,S1,generated,trigonal,P17_Reserve_43,PROVEN_DECODER_SPANNING_TREE_GAUGE,16,69,166,"['H', 'Ni']",1,triclinic,PASS,110,69,100,100,3.5257892957888544,,
+A-43-Reserve-0307-S1,A-43-Reserve-0307,A-43-Reserve-0307,S1,generated,cubic,P17_Reserve_43,PROVEN_DECODER_SPANNING_TREE_GAUGE,2,6,225,"['Mg', 'O']",225,cubic,PASS,6,6,100,100,0.098172252997756,,
+A-43-Reserve-0328-S1,A-43-Reserve-0328,A-43-Reserve-0328,S1,generated,cubic,P17_Reserve_43,PROVEN_DECODER_SPANNING_TREE_GAUGE,11,29,220,"['N', 'Th']",1,triclinic,PASS,47,29,100,100,0.43160150200128555,,
+A-43-Reserve-0342-S1,A-43-Reserve-0342,A-43-Reserve-0342,S1,generated,cubic,P17_Reserve_43,PROVEN_DECODER_SPANNING_TREE_GAUGE,10,32,216,"['I', 'Si', 'Tl']",1,triclinic,PASS,47,32,100,100,0.2911385102197528,,
+A-43-Reserve-0353-S1,A-43-Reserve-0353,A-43-Reserve-0353,S1,generated,tetragonal,P17_Reserve_43,PROVEN_DECODER_SPANNING_TREE_GAUGE,13,64,121,"['Mg', 'S']",1,triclinic,PASS,88,64,100,100,0.5981864281930029,,
+A-43-Reserve-0358-S1,A-43-Reserve-0358,A-43-Reserve-0358,S1,generated,monoclinic,P17_Reserve_43,PROVEN_DECODER_SPANNING_TREE_GAUGE,10,24,15,"['As', 'K', 'Se']",1,triclinic,PASS,38,24,100,100,0.16177972732111812,,
+A-43-Reserve-0360-S1,A-43-Reserve-0360,A-43-Reserve-0360,S1,generated,tetragonal,P17_Reserve_43,PROVEN_DECODER_SPANNING_TREE_GAUGE,12,27,122,"['Ga', 'In', 'S']",1,triclinic,PASS,40,27,100,100,0.15421295817941427,,
+A-43-Reserve-0401-S1,A-43-Reserve-0401,A-43-Reserve-0401,S1,generated,orthorhombic,P17_Reserve_43,PROVEN_DECODER_SPANNING_TREE_GAUGE,10,51,40,"['Ce', 'Ge']",1,triclinic,PASS,69,51,100,100,0.3858567760325968,,
+A-43-Reserve-0421-S1,A-43-Reserve-0421,A-43-Reserve-0421,S1,generated,monoclinic,P17_Reserve_43,PROVEN_DECODER_SPANNING_TREE_GAUGE,5,25,12,"['Ge', 'Tb']",1,triclinic,PASS,31,25,100,100,0.20477064000442624,,
+A-43-Reserve-0467-S1,A-43-Reserve-0467,A-43-Reserve-0467,S1,generated,hexagonal,P17_Reserve_43,PROVEN_DECODER_SPANNING_TREE_GAUGE,6,27,189,"['Tm', 'Zn']",1,triclinic,PASS,36,27,100,100,0.1558214551769197,,
+A-43-Reserve-0494-S1,A-43-Reserve-0494,A-43-Reserve-0494,S1,generated,trigonal,P17_Reserve_43,PROVEN_DECODER_SPANNING_TREE_GAUGE,16,46,148,"['Fe', 'O', 'Si']",1,triclinic,PASS,71,46,100,100,0.6639348329044878,,
+A-44-Reserve-0040-S1,A-44-Reserve-0040,A-44-Reserve-0040,S1,generated,hexagonal,P17_Reserve_44,PROVEN_DECODER_SPANNING_TREE_GAUGE,14,34,182,"['Dy', 'O', 'V']",1,triclinic,PASS,57,34,100,100,0.4732366348616779,,
+A-44-Reserve-0044-S1,A-44-Reserve-0044,A-44-Reserve-0044,S1,generated,orthorhombic,P17_Reserve_44,PROVEN_DECODER_SPANNING_TREE_GAUGE,12,49,63,"['K', 'O']",1,triclinic,PASS,67,49,100,100,0.38806259678676724,,
+A-44-Reserve-0067-S1,A-44-Reserve-0067,A-44-Reserve-0067,S1,generated,trigonal,P17_Reserve_44,PROVEN_DECODER_SPANNING_TREE_GAUGE,10,22,160,"['O', 'V']",1,triclinic,PASS,36,22,100,100,0.35361979668959975,,
+A-44-Reserve-0068-S1,A-44-Reserve-0068,A-44-Reserve-0068,S1,generated,hexagonal,P17_Reserve_44,PROVEN_DECODER_SPANNING_TREE_GAUGE,12,74,187,"['Ba', 'Pb', 'S']",1,triclinic,PASS,98,74,100,100,0.5104484758339822,,
+A-44-Reserve-0073-S1,A-44-Reserve-0073,A-44-Reserve-0073,S1,generated,tetragonal,P17_Reserve_44,PROVEN_DECODER_SPANNING_TREE_GAUGE,14,36,87,"['O', 'Se', 'U']",1,triclinic,PASS,71,36,100,100,0.4893590658903122,,
+A-44-Reserve-0080-S1,A-44-Reserve-0080,A-44-Reserve-0080,S1,generated,tetragonal,P17_Reserve_44,PROVEN_DECODER_SPANNING_TREE_GAUGE,18,113,141,"['Bi', 'Gd', 'Na', 'O']",1,triclinic,PASS,143,113,100,100,1.976180400699377,,
+A-44-Reserve-0087-S1,A-44-Reserve-0087,A-44-Reserve-0087,S1,generated,tetragonal,P17_Reserve_44,PROVEN_DECODER_SPANNING_TREE_GAUGE,9,36,115,"['Mn', 'O']",1,triclinic,PASS,54,36,100,100,0.6635667560622096,,
+A-44-Reserve-0103-S1,A-44-Reserve-0103,A-44-Reserve-0103,S1,generated,hexagonal,P17_Reserve_44,PROVEN_DECODER_SPANNING_TREE_GAUGE,4,18,187,"['Cs', 'Pb']",1,triclinic,PASS,20,18,100,100,0.09680809127166867,,
+A-44-Reserve-0112-S1,A-44-Reserve-0112,A-44-Reserve-0112,S1,generated,triclinic,P17_Reserve_44,PROVEN_DECODER_SPANNING_TREE_GAUGE,20,78,1,"['H', 'P']",1,triclinic,PASS,179,78,100,100,14.640758181922138,,
+A-44-Reserve-0128-S1,A-44-Reserve-0128,A-44-Reserve-0128,S1,generated,orthorhombic,P17_Reserve_44,PROVEN_DECODER_SPANNING_TREE_GAUGE,10,34,37,"['Cs', 'Pb', 'S']",1,triclinic,PASS,54,34,100,100,0.29139623418450356,,
+A-44-Reserve-0134-S1,A-44-Reserve-0134,A-44-Reserve-0134,S1,generated,monoclinic,P17_Reserve_44,PROVEN_DECODER_SPANNING_TREE_GAUGE,14,53,9,"['Na', 'S']",1,triclinic,PASS,81,53,100,100,0.600854201707989,,
+A-44-Reserve-0147-S1,A-44-Reserve-0147,A-44-Reserve-0147,S1,generated,triclinic,P17_Reserve_44,PROVEN_DECODER_SPANNING_TREE_GAUGE,10,31,1,"['As', 'Ca']",1,triclinic,PASS,54,31,100,100,0.37749285204336047,,
+A-44-Reserve-0198-S1,A-44-Reserve-0198,A-44-Reserve-0198,S1,generated,orthorhombic,P17_Reserve_44,PROVEN_DECODER_SPANNING_TREE_GAUGE,16,48,35,"['I', 'Mg']",1,triclinic,PASS,80,48,100,100,1.0400909911841154,,
+A-44-Reserve-0199-S1,A-44-Reserve-0199,A-44-Reserve-0199,S1,generated,tetragonal,P17_Reserve_44,PROVEN_DECODER_SPANNING_TREE_GAUGE,4,12,115,"['Ga', 'Pt']",1,triclinic,PASS,17,12,100,100,0.10457292711362243,,
+A-44-Reserve-0208-S1,A-44-Reserve-0208,A-44-Reserve-0208,S1,generated,hexagonal,P17_Reserve_44,PROVEN_DECODER_SPANNING_TREE_GAUGE,10,30,186,"['Ba', 'Cu', 'O']",1,triclinic,PASS,44,30,100,100,0.26799777103587985,,
+A-44-Reserve-0210-S1,A-44-Reserve-0210,A-44-Reserve-0210,S1,generated,triclinic,P17_Reserve_44,PROVEN_DECODER_SPANNING_TREE_GAUGE,10,26,2,"['Bi', 'Li', 'S']",1,triclinic,PASS,45,26,100,100,0.1777390670031309,,
+A-44-Reserve-0230-S1,A-44-Reserve-0230,A-44-Reserve-0230,S1,generated,cubic,P17_Reserve_44,PROVEN_DECODER_SPANNING_TREE_GAUGE,10,36,225,"['Cs', 'F', 'Sc']",1,triclinic,PASS,54,36,100,100,0.2956798351369798,,
+A-44-Reserve-0260-S1,A-44-Reserve-0260,A-44-Reserve-0260,S1,generated,monoclinic,P17_Reserve_44,PROVEN_DECODER_SPANNING_TREE_GAUGE,18,43,9,"['Na', 'O', 'Y']",1,triclinic,PASS,80,43,100,100,1.2777932658791542,,
+A-44-Reserve-0263-S1,A-44-Reserve-0263,A-44-Reserve-0263,S1,generated,trigonal,P17_Reserve_44,PROVEN_DECODER_SPANNING_TREE_GAUGE,16,43,146,"['Li', 'Ni', 'O']",1,triclinic,PASS,68,43,100,100,0.3187491367571056,,
+A-44-Reserve-0298-S1,A-44-Reserve-0298,A-44-Reserve-0298,S1,generated,trigonal,P17_Reserve_44,PROVEN_DECODER_SPANNING_TREE_GAUGE,10,34,160,"['K', 'O', 'Sb']",1,triclinic,PASS,51,34,100,100,0.3430165401659906,,
+A-44-Reserve-0345-S1,A-44-Reserve-0345,A-44-Reserve-0345,S1,generated,orthorhombic,P17_Reserve_44,PROVEN_DECODER_SPANNING_TREE_GAUGE,6,16,36,"['Ag', 'Cl']",1,triclinic,PASS,48,16,100,100,0.34278141567483544,,
+A-44-Reserve-0357-S1,A-44-Reserve-0357,A-44-Reserve-0357,S1,generated,triclinic,P17_Reserve_44,PROVEN_DECODER_SPANNING_TREE_GAUGE,20,44,1,"['H', 'Li']",1,triclinic,PASS,90,44,100,100,1.9142536870203912,,
+A-44-Reserve-0370-S1,A-44-Reserve-0370,A-44-Reserve-0370,S1,generated,cubic,P17_Reserve_44,PROVEN_DECODER_SPANNING_TREE_GAUGE,14,40,227,"['As', 'Na']",1,triclinic,PASS,82,40,100,100,0.37744945101439953,,
+A-44-Reserve-0372-S1,A-44-Reserve-0372,A-44-Reserve-0372,S1,generated,monoclinic,P17_Reserve_44,PROVEN_DECODER_SPANNING_TREE_GAUGE,6,20,15,"['As', 'K', 'Na']",1,triclinic,PASS,33,20,100,100,0.19029062613844872,,
+A-44-Reserve-0384-S1,A-44-Reserve-0384,A-44-Reserve-0384,S1,generated,cubic,P17_Reserve_44,PROVEN_DECODER_SPANNING_TREE_GAUGE,14,53,227,"['Al', 'Er', 'H', 'N']",1,triclinic,PASS,71,53,100,100,1.9489377648569643,,
+A-44-Reserve-0426-S1,A-44-Reserve-0426,A-44-Reserve-0426,S1,generated,cubic,P17_Reserve_44,PROVEN_DECODER_SPANNING_TREE_GAUGE,2,6,225,"['Au', 'Th']",225,cubic,PASS,6,6,100,100,0.09991673287004232,,
+A-44-Reserve-0438-S1,A-44-Reserve-0438,A-44-Reserve-0438,S1,generated,trigonal,P17_Reserve_44,PROVEN_DECODER_SPANNING_TREE_GAUGE,14,80,164,"['Ge', 'Y']",1,triclinic,PASS,101,80,100,100,0.34983682399615645,,
+A-44-Reserve-0449-S1,A-44-Reserve-0449,A-44-Reserve-0449,S1,generated,monoclinic,P17_Reserve_44,PROVEN_DECODER_SPANNING_TREE_GAUGE,10,22,8,"['Te', 'V']",1,triclinic,PASS,49,22,100,100,0.31204718677327037,,
+A-45-Reserve-0092-S1,A-45-Reserve-0092,A-45-Reserve-0092,S1,generated,monoclinic,P17_Reserve_45,PROVEN_DECODER_SPANNING_TREE_GAUGE,14,44,12,"['S', 'Tb']",1,triclinic,PASS,68,44,100,100,0.4248564983718097,,
+A-45-Reserve-0166-S1,A-45-Reserve-0166,A-45-Reserve-0166,S1,generated,hexagonal,P17_Reserve_45,PROVEN_DECODER_SPANNING_TREE_GAUGE,16,46,191,"['Br', 'Cs']",1,triclinic,PASS,72,46,100,100,0.4203637158498168,,
+A-45-Reserve-0274-S1,A-45-Reserve-0274,A-45-Reserve-0274,S1,generated,monoclinic,P17_Reserve_45,PROVEN_DECODER_SPANNING_TREE_GAUGE,12,26,5,"['Na', 'O', 'V']",1,triclinic,PASS,50,26,100,100,0.33065955387428403,,
+A-45-Reserve-0278-S1,A-45-Reserve-0278,A-45-Reserve-0278,S1,generated,hexagonal,P17_Reserve_45,PROVEN_DECODER_SPANNING_TREE_GAUGE,6,18,194,"['Al', 'Ce', 'Se']",1,triclinic,PASS,27,18,100,100,0.19250438269227743,,
+A-45-Reserve-0307-S1,A-45-Reserve-0307,A-45-Reserve-0307,S1,generated,cubic,P17_Reserve_45,PROVEN_DECODER_SPANNING_TREE_GAUGE,20,126,225,"['Br', 'Cs', 'Na', 'S']",1,triclinic,PASS,169,126,100,100,1.8779663001187146,,
+A-45-Reserve-0342-S1,A-45-Reserve-0342,A-45-Reserve-0342,S1,generated,cubic,P17_Reserve_45,PROVEN_DECODER_SPANNING_TREE_GAUGE,10,36,225,"['Br', 'Cs', 'Ga', 'Na']",107,tetragonal,PASS,52,36,100,100,0.2343706637620926,,
+A-45-Reserve-0383-S1,A-45-Reserve-0383,A-45-Reserve-0383,S1,generated,hexagonal,P17_Reserve_45,PROVEN_DECODER_SPANNING_TREE_GAUGE,16,50,194,"['Ca', 'Pb', 'S']",1,triclinic,PASS,82,50,100,100,0.45562145998701453,,
+A-45-Reserve-0394-S1,A-45-Reserve-0394,A-45-Reserve-0394,S1,generated,orthorhombic,P17_Reserve_45,PROVEN_DECODER_SPANNING_TREE_GAUGE,10,21,36,"['Al', 'S']",1,triclinic,PASS,35,21,100,100,0.2138022929430008,,
+A-45-Reserve-0414-S1,A-45-Reserve-0414,A-45-Reserve-0414,S1,generated,monoclinic,P17_Reserve_45,PROVEN_DECODER_SPANNING_TREE_GAUGE,10,15,15,"['Cu', 'Mg', 'S']",1,triclinic,PASS,22,15,100,100,0.13640685426071286,,
+A-45-Reserve-0439-S1,A-45-Reserve-0439,A-45-Reserve-0439,S1,generated,hexagonal,P17_Reserve_45,PROVEN_DECODER_SPANNING_TREE_GAUGE,8,39,194,"['Ca', 'Cu', 'Se']",1,triclinic,PASS,48,39,100,100,0.242222401779145,,
+A-45-Reserve-0464-S1,A-45-Reserve-0464,A-45-Reserve-0464,S1,generated,orthorhombic,P17_Reserve_45,PROVEN_DECODER_SPANNING_TREE_GAUGE,6,36,63,"['Co', 'Ge']",1,triclinic,PASS,38,36,100,100,0.28933251090347767,,
+A-45-Reserve-0477-S1,A-45-Reserve-0477,A-45-Reserve-0477,S1,generated,monoclinic,P17_Reserve_45,PROVEN_DECODER_SPANNING_TREE_GAUGE,10,48,12,"['Au', 'Li']",1,triclinic,PASS,62,48,100,100,0.34545715618878603,,
+A-CIF-00-S1,A-CIF-00,A-CIF-00,S1,control,tetragonal,P16_CIF,PROVEN_DECODER_SPANNING_TREE_GAUGE,20,110,127,"['B', 'Ir', 'Mn', 'Sc']",127,tetragonal,PASS,134,110,100,100,0.8378306110389531,,
+A-CIF-01-S1,A-CIF-01,A-CIF-01,S1,control,cubic,P16_CIF,PROVEN_DECODER_SPANNING_TREE_GAUGE,4,28,225,"['Ba', 'Eu']",225,cubic,PASS,28,28,100,100,0.13497562799602747,,
+A-CIF-02-S1,A-CIF-02,A-CIF-02,S1,control,orthorhombic,P16_CIF,PROVEN_DECODER_SPANNING_TREE_GAUGE,20,68,62,"['Dy', 'S']",1,triclinic,PASS,86,68,100,100,0.958086010068655,,
+A-CIF-03-S1,A-CIF-03,A-CIF-03,S1,control,cubic,P16_CIF,PROVEN_DECODER_SPANNING_TREE_GAUGE,6,40,227,"['Co', 'Sc']",227,cubic,PASS,40,40,100,100,0.20466993190348148,,
+A-CIF-04-S1,A-CIF-04,A-CIF-04,S1,control,cubic,P16_CIF,PROVEN_DECODER_SPANNING_TREE_GAUGE,6,40,227,"['Os', 'Pr']",227,cubic,PASS,40,40,100,100,0.16867453698068857,,
+A-CIF-05-S1,A-CIF-05,A-CIF-05,S1,control,cubic,P16_CIF,PROVEN_DECODER_SPANNING_TREE_GAUGE,4,28,225,"['Cu', 'La', 'Ru']",225,cubic,PASS,28,28,100,100,0.15564924897626042,,
+A-CIF-06-S1,A-CIF-06,A-CIF-06,S1,control,triclinic,P16_CIF,PROVEN_DECODER_SPANNING_TREE_GAUGE,18,32,2,"['Cu', 'F', 'O']",1,triclinic,PASS,56,32,100,100,0.500023178756237,,
+A-CIF-07-S1,A-CIF-07,A-CIF-07,S1,control,cubic,P16_CIF,PROVEN_DECODER_SPANNING_TREE_GAUGE,10,36,216,"['Eu', 'Hf', 'Nb', 'O', 'Sr']",1,triclinic,PASS,55,36,100,100,0.5646996540017426,,
+A-CIF-08-S1,A-CIF-08,A-CIF-08,S1,control,monoclinic,P16_CIF,PROVEN_DECODER_SPANNING_TREE_GAUGE,20,74,5,"['Cl', 'Cr', 'Rb']",1,triclinic,PASS,109,74,100,100,0.5666044200770557,,
+A-CIF-09-S1,A-CIF-09,A-CIF-09,S1,control,trigonal,P16_CIF,PROVEN_DECODER_SPANNING_TREE_GAUGE,12,28,146,"['As', 'Ni', 'S']",146,trigonal,PASS,34,28,100,100,0.2221871968358755,,
+A-CIF-10-S1,A-CIF-10,A-CIF-10,S1,control,tetragonal,P16_CIF,PROVEN_DECODER_SPANNING_TREE_GAUGE,3,15,139,"['Au', 'Yb']",12,monoclinic,PASS,15,15,100,100,0.09121284307911992,,
+A-CIF-11-S1,A-CIF-11,A-CIF-11,S1,control,cubic,P16_CIF,PROVEN_DECODER_SPANNING_TREE_GAUGE,2,4,216,"['Cd', 'Se']",216,cubic,PASS,4,4,100,100,0.06112703401595354,,
+A-CIF-12-S1,A-CIF-12,A-CIF-12,S1,control,orthorhombic,P15_CIF,PROVEN_DECODER_SPANNING_TREE_GAUGE,10,46,36,"['Na', 'Pt', 'S']",36,orthorhombic,PASS,54,46,100,100,0.27163167810067534,,
+A-CIF-13-S1,A-CIF-13,A-CIF-13,S1,control,trigonal,P15_CIF,PROVEN_DECODER_SPANNING_TREE_GAUGE,10,24,167,"['Ag', 'Cl']",167,trigonal,PASS,32,24,100,100,0.19618697511032224,,
+A-CIF-14-S1,A-CIF-14,A-CIF-14,S1,control,cubic,P15_CIF,PROVEN_DECODER_SPANNING_TREE_GAUGE,5,18,221,"['Br', 'Ca', 'Cs']",160,trigonal,PASS,26,18,100,100,0.14357115793973207,,
+A-CIF-15-S1,A-CIF-15,A-CIF-15,S1,control,cubic,P15_CIF,PROVEN_DECODER_SPANNING_TREE_GAUGE,16,40,200,"['Na', 'O', 'Pd', 'Yb']",146,trigonal,PASS,70,40,100,100,0.48746449826285243,,
+A-CIF-16-S1,A-CIF-16,A-CIF-16,S1,control,orthorhombic,P15_CIF,PROVEN_DECODER_SPANNING_TREE_GAUGE,14,40,63,"['Ba', 'Lu', 'O']",63,orthorhombic,PASS,56,40,100,100,0.32641273690387607,,
+A-CIF-17-S1,A-CIF-17,A-CIF-17,S1,control,cubic,P15_CIF,PROVEN_DECODER_SPANNING_TREE_GAUGE,4,24,221,"['Al', 'Tm']",221,cubic,PASS,24,24,100,100,0.12690728437155485,,
+A-CIF-18-S1,A-CIF-18,A-CIF-18,S1,control,cubic,P15_CIF,PROVEN_DECODER_SPANNING_TREE_GAUGE,4,24,221,"['Ir', 'Os']",221,cubic,PASS,24,24,100,100,0.1700220163911581,,
+A-CIF-19-S1,A-CIF-19,A-CIF-19,S1,control,trigonal,P15_CIF,PROVEN_DECODER_SPANNING_TREE_GAUGE,15,63,148,"['Bi', 'Li', 'S']",148,trigonal,PASS,81,63,100,100,0.4706511991098523,,
+M0-0006-S1,M0-0006,M0-0006,S1,generated,cubic,P16_M0,PROVEN_DECODER_SPANNING_TREE_GAUGE,10,36,225,"['Cl', 'Cs', 'Re']",8,monoclinic,PASS,52,36,100,100,0.24125717021524906,,
+M0-0012-S1,M0-0012,M0-0012,S1,generated,hexagonal,P16_M0,PROVEN_DECODER_SPANNING_TREE_GAUGE,8,23,194,"['Ca', 'O']",1,triclinic,PASS,46,23,100,100,0.27615143498405814,,
+M0-0076-S1,M0-0076,M0-0076,S1,generated,cubic,P16_M0,PROVEN_DECODER_SPANNING_TREE_GAUGE,12,44,221,"['Br', 'Cs', 'In', 'Sc']",1,triclinic,PASS,64,44,100,100,0.27219685493037105,,
+M0-0077-S1,M0-0077,M0-0077,S1,generated,triclinic,P16_M0,PROVEN_DECODER_SPANNING_TREE_GAUGE,20,39,1,"['K', 'S', 'Sb']",1,triclinic,PASS,66,39,100,100,0.24503744626417756,,
+M0-0092-S1,M0-0092,M0-0092,S1,generated,monoclinic,P16_M0,PROVEN_DECODER_SPANNING_TREE_GAUGE,20,57,11,"['Ba', 'Co', 'O']",1,triclinic,PASS,107,57,100,100,0.7338063442148268,,
+M0-0098-S1,M0-0098,M0-0098,S1,generated,triclinic,P16_M0,PROVEN_DECODER_SPANNING_TREE_GAUGE,18,38,1,"['Li', 'O', 'V']",1,triclinic,PASS,74,38,100,100,0.5970281790941954,,
+M0-0117-S1,M0-0117,M0-0117,S1,generated,hexagonal,P16_M0,PROVEN_DECODER_SPANNING_TREE_GAUGE,16,53,194,"['Li', 'O', 'V']",1,triclinic,PASS,83,53,100,100,0.5939974701032043,,
+M0-0128-S1,M0-0128,M0-0128,S1,generated,orthorhombic,P16_M0,PROVEN_DECODER_SPANNING_TREE_GAUGE,20,59,62,"['C', 'Cs', 'H', 'I']",1,triclinic,PASS,114,59,100,100,0.6646033790893853,,
+M0-0146-S1,M0-0146,M0-0146,S1,generated,cubic,P16_M0,PROVEN_DECODER_SPANNING_TREE_GAUGE,10,36,225,"['Cl', 'Cs', 'Sb', 'Tl']",8,monoclinic,PASS,52,36,100,100,0.23518321476876736,,
+M0-0148-S1,M0-0148,M0-0148,S1,generated,monoclinic,P16_M0,PROVEN_DECODER_SPANNING_TREE_GAUGE,20,75,14,"['B', 'S', 'Tl']",1,triclinic,PASS,112,75,100,100,0.6123570101335645,,
+M0-0153-S1,M0-0153,M0-0153,S1,generated,cubic,P16_M0,PROVEN_DECODER_SPANNING_TREE_GAUGE,20,82,225,"['Bi', 'Rb', 'S', 'Tl']",1,triclinic,PASS,130,82,100,100,1.2097992282360792,,
+M0-0181-S1,M0-0181,M0-0181,S1,generated,cubic,P16_M0,PROVEN_DECODER_SPANNING_TREE_GAUGE,2,6,225,"['Pr', 'Se']",225,cubic,PASS,6,6,100,100,0.08261241530999541,,
+M0-0184-S1,M0-0184,M0-0184,S1,generated,orthorhombic,P16_M0,PROVEN_DECODER_SPANNING_TREE_GAUGE,6,29,38,"['Pt', 'Th']",1,triclinic,PASS,32,29,100,100,0.12586076091974974,,
+M0-0185-S1,M0-0185,M0-0185,S1,generated,tetragonal,P16_M0,PROVEN_DECODER_SPANNING_TREE_GAUGE,10,31,127,"['Pd', 'Sc']",1,triclinic,PASS,52,31,100,100,0.3154428689740598,,
+M0-0186-S1,M0-0186,M0-0186,S1,generated,trigonal,P16_M0,PROVEN_DECODER_SPANNING_TREE_GAUGE,12,58,164,"['Fe', 'Li', 'P']",1,triclinic,PASS,75,58,100,100,0.3059973898343742,,
+M0-0195-S1,M0-0195,M0-0195,S1,generated,cubic,P16_M0,PROVEN_DECODER_SPANNING_TREE_GAUGE,4,28,225,"['Au', 'Li', 'Zn']",216,cubic,PASS,28,28,100,100,0.15353294415399432,,
+M1-0043-S1,M1-0043,M1-0043,S1,generated,monoclinic,P16_M1,PROVEN_DECODER_SPANNING_TREE_GAUGE,20,34,12,"['C', 'Cs', 'O', 'Si']",1,triclinic,PASS,92,34,100,100,0.6360015231184661,,
+M1-0069-S1,M1-0069,M1-0069,S1,generated,cubic,P16_M1,PROVEN_DECODER_SPANNING_TREE_GAUGE,10,36,225,"['Ag', 'Cl', 'Cs', 'Sb']",8,monoclinic,PASS,52,36,100,100,0.23460662411525846,,
+M1-0076-S1,M1-0076,M0-0076,S1,generated,cubic,P16_M1,PROVEN_DECODER_SPANNING_TREE_GAUGE,12,44,221,"['Br', 'Cs', 'In', 'Sc']",1,triclinic,PASS,64,44,100,100,0.2787816347554326,,
+M1-0104-S1,M1-0104,M1-0104,S1,generated,cubic,P16_M1,PROVEN_DECODER_SPANNING_TREE_GAUGE,10,36,225,"['Br', 'Cs', 'Hg']",107,tetragonal,PASS,52,36,100,100,0.2142125298269093,,
+M1-0117-S1,M1-0117,M1-0117,S1,generated,hexagonal,P16_M1,PROVEN_DECODER_SPANNING_TREE_GAUGE,16,60,194,"['Li', 'O', 'V']",1,triclinic,PASS,86,60,100,100,0.6986162001267076,,
+M1-0121-S1,M1-0121,M1-0121,S1,generated,orthorhombic,P16_M1,PROVEN_DECODER_SPANNING_TREE_GAUGE,18,54,65,"['Cs', 'Hg', 'I']",1,triclinic,PASS,102,54,100,100,0.3673823568969965,,
+M1-0132-S1,M1-0132,M1-0132,S1,generated,cubic,P16_M1,PROVEN_DECODER_SPANNING_TREE_GAUGE,10,36,225,"['Au', 'Cs', 'I']",221,cubic,PASS,52,36,100,100,0.22176784882321954,,
+M1-0133-S1,M1-0133,M1-0133,S1,generated,triclinic,P16_M1,PROVEN_DECODER_SPANNING_TREE_GAUGE,20,41,2,"['Bi', 'Co', 'Li', 'S']",1,triclinic,PASS,81,41,100,100,0.29238304728642106,,
+M1-0136-S1,M1-0136,M1-0136,S1,generated,tetragonal,P16_M1,PROVEN_DECODER_SPANNING_TREE_GAUGE,18,68,123,"['Br', 'Na']",1,triclinic,PASS,117,68,100,100,0.6418765457347035,,
+M1-0144-S1,M1-0144,M1-0144,S1,generated,trigonal,P16_M1,PROVEN_DECODER_SPANNING_TREE_GAUGE,12,32,164,"['K', 'P', 'Se']",1,triclinic,PASS,44,32,100,100,0.21388394990935922,,
+M1-0152-S1,M1-0152,M1-0152,S1,generated,hexagonal,P16_M1,PROVEN_DECODER_SPANNING_TREE_GAUGE,11,49,189,"['As', 'Rb', 'Sb']",1,triclinic,PASS,64,49,100,100,0.20075536705553532,,
+M1-0162-S1,M1-0162,M1-0162,S1,generated,monoclinic,P16_M1,PROVEN_DECODER_SPANNING_TREE_GAUGE,14,50,12,"['Mg', 'Mn', 'S']",1,triclinic,PASS,82,50,100,100,0.6790221580304205,,
+M1-0170-S1,M1-0170,M1-0170,S1,generated,orthorhombic,P16_M1,PROVEN_DECODER_SPANNING_TREE_GAUGE,19,97,62,"['As', 'Yb']",1,triclinic,PASS,128,97,100,100,0.3819485460408032,,
+M1-0174-S1,M1-0174,M1-0174,S1,generated,cubic,P16_M1,PROVEN_DECODER_SPANNING_TREE_GAUGE,5,21,221,"['Nd', 'Pt']",1,triclinic,PASS,24,21,100,100,0.11758185597136617,,
+M1-0181-S1,M1-0181,M0-0181,S1,generated,cubic,P16_M1,PROVEN_DECODER_SPANNING_TREE_GAUGE,2,6,225,"['Pr', 'Se']",225,cubic,PASS,6,6,100,100,0.08250903012230992,,
+M1-0189-S1,M1-0189,M1-0189,S1,generated,triclinic,P16_M1,PROVEN_DECODER_SPANNING_TREE_GAUGE,16,57,2,"['Cu', 'S', 'Ti']",1,triclinic,PASS,73,57,100,100,0.48528827214613557,,
+A-CIF-00-S2,A-CIF-00,A-CIF-00,S2,control,tetragonal,P16_CIF,NO_TRAJECTORY_IMAGE_GAUGE,20,110,127,"['B', 'Ir', 'Mn', 'Sc']",127,tetragonal,PASS,209,110,100,100,1.0712742069736123,,
+A-CIF-01-S2,A-CIF-01,A-CIF-01,S2,control,cubic,P16_CIF,NO_TRAJECTORY_IMAGE_GAUGE,4,28,225,"['Ba', 'Eu']",225,cubic,PASS,48,28,100,100,0.13566205697134137,,
+A-CIF-02-S2,A-CIF-02,A-CIF-02,S2,control,orthorhombic,P16_CIF,NO_TRAJECTORY_IMAGE_GAUGE,20,68,62,"['Dy', 'S']",2,triclinic,PASS,148,68,100,100,0.6233280841261148,,
+A-CIF-03-S2,A-CIF-03,A-CIF-03,S2,control,cubic,P16_CIF,NO_TRAJECTORY_IMAGE_GAUGE,6,40,227,"['Co', 'Sc']",227,cubic,PASS,63,40,100,100,0.20958311622962356,,
+A-CIF-04-S2,A-CIF-04,A-CIF-04,S2,control,cubic,P16_CIF,NO_TRAJECTORY_IMAGE_GAUGE,6,40,227,"['Os', 'Pr']",227,cubic,PASS,65,40,100,100,0.1831790185533464,,
+A-CIF-05-S2,A-CIF-05,A-CIF-05,S2,control,cubic,P16_CIF,NO_TRAJECTORY_IMAGE_GAUGE,4,28,225,"['Cu', 'La', 'Ru']",225,cubic,PASS,48,28,100,100,0.15201459731906652,,
+A-CIF-06-S2,A-CIF-06,A-CIF-06,S2,control,triclinic,P16_CIF,NO_TRAJECTORY_IMAGE_GAUGE,18,32,2,"['Cu', 'F', 'O']",1,triclinic,PASS,72,32,100,100,0.3746339622884989,,
+A-CIF-07-S2,A-CIF-07,A-CIF-07,S2,control,cubic,P16_CIF,NO_TRAJECTORY_IMAGE_GAUGE,10,36,216,"['Eu', 'Hf', 'Nb', 'O', 'Sr']",160,trigonal,PASS,81,36,100,100,0.27005991991609335,,
+A-CIF-08-S2,A-CIF-08,A-CIF-08,S2,control,monoclinic,P16_CIF,NO_TRAJECTORY_IMAGE_GAUGE,20,74,5,"['Cl', 'Cr', 'Rb']",5,monoclinic,PASS,150,74,100,100,0.43756035482510924,,
+A-CIF-09-S2,A-CIF-09,A-CIF-09,S2,control,trigonal,P16_CIF,NO_TRAJECTORY_IMAGE_GAUGE,12,28,146,"['As', 'Ni', 'S']",146,trigonal,PASS,53,28,100,100,0.22770849987864494,,
+A-CIF-10-S2,A-CIF-10,A-CIF-10,S2,control,tetragonal,P16_CIF,NO_TRAJECTORY_IMAGE_GAUGE,3,15,139,"['Au', 'Yb']",12,monoclinic,PASS,29,15,100,100,0.10024705529212952,,
+A-CIF-11-S2,A-CIF-11,A-CIF-11,S2,control,cubic,P16_CIF,NO_TRAJECTORY_IMAGE_GAUGE,2,4,216,"['Cd', 'Se']",216,cubic,PASS,8,4,100,100,0.059785816352814436,,
+M0-0006-S2,M0-0006,M0-0006,S2,generated,cubic,P16_M0,NO_TRAJECTORY_IMAGE_GAUGE,10,36,225,"['Cl', 'Cs', 'Re']",8,monoclinic,PASS,79,36,100,100,0.22274602809920907,,
+M0-0012-S2,M0-0012,M0-0012,S2,generated,hexagonal,P16_M0,NO_TRAJECTORY_IMAGE_GAUGE,8,23,194,"['Ca', 'O']",1,triclinic,PASS,35,23,100,100,0.1349189723841846,,
+M0-0076-S2,M0-0076,M0-0076,S2,generated,cubic,P16_M0,NO_TRAJECTORY_IMAGE_GAUGE,12,44,221,"['Br', 'Cs', 'In', 'Sc']",1,triclinic,PASS,60,44,100,100,0.1272245617583394,,
+M0-0077-S2,M0-0077,M0-0077,S2,generated,triclinic,P16_M0,NO_TRAJECTORY_IMAGE_GAUGE,20,39,1,"['K', 'S', 'Sb']",1,triclinic,PASS,74,39,100,100,0.18095286609604955,,
+M0-0092-S2,M0-0092,M0-0092,S2,generated,monoclinic,P16_M0,NO_TRAJECTORY_IMAGE_GAUGE,20,57,11,"['Ba', 'Co', 'O']",1,triclinic,PASS,101,57,100,100,0.38762396993115544,,
+M0-0098-S2,M0-0098,M0-0098,S2,generated,triclinic,P16_M0,NO_TRAJECTORY_IMAGE_GAUGE,18,38,1,"['Li', 'O', 'V']",1,triclinic,PASS,66,38,100,100,0.3418892929330468,,
+M0-0117-S2,M0-0117,M0-0117,S2,generated,hexagonal,P16_M0,NO_TRAJECTORY_IMAGE_GAUGE,16,53,194,"['Li', 'O', 'V']",1,triclinic,PASS,86,53,100,100,0.48201554315164685,,
+M0-0128-S2,M0-0128,M0-0128,S2,generated,orthorhombic,P16_M0,NO_TRAJECTORY_IMAGE_GAUGE,20,59,62,"['C', 'Cs', 'H', 'I']",1,triclinic,PASS,98,59,100,100,0.1947636310942471,,
+M0-0146-S2,M0-0146,M0-0146,S2,generated,cubic,P16_M0,NO_TRAJECTORY_IMAGE_GAUGE,10,36,225,"['Cl', 'Cs', 'Sb', 'Tl']",8,monoclinic,PASS,79,36,100,100,0.21049210987985134,,
+M0-0148-S2,M0-0148,M0-0148,S2,generated,monoclinic,P16_M0,NO_TRAJECTORY_IMAGE_GAUGE,20,75,14,"['B', 'S', 'Tl']",1,triclinic,PASS,131,75,100,100,0.2812887760810554,,
+M0-0153-S2,M0-0153,M0-0153,S2,generated,cubic,P16_M0,NO_TRAJECTORY_IMAGE_GAUGE,20,82,225,"['Bi', 'Rb', 'S', 'Tl']",1,triclinic,PASS,166,82,100,100,0.49157136771827936,,
+M0-0181-S2,M0-0181,M0-0181,S2,generated,cubic,P16_M0,NO_TRAJECTORY_IMAGE_GAUGE,2,6,225,"['Pr', 'Se']",225,cubic,PASS,10,6,100,100,0.08688650932163,,
+M0-0184-S2,M0-0184,M0-0184,S2,generated,orthorhombic,P16_M0,NO_TRAJECTORY_IMAGE_GAUGE,6,29,38,"['Pt', 'Th']",1,triclinic,PASS,59,29,100,100,0.1538946758955717,,
+M0-0185-S2,M0-0185,M0-0185,S2,generated,tetragonal,P16_M0,NO_TRAJECTORY_IMAGE_GAUGE,10,31,127,"['Pd', 'Sc']",1,triclinic,PASS,88,31,100,100,0.3817315544001758,,
+M0-0186-S2,M0-0186,M0-0186,S2,generated,trigonal,P16_M0,NO_TRAJECTORY_IMAGE_GAUGE,12,58,164,"['Fe', 'Li', 'P']",1,triclinic,PASS,114,58,100,100,0.4179116543382406,,
+M0-0195-S2,M0-0195,M0-0195,S2,generated,cubic,P16_M0,NO_TRAJECTORY_IMAGE_GAUGE,4,28,225,"['Au', 'Li', 'Zn']",216,cubic,PASS,53,28,100,100,0.15713009098544717,,
+M1-0043-S2,M1-0043,M1-0043,S2,generated,monoclinic,P16_M1,NO_TRAJECTORY_IMAGE_GAUGE,20,34,12,"['C', 'Cs', 'O', 'Si']",1,triclinic,PASS,84,34,100,100,0.4002355057746172,,
+M1-0069-S2,M1-0069,M1-0069,S2,generated,cubic,P16_M1,NO_TRAJECTORY_IMAGE_GAUGE,10,36,225,"['Ag', 'Cl', 'Cs', 'Sb']",107,tetragonal,PASS,79,36,100,100,0.20263085095211864,,
+M1-0076-S2,M1-0076,M0-0076,S2,generated,cubic,P16_M1,NO_TRAJECTORY_IMAGE_GAUGE,12,44,221,"['Br', 'Cs', 'In', 'Sc']",1,triclinic,PASS,60,44,100,100,0.12454961286857724,,
+M1-0104-S2,M1-0104,M1-0104,S2,generated,cubic,P16_M1,NO_TRAJECTORY_IMAGE_GAUGE,10,36,225,"['Br', 'Cs', 'Hg']",107,tetragonal,PASS,79,36,100,100,0.20267641777172685,,
+M1-0117-S2,M1-0117,M1-0117,S2,generated,hexagonal,P16_M1,NO_TRAJECTORY_IMAGE_GAUGE,16,60,194,"['Li', 'O', 'V']",1,triclinic,PASS,97,60,100,100,0.3845687280409038,,
+M1-0121-S2,M1-0121,M1-0121,S2,generated,orthorhombic,P16_M1,NO_TRAJECTORY_IMAGE_GAUGE,18,54,65,"['Cs', 'Hg', 'I']",1,triclinic,PASS,83,54,100,100,0.16877987794578075,,
+M1-0132-S2,M1-0132,M1-0132,S2,generated,cubic,P16_M1,NO_TRAJECTORY_IMAGE_GAUGE,10,36,225,"['Au', 'Cs', 'I']",221,cubic,PASS,79,36,100,100,0.21199334878474474,,
+M1-0133-S2,M1-0133,M1-0133,S2,generated,triclinic,P16_M1,NO_TRAJECTORY_IMAGE_GAUGE,20,41,2,"['Bi', 'Co', 'Li', 'S']",1,triclinic,PASS,114,41,100,100,0.42844172613695264,,
+M1-0136-S2,M1-0136,M1-0136,S2,generated,tetragonal,P16_M1,NO_TRAJECTORY_IMAGE_GAUGE,18,68,123,"['Br', 'Na']",1,triclinic,PASS,100,68,100,100,0.20134796481579542,,
+M1-0144-S2,M1-0144,M1-0144,S2,generated,trigonal,P16_M1,NO_TRAJECTORY_IMAGE_GAUGE,12,32,164,"['K', 'P', 'Se']",1,triclinic,PASS,58,32,100,100,0.14149617915973067,,
+M1-0152-S2,M1-0152,M1-0152,S2,generated,hexagonal,P16_M1,NO_TRAJECTORY_IMAGE_GAUGE,11,49,189,"['As', 'Rb', 'Sb']",1,triclinic,PASS,84,49,100,100,0.1611554240807891,,
+M1-0162-S2,M1-0162,M1-0162,S2,generated,monoclinic,P16_M1,NO_TRAJECTORY_IMAGE_GAUGE,14,50,12,"['Mg', 'Mn', 'S']",1,triclinic,PASS,85,50,100,100,0.2592978090979159,,
+M1-0170-S2,M1-0170,M1-0170,S2,generated,orthorhombic,P16_M1,NO_TRAJECTORY_IMAGE_GAUGE,19,97,62,"['As', 'Yb']",1,triclinic,PASS,179,97,100,100,0.3890272001735866,,
+M1-0174-S2,M1-0174,M1-0174,S2,generated,cubic,P16_M1,NO_TRAJECTORY_IMAGE_GAUGE,5,21,221,"['Nd', 'Pt']",1,triclinic,PASS,44,21,100,100,0.13663813984021544,,
+M1-0181-S2,M1-0181,M0-0181,S2,generated,cubic,P16_M1,NO_TRAJECTORY_IMAGE_GAUGE,2,6,225,"['Pr', 'Se']",225,cubic,PASS,10,6,100,100,0.0842963089235127,,
+M1-0189-S2,M1-0189,M1-0189,S2,generated,triclinic,P16_M1,NO_TRAJECTORY_IMAGE_GAUGE,16,57,2,"['Cu', 'S', 'Ti']",1,triclinic,PASS,114,57,100,100,0.38016618601977825,,
+A-CIF-00-original,A-CIF-00,A-CIF-00,original,control,tetragonal,original_CIF,SAME_ENCODER_ECONNN_REFERENCE,20,110,127,"['B', 'Ir', 'Mn', 'Sc']",127,tetragonal,PASS,136,110,100,100,1.0947801619768143,,
+A-CIF-01-original,A-CIF-01,A-CIF-01,original,control,cubic,original_CIF,SAME_ENCODER_ECONNN_REFERENCE,4,28,225,"['Ba', 'Eu']",225,cubic,PASS,28,28,100,100,0.13194847526028752,,
+A-CIF-02-original,A-CIF-02,A-CIF-02,original,control,orthorhombic,original_CIF,SAME_ENCODER_ECONNN_REFERENCE,20,68,62,"['Dy', 'S']",62,orthorhombic,PASS,104,68,100,100,0.585541439242661,,
+A-CIF-03-original,A-CIF-03,A-CIF-03,original,control,cubic,original_CIF,SAME_ENCODER_ECONNN_REFERENCE,6,40,227,"['Co', 'Sc']",227,cubic,PASS,40,40,100,100,0.19046393735334277,,
+A-CIF-04-original,A-CIF-04,A-CIF-04,original,control,cubic,original_CIF,SAME_ENCODER_ECONNN_REFERENCE,6,40,227,"['Os', 'Pr']",227,cubic,PASS,40,40,100,100,0.1726496177725494,,
+A-CIF-05-original,A-CIF-05,A-CIF-05,original,control,cubic,original_CIF,SAME_ENCODER_ECONNN_REFERENCE,4,28,225,"['Cu', 'La', 'Ru']",225,cubic,PASS,28,28,100,100,0.15577672701328993,,
+A-CIF-06-original,A-CIF-06,A-CIF-06,original,control,triclinic,original_CIF,SAME_ENCODER_ECONNN_REFERENCE,18,32,2,"['Cu', 'F', 'O']",2,triclinic,PASS,43,32,100,100,0.4342939560301602,,
+A-CIF-07-original,A-CIF-07,A-CIF-07,original,control,cubic,original_CIF,SAME_ENCODER_ECONNN_REFERENCE,10,36,216,"['Eu', 'Hf', 'Nb', 'O', 'Sr']",216,cubic,PASS,52,36,100,100,0.27293464867398143,,
+A-CIF-08-original,A-CIF-08,A-CIF-08,original,control,monoclinic,original_CIF,SAME_ENCODER_ECONNN_REFERENCE,20,74,5,"['Cl', 'Cr', 'Rb']",5,monoclinic,PASS,100,74,100,100,0.4912951020523906,,
+A-CIF-09-original,A-CIF-09,A-CIF-09,original,control,trigonal,original_CIF,SAME_ENCODER_ECONNN_REFERENCE,12,28,146,"['As', 'Ni', 'S']",146,trigonal,PASS,28,28,100,100,0.2258623680099845,,
+A-CIF-10-original,A-CIF-10,A-CIF-10,original,control,tetragonal,original_CIF,SAME_ENCODER_ECONNN_REFERENCE,3,15,139,"['Au', 'Yb']",139,tetragonal,PASS,21,15,100,100,0.10736371204257011,,
+A-CIF-11-original,A-CIF-11,A-CIF-11,original,control,cubic,original_CIF,SAME_ENCODER_ECONNN_REFERENCE,2,4,216,"['Cd', 'Se']",216,cubic,PASS,4,4,100,100,0.06102676410228014,,
+A-CIF-12-original,A-CIF-12,A-CIF-12,original,control,orthorhombic,original_CIF,SAME_ENCODER_ECONNN_REFERENCE,10,46,36,"['Na', 'Pt', 'S']",36,orthorhombic,PASS,60,46,100,100,0.33703004382550716,,
+A-CIF-13-original,A-CIF-13,A-CIF-13,original,control,trigonal,original_CIF,SAME_ENCODER_ECONNN_REFERENCE,10,24,167,"['Ag', 'Cl']",167,trigonal,PASS,26,24,100,100,0.16674831183627248,,
+A-CIF-14-original,A-CIF-14,A-CIF-14,original,control,cubic,original_CIF,SAME_ENCODER_ECONNN_REFERENCE,5,18,221,"['Br', 'Ca', 'Cs']",221,cubic,PASS,26,18,100,100,0.12672051088884473,,
+A-CIF-15-original,A-CIF-15,A-CIF-15,original,control,cubic,original_CIF,SAME_ENCODER_ECONNN_REFERENCE,16,40,200,"['Na', 'O', 'Pd', 'Yb']",200,cubic,PASS,52,40,100,100,0.38847471307963133,,
+A-CIF-16-original,A-CIF-16,A-CIF-16,original,control,orthorhombic,original_CIF,SAME_ENCODER_ECONNN_REFERENCE,14,40,63,"['Ba', 'Lu', 'O']",63,orthorhombic,PASS,56,40,100,100,0.32821022905409336,,
+A-CIF-17-original,A-CIF-17,A-CIF-17,original,control,cubic,original_CIF,SAME_ENCODER_ECONNN_REFERENCE,4,24,221,"['Al', 'Tm']",221,cubic,PASS,24,24,100,100,0.11940434016287327,,
+A-CIF-18-original,A-CIF-18,A-CIF-18,original,control,cubic,original_CIF,SAME_ENCODER_ECONNN_REFERENCE,4,24,221,"['Ir', 'Os']",221,cubic,PASS,24,24,100,100,0.12880628742277622,,
+A-CIF-19-original,A-CIF-19,A-CIF-19,original,control,trigonal,original_CIF,SAME_ENCODER_ECONNN_REFERENCE,15,63,148,"['Bi', 'Li', 'S']",148,trigonal,PASS,69,63,100,100,0.459753334056586,,

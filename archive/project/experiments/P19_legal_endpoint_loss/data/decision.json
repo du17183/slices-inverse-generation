@@ -1,0 +1,85 @@
+{
+  "status": "STOP",
+  "checks": {
+    "legal_CE_vs_L0": false,
+    "top1_vs_L1": false,
+    "full_CE_noninferiority": true,
+    "mass_noninferiority": true,
+    "replicated_sign": false,
+    "role_and_candidate_size_guards": true
+  },
+  "subgroups": [
+    {
+      "comparison": "L2_vs_L0",
+      "subgroup": "U",
+      "passed": true,
+      "delta_top1_pp": 0.031127159291716253,
+      "delta_ce": 0.0002991207484869134
+    },
+    {
+      "comparison": "L2_vs_L0",
+      "subgroup": "V",
+      "passed": true,
+      "delta_top1_pp": 0.06406014621126113,
+      "delta_ce": -0.0033283982132626547
+    },
+    {
+      "comparison": "L2_vs_L0",
+      "subgroup": "K2_4",
+      "passed": true,
+      "delta_top1_pp": 0.0,
+      "delta_ce": -0.00033986615202719875
+    },
+    {
+      "comparison": "L2_vs_L0",
+      "subgroup": "K5_8",
+      "passed": true,
+      "delta_top1_pp": 0.0,
+      "delta_ce": -0.0013893928574939566
+    },
+    {
+      "comparison": "L2_vs_L0",
+      "subgroup": "K9_plus",
+      "passed": true,
+      "delta_top1_pp": 0.07848172140451554,
+      "delta_ce": -0.0018745446842435894
+    },
+    {
+      "comparison": "L2_vs_L1",
+      "subgroup": "U",
+      "passed": true,
+      "delta_top1_pp": 0.032399035563592526,
+      "delta_ce": -0.0010384655409280297
+    },
+    {
+      "comparison": "L2_vs_L1",
+      "subgroup": "V",
+      "passed": true,
+      "delta_top1_pp": -0.04921711860573349,
+      "delta_ce": -0.003980490452793979
+    },
+    {
+      "comparison": "L2_vs_L1",
+      "subgroup": "K2_4",
+      "passed": true,
+      "delta_top1_pp": 0.0,
+      "delta_ce": -0.0008359974631126571
+    },
+    {
+      "comparison": "L2_vs_L1",
+      "subgroup": "K5_8",
+      "passed": true,
+      "delta_top1_pp": 0.0,
+      "delta_ce": -0.0028716349166252137
+    },
+    {
+      "comparison": "L2_vs_L1",
+      "subgroup": "K9_plus",
+      "passed": true,
+      "delta_top1_pp": -0.013338099472553249,
+      "delta_ce": -0.00277532492742135
+    }
+  ],
+  "full_network_authorized": false,
+  "generation_tested": false
+}

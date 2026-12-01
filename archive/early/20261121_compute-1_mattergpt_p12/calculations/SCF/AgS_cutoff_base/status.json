@@ -1,0 +1,130 @@
+{
+  "id": "AgS_cutoff_base",
+  "formula": "AgS",
+  "mode": "scf",
+  "grid": [
+    9,
+    9,
+    9
+  ],
+  "input_no_symmetry_nk": 729,
+  "omp": 1,
+  "cpu_ids": [
+    1,
+    2,
+    4,
+    8,
+    10,
+    12,
+    15,
+    16
+  ],
+  "mpi": 8,
+  "spin": "staggered",
+  "cutoff_wfc_Ry": 55,
+  "cutoff_rho_Ry": 280,
+  "command": [
+    "/usr/bin/time",
+    "-o",
+    "@EARLY_EXPERIMENTS_ROOT@/20261121_compute-1_mattergpt_p12/calculations/SCF/AgS_cutoff_base/gnu_time.txt",
+    "-f",
+    "%U %S %M %e",
+    "nice",
+    "-n",
+    "8",
+    "taskset",
+    "-c",
+    "1,2,4,8,10,12,15,16",
+    "mpirun",
+    "-np",
+    "8",
+    "--bind-to",
+    "none",
+    "pw.x",
+    "-nk",
+    "1",
+    "-in",
+    "@EARLY_EXPERIMENTS_ROOT@/20261121_compute-1_mattergpt_p12/calculations/SCF/AgS_cutoff_base/input.in"
+  ],
+  "input_sha256": "2e8884d4a647a97a97be1d857618014129ed26c7dc52aaed96d76d7db90ed1c6",
+  "pseudopotentials": "@EARLY_EXPERIMENTS_ROOT@/20261121_compute-1_mattergpt_p12/audit/pseudos.json",
+  "parent": null,
+  "start_utc_epoch": 1795255595.679605,
+  "returncode": 0,
+  "timed_out": false,
+  "wall_s": 767.3552327170037,
+  "peak_aggregate_rss_MiB_sampled": 1920.19140625,
+  "user_s": 5779.93,
+  "system_s": 304.33,
+  "cpu_core_h": 1.6900722222222222,
+  "gnu_single_peak_rss_MiB": 240.83203125,
+  "gnu_wall_s": 767.1,
+  "job_done": true,
+  "scf_tracks": 1,
+  "scf_iterations": 13,
+  "electronic_fail_count": 0,
+  "bfgs_converged": false,
+  "relax_steps": 0,
+  "scf_final_iterations": 13,
+  "total_energy_eV": -8473.840312503868,
+  "force_eV_A": [
+    [
+      -0.14944829325226888,
+      -0.11088357772906099,
+      0.19035266785197688
+    ],
+    [
+      -0.016659273110457274,
+      -0.012361571503494215,
+      -0.05883214885922641
+    ],
+    [
+      0.07037296295238618,
+      0.0522155152915036,
+      -0.6533695455465018
+    ],
+    [
+      0.09573460341034006,
+      0.0710296339410516,
+      0.5218490265537515
+    ]
+  ],
+  "max_force_eV_A": 0.6592196727946592,
+  "stress_GPa": [
+    [
+      0.21047900057227595,
+      -0.3056481676982136,
+      -0.05932875387010244
+    ],
+    [
+      -0.3056481676982136,
+      0.39565689312745816,
+      -0.044006660570734914
+    ],
+    [
+      -0.05932875387010244,
+      -0.044006660570734914,
+      -0.022491031005249674
+    ]
+  ],
+  "max_abs_stress_GPa": 0.39565689312745816,
+  "magnetization_total": 1.501416137023526e-05,
+  "magnetization_absolute": 0.0001678484933638077,
+  "volume_A3": 84.91836496382439,
+  "lattice_abc_A": [
+    6.195453840000001,
+    6.19545317,
+    6.906666220000001
+  ],
+  "min_periodic_distance_A": 2.117781470302384,
+  "nk_irreducible": 365,
+  "nbnd_total": 60,
+  "fermi_eV": 9.581638345978968,
+  "electrons": 50.0,
+  "lsda": true,
+  "classification": "metal",
+  "indirect_gap_eV": 0.0,
+  "direct_gap_eV": null,
+  "metal_evidence": "At least one spin channel changes integer band count at the Fermi level",
+  "pass_execution": true
+}

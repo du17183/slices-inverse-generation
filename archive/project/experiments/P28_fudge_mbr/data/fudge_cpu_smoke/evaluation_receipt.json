@@ -1,0 +1,177 @@
+{
+  "n": 8,
+  "metrics": {
+    "F0:C0": {
+      "n": 2,
+      "syntax": 2,
+      "parsed": 2,
+      "native_graph": 0,
+      "reconstructed": 0,
+      "reasonable": 0,
+      "unique": 0,
+      "unique_ids": [],
+      "proxy_n": 0,
+      "hits": 0,
+      "proxy_mae": null,
+      "diversity": null,
+      "failures": {
+        "NATIVE_GRAPH_REJECTED": 2
+      },
+      "service_seconds": 0.028038011398166418,
+      "novel_reasonable": 0,
+      "by_sampling_block": {
+        "0": {
+          "n": 2,
+          "syntax": 2,
+          "parsed": 2,
+          "native_graph": 0,
+          "reconstructed": 0,
+          "reasonable": 0,
+          "unique": 0,
+          "unique_ids": [],
+          "proxy_n": 0,
+          "hits": 0,
+          "proxy_mae": null,
+          "diversity": null,
+          "failures": {
+            "NATIVE_GRAPH_REJECTED": 2
+          },
+          "service_seconds": 0.028038011398166418
+        }
+      }
+    },
+    "F0:C2": {
+      "n": 2,
+      "syntax": 1,
+      "parsed": 1,
+      "native_graph": 1,
+      "reconstructed": 1,
+      "reasonable": 1,
+      "unique": 1,
+      "unique_ids": [
+        "F0:C2:1"
+      ],
+      "proxy_n": 1,
+      "hits": 0,
+      "proxy_mae": 0.8704159834107816,
+      "diversity": null,
+      "failures": {
+        "EOS_MISSING": 1,
+        "FULL_ENDPOINT": 1
+      },
+      "service_seconds": 10.570402711164206,
+      "novel_reasonable": 1,
+      "by_sampling_block": {
+        "0": {
+          "n": 2,
+          "syntax": 1,
+          "parsed": 1,
+          "native_graph": 1,
+          "reconstructed": 1,
+          "reasonable": 1,
+          "unique": 1,
+          "unique_ids": [
+            "F0:C2:1"
+          ],
+          "proxy_n": 1,
+          "hits": 0,
+          "proxy_mae": 0.8704159834107816,
+          "diversity": null,
+          "failures": {
+            "EOS_MISSING": 1,
+            "FULL_ENDPOINT": 1
+          },
+          "service_seconds": 10.570402711164206
+        }
+      }
+    },
+    "F1_a1:C0": {
+      "n": 2,
+      "syntax": 2,
+      "parsed": 1,
+      "native_graph": 0,
+      "reconstructed": 0,
+      "reasonable": 0,
+      "unique": 0,
+      "unique_ids": [],
+      "proxy_n": 0,
+      "hits": 0,
+      "proxy_mae": null,
+      "diversity": null,
+      "failures": {
+        "NATIVE_GRAPH_REJECTED": 1,
+        "PARSER_FAIL": 1
+      },
+      "service_seconds": 0.013317743316292763,
+      "novel_reasonable": 0,
+      "by_sampling_block": {
+        "0": {
+          "n": 2,
+          "syntax": 2,
+          "parsed": 1,
+          "native_graph": 0,
+          "reconstructed": 0,
+          "reasonable": 0,
+          "unique": 0,
+          "unique_ids": [],
+          "proxy_n": 0,
+          "hits": 0,
+          "proxy_mae": null,
+          "diversity": null,
+          "failures": {
+            "NATIVE_GRAPH_REJECTED": 1,
+            "PARSER_FAIL": 1
+          },
+          "service_seconds": 0.013317743316292763
+        }
+      }
+    },
+    "F1_a1:C2": {
+      "n": 2,
+      "syntax": 1,
+      "parsed": 1,
+      "native_graph": 1,
+      "reconstructed": 1,
+      "reasonable": 1,
+      "unique": 1,
+      "unique_ids": [
+        "F1_a1:C2:1"
+      ],
+      "proxy_n": 1,
+      "hits": 0,
+      "proxy_mae": 1.2501453857119014,
+      "diversity": null,
+      "failures": {
+        "EOS_MISSING": 1,
+        "FULL_ENDPOINT": 1
+      },
+      "service_seconds": 8.828330630902201,
+      "novel_reasonable": 1,
+      "by_sampling_block": {
+        "0": {
+          "n": 2,
+          "syntax": 1,
+          "parsed": 1,
+          "native_graph": 1,
+          "reconstructed": 1,
+          "reasonable": 1,
+          "unique": 1,
+          "unique_ids": [
+            "F1_a1:C2:1"
+          ],
+          "proxy_n": 1,
+          "hits": 0,
+          "proxy_mae": 1.2501453857119014,
+          "diversity": null,
+          "failures": {
+            "EOS_MISSING": 1,
+            "FULL_ENDPOINT": 1
+          },
+          "service_seconds": 8.828330630902201
+        }
+      }
+    }
+  },
+  "cpu_wall_s": 19.281605461146683,
+  "engineering_pass": true
+}

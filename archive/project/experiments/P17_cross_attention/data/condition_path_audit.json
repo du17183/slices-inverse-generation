@@ -1,0 +1,181 @@
+{
+  "controls": [
+    {
+      "seed": 42,
+      "arm": "M2",
+      "turn_off_branch": {
+        "logit_rms": 0.0037738073151558638,
+        "logit_max": 0.021268606185913086,
+        "changed_argmax": 0,
+        "tokens": 808
+      },
+      "memory_only_plus_half_formation_energy_per_atom": {
+        "logit_rms": 0.0006377557874657214,
+        "logit_max": 0.0044803619384765625,
+        "changed_argmax": 0,
+        "tokens": 808
+      },
+      "memory_only_plus_half_band_gap": {
+        "logit_rms": 0.0009767758892849088,
+        "logit_max": 0.0061435699462890625,
+        "changed_argmax": 0,
+        "tokens": 808
+      }
+    },
+    {
+      "seed": 42,
+      "arm": "M3",
+      "turn_off_branch": {
+        "logit_rms": 0.002414794871583581,
+        "logit_max": 0.01273036003112793,
+        "changed_argmax": 0,
+        "tokens": 808
+      },
+      "memory_only_plus_half_formation_energy_per_atom": {
+        "logit_rms": 0.00029348579118959606,
+        "logit_max": 0.0023832321166992188,
+        "changed_argmax": 0,
+        "tokens": 808
+      },
+      "memory_only_plus_half_band_gap": {
+        "logit_rms": 0.0004763122706208378,
+        "logit_max": 0.0030269622802734375,
+        "changed_argmax": 0,
+        "tokens": 808
+      }
+    },
+    {
+      "seed": 43,
+      "arm": "M2",
+      "turn_off_branch": {
+        "logit_rms": 0.009249445050954819,
+        "logit_max": 0.04976046085357666,
+        "changed_argmax": 0,
+        "tokens": 808
+      },
+      "memory_only_plus_half_formation_energy_per_atom": {
+        "logit_rms": 0.0008137768018059433,
+        "logit_max": 0.004077434539794922,
+        "changed_argmax": 0,
+        "tokens": 808
+      },
+      "memory_only_plus_half_band_gap": {
+        "logit_rms": 0.00029774734866805375,
+        "logit_max": 0.002053976058959961,
+        "changed_argmax": 0,
+        "tokens": 808
+      }
+    },
+    {
+      "seed": 43,
+      "arm": "M3",
+      "turn_off_branch": {
+        "logit_rms": 0.005509498529136181,
+        "logit_max": 0.02791762351989746,
+        "changed_argmax": 0,
+        "tokens": 808
+      },
+      "memory_only_plus_half_formation_energy_per_atom": {
+        "logit_rms": 0.0003632277366705239,
+        "logit_max": 0.0019140243530273438,
+        "changed_argmax": 0,
+        "tokens": 808
+      },
+      "memory_only_plus_half_band_gap": {
+        "logit_rms": 0.00014091435878071934,
+        "logit_max": 0.0009093284606933594,
+        "changed_argmax": 0,
+        "tokens": 808
+      }
+    },
+    {
+      "seed": 44,
+      "arm": "M2",
+      "turn_off_branch": {
+        "logit_rms": 0.006212442182004452,
+        "logit_max": 0.029367446899414062,
+        "changed_argmax": 0,
+        "tokens": 808
+      },
+      "memory_only_plus_half_formation_energy_per_atom": {
+        "logit_rms": 0.00039106374606490135,
+        "logit_max": 0.002460658550262451,
+        "changed_argmax": 0,
+        "tokens": 808
+      },
+      "memory_only_plus_half_band_gap": {
+        "logit_rms": 0.000430036656325683,
+        "logit_max": 0.0034422874450683594,
+        "changed_argmax": 0,
+        "tokens": 808
+      }
+    },
+    {
+      "seed": 44,
+      "arm": "M3",
+      "turn_off_branch": {
+        "logit_rms": 0.0036006667651236057,
+        "logit_max": 0.01575756072998047,
+        "changed_argmax": 0,
+        "tokens": 808
+      },
+      "memory_only_plus_half_formation_energy_per_atom": {
+        "logit_rms": 0.00017414998728781939,
+        "logit_max": 0.0011703968048095703,
+        "changed_argmax": 0,
+        "tokens": 808
+      },
+      "memory_only_plus_half_band_gap": {
+        "logit_rms": 0.000205944204935804,
+        "logit_max": 0.0016109943389892578,
+        "changed_argmax": 0,
+        "tokens": 808
+      }
+    }
+  ],
+  "identity": [
+    {
+      "arm": "M2",
+      "baseline": "M1",
+      "decoder": "C0",
+      "exact": 272,
+      "n": 300
+    },
+    {
+      "arm": "M2",
+      "baseline": "M1",
+      "decoder": "C2",
+      "exact": 265,
+      "n": 300
+    },
+    {
+      "arm": "M3",
+      "baseline": "M2",
+      "decoder": "C0",
+      "exact": 277,
+      "n": 300
+    },
+    {
+      "arm": "M3",
+      "baseline": "M2",
+      "decoder": "C2",
+      "exact": 264,
+      "n": 300
+    },
+    {
+      "arm": "M3",
+      "baseline": "M4",
+      "decoder": "C0",
+      "exact": 208,
+      "n": 300
+    },
+    {
+      "arm": "M3",
+      "baseline": "M4",
+      "decoder": "C2",
+      "exact": 188,
+      "n": 300
+    }
+  ],
+  "scope": "post-hoc mechanism check; held validation prefixes; no resampling"
+}

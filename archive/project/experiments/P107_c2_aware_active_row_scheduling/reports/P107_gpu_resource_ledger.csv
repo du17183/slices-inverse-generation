@@ -1,0 +1,4 @@
+stage,host,physical_gpu,uuid,utc_start,utc_end,gpu_held_s,gpu_h,child_cpu_s,exit,timed_out,released,hard_cap_s,note
+smoke,compute-2,6,GPU-REDACTED,2026-11-30T04:30:14.665110+00:00,2026-11-30T04:31:33.040000+00:00,78.36364487838,0.021767679132883334,75.17999999999999,0,False,True,360,"whole child lease incl. cold load, diagnostics, per-phase output"
+formal,compute-2,6,GPU-REDACTED,2026-11-30T04:32:13.774868+00:00,2026-11-30T04:40:05.064516+00:00,471.2794987699017,0.13091097188052825,470.73,0,False,True,4680,"whole child lease incl. cold load, diagnostics, per-phase output"
+kernel_diagnostic,compute-2,6,GPU-REDACTED,2026-11-30T04:40:07.059971+00:00,2026-11-30T04:40:55.558027+00:00,48.498052758630365,0.013471681321841768,,1,False,True,180,optional CUPTI tracing. Excluded from formal timings

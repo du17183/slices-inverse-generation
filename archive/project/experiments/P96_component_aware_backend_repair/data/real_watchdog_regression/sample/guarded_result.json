@@ -1,0 +1,135 @@
+{
+  "input_sha256": "6a75437f8628a72b8018d47cadbcb7d0485551c1ca86f2846a20ec0bb2ce05a4",
+  "graph_cert_sha256": "930a81d5f7469d4133444d95c5a6146e567ebeee4d84f91084d18eababadc1b4",
+  "native_pass": true,
+  "matrix_constructed": true,
+  "matrix_solved": true,
+  "geometry_endpoint": true,
+  "cif": "@PROJECT_ROOT@/experiments/P96_component_aware_backend_repair/data/real_watchdog_regression/sample/structures/0237.cif",
+  "cif_sha256": "a86d34037eaa4fe9caf4db9ac761c6af6d3e25f7187229faf8d42e76961da1cf",
+  "family": null,
+  "diagnostics": {
+    "exact_rank": 6,
+    "incidence_rank": 1,
+    "edge_residual": 3.3306690738754696e-16,
+    "system_residual": 1.1102230246251565e-16,
+    "residual_limit": 1e-09,
+    "scalar_vertex_nullity": 1,
+    "construct_s": 0.0008439500816166401,
+    "solve_s": 0.0003976128064095974,
+    "component_diagnostics": [
+      {
+        "nodes": [
+          0,
+          1
+        ],
+        "edge_slots": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "rank": 6,
+        "incidence_rank": 1,
+        "internal_scalar_nullity": 1,
+        "condition": 2.4494897427831783
+      }
+    ],
+    "gfnff_policy": "legacy_finite_unchanged",
+    "legacy_parser_certificate": "930a81d5f7469d4133444d95c5a6146e567ebeee4d84f91084d18eababadc1b4",
+    "phase_seconds": {
+      "get_inner_p_target": 0.062096436973661184,
+      "get_metric_tensor": 0.0023821331560611725,
+      "lbfgsb": 0.0015465570613741875,
+      "relax": 0.18800148367881775,
+      "relax_large_cell1": 0,
+      "relax_large_cell2": 0
+    },
+    "legacy_status": "FULL_ENDPOINT",
+    "legacy_error": null,
+    "legacy_traceback": null,
+    "relax_converged": true,
+    "relax_ran": true,
+    "L_BFGS_B": {
+      "warnflag": 0,
+      "nit": 0,
+      "funcalls": 6,
+      "task": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+      "seconds": 0.0015544691123068333
+    },
+    "legacy_lattice_return": 1,
+    "worker_log": "@PROJECT_ROOT@/experiments/P96_component_aware_backend_repair/data/real_watchdog_regression/sample/worker_logs/0237.log",
+    "cif_parse_s": 0.0035091759636998177,
+    "geometry": {
+      "minimum_periodic_distance_A": 3.146614053232457,
+      "volume_per_atom_A3": 31.15519213158414,
+      "lattice_condition": 2.000000000000001,
+      "collision": false
+    },
+    "geometry_endpoint": true,
+    "cif_sha256": "a86d34037eaa4fe9caf4db9ac761c6af6d3e25f7187229faf8d42e76961da1cf"
+  },
+  "final_energy_evaluated": false,
+  "components": [
+    [
+      0,
+      1
+    ]
+  ],
+  "periodic_lift": 1,
+  "voltage_subgroups": [
+    {
+      "nodes": [
+        0,
+        1
+      ],
+      "cycles": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "voltage_generators": [
+        [
+          0,
+          1,
+          -1
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          -1
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          -1
+        ]
+      ],
+      "smith_invariants": [
+        1,
+        1,
+        1
+      ],
+      "rank": 3,
+      "lift_components": 1,
+      "free_quotient_rank": 0
+    }
+  ],
+  "status": "UNIQUE_CIF",
+  "reason": "Completed frozen connected optimization and passed geometry",
+  "wall_s": 0.3322484949603677
+}

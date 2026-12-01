@@ -1,0 +1,40 @@
+{
+  "uuid": "GPU-REDACTED",
+  "exclusive_card_seconds": 241.66488175699487,
+  "workers": [
+    0,
+    2,
+    4,
+    6,
+    8,
+    10,
+    12,
+    14,
+    16,
+    18,
+    20,
+    22,
+    24,
+    26,
+    28,
+    30,
+    32,
+    34,
+    36,
+    38,
+    40,
+    42,
+    44,
+    46
+  ],
+  "worker_warm_s": 23.25524718593806,
+  "requests": 2048,
+  "physical_steps": 53120,
+  "row_tokens": 849920,
+  "identity": {
+    "source": "experiments/P17_cross_attention/runs/eform/42/M1/model.pt",
+    "sha256": "ec952a4de9e207b4686e3ae16f195243f64dc3b0f88ebe1108aa63aaa8f5230e",
+    "split": "2e330bf90597b4a4057d9b4bd24164ee10655574d674deb9b99089264716fe5a",
+    "parameters": 51370496
+  }
+}

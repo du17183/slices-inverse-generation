@@ -1,0 +1,22 @@
+{
+  "status": {
+    "continuous": "CONDITIONAL GO",
+    "interval": "CONDITIONAL GO",
+    "graph_difficulty": "CONDITIONAL GO",
+    "general_curriculum": "STOP"
+  },
+  "checks": {
+    "eform_all_response": true,
+    "positive_gap_local_stable": false,
+    "eform_interval_support": true,
+    "all_gap_interval_support": false,
+    "new_encoding_trained_or_validated": false,
+    "graph_vs_length": true,
+    "general_graph_vs_simple": false,
+    "history_vs_length": true,
+    "history_vs_simple_addressable": false,
+    "equal_schedule_exposure": true
+  },
+  "full_model_training": false,
+  "gpu_hours": 0
+}

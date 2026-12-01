@@ -1,0 +1,89 @@
+2026-11-20T23:50:43+08:00
+compute-1
+Fri Nov 20 23:50:43 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 580.178.04             Driver Version: 580.178.04     CUDA Version: 13.0     |
++-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA H20                     On  |   00000000:65:02.0 Off |                    0 |
+| N/A   31C    P0            123W /  500W |    5903MiB /  97871MiB |      0%      Default |
+|                                         |                        |             Disabled |
++-----------------------------------------+------------------------+----------------------+
+|   1  NVIDIA H20                     On  |   00000000:65:03.0 Off |                    0 |
+| N/A   31C    P0             74W /  500W |       0MiB /  97871MiB |      0%   E. Process |
+|                                         |                        |             Disabled |
++-----------------------------------------+------------------------+----------------------+
+|   2  NVIDIA H20                     On  |   00000000:67:02.0 Off |                    0 |
+| N/A   47C    P0            330W /  500W |   86249MiB /  97871MiB |    100%      Default |
+|                                         |                        |             Disabled |
++-----------------------------------------+------------------------+----------------------+
+|   3  NVIDIA H20                     On  |   00000000:67:03.0 Off |                    0 |
+| N/A   29C    P0             73W /  500W |       0MiB /  97871MiB |      0%   E. Process |
+|                                         |                        |             Disabled |
++-----------------------------------------+------------------------+----------------------+
+|   4  NVIDIA H20                     On  |   00000000:69:02.0 Off |                    0 |
+| N/A   30C    P0             74W /  500W |       0MiB /  97871MiB |      0%   E. Process |
+|                                         |                        |             Disabled |
++-----------------------------------------+------------------------+----------------------+
+|   5  NVIDIA H20                     On  |   00000000:69:03.0 Off |                    0 |
+| N/A   48C    P0            340W /  500W |   80761MiB /  97871MiB |    100%   E. Process |
+|                                         |                        |             Disabled |
++-----------------------------------------+------------------------+----------------------+
+|   6  NVIDIA H20                     On  |   00000000:6B:02.0 Off |                    0 |
+| N/A   55C    P0            346W /  500W |   80701MiB /  97871MiB |    100%   E. Process |
+|                                         |                        |             Disabled |
++-----------------------------------------+------------------------+----------------------+
+|   7  NVIDIA H20                     On  |   00000000:6B:03.0 Off |                    0 |
+| N/A   47C    P0            330W /  500W |   83701MiB /  97871MiB |    100%   E. Process |
+|                                         |                        |             Disabled |
++-----------------------------------------+------------------------+----------------------+
+
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|    0   N/A  N/A           34559      C   python                                 5896MiB |
+|    2   N/A  N/A         3115282      C   ...nal_training/.venv/bin/python      81150MiB |
+|    2   N/A  N/A         3138121      C   ...20261006/qwen-venv/bin/python       5082MiB |
+|    5   N/A  N/A         3115284      C   ...nal_training/.venv/bin/python      80750MiB |
+|    6   N/A  N/A         3115285      C   ...nal_training/.venv/bin/python      80690MiB |
+|    7   N/A  N/A         3115286      C   ...nal_training/.venv/bin/python      83690MiB |
++-----------------------------------------------------------------------------------------+
+GPU 0: NVIDIA H20 (UUID: GPU-REDACTED)
+GPU 1: NVIDIA H20 (UUID: GPU-REDACTED)
+GPU 2: NVIDIA H20 (UUID: GPU-REDACTED)
+GPU 3: NVIDIA H20 (UUID: GPU-REDACTED)
+GPU 4: NVIDIA H20 (UUID: GPU-REDACTED)
+GPU 5: NVIDIA H20 (UUID: GPU-REDACTED)
+GPU 6: NVIDIA H20 (UUID: GPU-REDACTED)
+GPU 7: NVIDIA H20 (UUID: GPU-REDACTED)
+index, uuid, pci.bus_id, name, memory.used [MiB], memory.total [MiB], utilization.gpu [%], power.draw [W], compute_mode
+0, GPU-REDACTED, 00000000:65:02.0, NVIDIA H20, 5903 MiB, 97871 MiB, 0 %, 122.95 W, Default
+1, GPU-REDACTED, 00000000:65:03.0, NVIDIA H20, 0 MiB, 97871 MiB, 0 %, 74.78 W, Exclusive_Process
+2, GPU-REDACTED, 00000000:67:02.0, NVIDIA H20, 86249 MiB, 97871 MiB, 99 %, 333.11 W, Default
+3, GPU-REDACTED, 00000000:67:03.0, NVIDIA H20, 0 MiB, 97871 MiB, 0 %, 73.96 W, Exclusive_Process
+4, GPU-REDACTED, 00000000:69:02.0, NVIDIA H20, 0 MiB, 97871 MiB, 0 %, 74.68 W, Exclusive_Process
+5, GPU-REDACTED, 00000000:69:03.0, NVIDIA H20, 80761 MiB, 97871 MiB, 99 %, 341.05 W, Exclusive_Process
+6, GPU-REDACTED, 00000000:6B:02.0, NVIDIA H20, 80701 MiB, 97871 MiB, 99 %, 345.27 W, Exclusive_Process
+7, GPU-REDACTED, 00000000:6B:03.0, NVIDIA H20, 83701 MiB, 97871 MiB, 99 %, 330.35 W, Exclusive_Process
+gpu_uuid, pid, process_name, used_gpu_memory [MiB]
+GPU-REDACTED, 34559, python, 5896 MiB
+GPU-REDACTED, 3138121, /data0/gyj/codex-stt-lab-20261006/qwen-venv/bin/python, 5082 MiB
+GPU-REDACTED, 3115282, @LOCAL_PATH@/WM/Xiaomi-Robotics-1/original_training/.venv/bin/python, 81150 MiB
+GPU-REDACTED, 3115284, @LOCAL_PATH@/WM/Xiaomi-Robotics-1/original_training/.venv/bin/python, 80750 MiB
+GPU-REDACTED, 3115285, @LOCAL_PATH@/WM/Xiaomi-Robotics-1/original_training/.venv/bin/python, 80690 MiB
+GPU-REDACTED, 3115286, @LOCAL_PATH@/WM/Xiaomi-Robotics-1/original_training/.venv/bin/python, 83690 MiB
+CPU(s):                             180
+Model name:                         Intel(R) Xeon(R) Platinum 8457C
+Thread(s) per core:                 2
+               total        used        free      shared  buff/cache   available
+Mem:           1.9Ti       105Gi       246Gi       349Gi       1.5Ti       1.4Ti
+Swap:             0B          0B          0B
+Filesystem               Size  Used Avail Use% Mounted on
+JuiceFS:datasets-livsyn  1.0P   57T  968T   6% @LOCAL_PATH@
+/dev/vda2                 49G   45G  2.4G  96% /
+ 735186 root     python          @WORKSPACE@/alm/.venv/bin/python -u amfr/src/stage12.py manifest

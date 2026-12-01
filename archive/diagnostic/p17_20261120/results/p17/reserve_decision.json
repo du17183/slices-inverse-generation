@@ -1,0 +1,90 @@
+{
+  "stable": true,
+  "baseline": "M1-Reserve",
+  "yield_effect": {
+    "43": {
+      "train_seed": "43",
+      "metric": "full_structure",
+      "contrast": "Reserve-Base",
+      "effect_pp": "17.2",
+      "lo_pp": "14.000000000000002",
+      "hi_pp": "20.400000000000002",
+      "unit": "condition-stratified paired batches",
+      "between_seed_SD_pp": ""
+    },
+    "44": {
+      "train_seed": "44",
+      "metric": "full_structure",
+      "contrast": "Reserve-Base",
+      "effect_pp": "6.400000000000001",
+      "lo_pp": "5.800000000000001",
+      "hi_pp": "7.000000000000001",
+      "unit": "condition-stratified paired batches",
+      "between_seed_SD_pp": ""
+    },
+    "45": {
+      "train_seed": "45",
+      "metric": "full_structure",
+      "contrast": "Reserve-Base",
+      "effect_pp": "10.0",
+      "lo_pp": "8.4",
+      "hi_pp": "11.600000000000001",
+      "unit": "condition-stratified paired batches",
+      "between_seed_SD_pp": ""
+    },
+    "pooled": {
+      "train_seed": "pooled",
+      "metric": "full_structure",
+      "contrast": "Reserve-Base",
+      "effect_pp": "11.200000000000001",
+      "lo_pp": "6.533333333333334",
+      "hi_pp": "16.733333333333338",
+      "unit": "hierarchical training seeds then paired batches",
+      "between_seed_SD_pp": "5.499090833947006"
+    }
+  },
+  "audited_effect": {
+    "43": {
+      "train_seed": "43",
+      "metric": "audited_graph_valid",
+      "contrast": "Reserve-Base",
+      "effect_pp": "17.599999999999998",
+      "lo_pp": "14.200000000000001",
+      "hi_pp": "21.200000000000003",
+      "unit": "condition-stratified paired batches",
+      "between_seed_SD_pp": ""
+    },
+    "44": {
+      "train_seed": "44",
+      "metric": "audited_graph_valid",
+      "contrast": "Reserve-Base",
+      "effect_pp": "6.400000000000001",
+      "lo_pp": "5.800000000000001",
+      "hi_pp": "7.000000000000001",
+      "unit": "condition-stratified paired batches",
+      "between_seed_SD_pp": ""
+    },
+    "45": {
+      "train_seed": "45",
+      "metric": "audited_graph_valid",
+      "contrast": "Reserve-Base",
+      "effect_pp": "13.000000000000004",
+      "lo_pp": "11.200000000000001",
+      "hi_pp": "14.800000000000004",
+      "unit": "condition-stratified paired batches",
+      "between_seed_SD_pp": ""
+    },
+    "pooled": {
+      "train_seed": "pooled",
+      "metric": "audited_graph_valid",
+      "contrast": "Reserve-Base",
+      "effect_pp": "12.333333333333336",
+      "lo_pp": "6.466666666666668",
+      "hi_pp": "17.53333333333333",
+      "unit": "hierarchical training seeds then paired batches",
+      "between_seed_SD_pp": "5.629683235612224"
+    }
+  },
+  "elapsed_gpu_seconds": 507.0,
+  "reused_decoder_receipts": 12
+}

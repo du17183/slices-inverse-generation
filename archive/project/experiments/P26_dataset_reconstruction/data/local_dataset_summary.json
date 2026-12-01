@@ -1,0 +1,100 @@
+{
+  "raw_row_count": 2383,
+  "A_engineering_by_split": {
+    "train": 1903,
+    "val": 238,
+    "test": 238
+  },
+  "A_number_method_strict": 0,
+  "raw_source_cif_match_counts": {
+    "True": 2383
+  },
+  "raw_source_mp_id_support": {
+    "1": 2383
+  },
+  "B_total": 24668,
+  "B_relation": {
+    "same frozen train row": 1847,
+    "new structural component": 22821
+  },
+  "B_unique_slices": 24668,
+  "B_source_breakdown": {
+    "F": 1847,
+    "M": 22821
+  },
+  "B_quarantine": {
+    "FROZEN_HELDOUT_MATCH": 499,
+    "DUPLICATE_COMPONENT_OF": 2265,
+    "ORIGINAL_MP20_HELDOUT_MATCH": 765,
+    "MATCH_AMBIGUOUS": 69,
+    "VOCAB_OR_WINDOW": 59,
+    "NATIVE_GRAPH_REJECTED": 711,
+    "NONUNIT_IMAGE_UNREPRESENTABLE": 3
+  },
+  "same_frozen_match_records": [],
+  "heldout_spread": {
+    "frozen_heldout_scope": {
+      "train": 499,
+      "val": 6,
+      "test": 7
+    },
+    "original_mp20_heldout_scope": {
+      "train": 727,
+      "val": 9047,
+      "test": 9046
+    }
+  },
+  "structure_match_candidates": {
+    "F:train~M:train": 2837,
+    "F:train~M:val": 305,
+    "M:train~M:val": 4953,
+    "M:train~M:train": 7706,
+    "F:train~M:test": 272,
+    "M:train~M:test": 4887,
+    "F:train~F:train": 30,
+    "F:train~F:val": 2,
+    "F:val~M:train": 317,
+    "F:train~F:test": 7,
+    "F:test~M:train": 361,
+    "F:test~M:val": 46,
+    "F:test~M:test": 38,
+    "F:val~M:val": 36,
+    "F:val~M:test": 26
+  },
+  "structure_match_agreements": {
+    "MATCH": 3992,
+    "ONE_DIRECTION": 50
+  },
+  "parse_error_count": 0,
+  "parse_error_groups": {},
+  "MP20_unique_source_ids": 45229,
+  "MP20_repeated_ids": 0,
+  "MP20_source_count": {
+    "train": 27136,
+    "val": 9047,
+    "test": 9046
+  },
+  "encoding_by_partition": {
+    "F:train": {
+      "PASS": 1903
+    },
+    "F:val": {
+      "PASS": 238
+    },
+    "F:test": {
+      "PASS": 238
+    },
+    "M:train": {
+      "PASS": 26337,
+      "NATIVE_GRAPH_REJECTED": 732,
+      "VOCAB_OR_WINDOW": 64,
+      "NONUNIT_IMAGE_UNREPRESENTABLE": 3
+    }
+  },
+  "timing": {
+    "parse_s": 10.828506300691515,
+    "match_elapsed_s": 50.63435257365927,
+    "encode_elapsed_s": 144.91989142494276
+  },
+  "final_s": 148.41654462972656
+}

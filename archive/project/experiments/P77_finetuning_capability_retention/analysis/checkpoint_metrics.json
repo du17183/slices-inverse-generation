@@ -1,0 +1,1325 @@
+{
+  "A0s0000": {
+    "n": 300,
+    "reasonable": 285,
+    "unique": 284,
+    "novel": 277,
+    "exposure": {
+      "train": 2.3333333333333335,
+      "val": 0.0,
+      "test": 0.0,
+      "pretrain_known": 2.3333333333333335,
+      "old1903": 2.3333333333333335,
+      "union23583": 5.333333333333333
+    },
+    "duplicate_pp": 0.3333333333333333,
+    "statuses": {
+      "FULL_ENDPOINT": 285,
+      "SYNTAX_FAIL": 2,
+      "RECONSTRUCTION_FAIL": 12,
+      "NATIVE_GRAPH_REJECTED": 1
+    },
+    "mean_tokens": 164.98333333333332,
+    "composition_count": 279,
+    "diag": {
+      "e2_parseable": 285,
+      "e2_unique": 285,
+      "e3_unique": 284,
+      "e3_repeat_classes": 1,
+      "geometry_mean": 0.39727488190210847,
+      "geometry_n": 284,
+      "train_exact_token_rows": 5,
+      "train_match_witness_graphs": {
+        "EQUAL": 7
+      },
+      "local_match_unresolved": 0,
+      "e2_unresolved": 0
+    },
+    "metrics": {
+      "ALIGNN": {
+        "novel": 92.33333333333333,
+        "joint": 43.666666666666664,
+        "unique": 94.66666666666667,
+        "hits": 45.666666666666664,
+        "reasonable": 95.0,
+        "expanded_novel": 89.33333333333333,
+        "expanded_joint": 42.333333333333336,
+        "funnel": {
+          "r": 0.95,
+          "u": 0.9964912280701754,
+          "n": 0.9753521126760564,
+          "h": 0.4729241877256318
+        },
+        "valid": 285,
+        "mae": 0.3911452878724065
+      },
+      "P0": {
+        "novel": 92.33333333333333,
+        "joint": 26.0,
+        "unique": 94.66666666666667,
+        "hits": 28.0,
+        "reasonable": 95.0,
+        "expanded_novel": 89.33333333333333,
+        "expanded_joint": 24.666666666666668,
+        "funnel": {
+          "r": 0.95,
+          "u": 0.9964912280701754,
+          "n": 0.9753521126760564,
+          "h": 0.2815884476534296
+        },
+        "valid": 285,
+        "mae": 0.5487734163976971
+      }
+    }
+  },
+  "ATs0000": {
+    "n": 300,
+    "reasonable": 277,
+    "unique": 276,
+    "novel": 272,
+    "exposure": {
+      "train": 1.3333333333333333,
+      "val": 0.0,
+      "test": 0.0,
+      "pretrain_known": 1.3333333333333333,
+      "old1903": 1.3333333333333333,
+      "union23583": 3.6666666666666665
+    },
+    "duplicate_pp": 0.3333333333333333,
+    "statuses": {
+      "FULL_ENDPOINT": 278,
+      "RECONSTRUCTION_FAIL": 17,
+      "NO_REFINED_ENDPOINT": 1,
+      "NATIVE_GRAPH_REJECTED": 4
+    },
+    "mean_tokens": 146.65,
+    "composition_count": 271,
+    "diag": {
+      "e2_parseable": 277,
+      "e2_unique": 277,
+      "e3_unique": 276,
+      "e3_repeat_classes": 1,
+      "geometry_mean": 0.39225778276954576,
+      "geometry_n": 276,
+      "train_exact_token_rows": 3,
+      "train_match_witness_graphs": {
+        "EQUAL": 4
+      },
+      "local_match_unresolved": 0,
+      "e2_unresolved": 0
+    },
+    "metrics": {
+      "ALIGNN": {
+        "novel": 90.66666666666667,
+        "joint": 43.0,
+        "unique": 92.0,
+        "hits": 44.666666666666664,
+        "reasonable": 92.33333333333333,
+        "expanded_novel": 88.33333333333333,
+        "expanded_joint": 41.666666666666664,
+        "funnel": {
+          "r": 0.9233333333333333,
+          "u": 0.9963898916967509,
+          "n": 0.9855072463768116,
+          "h": 0.4742647058823529
+        },
+        "valid": 277,
+        "mae": 0.41117372648918243
+      },
+      "P0": {
+        "novel": 90.66666666666667,
+        "joint": 23.666666666666668,
+        "unique": 92.0,
+        "hits": 25.333333333333332,
+        "reasonable": 92.33333333333333,
+        "expanded_novel": 88.33333333333333,
+        "expanded_joint": 22.333333333333332,
+        "funnel": {
+          "r": 0.9233333333333333,
+          "u": 0.9963898916967509,
+          "n": 0.9855072463768116,
+          "h": 0.2610294117647059
+        },
+        "valid": 277,
+        "mae": 0.5642780306389987
+      }
+    }
+  },
+  "A1s2000": {
+    "n": 300,
+    "reasonable": 290,
+    "unique": 257,
+    "novel": 197,
+    "exposure": {
+      "train": 30.333333333333332,
+      "val": 0.0,
+      "test": 0.0,
+      "pretrain_known": 30.333333333333332,
+      "old1903": 30.333333333333332,
+      "union23583": 32.333333333333336
+    },
+    "duplicate_pp": 11.0,
+    "statuses": {
+      "FULL_ENDPOINT": 290,
+      "RECONSTRUCTION_FAIL": 6,
+      "NATIVE_GRAPH_REJECTED": 4
+    },
+    "mean_tokens": 132.39333333333335,
+    "composition_count": 225,
+    "diag": {
+      "e2_parseable": 290,
+      "e2_unique": 263,
+      "e3_unique": 257,
+      "e3_repeat_classes": 18,
+      "geometry_mean": 0.3983615988669378,
+      "geometry_n": 257,
+      "train_exact_token_rows": 64,
+      "train_match_witness_graphs": {
+        "EQUAL": 74,
+        "DIFFERENT": 17
+      },
+      "local_match_unresolved": 1,
+      "e2_unresolved": 0
+    },
+    "metrics": {
+      "ALIGNN": {
+        "novel": 65.66666666666667,
+        "joint": 42.333333333333336,
+        "unique": 85.66666666666667,
+        "hits": 69.66666666666667,
+        "reasonable": 96.66666666666667,
+        "expanded_novel": 63.666666666666664,
+        "expanded_joint": 40.666666666666664,
+        "funnel": {
+          "r": 0.9666666666666667,
+          "u": 0.8862068965517241,
+          "n": 0.7665369649805448,
+          "h": 0.6446700507614214
+        },
+        "valid": 290,
+        "mae": 0.27456429318107406
+      },
+      "P0": {
+        "novel": 65.66666666666667,
+        "joint": 24.666666666666668,
+        "unique": 85.66666666666667,
+        "hits": 49.0,
+        "reasonable": 96.66666666666667,
+        "expanded_novel": 63.666666666666664,
+        "expanded_joint": 23.0,
+        "funnel": {
+          "r": 0.9666666666666667,
+          "u": 0.8862068965517241,
+          "n": 0.7665369649805448,
+          "h": 0.3756345177664975
+        },
+        "valid": 290,
+        "mae": 0.39729719022178106
+      }
+    }
+  },
+  "A2s2000": {
+    "n": 300,
+    "reasonable": 290,
+    "unique": 274,
+    "novel": 248,
+    "exposure": {
+      "train": 11.333333333333334,
+      "val": 0.0,
+      "test": 0.0,
+      "pretrain_known": 11.333333333333334,
+      "old1903": 11.333333333333334,
+      "union23583": 13.0
+    },
+    "duplicate_pp": 5.333333333333333,
+    "statuses": {
+      "FULL_ENDPOINT": 293,
+      "NATIVE_GRAPH_REJECTED": 1,
+      "RECONSTRUCTION_FAIL": 5,
+      "SYNTAX_FAIL": 1
+    },
+    "mean_tokens": 145.14333333333335,
+    "composition_count": 247,
+    "diag": {
+      "e2_parseable": 290,
+      "e2_unique": 280,
+      "e3_unique": 274,
+      "e3_repeat_classes": 12,
+      "geometry_mean": 0.37287355455276505,
+      "geometry_n": 274,
+      "train_exact_token_rows": 20,
+      "train_match_witness_graphs": {
+        "EQUAL": 21,
+        "DIFFERENT": 13
+      },
+      "local_match_unresolved": 0,
+      "e2_unresolved": 0
+    },
+    "metrics": {
+      "ALIGNN": {
+        "novel": 82.66666666666667,
+        "joint": 47.666666666666664,
+        "unique": 91.33333333333333,
+        "hits": 60.666666666666664,
+        "reasonable": 96.66666666666667,
+        "expanded_novel": 81.0,
+        "expanded_joint": 46.0,
+        "funnel": {
+          "r": 0.9666666666666667,
+          "u": 0.9448275862068966,
+          "n": 0.9051094890510949,
+          "h": 0.5766129032258065
+        },
+        "valid": 290,
+        "mae": 0.31991650816695444
+      },
+      "P0": {
+        "novel": 82.66666666666667,
+        "joint": 26.666666666666668,
+        "unique": 91.33333333333333,
+        "hits": 39.666666666666664,
+        "reasonable": 96.66666666666667,
+        "expanded_novel": 81.0,
+        "expanded_joint": 25.0,
+        "funnel": {
+          "r": 0.9666666666666667,
+          "u": 0.9448275862068966,
+          "n": 0.9051094890510949,
+          "h": 0.3225806451612903
+        },
+        "valid": 290,
+        "mae": 0.46556102584379344
+      }
+    }
+  },
+  "A3s2000": {
+    "n": 300,
+    "reasonable": 288,
+    "unique": 253,
+    "novel": 183,
+    "exposure": {
+      "train": 32.666666666666664,
+      "val": 0.0,
+      "test": 0.3333333333333333,
+      "pretrain_known": 32.666666666666664,
+      "old1903": 32.666666666666664,
+      "union23583": 34.0
+    },
+    "duplicate_pp": 11.666666666666666,
+    "statuses": {
+      "FULL_ENDPOINT": 288,
+      "RECONSTRUCTION_FAIL": 9,
+      "NATIVE_GRAPH_REJECTED": 3
+    },
+    "mean_tokens": 134.00333333333333,
+    "composition_count": 223,
+    "diag": {
+      "e2_parseable": 288,
+      "e2_unique": 258,
+      "e3_unique": 253,
+      "e3_repeat_classes": 25,
+      "geometry_mean": 0.39419736231866204,
+      "geometry_n": 253,
+      "train_exact_token_rows": 74,
+      "train_match_witness_graphs": {
+        "EQUAL": 80,
+        "DIFFERENT": 18
+      },
+      "local_match_unresolved": 0,
+      "e2_unresolved": 0
+    },
+    "metrics": {
+      "ALIGNN": {
+        "novel": 61.0,
+        "joint": 37.333333333333336,
+        "unique": 84.33333333333333,
+        "hits": 68.33333333333333,
+        "reasonable": 96.0,
+        "expanded_novel": 59.666666666666664,
+        "expanded_joint": 36.666666666666664,
+        "funnel": {
+          "r": 0.96,
+          "u": 0.8784722222222222,
+          "n": 0.7233201581027668,
+          "h": 0.6120218579234973
+        },
+        "valid": 288,
+        "mae": 0.2664145707514965
+      },
+      "P0": {
+        "novel": 61.0,
+        "joint": 22.333333333333332,
+        "unique": 84.33333333333333,
+        "hits": 50.0,
+        "reasonable": 96.0,
+        "expanded_novel": 59.666666666666664,
+        "expanded_joint": 21.666666666666668,
+        "funnel": {
+          "r": 0.96,
+          "u": 0.8784722222222222,
+          "n": 0.7233201581027668,
+          "h": 0.366120218579235
+        },
+        "valid": 288,
+        "mae": 0.38577542104104645
+      }
+    }
+  },
+  "A4s2000": {
+    "n": 300,
+    "reasonable": 291,
+    "unique": 257,
+    "novel": 183,
+    "exposure": {
+      "train": 34.0,
+      "val": 0.3333333333333333,
+      "test": 0.0,
+      "pretrain_known": 34.0,
+      "old1903": 34.0,
+      "union23583": 35.333333333333336
+    },
+    "duplicate_pp": 11.333333333333334,
+    "statuses": {
+      "FULL_ENDPOINT": 292,
+      "NATIVE_GRAPH_REJECTED": 4,
+      "RECONSTRUCTION_FAIL": 4
+    },
+    "mean_tokens": 139.50333333333333,
+    "composition_count": 229,
+    "diag": {
+      "e2_parseable": 291,
+      "e2_unique": 267,
+      "e3_unique": 257,
+      "e3_repeat_classes": 24,
+      "geometry_mean": 0.4071028268284755,
+      "geometry_n": 257,
+      "train_exact_token_rows": 74,
+      "train_match_witness_graphs": {
+        "EQUAL": 79,
+        "DIFFERENT": 23
+      },
+      "local_match_unresolved": 0,
+      "e2_unresolved": 0
+    },
+    "metrics": {
+      "ALIGNN": {
+        "novel": 61.0,
+        "joint": 34.333333333333336,
+        "unique": 85.66666666666667,
+        "hits": 65.66666666666667,
+        "reasonable": 97.0,
+        "expanded_novel": 59.666666666666664,
+        "expanded_joint": 33.666666666666664,
+        "funnel": {
+          "r": 0.97,
+          "u": 0.8831615120274914,
+          "n": 0.7120622568093385,
+          "h": 0.5628415300546448
+        },
+        "valid": 291,
+        "mae": 0.28601164562800496
+      },
+      "P0": {
+        "novel": 61.0,
+        "joint": 21.333333333333332,
+        "unique": 85.66666666666667,
+        "hits": 51.0,
+        "reasonable": 97.0,
+        "expanded_novel": 59.666666666666664,
+        "expanded_joint": 20.333333333333332,
+        "funnel": {
+          "r": 0.97,
+          "u": 0.8831615120274914,
+          "n": 0.7120622568093385,
+          "h": 0.34972677595628415
+        },
+        "valid": 291,
+        "mae": 0.3786204353592916
+      }
+    }
+  },
+  "A1s0250": {
+    "n": 300,
+    "reasonable": 278,
+    "unique": 273,
+    "novel": 263,
+    "exposure": {
+      "train": 3.6666666666666665,
+      "val": 0.3333333333333333,
+      "test": 0.3333333333333333,
+      "pretrain_known": 3.6666666666666665,
+      "old1903": 3.6666666666666665,
+      "union23583": 5.666666666666667
+    },
+    "duplicate_pp": 1.6666666666666667,
+    "statuses": {
+      "FULL_ENDPOINT": 279,
+      "RECONSTRUCTION_FAIL": 18,
+      "SYNTAX_FAIL": 1,
+      "NATIVE_GRAPH_REJECTED": 2
+    },
+    "mean_tokens": 156.70333333333335,
+    "composition_count": 270,
+    "diag": {
+      "e2_parseable": 278,
+      "e2_unique": 273,
+      "e3_unique": 273,
+      "e3_repeat_classes": 3,
+      "geometry_mean": 0.39719553264957935,
+      "geometry_n": 273,
+      "train_exact_token_rows": 6,
+      "train_match_witness_graphs": {
+        "EQUAL": 8,
+        "DIFFERENT": 3
+      },
+      "local_match_unresolved": 0,
+      "e2_unresolved": 0
+    },
+    "metrics": {
+      "ALIGNN": {
+        "novel": 87.66666666666667,
+        "joint": 40.666666666666664,
+        "unique": 91.0,
+        "hits": 44.333333333333336,
+        "reasonable": 92.66666666666667,
+        "expanded_novel": 85.66666666666667,
+        "expanded_joint": 40.0,
+        "funnel": {
+          "r": 0.9266666666666666,
+          "u": 0.9820143884892086,
+          "n": 0.9633699633699634,
+          "h": 0.46387832699619774
+        },
+        "valid": 278,
+        "mae": 0.4058607205373349
+      },
+      "P0": {
+        "novel": 87.66666666666667,
+        "joint": 20.333333333333332,
+        "unique": 91.0,
+        "hits": 24.0,
+        "reasonable": 92.66666666666667,
+        "expanded_novel": 85.66666666666667,
+        "expanded_joint": 19.666666666666668,
+        "funnel": {
+          "r": 0.9266666666666666,
+          "u": 0.9820143884892086,
+          "n": 0.9633699633699634,
+          "h": 0.23193916349809887
+        },
+        "valid": 278,
+        "mae": 0.5594484691540512
+      }
+    }
+  },
+  "A2s0250": {
+    "n": 300,
+    "reasonable": 281,
+    "unique": 279,
+    "novel": 275,
+    "exposure": {
+      "train": 1.3333333333333333,
+      "val": 0.0,
+      "test": 0.0,
+      "pretrain_known": 1.3333333333333333,
+      "old1903": 1.3333333333333333,
+      "union23583": 3.3333333333333335
+    },
+    "duplicate_pp": 0.6666666666666666,
+    "statuses": {
+      "FULL_ENDPOINT": 282,
+      "SYNTAX_FAIL": 4,
+      "RECONSTRUCTION_FAIL": 12,
+      "NATIVE_GRAPH_REJECTED": 2
+    },
+    "mean_tokens": 158.76333333333332,
+    "composition_count": 271,
+    "diag": {
+      "e2_parseable": 281,
+      "e2_unique": 280,
+      "e3_unique": 279,
+      "e3_repeat_classes": 2,
+      "geometry_mean": 0.3774983061073679,
+      "geometry_n": 279,
+      "train_exact_token_rows": 2,
+      "train_match_witness_graphs": {
+        "EQUAL": 4
+      },
+      "local_match_unresolved": 0,
+      "e2_unresolved": 0
+    },
+    "metrics": {
+      "ALIGNN": {
+        "novel": 91.66666666666667,
+        "joint": 43.0,
+        "unique": 93.0,
+        "hits": 43.666666666666664,
+        "reasonable": 93.66666666666667,
+        "expanded_novel": 89.66666666666667,
+        "expanded_joint": 41.666666666666664,
+        "funnel": {
+          "r": 0.9366666666666666,
+          "u": 0.9928825622775801,
+          "n": 0.985663082437276,
+          "h": 0.4690909090909091
+        },
+        "valid": 281,
+        "mae": 0.41438660341119427
+      },
+      "P0": {
+        "novel": 91.66666666666667,
+        "joint": 22.666666666666668,
+        "unique": 93.0,
+        "hits": 23.333333333333332,
+        "reasonable": 93.66666666666667,
+        "expanded_novel": 89.66666666666667,
+        "expanded_joint": 21.333333333333332,
+        "funnel": {
+          "r": 0.9366666666666666,
+          "u": 0.9928825622775801,
+          "n": 0.985663082437276,
+          "h": 0.24727272727272728
+        },
+        "valid": 281,
+        "mae": 0.5790493771327829
+      }
+    }
+  },
+  "A3s0250": {
+    "n": 300,
+    "reasonable": 274,
+    "unique": 267,
+    "novel": 262,
+    "exposure": {
+      "train": 1.6666666666666667,
+      "val": 0.0,
+      "test": 0.0,
+      "pretrain_known": 1.6666666666666667,
+      "old1903": 1.6666666666666667,
+      "union23583": 3.6666666666666665
+    },
+    "duplicate_pp": 2.3333333333333335,
+    "statuses": {
+      "FULL_ENDPOINT": 274,
+      "RECONSTRUCTION_FAIL": 18,
+      "SYNTAX_FAIL": 3,
+      "NATIVE_GRAPH_REJECTED": 5
+    },
+    "mean_tokens": 164.76333333333332,
+    "composition_count": 260,
+    "diag": {
+      "e2_parseable": 274,
+      "e2_unique": 267,
+      "e3_unique": 267,
+      "e3_repeat_classes": 4,
+      "geometry_mean": 0.38644063609633866,
+      "geometry_n": 267,
+      "train_exact_token_rows": 3,
+      "train_match_witness_graphs": {
+        "EQUAL": 4,
+        "DIFFERENT": 1
+      },
+      "local_match_unresolved": 0,
+      "e2_unresolved": 0
+    },
+    "metrics": {
+      "ALIGNN": {
+        "novel": 87.33333333333333,
+        "joint": 45.333333333333336,
+        "unique": 89.0,
+        "hits": 49.0,
+        "reasonable": 91.33333333333333,
+        "expanded_novel": 85.33333333333333,
+        "expanded_joint": 44.333333333333336,
+        "funnel": {
+          "r": 0.9133333333333333,
+          "u": 0.9744525547445255,
+          "n": 0.9812734082397003,
+          "h": 0.5190839694656488
+        },
+        "valid": 274,
+        "mae": 0.3780135049817771
+      },
+      "P0": {
+        "novel": 87.33333333333333,
+        "joint": 25.0,
+        "unique": 89.0,
+        "hits": 28.666666666666668,
+        "reasonable": 91.33333333333333,
+        "expanded_novel": 85.33333333333333,
+        "expanded_joint": 24.0,
+        "funnel": {
+          "r": 0.9133333333333333,
+          "u": 0.9744525547445255,
+          "n": 0.9812734082397003,
+          "h": 0.2862595419847328
+        },
+        "valid": 274,
+        "mae": 0.5292851465514827
+      }
+    }
+  },
+  "A4s0250": {
+    "n": 300,
+    "reasonable": 281,
+    "unique": 275,
+    "novel": 269,
+    "exposure": {
+      "train": 2.0,
+      "val": 0.0,
+      "test": 0.0,
+      "pretrain_known": 2.0,
+      "old1903": 2.0,
+      "union23583": 6.0
+    },
+    "duplicate_pp": 2.0,
+    "statuses": {
+      "FULL_ENDPOINT": 281,
+      "RECONSTRUCTION_FAIL": 15,
+      "NATIVE_GRAPH_REJECTED": 3,
+      "SYNTAX_FAIL": 1
+    },
+    "mean_tokens": 162.59333333333333,
+    "composition_count": 271,
+    "diag": {
+      "e2_parseable": 281,
+      "e2_unique": 275,
+      "e3_unique": 275,
+      "e3_repeat_classes": 4,
+      "geometry_mean": 0.3932251223506692,
+      "geometry_n": 275,
+      "train_exact_token_rows": 3,
+      "train_match_witness_graphs": {
+        "DIFFERENT": 2,
+        "EQUAL": 4
+      },
+      "local_match_unresolved": 0,
+      "e2_unresolved": 0
+    },
+    "metrics": {
+      "ALIGNN": {
+        "novel": 89.66666666666667,
+        "joint": 44.333333333333336,
+        "unique": 91.66666666666667,
+        "hits": 48.0,
+        "reasonable": 93.66666666666667,
+        "expanded_novel": 86.0,
+        "expanded_joint": 42.0,
+        "funnel": {
+          "r": 0.9366666666666666,
+          "u": 0.9786476868327402,
+          "n": 0.9781818181818182,
+          "h": 0.4944237918215613
+        },
+        "valid": 281,
+        "mae": 0.3839713103565457
+      },
+      "P0": {
+        "novel": 89.66666666666667,
+        "joint": 24.666666666666668,
+        "unique": 91.66666666666667,
+        "hits": 28.333333333333332,
+        "reasonable": 93.66666666666667,
+        "expanded_novel": 86.0,
+        "expanded_joint": 22.333333333333332,
+        "funnel": {
+          "r": 0.9366666666666666,
+          "u": 0.9786476868327402,
+          "n": 0.9781818181818182,
+          "h": 0.275092936802974
+        },
+        "valid": 281,
+        "mae": 0.5321789231189769
+      }
+    }
+  },
+  "A1s0500": {
+    "n": 300,
+    "reasonable": 273,
+    "unique": 269,
+    "novel": 253,
+    "exposure": {
+      "train": 6.0,
+      "val": 0.3333333333333333,
+      "test": 0.0,
+      "pretrain_known": 6.0,
+      "old1903": 6.0,
+      "union23583": 9.0
+    },
+    "duplicate_pp": 1.3333333333333333,
+    "statuses": {
+      "FULL_ENDPOINT": 276,
+      "NATIVE_GRAPH_REJECTED": 7,
+      "RECONSTRUCTION_FAIL": 16,
+      "SYNTAX_FAIL": 1
+    },
+    "mean_tokens": 157.49333333333334,
+    "composition_count": 259,
+    "diag": {
+      "e2_parseable": 273,
+      "e2_unique": 269,
+      "e3_unique": 269,
+      "e3_repeat_classes": 3,
+      "geometry_mean": 0.3965546824547949,
+      "geometry_n": 269,
+      "train_exact_token_rows": 11,
+      "train_match_witness_graphs": {
+        "EQUAL": 17,
+        "DIFFERENT": 1
+      },
+      "local_match_unresolved": 0,
+      "e2_unresolved": 0
+    },
+    "metrics": {
+      "ALIGNN": {
+        "novel": 84.33333333333333,
+        "joint": 45.666666666666664,
+        "unique": 89.66666666666667,
+        "hits": 50.666666666666664,
+        "reasonable": 91.0,
+        "expanded_novel": 81.66666666666667,
+        "expanded_joint": 44.333333333333336,
+        "funnel": {
+          "r": 0.91,
+          "u": 0.9853479853479854,
+          "n": 0.9405204460966543,
+          "h": 0.541501976284585
+        },
+        "valid": 273,
+        "mae": 0.36673923284361215
+      },
+      "P0": {
+        "novel": 84.33333333333333,
+        "joint": 25.0,
+        "unique": 89.66666666666667,
+        "hits": 29.0,
+        "reasonable": 91.0,
+        "expanded_novel": 81.66666666666667,
+        "expanded_joint": 23.666666666666668,
+        "funnel": {
+          "r": 0.91,
+          "u": 0.9853479853479854,
+          "n": 0.9405204460966543,
+          "h": 0.2964426877470356
+        },
+        "valid": 273,
+        "mae": 0.5164914090005701
+      }
+    }
+  },
+  "A2s0500": {
+    "n": 300,
+    "reasonable": 279,
+    "unique": 275,
+    "novel": 269,
+    "exposure": {
+      "train": 2.0,
+      "val": 0.0,
+      "test": 0.0,
+      "pretrain_known": 2.0,
+      "old1903": 2.0,
+      "union23583": 3.3333333333333335
+    },
+    "duplicate_pp": 1.3333333333333333,
+    "statuses": {
+      "FULL_ENDPOINT": 280,
+      "RECONSTRUCTION_FAIL": 17,
+      "SYNTAX_FAIL": 2,
+      "NATIVE_GRAPH_REJECTED": 1
+    },
+    "mean_tokens": 166.32,
+    "composition_count": 268,
+    "diag": {
+      "e2_parseable": 279,
+      "e2_unique": 276,
+      "e3_unique": 275,
+      "e3_repeat_classes": 3,
+      "geometry_mean": 0.39217856046445654,
+      "geometry_n": 275,
+      "train_exact_token_rows": 2,
+      "train_match_witness_graphs": {
+        "DIFFERENT": 1,
+        "EQUAL": 5
+      },
+      "local_match_unresolved": 0,
+      "e2_unresolved": 0
+    },
+    "metrics": {
+      "ALIGNN": {
+        "novel": 89.66666666666667,
+        "joint": 49.333333333333336,
+        "unique": 91.66666666666667,
+        "hits": 52.333333333333336,
+        "reasonable": 93.0,
+        "expanded_novel": 88.33333333333333,
+        "expanded_joint": 48.666666666666664,
+        "funnel": {
+          "r": 0.93,
+          "u": 0.985663082437276,
+          "n": 0.9781818181818182,
+          "h": 0.550185873605948
+        },
+        "valid": 279,
+        "mae": 0.3579638149308902
+      },
+      "P0": {
+        "novel": 89.66666666666667,
+        "joint": 28.0,
+        "unique": 91.66666666666667,
+        "hits": 30.666666666666668,
+        "reasonable": 93.0,
+        "expanded_novel": 88.33333333333333,
+        "expanded_joint": 27.333333333333332,
+        "funnel": {
+          "r": 0.93,
+          "u": 0.985663082437276,
+          "n": 0.9781818181818182,
+          "h": 0.31226765799256506
+        },
+        "valid": 279,
+        "mae": 0.5098215546869242
+      }
+    }
+  },
+  "A3s0500": {
+    "n": 300,
+    "reasonable": 276,
+    "unique": 273,
+    "novel": 262,
+    "exposure": {
+      "train": 4.333333333333333,
+      "val": 0.3333333333333333,
+      "test": 0.0,
+      "pretrain_known": 4.333333333333333,
+      "old1903": 4.333333333333333,
+      "union23583": 6.0
+    },
+    "duplicate_pp": 1.0,
+    "statuses": {
+      "FULL_ENDPOINT": 278,
+      "RECONSTRUCTION_FAIL": 18,
+      "NATIVE_GRAPH_REJECTED": 1,
+      "SYNTAX_FAIL": 3
+    },
+    "mean_tokens": 168.01666666666668,
+    "composition_count": 267,
+    "diag": {
+      "e2_parseable": 276,
+      "e2_unique": 274,
+      "e3_unique": 273,
+      "e3_repeat_classes": 3,
+      "geometry_mean": 0.38602506756008725,
+      "geometry_n": 273,
+      "train_exact_token_rows": 7,
+      "train_match_witness_graphs": {
+        "DIFFERENT": 2,
+        "EQUAL": 11
+      },
+      "local_match_unresolved": 0,
+      "e2_unresolved": 0
+    },
+    "metrics": {
+      "ALIGNN": {
+        "novel": 87.33333333333333,
+        "joint": 52.666666666666664,
+        "unique": 91.0,
+        "hits": 56.333333333333336,
+        "reasonable": 92.0,
+        "expanded_novel": 85.66666666666667,
+        "expanded_joint": 51.333333333333336,
+        "funnel": {
+          "r": 0.92,
+          "u": 0.9891304347826086,
+          "n": 0.9597069597069597,
+          "h": 0.6030534351145038
+        },
+        "valid": 276,
+        "mae": 0.35058947949521785
+      },
+      "P0": {
+        "novel": 87.33333333333333,
+        "joint": 29.333333333333332,
+        "unique": 91.0,
+        "hits": 32.333333333333336,
+        "reasonable": 92.0,
+        "expanded_novel": 85.66666666666667,
+        "expanded_joint": 28.0,
+        "funnel": {
+          "r": 0.92,
+          "u": 0.9891304347826086,
+          "n": 0.9597069597069597,
+          "h": 0.33587786259541985
+        },
+        "valid": 276,
+        "mae": 0.5086343231341864
+      }
+    }
+  },
+  "A4s0500": {
+    "n": 300,
+    "reasonable": 281,
+    "unique": 278,
+    "novel": 263,
+    "exposure": {
+      "train": 5.0,
+      "val": 0.3333333333333333,
+      "test": 0.0,
+      "pretrain_known": 5.0,
+      "old1903": 5.0,
+      "union23583": 7.666666666666667
+    },
+    "duplicate_pp": 1.0,
+    "statuses": {
+      "FULL_ENDPOINT": 282,
+      "RECONSTRUCTION_FAIL": 14,
+      "SYNTAX_FAIL": 1,
+      "NATIVE_GRAPH_REJECTED": 3
+    },
+    "mean_tokens": 165.1,
+    "composition_count": 273,
+    "diag": {
+      "e2_parseable": 281,
+      "e2_unique": 278,
+      "e3_unique": 278,
+      "e3_repeat_classes": 3,
+      "geometry_mean": 0.39423890849669396,
+      "geometry_n": 278,
+      "train_exact_token_rows": 14,
+      "train_match_witness_graphs": {
+        "EQUAL": 15
+      },
+      "local_match_unresolved": 2,
+      "e2_unresolved": 0
+    },
+    "metrics": {
+      "ALIGNN": {
+        "novel": 87.66666666666667,
+        "joint": 45.666666666666664,
+        "unique": 92.66666666666667,
+        "hits": 49.666666666666664,
+        "reasonable": 93.66666666666667,
+        "expanded_novel": 85.0,
+        "expanded_joint": 44.0,
+        "funnel": {
+          "r": 0.9366666666666666,
+          "u": 0.9893238434163701,
+          "n": 0.9460431654676259,
+          "h": 0.5209125475285171
+        },
+        "valid": 281,
+        "mae": 0.3831449044185601
+      },
+      "P0": {
+        "novel": 87.66666666666667,
+        "joint": 26.0,
+        "unique": 92.66666666666667,
+        "hits": 29.333333333333332,
+        "reasonable": 93.66666666666667,
+        "expanded_novel": 85.0,
+        "expanded_joint": 24.333333333333332,
+        "funnel": {
+          "r": 0.9366666666666666,
+          "u": 0.9893238434163701,
+          "n": 0.9460431654676259,
+          "h": 0.2965779467680608
+        },
+        "valid": 281,
+        "mae": 0.5422168846585425
+      }
+    }
+  },
+  "A1s1000": {
+    "n": 300,
+    "reasonable": 292,
+    "unique": 278,
+    "novel": 256,
+    "exposure": {
+      "train": 8.333333333333334,
+      "val": 0.0,
+      "test": 0.0,
+      "pretrain_known": 8.333333333333334,
+      "old1903": 8.333333333333334,
+      "union23583": 11.0
+    },
+    "duplicate_pp": 4.666666666666667,
+    "statuses": {
+      "FULL_ENDPOINT": 292,
+      "RECONSTRUCTION_FAIL": 4,
+      "NATIVE_GRAPH_REJECTED": 4
+    },
+    "mean_tokens": 138.31666666666666,
+    "composition_count": 260,
+    "diag": {
+      "e2_parseable": 292,
+      "e2_unique": 279,
+      "e3_unique": 278,
+      "e3_repeat_classes": 7,
+      "geometry_mean": 0.39739274037164973,
+      "geometry_n": 278,
+      "train_exact_token_rows": 17,
+      "train_match_witness_graphs": {
+        "EQUAL": 23,
+        "DIFFERENT": 2
+      },
+      "local_match_unresolved": 1,
+      "e2_unresolved": 0
+    },
+    "metrics": {
+      "ALIGNN": {
+        "novel": 85.33333333333333,
+        "joint": 48.666666666666664,
+        "unique": 92.66666666666667,
+        "hits": 59.333333333333336,
+        "reasonable": 97.33333333333333,
+        "expanded_novel": 82.66666666666667,
+        "expanded_joint": 46.666666666666664,
+        "funnel": {
+          "r": 0.9733333333333334,
+          "u": 0.952054794520548,
+          "n": 0.920863309352518,
+          "h": 0.5703125
+        },
+        "valid": 292,
+        "mae": 0.3528809025118204
+      },
+      "P0": {
+        "novel": 85.33333333333333,
+        "joint": 29.666666666666668,
+        "unique": 92.66666666666667,
+        "hits": 39.0,
+        "reasonable": 97.33333333333333,
+        "expanded_novel": 82.66666666666667,
+        "expanded_joint": 28.0,
+        "funnel": {
+          "r": 0.9733333333333334,
+          "u": 0.952054794520548,
+          "n": 0.920863309352518,
+          "h": 0.34765625
+        },
+        "valid": 292,
+        "mae": 0.47173848490626513
+      }
+    }
+  },
+  "A2s1000": {
+    "n": 300,
+    "reasonable": 279,
+    "unique": 275,
+    "novel": 267,
+    "exposure": {
+      "train": 2.6666666666666665,
+      "val": 0.0,
+      "test": 0.0,
+      "pretrain_known": 2.6666666666666665,
+      "old1903": 2.6666666666666665,
+      "union23583": 5.666666666666667
+    },
+    "duplicate_pp": 1.3333333333333333,
+    "statuses": {
+      "FULL_ENDPOINT": 279,
+      "RECONSTRUCTION_FAIL": 13,
+      "NATIVE_GRAPH_REJECTED": 3,
+      "SYNTAX_FAIL": 5
+    },
+    "mean_tokens": 155.06333333333333,
+    "composition_count": 259,
+    "diag": {
+      "e2_parseable": 279,
+      "e2_unique": 276,
+      "e3_unique": 275,
+      "e3_repeat_classes": 4,
+      "geometry_mean": 0.3971704875658819,
+      "geometry_n": 275,
+      "train_exact_token_rows": 5,
+      "train_match_witness_graphs": {
+        "EQUAL": 6,
+        "DIFFERENT": 2
+      },
+      "local_match_unresolved": 0,
+      "e2_unresolved": 0
+    },
+    "metrics": {
+      "ALIGNN": {
+        "novel": 89.0,
+        "joint": 52.333333333333336,
+        "unique": 91.66666666666667,
+        "hits": 55.0,
+        "reasonable": 93.0,
+        "expanded_novel": 86.0,
+        "expanded_joint": 50.333333333333336,
+        "funnel": {
+          "r": 0.93,
+          "u": 0.985663082437276,
+          "n": 0.9709090909090909,
+          "h": 0.5880149812734082
+        },
+        "valid": 279,
+        "mae": 0.35397700265744253
+      },
+      "P0": {
+        "novel": 89.0,
+        "joint": 29.666666666666668,
+        "unique": 91.66666666666667,
+        "hits": 32.333333333333336,
+        "reasonable": 93.0,
+        "expanded_novel": 86.0,
+        "expanded_joint": 27.666666666666668,
+        "funnel": {
+          "r": 0.93,
+          "u": 0.985663082437276,
+          "n": 0.9709090909090909,
+          "h": 0.3333333333333333
+        },
+        "valid": 279,
+        "mae": 0.48292228631423917
+      }
+    }
+  },
+  "A3s1000": {
+    "n": 300,
+    "reasonable": 281,
+    "unique": 269,
+    "novel": 248,
+    "exposure": {
+      "train": 9.0,
+      "val": 0.6666666666666666,
+      "test": 0.0,
+      "pretrain_known": 9.0,
+      "old1903": 9.0,
+      "union23583": 13.333333333333334
+    },
+    "duplicate_pp": 4.0,
+    "statuses": {
+      "FULL_ENDPOINT": 282,
+      "RECONSTRUCTION_FAIL": 17,
+      "NATIVE_GRAPH_REJECTED": 1
+    },
+    "mean_tokens": 148.76333333333332,
+    "composition_count": 255,
+    "diag": {
+      "e2_parseable": 281,
+      "e2_unique": 270,
+      "e3_unique": 269,
+      "e3_repeat_classes": 8,
+      "geometry_mean": 0.4054755271531706,
+      "geometry_n": 269,
+      "train_exact_token_rows": 19,
+      "train_match_witness_graphs": {
+        "EQUAL": 22,
+        "DIFFERENT": 5
+      },
+      "local_match_unresolved": 0,
+      "e2_unresolved": 0
+    },
+    "metrics": {
+      "ALIGNN": {
+        "novel": 82.66666666666667,
+        "joint": 45.666666666666664,
+        "unique": 89.66666666666667,
+        "hits": 54.666666666666664,
+        "reasonable": 93.66666666666667,
+        "expanded_novel": 79.33333333333333,
+        "expanded_joint": 44.666666666666664,
+        "funnel": {
+          "r": 0.9366666666666666,
+          "u": 0.9572953736654805,
+          "n": 0.9219330855018587,
+          "h": 0.5524193548387096
+        },
+        "valid": 281,
+        "mae": 0.35051762720974317
+      },
+      "P0": {
+        "novel": 82.66666666666667,
+        "joint": 30.0,
+        "unique": 89.66666666666667,
+        "hits": 38.333333333333336,
+        "reasonable": 93.66666666666667,
+        "expanded_novel": 79.33333333333333,
+        "expanded_joint": 29.0,
+        "funnel": {
+          "r": 0.9366666666666666,
+          "u": 0.9572953736654805,
+          "n": 0.9219330855018587,
+          "h": 0.3629032258064516
+        },
+        "valid": 281,
+        "mae": 0.46687372728285237
+      }
+    }
+  },
+  "A4s1000": {
+    "n": 300,
+    "reasonable": 288,
+    "unique": 274,
+    "novel": 254,
+    "exposure": {
+      "train": 9.333333333333334,
+      "val": 0.3333333333333333,
+      "test": 0.0,
+      "pretrain_known": 9.333333333333334,
+      "old1903": 9.333333333333334,
+      "union23583": 12.666666666666666
+    },
+    "duplicate_pp": 4.666666666666667,
+    "statuses": {
+      "FULL_ENDPOINT": 288,
+      "RECONSTRUCTION_FAIL": 7,
+      "SYNTAX_FAIL": 2,
+      "NATIVE_GRAPH_REJECTED": 3
+    },
+    "mean_tokens": 154.29,
+    "composition_count": 260,
+    "diag": {
+      "e2_parseable": 288,
+      "e2_unique": 276,
+      "e3_unique": 274,
+      "e3_repeat_classes": 12,
+      "geometry_mean": 0.3942969799940155,
+      "geometry_n": 274,
+      "train_exact_token_rows": 19,
+      "train_match_witness_graphs": {
+        "DIFFERENT": 6,
+        "EQUAL": 22
+      },
+      "local_match_unresolved": 0,
+      "e2_unresolved": 0
+    },
+    "metrics": {
+      "ALIGNN": {
+        "novel": 84.66666666666667,
+        "joint": 49.0,
+        "unique": 91.33333333333333,
+        "hits": 57.666666666666664,
+        "reasonable": 96.0,
+        "expanded_novel": 81.66666666666667,
+        "expanded_joint": 47.666666666666664,
+        "funnel": {
+          "r": 0.96,
+          "u": 0.9513888888888888,
+          "n": 0.927007299270073,
+          "h": 0.5787401574803149
+        },
+        "valid": 288,
+        "mae": 0.34667219156916773
+      },
+      "P0": {
+        "novel": 84.66666666666667,
+        "joint": 26.666666666666668,
+        "unique": 91.33333333333333,
+        "hits": 34.666666666666664,
+        "reasonable": 96.0,
+        "expanded_novel": 81.66666666666667,
+        "expanded_joint": 25.333333333333332,
+        "funnel": {
+          "r": 0.96,
+          "u": 0.9513888888888888,
+          "n": 0.927007299270073,
+          "h": 0.31496062992125984
+        },
+        "valid": 288,
+        "mae": 0.48693310571916787
+      }
+    }
+  }
+}

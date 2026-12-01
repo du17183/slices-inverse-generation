@@ -1,0 +1,11 @@
+# P113 检查点核验
+
+【已直接核查】P97 已认证 12 个 P93 step 2000 权重。P113 重新计算了每个 SHA256，逐一核对九个旧对照与 P112 的冻结清单，并认证三个 PRA-K2 权重。训练 seed 为 9301、9302、9303，各有 MLE、K2、PRA、PRA-K2。各臂同 seed 使用相同基础 P17 权重、D20000、固定验证集、批次 tape 及 64,000 次样本曝光。共享基础参数从同一个 P17 检查点初始化。PRA 新增权重按原实现初始化，K2 额外模块按原始实现初始化。各训练 seed 的主 token 为 9,203,010、9,201,316、9,202,382；对应 K2 与 PRA-K2 的 t+2 辅助标签分别是 9,139,010、9,137,316、9,138,382。相同训练步数及主标签曝光，训练计算有差异。[检查点清单、SHA 和历史训练成本](../manifests/checkpoint_audit.csv) · [训练身份](../manifests/experiment_lock.json) · [训练入口](../../P93_pra_k2_synergy_validation/src/train93.py#L24) · [P93 训练时钟](../../P93_pra_k2_synergy_validation/reports/P93_training_results.md)。
+
+【已直接核查】优化器为 fused AdamW，学习率 1e-4，β=(.9,.95)，矩阵权重衰减 .1，其余 0，梯度裁剪 1，批大小 32，原 P93 训练 autocast BF16。推理统一 FP32，禁 TF32。[优化器](../../P79_lora_low_resource_conditional_generation/src/train79.py#L38) · [冻结配置](../../P93_pra_k2_synergy_validation/runs/9301/configs/protocol.json) · [训练步骤](../../P93_pra_k2_synergy_validation/src/train93.py#L84)。
+
+【已直接核查】PRA 的主头将普通词表分布与已声明节点地址分布混合，门在预测下一个 Token 时仅访问因果前缀。联合模型使用 P93 原实现。其 t+2 辅助块接收融合后的因果隐藏态，通过普通共享词表投影输出。训练目标是 0.5 CE(t+1 融合读出) + 0.5 CE(t+2 词表读出)，t+2 标签是 t+1 标签左移一位并忽略 padding。t+2 无独立指针读出。训练没有附加 Pointer CE 或手工标签；PRA 端点监督来自主 CE，因此不向辅助头扩展指针约束。部署执行主头。[P93 联合实现](../../P93_pra_k2_synergy_validation/src/combination.py#L10) · [指针支持和混合](../../P92_structured_transformer_architecture/src/models92.py#L159) · [损失](../../P45_advanced_sequence_architecture/src/mtp45.py#L89) · [标签](../../P45_advanced_sequence_architecture/src/data45.py#L61)。
+
+【已直接核查】P93 的因果检查在高 gate 下扰动未来 token，t+1、t+2 对过去 logits 的变化均为 0；监督端点只索引已声明原子。P113 用独立 C2 序列扫描验证参考端点合法地址并保留两头数据，推理服务不接收参考完整 Token。固定提示只包含晶胞/组成声明和预设首端点 0。带隙用于评价。[P93 高 gate 证据](../../P93_pra_k2_synergy_validation/manifests/active_pointer_causality_cpu.json) · [P93 因果和标签测试](../../P93_pra_k2_synergy_validation/src/contracts.py#L21) · [固定组成提示](../../P111_diversity_preserving_generation/src/plan111.py#L53)。
+
+【已直接核查】逐张复核 P93 封存的 12 个 step 0。三 seed 各自四臂的共享主干 284 个 state tensor 逐位一致。匹配的两个 PRA 臂有 4 个一致的指针 tensor，匹配的两个 K2 臂有 17 个一致的辅助 tensor。136 个 Pilot/正式条件的结构 ID、原始 CIF SHA、material ID 与实际 D20000 训练清单均无交叠。P104 身份清单记载其本地 P17 监督曝光均为 False。这个盘点范围为本地已登记数据与精确身份，外部预训练和近似重复没有单独认证。[step 0 复核](../manifests/historical_initialization_check.json) · [训练交叠清单](../manifests/conditioning_exposure.csv)。

@@ -1,0 +1,77 @@
+{
+  "fixtures": {
+    "native_positive": {
+      "text": "o z o Cd In In In Te Te Te Te As 0 5 --o 0 6 -o- 0 4 o-- 0 8 ooo 1 6 ooo 1 8 ooo 1 5 o-o 1 7 ooo 2 8 oo+ 2 7 -oo 2 6 ooo 2 4 ooo 3 7 ooo 3 4 oo- 3 8 +oo 3 5 ooo",
+      "strict_lexical_parse": true,
+      "raw_parser": true,
+      "native": true,
+      "native_duplicate_strict": true
+    },
+    "isolated_appended_atom": {
+      "text": "o z o Cd In In In Te Te Te Te As Xe 0 5 --o 0 6 -o- 0 4 o-- 0 8 ooo 1 6 ooo 1 8 ooo 1 5 o-o 1 7 ooo 2 8 oo+ 2 7 -oo 2 6 ooo 2 4 ooo 3 7 ooo 3 4 oo- 3 8 +oo 3 5 ooo",
+      "strict_lexical_parse": true,
+      "raw_parser": true,
+      "native": false,
+      "native_duplicate_strict": false
+    },
+    "reversed_duplicate": {
+      "text": "o z o Cd In In In Te Te Te Te As 0 5 --o 0 6 -o- 0 4 o-- 0 8 ooo 1 6 ooo 1 8 ooo 1 5 o-o 1 7 ooo 2 8 oo+ 2 7 -oo 2 6 ooo 2 4 ooo 3 7 ooo 3 4 oo- 3 8 +oo 3 5 ooo 5 0 ++o",
+      "strict_lexical_parse": true,
+      "raw_parser": true,
+      "native": true,
+      "native_duplicate_strict": false
+    },
+    "incomplete_triplet": {
+      "text": "o z o Cd In In In Te Te Te Te As 0 5 --o 0 6 -o- 0 4 o-- 0 8 ooo 1 6 ooo 1 8 ooo 1 5 o-o 1 7 ooo 2 8 oo+ 2 7 -oo 2 6 ooo 2 4 ooo 3 7 ooo 3 4 oo- 3 8 +oo 3 5 ooo 0",
+      "strict_lexical_parse": false,
+      "raw_parser": true,
+      "native": true,
+      "native_duplicate_strict": true
+    },
+    "long_image": {
+      "text": "o z o Cd In In In Te Te Te Te As 0 5 --o 0 6 -o- 0 4 o-- 0 8 ooo 1 6 ooo 1 8 ooo 1 5 o-o 1 7 ooo 2 8 oo+ 2 7 -oo 2 6 ooo 2 4 ooo 3 7 ooo 3 4 oo- 3 8 +oo 3 5 ooo 0 0 oooo",
+      "strict_lexical_parse": false,
+      "raw_parser": true,
+      "native": true,
+      "native_duplicate_strict": true
+    },
+    "negative_endpoint": {
+      "text": "o z o Cd In In In Te Te Te Te As 0 5 --o 0 6 -o- 0 4 o-- 0 8 ooo 1 6 ooo 1 8 ooo 1 5 o-o 1 7 ooo 2 8 oo+ 2 7 -oo 2 6 ooo 2 4 ooo 3 7 ooo 3 4 oo- 3 8 +oo 3 5 ooo 0 -1 +oo",
+      "strict_lexical_parse": false,
+      "raw_parser": true,
+      "native": false,
+      "native_duplicate_strict": false
+    },
+    "past_maximum_endpoint": {
+      "text": "o z o Cd In In In Te Te Te Te As 0 5 --o 0 6 -o- 0 4 o-- 0 8 ooo 1 6 ooo 1 8 ooo 1 5 o-o 1 7 ooo 2 8 oo+ 2 7 -oo 2 6 ooo 2 4 ooo 3 7 ooo 3 4 oo- 3 8 +oo 3 5 ooo 0 9 ooo",
+      "strict_lexical_parse": false,
+      "raw_parser": false,
+      "native": false,
+      "native_duplicate_strict": false
+    },
+    "zero_self_edge": {
+      "text": "o z o Cd In In In Te Te Te Te As 0 5 --o 0 6 -o- 0 4 o-- 0 8 ooo 1 6 ooo 1 8 ooo 1 5 o-o 1 7 ooo 2 8 oo+ 2 7 -oo 2 6 ooo 2 4 ooo 3 7 ooo 3 4 oo- 3 8 +oo 3 5 ooo 0 0 ooo",
+      "strict_lexical_parse": true,
+      "raw_parser": true,
+      "native": true,
+      "native_duplicate_strict": true
+    }
+  },
+  "replay": {
+    "dataset": {
+      "n": 2379,
+      "native": 2379,
+      "false_pruned": 0,
+      "checked_steps": 341656
+    },
+    "p14_native_pass": {
+      "n": 324,
+      "native": 324,
+      "false_pruned": 0,
+      "checked_steps": 46846
+    }
+  },
+  "rejected": [],
+  "max_addressable_nodes": 20,
+  "state_tests": 2
+}

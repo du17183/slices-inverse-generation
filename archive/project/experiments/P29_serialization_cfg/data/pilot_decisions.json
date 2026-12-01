@@ -1,0 +1,174 @@
+{
+  "augmentation": "CONDITIONAL GO",
+  "cfg": "STOP",
+  "augmentation_formal_allowed": false,
+  "cfg_formal_allowed": false,
+  "gates": {
+    "serialization": {
+      "A2-A0:C0": {
+        "unique_gain": 0,
+        "reasonable_guard_both_modes": false,
+        "diversity_guard": true,
+        "equal_training_time": true,
+        "gate_pass": false
+      },
+      "A2-A1:C0": {
+        "unique_gain": 0,
+        "reasonable_guard_both_modes": true,
+        "diversity_guard": true,
+        "equal_training_time": true,
+        "gate_pass": false
+      },
+      "A2-A0:C2": {
+        "unique_gain": -7,
+        "reasonable_guard_both_modes": false,
+        "diversity_guard": true,
+        "equal_training_time": true,
+        "gate_pass": false
+      },
+      "A2-A1:C2": {
+        "unique_gain": 3,
+        "reasonable_guard_both_modes": true,
+        "diversity_guard": false,
+        "equal_training_time": true,
+        "gate_pass": false
+      }
+    },
+    "cfg": {
+      "G2_g1.5-G0:C0": {
+        "hit_gain": 0,
+        "block_gains": [
+          0,
+          0,
+          0
+        ],
+        "reasonable_guard_both_modes": true,
+        "diversity_guard": false,
+        "throughput_guard": false,
+        "equal_training_time": true,
+        "gate_pass": false
+      },
+      "G2_g1.5-G1:C0": {
+        "hit_gain": 0,
+        "block_gains": [
+          0,
+          0,
+          0
+        ],
+        "reasonable_guard_both_modes": true,
+        "diversity_guard": false,
+        "throughput_guard": false,
+        "equal_training_time": true,
+        "gate_pass": false
+      },
+      "G2_g1.5-G0:C2": {
+        "hit_gain": -1,
+        "block_gains": [
+          0,
+          -1,
+          0
+        ],
+        "reasonable_guard_both_modes": true,
+        "diversity_guard": true,
+        "throughput_guard": false,
+        "equal_training_time": true,
+        "gate_pass": false
+      },
+      "G2_g1.5-G1:C2": {
+        "hit_gain": -1,
+        "block_gains": [
+          0,
+          0,
+          -1
+        ],
+        "reasonable_guard_both_modes": true,
+        "diversity_guard": true,
+        "throughput_guard": false,
+        "equal_training_time": true,
+        "gate_pass": false
+      }
+    }
+  },
+  "validation_paired": {
+    "A1-A0:canonical": {
+      "n": 238,
+      "diff": 0.19043677773009868,
+      "ci": [
+        0.1748622975398547,
+        0.20656735004000587
+      ],
+      "rng": 2026112906,
+      "replicates": 20000
+    },
+    "A1-A0:alternate": {
+      "n": 223,
+      "diff": -2.4301659226868,
+      "ci": [
+        -2.480661726203468,
+        -2.3803834206861203
+      ],
+      "rng": 2026112906,
+      "replicates": 20000
+    },
+    "A2-A0:canonical": {
+      "n": 238,
+      "diff": 0.17653457195257855,
+      "ci": [
+        0.1607195328779446,
+        0.19330050021617784
+      ],
+      "rng": 2026112906,
+      "replicates": 20000
+    },
+    "A2-A0:alternate": {
+      "n": 223,
+      "diff": -2.4328843663337394,
+      "ci": [
+        -2.4835854435245257,
+        -2.382722228892283
+      ],
+      "rng": 2026112906,
+      "replicates": 20000
+    },
+    "A2-A1:canonical": {
+      "n": 238,
+      "diff": -0.013902205777520122,
+      "ci": [
+        -0.020768785755848392,
+        -0.006793417923903271
+      ],
+      "rng": 2026112906,
+      "replicates": 20000
+    },
+    "A2-A1:alternate": {
+      "n": 223,
+      "diff": -0.002718443646939324,
+      "ci": [
+        -0.006424309009692396,
+        0.0009663301698463567
+      ],
+      "rng": 2026112906,
+      "replicates": 20000
+    },
+    "A3-A2:canonical": {
+      "n": 238,
+      "diff": -0.015647297861649243,
+      "ci": [
+        -0.02288692892964956,
+        -0.0085117876901456
+      ],
+      "rng": 2026112906,
+      "replicates": 20000
+    },
+    "A3-A2:alternate": {
+      "n": 223,
+      "diff": -0.0008409273326821556,
+      "ci": [
+        -0.004273368673214332,
+        0.002685641264598814
+      ],
+      "rng": 2026112906,
+      "replicates": 20000
+    }
+  }
+}

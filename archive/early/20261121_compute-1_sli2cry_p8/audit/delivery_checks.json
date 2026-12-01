@@ -1,0 +1,38 @@
+{
+  "history_sha_verified": 196,
+  "source_ast": "PASS",
+  "markdown_paths": "PASS",
+  "frozen_protocols": "PASS",
+  "root_five_each": "PASS",
+  "disjoint_by_composition": true,
+  "hvp": {
+    "PASS": 164,
+    "UNVERIFIED_BRANCH": 8
+  },
+  "cohorts": {
+    "p6_48": {
+      "total": 48,
+      "complete": 48,
+      "six_arm_rows": 288,
+      "fallback_exact": 4,
+      "paired_outcomes": "PASS"
+    },
+    "p7_40": {
+      "total": 40,
+      "complete": 40,
+      "six_arm_rows": 240,
+      "fallback_exact": 10,
+      "paired_outcomes": "PASS"
+    },
+    "new_40": {
+      "total": 40,
+      "complete": 38,
+      "six_arm_rows": 240,
+      "fallback_exact": 4,
+      "paired_outcomes": "PASS"
+    }
+  },
+  "no_gpu_access_stage3_training_generation_or_dft": true,
+  "extended_cohort_not_locally_run": true,
+  "decision": "STOP"
+}

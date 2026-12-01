@@ -1,0 +1,41 @@
+{
+  "raw": {
+    "counts": {
+      "evaluated_states": 68462,
+      "baseline_content_options": 2435012,
+      "states_with_any_additional_mask": 5901,
+      "sequences_with_new_graph_certificate": 0
+    },
+    "alternatives_by_reason": {
+      "INDEX_COVERAGE": 216933
+    }
+  },
+  "Base": {
+    "counts": {
+      "evaluated_states": 198815,
+      "baseline_content_options": 4928732,
+      "states_with_any_additional_mask": 391,
+      "sequences_with_new_graph_certificate": 0
+    },
+    "alternatives_by_reason": {
+      "INDEX_COVERAGE": 22876,
+      "ALL_PHYSICAL_LABELS_EXHAUSTED": 125
+    }
+  },
+  "Reserve": {
+    "counts": {
+      "evaluated_states": 198879,
+      "baseline_content_options": 4930453,
+      "states_with_any_additional_mask": 394,
+      "sequences_with_new_graph_certificate": 0
+    },
+    "alternatives_by_reason": {
+      "INDEX_COVERAGE": 22876,
+      "ALL_PHYSICAL_LABELS_EXHAUSTED": 128
+    }
+  },
+  "old_native_m1_index_cases": {
+    "at_same_token": 149
+  },
+  "wall_seconds": 61.27260378934443
+}

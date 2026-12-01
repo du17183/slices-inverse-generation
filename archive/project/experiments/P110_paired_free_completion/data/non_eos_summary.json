@@ -1,0 +1,128 @@
+{
+  "panel": {
+    "history_pilot": {
+      "n": 55,
+      "aa_logits_bitwise": true,
+      "primary": {
+        "mean": 0.14747332061553856,
+        "ci95": [
+          0.10151712324906335,
+          0.19856855087056277
+        ],
+        "n": 55
+      },
+      "by_band": {},
+      "raw_path": "data/non_eos_history_pilot_logits.npz",
+      "raw_sha256": "9f236065011e813550b07ef81f6d767823b9e4a1b4c9f57c138a29feaefd36b6",
+      "checkpoint_sha256": "6c63a6ca5ca79043bb4ef16e9a5c6be8849dd4d18016fbe3450fb3cb2057bfa6",
+      "earliest": 18,
+      "latest": 280
+    },
+    "fresh_pilot": {
+      "n": 48,
+      "aa_logits_bitwise": true,
+      "primary": {
+        "mean": 0.13506853779472186,
+        "ci95": [
+          0.08426682994354912,
+          0.19212360011376176
+        ],
+        "n": 48
+      },
+      "by_band": {
+        "early": {
+          "mean": 0.09629111296991466,
+          "ci95": [
+            0.022465358594048888,
+            0.18705006837662755
+          ],
+          "n": 16
+        },
+        "late": {
+          "mean": 0.2400735001455172,
+          "ci95": [
+            0.12494281729026618,
+            0.3610007500061207
+          ],
+          "n": 16
+        },
+        "middle": {
+          "mean": 0.06884100026873374,
+          "ci95": [
+            0.03544077832273646,
+            0.10727977543641516
+          ],
+          "n": 16
+        }
+      },
+      "raw_path": "data/non_eos_fresh_pilot_logits.npz",
+      "raw_sha256": "c8110f2f29c22f1b9d96bdec1de11b6a762a7efb983aefa17d56377292d67afb",
+      "checkpoint_sha256": "6c63a6ca5ca79043bb4ef16e9a5c6be8849dd4d18016fbe3450fb3cb2057bfa6",
+      "earliest": 27,
+      "latest": 318
+    },
+    "history_test": {
+      "n": 11,
+      "aa_logits_bitwise": true,
+      "primary": {
+        "mean": 0.20321642955511476,
+        "ci95": [
+          0.0921416642964463,
+          0.3330480069751259
+        ],
+        "n": 11
+      },
+      "by_band": {},
+      "raw_path": "data/non_eos_history_test_logits.npz",
+      "raw_sha256": "9979989abb9d2f8209750351e110285588e16cf42842b2bc6b67e3815bf4daa4",
+      "checkpoint_sha256": "6c63a6ca5ca79043bb4ef16e9a5c6be8849dd4d18016fbe3450fb3cb2057bfa6",
+      "earliest": 25,
+      "latest": 209
+    },
+    "fresh_test": {
+      "n": 236,
+      "aa_logits_bitwise": true,
+      "primary": {
+        "mean": 0.0990721053402644,
+        "ci95": [
+          0.0797306626908851,
+          0.11971877239844422
+        ],
+        "n": 236
+      },
+      "by_band": {
+        "early": {
+          "mean": 0.02614536975785051,
+          "ci95": [
+            0.014952357658090954,
+            0.03901928971306601
+          ],
+          "n": 79
+        },
+        "late": {
+          "mean": 0.180416833036751,
+          "ci95": [
+            0.13989559573418656,
+            0.22379259691441983
+          ],
+          "n": 79
+        },
+        "middle": {
+          "mean": 0.09054619025037021,
+          "ci95": [
+            0.05810931162977121,
+            0.12678184799431122
+          ],
+          "n": 78
+        }
+      },
+      "raw_path": "data/non_eos_fresh_test_logits.npz",
+      "raw_sha256": "c23320ee2db77f6f809a907f44426e55a9bbb564c75fa6b478474219e7b049b1",
+      "checkpoint_sha256": "6c63a6ca5ca79043bb4ef16e9a5c6be8849dd4d18016fbe3450fb3cb2057bfa6",
+      "earliest": 20,
+      "latest": 295
+    }
+  },
+  "seconds": 31.504960716236383,
+  "cpu_rng_unchanged": true
+}

@@ -1,0 +1,764 @@
+{
+  "status": "PASS",
+  "requests": 9984,
+  "tapes": 2496,
+  "timings": [
+    {
+      "model": {
+        "training_seed": 9301,
+        "method": "MLE",
+        "path": "@PROJECT_ROOT@/experiments/P93_pra_k2_synergy_validation/runs/9301/training/MLE/step_2000.pt",
+        "sha256": "f3714a035ae043cdc678cd1d0579df5e3428f235eb08acc64dcdc170bb14d191",
+        "step": 2000,
+        "tokens": 9203010,
+        "auxiliary_tokens": 0,
+        "exposures": 64000,
+        "gpu_event_s": 109.85175063705445,
+        "step_wall_s": 116.40852920943871
+      },
+      "requests": 832,
+      "wall_s": 0.4160719788633287,
+      "chunks": [
+        {
+          "n": 208,
+          "parity": {
+            "points": 50,
+            "max_abs": 3.814697265625e-06
+          },
+          "sampling_seconds": 22.37,
+          "files": {
+            "9301_MLE_0000.json": "6fb96570fca2dbc771afa27adede41c8b2a17881c85d0e989fa66c0894b8ec91",
+            "9301_MLE_0000_iterations.csv": "9adc860cb673528f0fd642d9230674bf0fb325269921190d14b111154c9afa12",
+            "9301_MLE_0000.npz": "0295cb82cc45794802fa968a4c24bb9e91194121528c1db76a5fde4edba12514"
+          },
+          "recovery": "original completed block; active sampling clock rounded to .01s",
+          "token_iterations": 1341,
+          "physical_rows": 24168
+        },
+        {
+          "n": 208,
+          "parity": null,
+          "sampling_seconds": 23.62,
+          "files": {
+            "9301_MLE_0208.json": "50a543391f2f702d2c8507ccf0ab53134071c8ae5eab28f6972581e0c0b88758",
+            "9301_MLE_0208_iterations.csv": "233fa77c045c3ad3c17d9546420b38e0bd688224884305f137102ace7a9ca858"
+          },
+          "recovery": "original completed block; active sampling clock rounded to .01s",
+          "token_iterations": 1452,
+          "physical_rows": 27942
+        },
+        {
+          "n": 208,
+          "parity": null,
+          "sampling_seconds": 23.21,
+          "files": {
+            "9301_MLE_0416.json": "963c597803864ae8623dfd4714bf8f1bedaf08b49aec58a78e39c6668ef579a4",
+            "9301_MLE_0416_iterations.csv": "78b181d473d37b4a79f71c0fe0bde819f64269a3588d184fe4e750a7b47482d1"
+          },
+          "recovery": "original completed block; active sampling clock rounded to .01s",
+          "token_iterations": 1392,
+          "physical_rows": 25818
+        },
+        {
+          "n": 208,
+          "parity": null,
+          "sampling_seconds": 20.39,
+          "files": {
+            "9301_MLE_0624.json": "e63926881c40a58b67bede5876b3b739490c9d58e36ea623675256f75a0edd20",
+            "9301_MLE_0624_iterations.csv": "85747aeee679b9f5e2b799cf1a05e3ad9f3ded85a1762413fd09c6a37df0eae9"
+          },
+          "recovery": "original completed block; active sampling clock rounded to .01s",
+          "token_iterations": 1227,
+          "physical_rows": 24084
+        }
+      ],
+      "teacher": {
+        "n": 104,
+        "sha256": "1bcda24fba53be5709271d51664378fc4ec4c4c2b437fd39d438da0faaede13d",
+        "json_sha256": "3b394431901f287c557a785bf8760d348bd17f40e4efd732a5798702843e5cf5",
+        "seconds": null
+      },
+      "dense_check_seconds": 0.0,
+      "replayed_from_previous_lease": 832,
+      "peak_allocated_bytes": null,
+      "peak_reserved_bytes": null
+    },
+    {
+      "model": {
+        "training_seed": 9301,
+        "method": "K2",
+        "path": "@PROJECT_ROOT@/experiments/P93_pra_k2_synergy_validation/runs/9301/training/K2/step_2000.pt",
+        "sha256": "93525ac4bc3f22f909c1a7ed14b3e93499d82c7268896c64c194ccdc177b5bfe",
+        "step": 2000,
+        "tokens": 9203010,
+        "auxiliary_tokens": 9139010,
+        "exposures": 64000,
+        "gpu_event_s": 116.77106920242312,
+        "step_wall_s": 123.42842819774523
+      },
+      "requests": 832,
+      "wall_s": 0.2636127658188343,
+      "chunks": [
+        {
+          "n": 208,
+          "parity": {
+            "points": 50,
+            "max_abs": 4.76837158203125e-06
+          },
+          "sampling_seconds": 22.48,
+          "files": {
+            "9301_K2_0000.json": "fa53d6aa170473e4d86daad608f0c6e8688479558bcbd1cba8d4d96f2b91b999",
+            "9301_K2_0000_iterations.csv": "fe0d1b08eb5c35afa70404277ea24edd910e179b6558cda0964f4f15c03500a9",
+            "9301_K2_0000.npz": "cdcfe95c2e149e9a9e6281fcdc560fed65af7f5542db46cfe81b99b4f9fed7dc"
+          },
+          "recovery": "original completed block; active sampling clock rounded to .01s",
+          "token_iterations": 1359,
+          "physical_rows": 24912
+        },
+        {
+          "n": 208,
+          "parity": null,
+          "sampling_seconds": 23.35,
+          "files": {
+            "9301_K2_0208.json": "bc63a2a78946f694ace43841aeb8b4db647075fd53cdba3d07c1d4f9b8c70af3",
+            "9301_K2_0208_iterations.csv": "28140c98d9d62f4595ae539c7fea1eb4601ff4d3265eb2f8c7d2306b60165b40"
+          },
+          "recovery": "original completed block; active sampling clock rounded to .01s",
+          "token_iterations": 1464,
+          "physical_rows": 28299
+        },
+        {
+          "n": 208,
+          "parity": null,
+          "sampling_seconds": 25.9,
+          "files": {
+            "9301_K2_0416.json": "492db26f06ab80c7e0458e888c0ad44d15effc47ec53f735d63cf40b2fcec117",
+            "9301_K2_0416_iterations.csv": "716a9e47786aa7d8fb3b33956e66d123352ecad6a9da183bef77195e3efcbb4d"
+          },
+          "recovery": "original completed block; active sampling clock rounded to .01s",
+          "token_iterations": 1554,
+          "physical_rows": 29249
+        },
+        {
+          "n": 208,
+          "parity": null,
+          "sampling_seconds": 20.15,
+          "files": {
+            "9301_K2_0624.json": "67fc6fe39d4526ec24781517f9ea3bb893cb94d81ebfeac70dedf50651b1603b",
+            "9301_K2_0624_iterations.csv": "e44fc97d3fd5f9659e0060fcd242aa92d40dde8825e42bf305380b73252d104d"
+          },
+          "recovery": "original completed block; active sampling clock rounded to .01s",
+          "token_iterations": 1176,
+          "physical_rows": 23103
+        }
+      ],
+      "teacher": {
+        "n": 104,
+        "sha256": "1e8f7a955c00b29e56e2654e5a80fafe4ee1e227efeb5b1d878532cfc0b795be",
+        "json_sha256": "ed35d526eec256f9048bf1559e2a8fa1a6adc9d719518d2d21588dc2e2d0098b",
+        "seconds": null
+      },
+      "dense_check_seconds": 0.0,
+      "replayed_from_previous_lease": 832,
+      "peak_allocated_bytes": null,
+      "peak_reserved_bytes": null
+    },
+    {
+      "model": {
+        "training_seed": 9301,
+        "method": "PRA",
+        "path": "@PROJECT_ROOT@/experiments/P93_pra_k2_synergy_validation/runs/9301/training/PRA/step_2000.pt",
+        "sha256": "644721cd2f6084b2e53aed3474131804c552965b371cae4e23008a2b50f8fe08",
+        "step": 2000,
+        "tokens": 9203010,
+        "auxiliary_tokens": 0,
+        "exposures": 64000,
+        "gpu_event_s": 112.29799999999996,
+        "step_wall_s": 118.81990580679849
+      },
+      "requests": 832,
+      "wall_s": 27.7333545233123,
+      "chunks": [
+        {
+          "n": 208,
+          "parity": {
+            "points": 50,
+            "max_abs": 3.814697265625e-06
+          },
+          "sampling_seconds": 26.36,
+          "files": {
+            "9301_PRA_0000.json": "78fa20d27abba3c499130e1b58a03f13efb6143a2678322e95412bd2240db1e5",
+            "9301_PRA_0000_iterations.csv": "7cbd1cdb0559c48a027e418e2908785c355e9de166f4c3ffb6601e02e2a17408",
+            "9301_PRA_0000.npz": "85afe875685670c140dbdbc47e1da3581623f993c4654b87651010e85d934a9f"
+          },
+          "recovery": "original completed block; active sampling clock rounded to .01s",
+          "token_iterations": 1317,
+          "physical_rows": 23892
+        },
+        {
+          "n": 208,
+          "parity": null,
+          "sampling_seconds": 28.85,
+          "files": {
+            "9301_PRA_0208.json": "a10dcb2e11ada87746c61cec4b63788c5de6ff21769628a060f9ac952dff15fe",
+            "9301_PRA_0208_iterations.csv": "7c9b09b0433e0182a34bb45d30feb67e686c2a8d4702ab22815818f7a72039b8"
+          },
+          "recovery": "original completed block; active sampling clock rounded to .01s",
+          "token_iterations": 1383,
+          "physical_rows": 26613
+        },
+        {
+          "n": 208,
+          "parity": null,
+          "sampling_seconds": 28.28,
+          "files": {
+            "9301_PRA_0416.json": "7d496e72043e96d312ef84526f12374390f751b4980da36894cfd29ff436cedd",
+            "9301_PRA_0416_iterations.csv": "389ec4f1f325274e4637118d5f0ae2cafa095d4821b9abd2d0ec189af98a1d6a"
+          },
+          "recovery": "original completed block; active sampling clock rounded to .01s",
+          "token_iterations": 1353,
+          "physical_rows": 24289
+        },
+        {
+          "n": 208,
+          "parity": null,
+          "sampling_seconds": 24.165173722896725,
+          "token_iterations": 1179,
+          "physical_rows": 23115
+        }
+      ],
+      "teacher": {
+        "seconds": 1.6446242509409785,
+        "n": 104,
+        "sha256": "de7e1dcc0989044aa8f39d2ad4912bcdaea0bffe8b51fbb2d87de4a25766ffc5"
+      },
+      "dense_check_seconds": 5.587935447692871e-07,
+      "replayed_from_previous_lease": 624,
+      "peak_allocated_bytes": 826897920,
+      "peak_reserved_bytes": 931135488
+    },
+    {
+      "model": {
+        "training_seed": 9301,
+        "method": "PRA-K2",
+        "path": "@PROJECT_ROOT@/experiments/P93_pra_k2_synergy_validation/runs/9301/training/PRA-K2/step_2000.pt",
+        "sha256": "3c17b16caa0ac80f3149f0f40f0db08996dbff062a9475fbdf600fb069395baa",
+        "step": 2000,
+        "tokens": 9203010,
+        "auxiliary_tokens": 9139010,
+        "exposures": 64000,
+        "gpu_event_s": 118.81921260070791,
+        "step_wall_s": 125.53453385364264
+      },
+      "requests": 832,
+      "wall_s": 113.7430965397507,
+      "chunks": [
+        {
+          "n": 208,
+          "parity": {
+            "points": 50,
+            "max_abs": 3.814697265625e-06
+          },
+          "sampling_seconds": 26.45897811697796,
+          "token_iterations": 1275,
+          "physical_rows": 23553
+        },
+        {
+          "n": 208,
+          "parity": null,
+          "sampling_seconds": 28.38635510019958,
+          "token_iterations": 1407,
+          "physical_rows": 26985
+        },
+        {
+          "n": 208,
+          "parity": null,
+          "sampling_seconds": 28.224836813751608,
+          "token_iterations": 1344,
+          "physical_rows": 25235
+        },
+        {
+          "n": 208,
+          "parity": null,
+          "sampling_seconds": 24.409077984746546,
+          "token_iterations": 1149,
+          "physical_rows": 22476
+        }
+      ],
+      "teacher": {
+        "seconds": 2.1690743817016482,
+        "n": 104,
+        "sha256": "3a9fde56d7ee49457cbb3b74bbdea45ecd78b431e279c3ae188a9d8858472e4c"
+      },
+      "dense_check_seconds": 0.2687326353043318,
+      "replayed_from_previous_lease": 0,
+      "peak_allocated_bytes": 3236919296,
+      "peak_reserved_bytes": 3569352704
+    },
+    {
+      "model": {
+        "training_seed": 9302,
+        "method": "MLE",
+        "path": "@PROJECT_ROOT@/experiments/P93_pra_k2_synergy_validation/runs/9302/training/MLE/step_2000.pt",
+        "sha256": "1b95d126190f9a5f8b417def2bcb6c4367aaffbaaef0caf708b0fee2bd4ab5aa",
+        "step": 2000,
+        "tokens": 9201316,
+        "auxiliary_tokens": 0,
+        "exposures": 64000,
+        "gpu_event_s": 110.88403167724601,
+        "step_wall_s": 118.19682479929179
+      },
+      "requests": 832,
+      "wall_s": 92.93772524921224,
+      "chunks": [
+        {
+          "n": 208,
+          "parity": {
+            "points": 50,
+            "max_abs": 3.0994415283203125e-06
+          },
+          "sampling_seconds": 21.488375226967037,
+          "token_iterations": 1236,
+          "physical_rows": 23511
+        },
+        {
+          "n": 208,
+          "parity": null,
+          "sampling_seconds": 22.8747704657726,
+          "token_iterations": 1449,
+          "physical_rows": 27876
+        },
+        {
+          "n": 208,
+          "parity": null,
+          "sampling_seconds": 23.85271368874237,
+          "token_iterations": 1377,
+          "physical_rows": 25506
+        },
+        {
+          "n": 208,
+          "parity": null,
+          "sampling_seconds": 20.312547781970352,
+          "token_iterations": 1155,
+          "physical_rows": 22524
+        }
+      ],
+      "teacher": {
+        "seconds": 1.3163197780959308,
+        "n": 104,
+        "sha256": "b6ffdb2668fe843d6fcdf78ae2bfdcaa18e6c21fc042998277f3d04192027d92"
+      },
+      "dense_check_seconds": 0.21683747647330165,
+      "replayed_from_previous_lease": 0,
+      "peak_allocated_bytes": 3970035200,
+      "peak_reserved_bytes": 4349493248
+    },
+    {
+      "model": {
+        "training_seed": 9302,
+        "method": "K2",
+        "path": "@PROJECT_ROOT@/experiments/P93_pra_k2_synergy_validation/runs/9302/training/K2/step_2000.pt",
+        "sha256": "017a68ee57d6dc4cd2d72c123015a2b1d73c0310b2e9a4ad15388084c714f586",
+        "step": 2000,
+        "tokens": 9201316,
+        "auxiliary_tokens": 9137316,
+        "exposures": 64000,
+        "gpu_event_s": 118.79178948211677,
+        "step_wall_s": 126.43953767139465
+      },
+      "requests": 832,
+      "wall_s": 91.12362754903734,
+      "chunks": [
+        {
+          "n": 208,
+          "parity": {
+            "points": 50,
+            "max_abs": 3.337860107421875e-06
+          },
+          "sampling_seconds": 20.89882726315409,
+          "token_iterations": 1284,
+          "physical_rows": 23631
+        },
+        {
+          "n": 208,
+          "parity": null,
+          "sampling_seconds": 24.261211620178074,
+          "token_iterations": 1608,
+          "physical_rows": 28226
+        },
+        {
+          "n": 208,
+          "parity": null,
+          "sampling_seconds": 21.0049926857464,
+          "token_iterations": 1272,
+          "physical_rows": 23960
+        },
+        {
+          "n": 208,
+          "parity": null,
+          "sampling_seconds": 19.67764881812036,
+          "token_iterations": 1116,
+          "physical_rows": 21783
+        }
+      ],
+      "teacher": {
+        "seconds": 1.894166219048202,
+        "n": 104,
+        "sha256": "572b71af508606ab83b23640d0d21e3ca55120ded71ba139aa7c877d8843c3b4"
+      },
+      "dense_check_seconds": 0.21638106321915984,
+      "replayed_from_previous_lease": 0,
+      "peak_allocated_bytes": 4869237248,
+      "peak_reserved_bytes": 5490343936
+    },
+    {
+      "model": {
+        "training_seed": 9302,
+        "method": "PRA",
+        "path": "@PROJECT_ROOT@/experiments/P93_pra_k2_synergy_validation/runs/9302/training/PRA/step_2000.pt",
+        "sha256": "e3d98973039385f4266b2753bb0092b9fe2fc6b85441323f58105488bbbab204",
+        "step": 2000,
+        "tokens": 9201316,
+        "auxiliary_tokens": 0,
+        "exposures": 64000,
+        "gpu_event_s": 112.74994054412855,
+        "step_wall_s": 119.65580553049222
+      },
+      "requests": 832,
+      "wall_s": 110.81294101430103,
+      "chunks": [
+        {
+          "n": 208,
+          "parity": {
+            "points": 50,
+            "max_abs": 3.814697265625e-06
+          },
+          "sampling_seconds": 25.030322270002216,
+          "token_iterations": 1248,
+          "physical_rows": 23595
+        },
+        {
+          "n": 208,
+          "parity": null,
+          "sampling_seconds": 28.49123833887279,
+          "token_iterations": 1395,
+          "physical_rows": 27081
+        },
+        {
+          "n": 208,
+          "parity": null,
+          "sampling_seconds": 27.05612615821883,
+          "token_iterations": 1311,
+          "physical_rows": 23804
+        },
+        {
+          "n": 208,
+          "parity": null,
+          "sampling_seconds": 24.637842969968915,
+          "token_iterations": 1143,
+          "physical_rows": 22242
+        }
+      ],
+      "teacher": {
+        "seconds": 1.615574261173606,
+        "n": 104,
+        "sha256": "fdeb91046c7aa0f071f65191d4e32e526ec02377c6394a0eac86eddcde6224da"
+      },
+      "dense_check_seconds": 0.26501272711902857,
+      "replayed_from_previous_lease": 0,
+      "peak_allocated_bytes": 6157574144,
+      "peak_reserved_bytes": 6805258240
+    },
+    {
+      "model": {
+        "training_seed": 9302,
+        "method": "PRA-K2",
+        "path": "@PROJECT_ROOT@/experiments/P93_pra_k2_synergy_validation/runs/9302/training/PRA-K2/step_2000.pt",
+        "sha256": "50f58aabac3cb39d231405b6e5c2d16a11e639b38b87d0c1e3833cc60523b93f",
+        "step": 2000,
+        "tokens": 9201316,
+        "auxiliary_tokens": 9137316,
+        "exposures": 64000,
+        "gpu_event_s": 119.55861473846436,
+        "step_wall_s": 126.55730644147843
+      },
+      "requests": 832,
+      "wall_s": 112.1806795252487,
+      "chunks": [
+        {
+          "n": 208,
+          "parity": {
+            "points": 50,
+            "max_abs": 3.814697265625e-06
+          },
+          "sampling_seconds": 24.860551006626338,
+          "token_iterations": 1197,
+          "physical_rows": 22647
+        },
+        {
+          "n": 208,
+          "parity": null,
+          "sampling_seconds": 28.017289851326495,
+          "token_iterations": 1329,
+          "physical_rows": 25587
+        },
+        {
+          "n": 208,
+          "parity": null,
+          "sampling_seconds": 25.230854967143387,
+          "token_iterations": 1182,
+          "physical_rows": 21975
+        },
+        {
+          "n": 208,
+          "parity": null,
+          "sampling_seconds": 24.896094262134284,
+          "token_iterations": 1125,
+          "physical_rows": 21990
+        }
+      ],
+      "teacher": {
+        "seconds": 2.16006435174495,
+        "n": 104,
+        "sha256": "cc02cf7380bdb63f20cf60cd73ad01627fc87ded2838166e3f46f25504286011"
+      },
+      "dense_check_seconds": 0.27308447286486626,
+      "replayed_from_previous_lease": 0,
+      "peak_allocated_bytes": 4332831232,
+      "peak_reserved_bytes": 6805258240
+    },
+    {
+      "model": {
+        "training_seed": 9303,
+        "method": "MLE",
+        "path": "@PROJECT_ROOT@/experiments/P93_pra_k2_synergy_validation/runs/9303/training/MLE/step_2000.pt",
+        "sha256": "3cadb0e96d8c769139e777bc3e955784bce8b60dfb31bcf50eaa6ccbe33d877c",
+        "step": 2000,
+        "tokens": 9202382,
+        "auxiliary_tokens": 0,
+        "exposures": 64000,
+        "gpu_event_s": 109.89825696182257,
+        "step_wall_s": 116.63813432212919
+      },
+      "requests": 832,
+      "wall_s": 93.55455264216289,
+      "chunks": [
+        {
+          "n": 208,
+          "parity": {
+            "points": 50,
+            "max_abs": 5.7220458984375e-06
+          },
+          "sampling_seconds": 21.500873239245266,
+          "token_iterations": 1275,
+          "physical_rows": 23934
+        },
+        {
+          "n": 208,
+          "parity": null,
+          "sampling_seconds": 24.52580816904083,
+          "token_iterations": 1694,
+          "physical_rows": 30080
+        },
+        {
+          "n": 208,
+          "parity": null,
+          "sampling_seconds": 23.530197008978575,
+          "token_iterations": 1431,
+          "physical_rows": 26222
+        },
+        {
+          "n": 208,
+          "parity": null,
+          "sampling_seconds": 19.56429191166535,
+          "token_iterations": 1188,
+          "physical_rows": 23319
+        }
+      ],
+      "teacher": {
+        "seconds": 1.2974046752788126,
+        "n": 104,
+        "sha256": "40b046750c3381618bba37e43b80f8b795f770dd0c76c147c28de416d7ebb0cd"
+      },
+      "dense_check_seconds": 0.21255513792857528,
+      "replayed_from_previous_lease": 0,
+      "peak_allocated_bytes": 5628332032,
+      "peak_reserved_bytes": 6805258240
+    },
+    {
+      "model": {
+        "training_seed": 9303,
+        "method": "K2",
+        "path": "@PROJECT_ROOT@/experiments/P93_pra_k2_synergy_validation/runs/9303/training/K2/step_2000.pt",
+        "sha256": "3d552157e29cdc3c3c069524de86df9fabf7da7bb71aece7a8735db23dbc8df5",
+        "step": 2000,
+        "tokens": 9202382,
+        "auxiliary_tokens": 9138382,
+        "exposures": 64000,
+        "gpu_event_s": 117.19639725875841,
+        "step_wall_s": 124.09951542783529
+      },
+      "requests": 832,
+      "wall_s": 94.5363926012069,
+      "chunks": [
+        {
+          "n": 208,
+          "parity": {
+            "points": 50,
+            "max_abs": 2.86102294921875e-06
+          },
+          "sampling_seconds": 21.638015763368458,
+          "token_iterations": 1350,
+          "physical_rows": 25160
+        },
+        {
+          "n": 208,
+          "parity": null,
+          "sampling_seconds": 24.9019082239829,
+          "token_iterations": 1788,
+          "physical_rows": 31046
+        },
+        {
+          "n": 208,
+          "parity": null,
+          "sampling_seconds": 22.467369538731873,
+          "token_iterations": 1319,
+          "physical_rows": 24808
+        },
+        {
+          "n": 208,
+          "parity": null,
+          "sampling_seconds": 20.220022566150874,
+          "token_iterations": 1170,
+          "physical_rows": 22881
+        }
+      ],
+      "teacher": {
+        "seconds": 1.8291484089568257,
+        "n": 104,
+        "sha256": "d15736339429a0c89ec5a1505ec5684acc9cfb32485a0fceac52c29a63491c08"
+      },
+      "dense_check_seconds": 0.22058282373473048,
+      "replayed_from_previous_lease": 0,
+      "peak_allocated_bytes": 3780028928,
+      "peak_reserved_bytes": 6805258240
+    },
+    {
+      "model": {
+        "training_seed": 9303,
+        "method": "PRA",
+        "path": "@PROJECT_ROOT@/experiments/P93_pra_k2_synergy_validation/runs/9303/training/PRA/step_2000.pt",
+        "sha256": "776147ef8274ec4ff9652ef1e48fca888326cda339026739f1b5322866100389",
+        "step": 2000,
+        "tokens": 9202382,
+        "auxiliary_tokens": 0,
+        "exposures": 64000,
+        "gpu_event_s": 112.89328848648083,
+        "step_wall_s": 119.81065387884155
+      },
+      "requests": 832,
+      "wall_s": 113.96106473403051,
+      "chunks": [
+        {
+          "n": 208,
+          "parity": {
+            "points": 50,
+            "max_abs": 4.0531158447265625e-06
+          },
+          "sampling_seconds": 27.588299242779613,
+          "token_iterations": 1233,
+          "physical_rows": 23148
+        },
+        {
+          "n": 208,
+          "parity": null,
+          "sampling_seconds": 30.033855993300676,
+          "token_iterations": 1455,
+          "physical_rows": 27609
+        },
+        {
+          "n": 208,
+          "parity": null,
+          "sampling_seconds": 26.932852186262608,
+          "token_iterations": 1320,
+          "physical_rows": 24248
+        },
+        {
+          "n": 208,
+          "parity": null,
+          "sampling_seconds": 23.756890702992678,
+          "token_iterations": 1167,
+          "physical_rows": 22773
+        }
+      ],
+      "teacher": {
+        "seconds": 1.6439916240051389,
+        "n": 104,
+        "sha256": "2ab89302bcf3f1a1d4d6cdefeac502be9760a0696098bc04ed89dcf6652d566c"
+      },
+      "dense_check_seconds": 0.2684132009744644,
+      "replayed_from_previous_lease": 0,
+      "peak_allocated_bytes": 6148626944,
+      "peak_reserved_bytes": 6863978496
+    },
+    {
+      "model": {
+        "training_seed": 9303,
+        "method": "PRA-K2",
+        "path": "@PROJECT_ROOT@/experiments/P93_pra_k2_synergy_validation/runs/9303/training/PRA-K2/step_2000.pt",
+        "sha256": "f2d1daf197a312d36d2990df0d09fff80de5e4cf0cc6921584f6ad2c23256841",
+        "step": 2000,
+        "tokens": 9202382,
+        "auxiliary_tokens": 9138382,
+        "exposures": 64000,
+        "gpu_event_s": 118.83809019088726,
+        "step_wall_s": 125.68936197739094
+      },
+      "requests": 832,
+      "wall_s": 116.39277132414281,
+      "chunks": [
+        {
+          "n": 208,
+          "parity": {
+            "points": 50,
+            "max_abs": 3.814697265625e-06
+          },
+          "sampling_seconds": 26.960999331902713,
+          "token_iterations": 1290,
+          "physical_rows": 23658
+        },
+        {
+          "n": 208,
+          "parity": null,
+          "sampling_seconds": 30.226843331940472,
+          "token_iterations": 1605,
+          "physical_rows": 27597
+        },
+        {
+          "n": 208,
+          "parity": null,
+          "sampling_seconds": 26.75023620389402,
+          "token_iterations": 1242,
+          "physical_rows": 23113
+        },
+        {
+          "n": 208,
+          "parity": null,
+          "sampling_seconds": 25.38364767190069,
+          "token_iterations": 1143,
+          "physical_rows": 22125
+        }
+      ],
+      "teacher": {
+        "seconds": 2.2356695840135217,
+        "n": 104,
+        "sha256": "23564cb1c02e258f5ca18ba102186934e7756b5b642abb7a8bb10b7a4a0ef2f7"
+      },
+      "dense_check_seconds": 0.27139216708019376,
+      "replayed_from_previous_lease": 0,
+      "peak_allocated_bytes": 3234461184,
+      "peak_reserved_bytes": 6863978496
+    }
+  ],
+  "generated_sha256": "2221b99c49dd82de5f6d182ca1c18e204e625384de2a95676310d6cbf91a1a89"
+}

@@ -1,0 +1,74 @@
+{
+  "origin": "https://github.com/xiaohang007/SLICES.git",
+  "tag": "v4.0.2",
+  "head": "94ef8e079b69c37138159805e3c701b8df87a5d7",
+  "status": "",
+  "sha": {
+    "upstream": [
+      {
+        "path": "@DIAGNOSTIC_ROOT@/upstream/src/slices/core.py",
+        "bytes": 102916,
+        "sha256": "62355c448989d174af7075ce867aadeeb4089edd0395597946b1831c67a52cd3"
+      },
+      {
+        "path": "@DIAGNOSTIC_ROOT@/upstream/src/slices/relax_backends.py",
+        "bytes": 26363,
+        "sha256": "d4508c0710734942f23d0fd77f4fa0479b02ecc9ebfad83b890b673600d16ba9"
+      },
+      {
+        "path": "@DIAGNOSTIC_ROOT@/upstream/src/slices/tobascco_net.py",
+        "bytes": 38831,
+        "sha256": "627f686e780a95dba00840ef01b93ffdde6b88e6c9ae5182031293e30c479c91"
+      },
+      {
+        "path": "@DIAGNOSTIC_ROOT@/upstream/src/slices/gfnff_helper.py",
+        "bytes": 6361,
+        "sha256": "b979e606b522c4ad183f2688a7d45d85925441015f60bc7a3019223f90d17441"
+      },
+      {
+        "path": "@DIAGNOSTIC_ROOT@/upstream/src/slices/_vendor/gfnff/topology.py",
+        "bytes": 3319,
+        "sha256": "ab61c4d385debd6d9964822d03f2fe7f76d9d9f57f14b0f67904b14394c32aa0"
+      },
+      {
+        "path": "@DIAGNOSTIC_ROOT@/upstream/src/slices/_vendor/gfnff/libgfnff.so.0.1.1",
+        "bytes": 2818881,
+        "sha256": "8d77a4d8044064ea5a78187cf6666c7daa2d0a89504ac53e8e6fe7be33ff161b"
+      },
+      {
+        "path": "@DIAGNOSTIC_ROOT@/upstream/src/slices/_vendor/gfnff_extra/param_gfnff_legacy86.xtb",
+        "bytes": 10664,
+        "sha256": "5cf2d1259dd3c65aa9594ea32a0c9a21bb819b6e16b81521888c5a3a1ec513e8"
+      }
+    ],
+    "cohort_and_historical_setup": [
+      {
+        "path": "@EARLY_EXPERIMENTS_ROOT@/20261120_compute-1_pgcd_amfr_p0/amfr/profiling/cohort.jsonl",
+        "bytes": 941745,
+        "sha256": "e3245837d9bf42fd9742e6ff6737de8ea9a1558b44b75396696a90673d1edd47"
+      },
+      {
+        "path": "@EARLY_EXPERIMENTS_ROOT@/20261120_compute-1_pgcd_amfr_p0/amfr/profiling/full_stage12.jsonl",
+        "bytes": 4091216,
+        "sha256": "47dc972273be6e57c85a4dbbdeb8c36e4e9c48fca69ea44a29aa85606590eef9"
+      },
+      {
+        "path": "@EARLY_EXPERIMENTS_ROOT@/20261120_compute-1_pgcd_amfr_p0/amfr/profiling/CPU_component_detail.jsonl",
+        "bytes": 548815,
+        "sha256": "6109a4b249f646fd643b1d8a6ed2054dde694a446b654e43490496974fb20867"
+      }
+    ],
+    "historical_seals": [
+      {
+        "path": "@EARLY_EXPERIMENTS_ROOT@/20261120_compute-1_pgcd_amfr_p0/FILES_SHA256SUMS",
+        "bytes": 8600,
+        "sha256": "580b8a5ad8d3249954eb26a9a5f805a349f9d525f03c37ff4f2d33ec1ec93967"
+      },
+      {
+        "path": "@EARLY_EXPERIMENTS_ROOT@/20261121_compute-1_pgcd_p5/FILES_SHA256SUMS",
+        "bytes": 6040,
+        "sha256": "7b31bfdf5bffceadc19cc2486497c50f2c44a4457f3d656b616e99d3f57bdf0c"
+      }
+    ]
+  }
+}

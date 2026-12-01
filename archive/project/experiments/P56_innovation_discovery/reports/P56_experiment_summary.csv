@@ -1,0 +1,7 @@
+test,n,metric,numeric,status,gpu_hours
+A frozen hook,3,gate-off logits,bitwise,PASS,0
+A raw inference production,0,H20 kernel and hybrid cache,unverified,BLOCKED,0
+B prefix8 checked views,872,typed matched,3,FAIL,0
+C C2 half budget vs simple,1500,unique delta,1,FAIL,0
+C C0 half budget vs FIFO,1500,unique delta,-54,FAIL,0
+P57 admission,0,training released,False,BLOCKED,0

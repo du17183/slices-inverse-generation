@@ -1,0 +1,219 @@
+{
+  "status": "FULL_ENDPOINT",
+  "generation_row": "P93:9301:test:PRA-K2-u2000:0402",
+  "parser_sha256": "0eadd9ae3a3d2e7277a5171b30a42836a65317cf39c4ddbabd58e387cb6b1a9d",
+  "original_recon_rng": 3775682100,
+  "input_sha256": "08b06cae7d0598d5282eb8057b46d604447c64c39c2aaa6ef0699dad709c47f3",
+  "repeat_folder": "@PROJECT_ROOT@/experiments/P95_reconstruction_property_bottleneck_attribution/replay/BOTH_PASS_02/PRA/repeat_2",
+  "P0_evaluation": "DISABLED_AFTER_GEOMETRY",
+  "internal_phases": [
+    {
+      "stage": "from_SLICES",
+      "outcome": "PASS",
+      "seconds": 0.0023188628256320953
+    },
+    {
+      "stage": "from_SLICES",
+      "outcome": "PASS",
+      "seconds": 0.0010871589183807373
+    },
+    {
+      "stage": "native_check",
+      "outcome": "PASS",
+      "seconds": 0.02544334391131997
+    },
+    {
+      "stage": "from_SLICES",
+      "outcome": "PASS",
+      "seconds": 0.0014451979659497738
+    },
+    {
+      "stage": "simple_cycle_basis",
+      "outcome": "PASS",
+      "seconds": 0.0019569857977330685
+    },
+    {
+      "stage": "get_lattice_basis",
+      "outcome": "PASS",
+      "seconds": 0.01982188504189253
+    },
+    {
+      "stage": "get_cocycle_basis",
+      "outcome": "PASS",
+      "seconds": 0.0005707121454179287
+    },
+    {
+      "stage": "get_inner_p_target",
+      "outcome": "PASS",
+      "seconds": 0.6742592789232731
+    },
+    {
+      "stage": "get_metric_tensor",
+      "outcome": "PASS",
+      "seconds": 0.008044397924095392
+    },
+    {
+      "stage": "lattice_arcs",
+      "outcome": "PASS",
+      "seconds": 7.011042907834053e-05
+    },
+    {
+      "stage": "lattice_arcs",
+      "outcome": "PASS",
+      "seconds": 8.00006091594696e-06
+    },
+    {
+      "stage": "lattice_arcs",
+      "outcome": "PASS",
+      "seconds": 1.7653219401836395e-06
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 2.733105793595314e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 2.2612977772951126e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 1.844111829996109e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 1.6491860151290894e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 1.5657395124435425e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 1.616496592760086e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 1.6003381460905075e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 1.5459023416042328e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 1.5863683074712753e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 1.519499346613884e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 1.5609432011842728e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 1.5363097190856934e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 1.6091857105493546e-05
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 1.5836209058761597e-05
+    },
+    {
+      "stage": "lbfgsb",
+      "outcome": "PASS",
+      "seconds": 0.002563782036304474
+    },
+    {
+      "stage": "lattice_arcs",
+      "outcome": "PASS",
+      "seconds": 4.1639432311058044e-06
+    },
+    {
+      "stage": "get_coordinates",
+      "outcome": "PASS",
+      "seconds": 1.8691178411245346e-05
+    },
+    {
+      "stage": "relax",
+      "outcome": "PASS",
+      "seconds": 0.04756819037720561
+    },
+    {
+      "stage": "to_structures",
+      "outcome": "PASS",
+      "seconds": 0.7570944703184068
+    }
+  ],
+  "native_certificate": true,
+  "native_lattice_basis_status": 1,
+  "first_init_hash": "34a57de3f173a3aad94db56ef347830579e11bbf58a1c492d0fce0bae1d1a6f7",
+  "lbfgsb": {
+    "warnflag": 0,
+    "nit": 0,
+    "funcalls": 13,
+    "task": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+    "seconds": 0.0025727241300046444
+  },
+  "matrix": {
+    "A_shape": [
+      28,
+      28
+    ],
+    "rhs_shape": [
+      28,
+      3
+    ],
+    "corrected_rhs_shape": [
+      28,
+      3
+    ],
+    "matrix_sha": "1695955001c81a0c541587d6a7e4189224a1d9918a752173b1d4921be623b0ec",
+    "same_shape_as_original": true,
+    "rank": 28,
+    "condition": 4.472135954999582,
+    "FP32": {
+      "status": "PASS",
+      "relative_residual": 0.0
+    },
+    "FP64": {
+      "status": "PASS",
+      "relative_residual": 2.3323126145124124e-16
+    },
+    "max_abs_arc_difference": 2.220446049250313e-16
+  },
+  "cif_sha256": "b0678ffd3f8aa1a5055daac4ab98c4e838d6591aac00bebadb9ac5c9aa837cf2",
+  "cif_file": "@PROJECT_ROOT@/experiments/P95_reconstruction_property_bottleneck_attribution/replay/BOTH_PASS_02/PRA/repeat_2/structures/0402.cif",
+  "reasonable": true,
+  "relax_converged": true,
+  "full_cif": true,
+  "geometry": {
+    "minimum_periodic_distance_A": 2.870956200796303,
+    "volume_per_atom_A3": 18.216202755352075,
+    "lattice_condition": 2.0000000798602535,
+    "collision": false
+  },
+  "error": null,
+  "traceback": null,
+  "worker_log": "@PROJECT_ROOT@/experiments/P95_reconstruction_property_bottleneck_attribution/replay/BOTH_PASS_02/PRA/repeat_2/worker_logs/0402.log",
+  "python_cpu_s": 0.7955613509999999,
+  "worker_wall_s": 0.8436788027174771
+}

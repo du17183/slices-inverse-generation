@@ -1,0 +1,35 @@
+{
+  "checks": {
+    "self_loop_duplicate_preserved": true,
+    "first_endpoint_and_atom_share_prefix": true,
+    "eos_rejected_before_cover": true,
+    "next_endpoint_and_eos_share_prefix": true,
+    "budget_constrains_second_endpoint": true,
+    "unreplaced_logits_exact": true,
+    "role_mass_conserved": true,
+    "future_keys_do_not_enter_scores": true,
+    "V_depends_on_committed_U": true,
+    "tau_depends_on_committed_V": true,
+    "future_selected_endpoint_rejected": true,
+    "undeclared_candidate_rejected": true,
+    "empty_routed_support_rejected": true,
+    "H0_original_logits_exact": true,
+    "H0fit_H1_H4_initialize_equivalently": true,
+    "p19_overlap_candidate_identity": true
+  },
+  "max_role_mass_error": 3.725290298461914e-09,
+  "p19": {
+    "train": {
+      "same": 152556,
+      "mismatch": 0,
+      "missing": 0
+    },
+    "val": {
+      "same": 19386,
+      "mismatch": 0,
+      "missing": 0
+    }
+  },
+  "p19_count": 175912,
+  "mismatches": []
+}

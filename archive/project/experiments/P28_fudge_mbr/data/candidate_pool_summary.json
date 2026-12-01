@@ -1,0 +1,29 @@
+{
+  "groups": {
+    "C0": {
+      "raw": 64,
+      "geometry_pass": 25,
+      "graph_pass": 25,
+      "historical_gpu_seconds_batches_touching_K": 7.531094704754651,
+      "historical_gpu_exposure_rows": 80,
+      "historical_CIF": 25,
+      "historical_cpu_request_service_seconds": 53.015513497870415
+    },
+    "C2": {
+      "raw": 64,
+      "geometry_pass": 52,
+      "graph_pass": 63,
+      "historical_gpu_seconds_batches_touching_K": 8.641466504428536,
+      "historical_gpu_exposure_rows": 80,
+      "historical_CIF": 52,
+      "historical_cpu_request_service_seconds": 308.9031914123334
+    }
+  },
+  "cpu_wall_s": 4.577144974842668,
+  "generator_sha256": "9ad96e171646421ddf61bed23ec85a90f61217054cc565aa5773df33901858ab",
+  "fixed_pool_sha": "8d0b8119f3272be52ef1ff4f25afafdcef2b1f02d489adc8e33edb1dd27bbfc5",
+  "source": "experiments/P17_cross_attention/runs/eform/42/M0/generation",
+  "probability": "raw LM conditional teacher forced through first EOS else entire horizon",
+  "candidates_generated_in_P28": 0,
+  "selection_k": 64
+}

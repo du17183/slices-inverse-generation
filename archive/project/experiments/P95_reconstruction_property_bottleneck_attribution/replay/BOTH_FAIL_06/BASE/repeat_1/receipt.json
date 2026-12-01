@@ -1,0 +1,84 @@
+{
+  "status": "RECONSTRUCTION_FAIL",
+  "generation_row": "P93:9302:test:MLE-u2000:0160",
+  "parser_sha256": "7f99bd6901cb63365fa467d51fa593aa3d1b2dbd118b1ca34e4685b703cf4a79",
+  "original_recon_rng": 1998744274,
+  "input_sha256": "7f24b577a3c6cd283f1066afed25ba7b829833a3145f20842d347bf22cccc73a",
+  "repeat_folder": "@PROJECT_ROOT@/experiments/P95_reconstruction_property_bottleneck_attribution/replay/BOTH_FAIL_06/BASE/repeat_1",
+  "P0_evaluation": "DISABLED_AFTER_GEOMETRY",
+  "internal_phases": [
+    {
+      "stage": "from_SLICES",
+      "outcome": "PASS",
+      "seconds": 0.002128598280251026
+    },
+    {
+      "stage": "from_SLICES",
+      "outcome": "PASS",
+      "seconds": 0.0015602540224790573
+    },
+    {
+      "stage": "native_check",
+      "outcome": "PASS",
+      "seconds": 0.008214978035539389
+    },
+    {
+      "stage": "from_SLICES",
+      "outcome": "PASS",
+      "seconds": 0.002013560850173235
+    },
+    {
+      "stage": "simple_cycle_basis",
+      "outcome": "PASS",
+      "seconds": 0.0015168203972280025
+    },
+    {
+      "stage": "get_lattice_basis",
+      "outcome": "PASS",
+      "seconds": 0.003251813817769289
+    },
+    {
+      "stage": "get_cocycle_basis",
+      "outcome": "PASS",
+      "seconds": 0.0007950188592076302
+    },
+    {
+      "stage": "get_inner_p_target",
+      "outcome": "PASS",
+      "seconds": 0.12396513018757105
+    },
+    {
+      "stage": "get_metric_tensor",
+      "outcome": "EXCEPTION",
+      "error": "TypeError(\"unsupported operand type(s) for *: 'NoneType' and 'float'\")",
+      "seconds": 0.003327378071844578
+    },
+    {
+      "stage": "to_structures",
+      "outcome": "EXCEPTION",
+      "error": "TypeError(\"unsupported operand type(s) for *: 'NoneType' and 'float'\")",
+      "seconds": 0.133306295145303
+    }
+  ],
+  "native_certificate": true,
+  "native_lattice_basis_status": -1,
+  "matrix": {
+    "status": "NOT AVAILABLE"
+  },
+  "cif_sha256": null,
+  "cif_file": null,
+  "reasonable": false,
+  "relax_converged": null,
+  "full_cif": false,
+  "geometry": {
+    "minimum_periodic_distance_A": null,
+    "volume_per_atom_A3": null,
+    "lattice_condition": null,
+    "collision": null
+  },
+  "error": "TypeError(\"unsupported operand type(s) for *: 'NoneType' and 'float'\")",
+  "traceback": "Traceback (most recent call last):\n  File \"@PROJECT_ROOT@/scripts/evaluate.py\", line 90, in calculate\n    stages,energy=DECODER.to_structures()\n  File \"@PROJECT_ROOT@/experiments/P95_reconstruction_property_bottleneck_attribution/src/replay95.py\", line 141, in to\n    try: return self.span(\"to_structures\",old_to,*x,**kw)\n  File \"@PROJECT_ROOT@/experiments/P95_reconstruction_property_bottleneck_attribution/src/replay95.py\", line 110, in span\n    out=fn(*args,**kwargs)\n  File \"@PROJECT_ROOT@/repositories/SLICES-v4.0.2/src/slices/core.py\", line 1825, in to_structures\n    net.get_metric_tensor()\n  File \"@PROJECT_ROOT@/experiments/P95_reconstruction_property_bottleneck_attribution/src/replay95.py\", line 148, in pass_through\n    out=self.span(_m,_f,n,*a,**kw) if self.active else _f(n,*a,**kw)\n  File \"@PROJECT_ROOT@/experiments/P95_reconstruction_property_bottleneck_attribution/src/replay95.py\", line 110, in span\n    out=fn(*args,**kwargs)\n  File \"@PROJECT_ROOT@/repositories/SLICES-v4.0.2/src/slices/tobascco_net.py\", line 706, in get_metric_tensor\n    np.dot(self.lattice_basis, self.eon_projection), self.lattice_basis.T\nTypeError: unsupported operand type(s) for *: 'NoneType' and 'float'\n",
+  "worker_log": "@PROJECT_ROOT@/experiments/P95_reconstruction_property_bottleneck_attribution/replay/BOTH_FAIL_06/BASE/repeat_1/worker_logs/0160.log",
+  "python_cpu_s": 0.14633039599999975,
+  "worker_wall_s": 0.1632037260569632
+}

@@ -1,0 +1,23 @@
+{
+  "version": "MatterSim-v1.0.0",
+  "device": "cuda:0",
+  "source_path": "@EARLY_EXPERIMENTS_ROOT@/20261121_compute-1_mattersim_p13/models/mattersim_5m/mattersim-v1.0.0-5M.pth",
+  "weight_sha256": "e3df9fa708725e3d453140646c7d1838324b347a3d1214cf1440522146f872b5",
+  "parameters": 4548930,
+  "args": {
+    "num_blocks": 4,
+    "units": 256,
+    "max_l": 4,
+    "max_n": 4,
+    "cutoff": 5.0,
+    "max_z": 94,
+    "threebody_cutoff": 4.0
+  },
+  "precision": "float32",
+  "tf32": false,
+  "missing_keys": [
+    "sbf.coef"
+  ],
+  "unexpected_keys": [],
+  "model_load_s": 6.115745816845447
+}

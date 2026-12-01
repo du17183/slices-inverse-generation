@@ -1,0 +1,118 @@
+{
+  "card": {
+    "index": 1,
+    "uuid": "GPU-REDACTED",
+    "name": "NVIDIA H20",
+    "used_mib": 0,
+    "util_pct": 0
+  },
+  "started": 1795427386.794944,
+  "ended": 1795427394.6568587,
+  "held_s": 7.86191463470459,
+  "gpu_hours": 0.0021838651763068304,
+  "status": "STOP",
+  "subprocesses": [],
+  "exit_snapshot": {
+    "time": 1795427394.85085,
+    "cards": [
+      {
+        "index": 0,
+        "uuid": "GPU-REDACTED",
+        "name": "NVIDIA H20",
+        "used_mib": 5903,
+        "util_pct": 0
+      },
+      {
+        "index": 1,
+        "uuid": "GPU-REDACTED",
+        "name": "NVIDIA H20",
+        "used_mib": 0,
+        "util_pct": 0
+      },
+      {
+        "index": 2,
+        "uuid": "GPU-REDACTED",
+        "name": "NVIDIA H20",
+        "used_mib": 86249,
+        "util_pct": 100
+      },
+      {
+        "index": 3,
+        "uuid": "GPU-REDACTED",
+        "name": "NVIDIA H20",
+        "used_mib": 1919,
+        "util_pct": 37
+      },
+      {
+        "index": 4,
+        "uuid": "GPU-REDACTED",
+        "name": "NVIDIA H20",
+        "used_mib": 1897,
+        "util_pct": 37
+      },
+      {
+        "index": 5,
+        "uuid": "GPU-REDACTED",
+        "name": "NVIDIA H20",
+        "used_mib": 80761,
+        "util_pct": 100
+      },
+      {
+        "index": 6,
+        "uuid": "GPU-REDACTED",
+        "name": "NVIDIA H20",
+        "used_mib": 80701,
+        "util_pct": 100
+      },
+      {
+        "index": 7,
+        "uuid": "GPU-REDACTED",
+        "name": "NVIDIA H20",
+        "used_mib": 83703,
+        "util_pct": 100
+      }
+    ],
+    "processes": [
+      {
+        "uuid": "GPU-REDACTED",
+        "pid": 34559,
+        "used_mib": 5896
+      },
+      {
+        "uuid": "GPU-REDACTED",
+        "pid": 3138121,
+        "used_mib": 5082
+      },
+      {
+        "uuid": "GPU-REDACTED",
+        "pid": 3115282,
+        "used_mib": 81150
+      },
+      {
+        "uuid": "GPU-REDACTED",
+        "pid": 1006300,
+        "used_mib": 1912
+      },
+      {
+        "uuid": "GPU-REDACTED",
+        "pid": 1006299,
+        "used_mib": 1890
+      },
+      {
+        "uuid": "GPU-REDACTED",
+        "pid": 3115284,
+        "used_mib": 80750
+      },
+      {
+        "uuid": "GPU-REDACTED",
+        "pid": 3115285,
+        "used_mib": 80690
+      },
+      {
+        "uuid": "GPU-REDACTED",
+        "pid": 3115286,
+        "used_mib": 83692
+      }
+    ]
+  }
+}

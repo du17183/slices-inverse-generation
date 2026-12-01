@@ -1,0 +1,23 @@
+{
+  "passed": true,
+  "request_count": 8,
+  "device": "cpu",
+  "real_uuid": null,
+  "architectures": {
+    "F0": {
+      "source": "experiments/P27_pretrain_transfer/runs/42/pretrain/model.pt",
+      "weight_sha": "6d2a6b047bb112470af0f5d0c5395d3df7f7dd9fc3403b1d7d0fb0d6f467ed28",
+      "label_free": true
+    },
+    "F1_a1": {
+      "source": "experiments/P27_pretrain_transfer/runs/42/pretrain/model.pt",
+      "weight_sha": "6d2a6b047bb112470af0f5d0c5395d3df7f7dd9fc3403b1d7d0fb0d6f467ed28",
+      "label_free": true
+    }
+  },
+  "discriminator_sha": "7cb0a3eb09dc818ee8c7057d93479e36219a40a03b82adac3a0755c3fd537a10",
+  "wall_s": 24.556176976300776,
+  "reported_sampling_seed": 28112042,
+  "alpha0_exact_cache_reference": true,
+  "method": "bias-only P27 model plus calibrated time-conditioned Gaussian event ratio"
+}

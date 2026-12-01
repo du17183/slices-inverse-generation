@@ -1,0 +1,37 @@
+{
+  "status": "STOP",
+  "bsp": "STOP-BSP",
+  "pcf": "STOP-PCF（当前不放行）",
+  "recommendation": "归档当前 BSP 生成路线，保留已验证的 K=2 MTP 为强对照",
+  "gates": {
+    "main_replicated": true,
+    "p0_not_negative": true,
+    "strict_point_guard": true,
+    "homogeneous_label_contrast": false,
+    "clear_label_loss": true,
+    "clear_strong_comparator_loss": false,
+    "noninferiority": {
+      "ALIGNN": false,
+      "P0": true,
+      "Strict": false
+    },
+    "training_time_both_costs_lower_20pct": true,
+    "go_bsp": false,
+    "go_efficiency": false,
+    "pcf_scope": false
+  },
+  "step": 500,
+  "selected_steps": {
+    "MLE": 1000,
+    "K2": 1000,
+    "BSP": 500,
+    "BSP-Shuffled": 250
+  },
+  "new_main_requests": 3000,
+  "actual_dev_requests": 1700,
+  "actual_test_requests": 3500,
+  "event_cost_ratio": 0.5313284662310963,
+  "holding_cost_ratio": 0.5620457462652568,
+  "gpu_hours": 0.3650590247578091,
+  "same_step_mechanism_pair": "Matched-Shuffled"
+}

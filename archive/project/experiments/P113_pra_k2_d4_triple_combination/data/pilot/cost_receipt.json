@@ -1,0 +1,78 @@
+{
+  "lease": {
+    "stage": "pilot",
+    "status": "PASS",
+    "returncode": 0,
+    "reason": null,
+    "seconds": 195.18246987089515,
+    "gpu_h": 0.05421735274191532,
+    "card": {
+      "index": 1,
+      "uuid": "GPU-REDACTED",
+      "name": "NVIDIA H20",
+      "used_mib": 4,
+      "free_mib": 97619,
+      "utilization": 0
+    },
+    "device_released": true,
+    "pre": [
+      {
+        "uuid": "GPU-REDACTED",
+        "pid": 2045021,
+        "mib": 322
+      },
+      {
+        "uuid": "GPU-REDACTED",
+        "pid": 2514654,
+        "mib": 322
+      },
+      {
+        "uuid": "GPU-REDACTED",
+        "pid": 3366759,
+        "mib": 90232
+      },
+      {
+        "uuid": "GPU-REDACTED",
+        "pid": 3366760,
+        "mib": 87338
+      }
+    ],
+    "after": [
+      {
+        "uuid": "GPU-REDACTED",
+        "pid": 2045021,
+        "mib": 322
+      },
+      {
+        "uuid": "GPU-REDACTED",
+        "pid": 2514654,
+        "mib": 322
+      },
+      {
+        "uuid": "GPU-REDACTED",
+        "pid": 3366759,
+        "mib": 96450
+      },
+      {
+        "uuid": "GPU-REDACTED",
+        "pid": 3366760,
+        "mib": 87290
+      }
+    ],
+    "begin": "2026-11-30T13:52:59.816479+00:00",
+    "end": "2026-11-30T13:56:14.998976+00:00",
+    "cmd": [
+      "src/generate113.py",
+      "pilot"
+    ]
+  },
+  "cpu_stage_seconds": {
+    "p0": 68.48399431910366,
+    "alignn": 86.14860753994435,
+    "p96": 258.4480424961075,
+    "metrics": 23.074437651783228
+  },
+  "evaluator_parallel_critical_path_estimate_s": 367.6710876878351,
+  "total_gpu_service_s": 125.74303153343499,
+  "cpu_cost_attribution": "Amortized equally per submitted raw request. End-to-end model latency measured as aggregate pipeline estimate."
+}

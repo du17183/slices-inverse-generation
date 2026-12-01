@@ -1,0 +1,15 @@
+{
+  "manifest_sha256": "2e330bf90597b4a4057d9b4bd24164ee10655574d674deb9b99089264716fe5a",
+  "train_sha256": "e6f32d6e900c2895e92f205cc818d2e56622ee48e41a210e805d981955006a77",
+  "validation_sha256": "e232bec03542f5714547d9aac4c1efd2d0954ff269cdd30f9f61a5db06cef880",
+  "test_sha256": "8f983b8e358fb86d116a26be897e5a8c1299ae92927dc44af75d54f1aa75c502",
+  "folds": {
+    "train": 1903,
+    "val": 238,
+    "test": 238
+  },
+  "condition_order": [
+    "formation_energy_per_atom",
+    "band_gap"
+  ]
+}

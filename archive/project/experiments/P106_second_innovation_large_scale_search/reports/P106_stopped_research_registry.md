@@ -1,0 +1,17 @@
+# P106 历史路线停止登记
+
+【已直接核查】旧裁决按原适用范围保留。【由数据推断】右栏是重开所需证据；宽区间表示不确定，不能用来排除整个技术家族。
+
+| 路线与旧来源 | 已检验的假设和停止理由 | 未排除与重开条件 | 重复研究 |
+|---|---|---|---|
+| [P83 等预算 K2](../../P83_k2_equal_budget_independent_validation/reports/P83_final_decision.md)、[P87](../../P87_positive_transformer_candidate_replication/reports/P87_final_decision.md)、[P89](../../P89_fixedcoverage_multiseed_validation/reports/P89_final_decision.md) | 标准 K2 的等时联合增量未确认。FixedCoverage 未超同类型随机。AdaMTP 未胜强 K2 | K2 保留为强基线；只有独立于未来 token 监督的优化目标及同算力对照能重开 | 改 Head 数、MTP 跨度、熵选位或覆盖 |
+| [P85–92 汇总](../../P92_structured_transformer_architecture/reports/P92_final_decision.md)、[P90](../../P90_beyond_mtp_transformer_component_search/reports/P90_final_decision.md)、[P91](../../P91_moe_attention_architecture_research/reports/P91_final_decision.md) | SATFormer、MegaEMA、DenseExperts、SwitchMass、FIRE、CoPE、SandwichLN 等没有达到独立自由生成门 | 仅对真实 415 上下文的已知瓶颈，在相同参数/FLOPs 和端到端成本下检验新理论 | 扩专家、注意力头或门，选择性复跑单 Seed 胜者 |
+| [P93](../../P93_pra_k2_synergy_validation/reports/P93_final_decision.md)、[P98](../../P98_pra_algorithmic_novelty_audit/reports/P98_final_decision.md)、[P99](../../P99_legal_endpoint_probability_calibration/reports/P99_final_decision.md)、[P101](../../P101_niam_free_generation_validation/reports/P101_final_decision.md) | 指针和 K2 协同不稳。RCRQ/ICRA/NIAM 未确立独立机制。P99 缺完整融合和词表 logits | PRA 保留 L2 任务适配；完整干预证据可核查归因，自身不构成新算法 | 改节点记忆、Q/K、门及质量融合权重 |
+| [P103](../../P103_equivalence_rollout_transformer/reports/P103_final_decision.md)、[P104](../../P104_equivalence_aware_transformer_pilot/reports/P104_final_decision.md)、[P105](../../P105_equivalence_class_marginal_likelihood/reports/P105_final_decision.md) | 等价视图似然改善与自由生成脱钩。有限 ECML 与 P63 EML 目标重叠。真实全 E2 提议覆盖未认证 | 支持证明、可承担方差、中间几何身份和端点增量要同时出现 | 增视图、换一致性权重、重复同一有限 logsumexp |
+| P31、P32、P34、P37，见 [历史逐轮](P106_historical_experiment_matrix.csv) | DPO、MRT、GRPO、约束蒸馏未建立可靠自由生成增益；代理/合法奖励易选中易重构样本 | 需要盲化分组、可信独立标签、真实几何未知的三态处理 | 同一代理换损失、按历史成功取样做闭环 |
+| [P33](../../P33_exact_speculative_decoding/reports/P33_decision.md)、[P58](../../P58_adaptive_compute_allocation/reports/P58_decision.md)、[P69](../../P69_constraint_aware_diverse_decoding/reports/P69_cpu_gate_decision.md)、P39 | Token 加速或固定候选池调度未通过端到端门，排序依成本口径变化 | 新的等输出、同强引擎 CPU/GPU 联合合同下证伪低等待调度 | 加宽 beam、同前缀多分支、由 Token/s 推导合格结构/s |
+| [P73](../../P73_c2_failure_mechanism_audit/reports/P73_final_decision.md)、[P96](../../P96_component_aware_backend_repair/reports/P96_final_decision.md)、[P102](../../P102_periodic_graph_identifiability_transformer/reports/P102_final_decision.md) | FFAD 上界小；裸周期图不能确定分量相对平移；假结构标签无独立支撑 | 独立几何约束定义不同课题；P96 后端保留参数族、已验证 CIF 和失败状态 | 搬动周期秩、连通和格指数阈值，将参数族硬标为模型坏样本 |
+| [P76](../../P76_bidirectional_structure_property_mattergpt/reports/P76_A_admission_decision.md)、[P77](../../P77_finetuning_capability_retention/reports/P77_final_decision.md)、[P78](../../P78_independent_early_stopping_validation/reports/P78_final_decision.md)、[P97](../../P97_multitarget_pra_k2_validation/reports/P97_final_decision.md) | BSP/PCF、跨目标 PRA-K2 和更强条件控制未确认；独立物理评价不闭合 | 已测形成能代理响应可保留，真值与跨组成条件重叠是新课题 | 改属性 Head、双向损失格点、用同一代理训练与终评 |
+| [P81](../../P81_supervised_data_scaling/reports/P81_final_decision.md)、[P82](../../P82_large_scale_conditional_control_replication/reports/P82_final_decision.md) | 单 Seed 大数据正信号未在三 Seed、等 Token/等时重复 | 严格区分结构覆盖与曝光，独立分折后比较更多数据/更好数据 | 仅扩数据量、更换训练 Seed、汇总历史请求当独立训练 |
+
+P23 的同名阶段身份与 P84 的独立原始证据未闭合。C2 全局覆盖预算也有 PGCD/M1-Reserve 先例，需要与 PICARD 及声明规则逐项比对，见 [P15 原裁决](../../../p15_20261122/reports/P15_decision.md)。

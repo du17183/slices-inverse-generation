@@ -1,0 +1,8 @@
+# P34 statistics and interpretation
+
+Supplement compiled after the MAP pilot and before the GRPO updates. It documents the committed design fields and the descriptive comparisons. The frozen initial protocol and thresholds are in design.json.
+MAP-Elites has three independent conditioning pools with one model seed. Pool-level paired percentiles retain the shared warm candidates and avoid treating the overlapping structure pairs as independent. A downstream valid-structure fraction below Fresh C2 by more than 5 points fails the guard. A successful mutation arm also requires more true independent structures than Fresh, more cells and larger mean geometric distance than the strongest portfolio selectors. Candidate budget counts all declined, duplicate and successful requests. The secondary actual model-token-slot and wall-clock estimands use the common minimum per pool and complete batches only.
+
+For GRPO, connected components of matched structures across paired requests form the bootstrap unit. Each arm emits 100 requests per C0/C2 at the locked property and system assignment. A single-seed effect can at most support independent confirmation. The pilot success screen requires at least one decoder to beat both MLE and RFT by 5 or more points in reasonable unique structures with a positive lower 95% bound, at most 5 points of absolute loss under the other decoder, at least 90% of the baseline geometrical distance, and at most 5 points of proxy hit loss. Keep structure plausibility and property estimation separate.
+
+When a tracked gate fails preserve the failed trajectory and existing checkpoints. Remaining already-authorized independent stages may proceed.

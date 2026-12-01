@@ -1,0 +1,82 @@
+{
+  "git": {
+    "mamba": {
+      "repo": "https://github.com/state-spaces/mamba",
+      "requested_ref": "main",
+      "date": "2026-11-25",
+      "files": {},
+      "status": "HTTP Error 403: rate limit exceeded"
+    },
+    "hymba": {
+      "repo": "https://github.com/NVlabs/hymba",
+      "requested_ref": "HEAD",
+      "date": "2026-11-25",
+      "files": {},
+      "status": "HTTP Error 403: rate limit exceeded"
+    },
+    "jamba": {
+      "repo": "https://github.com/huggingface/transformers",
+      "requested_ref": "v4.57.1",
+      "date": "2026-11-25",
+      "files": {},
+      "status": "HTTP Error 403: rate limit exceeded"
+    },
+    "graphormer": {
+      "repo": "https://github.com/microsoft/Graphormer",
+      "requested_ref": "HEAD",
+      "date": "2026-11-25",
+      "files": {},
+      "status": "HTTP Error 403: rate limit exceeded"
+    },
+    "maskgae": {
+      "repo": "https://github.com/EdisonLeeeee/MaskGAE",
+      "requested_ref": "HEAD",
+      "date": "2026-11-25",
+      "files": {},
+      "status": "HTTP Error 403: rate limit exceeded"
+    },
+    "matformer": {
+      "repo": "https://github.com/YKQ98/Matformer",
+      "requested_ref": "HEAD",
+      "date": "2026-11-25",
+      "files": {},
+      "status": "HTTP Error 403: rate limit exceeded"
+    },
+    "llamppl": {
+      "repo": "https://github.com/probcomp/hfppl",
+      "requested_ref": "HEAD",
+      "date": "2026-11-25",
+      "files": {},
+      "status": "HTTP Error 403: rate limit exceeded"
+    },
+    "faenet": {
+      "repo": "https://github.com/vict0rsch/faenet",
+      "requested_ref": "HEAD",
+      "date": "2026-11-25",
+      "files": {},
+      "status": "HTTP Error 403: rate limit exceeded"
+    }
+  },
+  "hub": [
+    {
+      "repo": "state-spaces/mamba-130m",
+      "http": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1007)>"
+    },
+    {
+      "repo": "state-spaces/mamba2-130m",
+      "http": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1007)>"
+    },
+    {
+      "repo": "state-spaces/mamba3-siso-893m",
+      "http": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1007)>"
+    },
+    {
+      "repo": "nvidia/Hymba-1.5B-Base",
+      "http": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1007)>"
+    },
+    {
+      "repo": "ai21labs/Jamba-v0.1",
+      "http": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1007)>"
+    }
+  ]
+}

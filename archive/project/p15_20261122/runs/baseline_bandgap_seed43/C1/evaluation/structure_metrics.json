@@ -1,0 +1,23 @@
+{
+  "requests": 20,
+  "eos": 20,
+  "valid_pad_envelopes": 20,
+  "syntax": 11,
+  "parse": 9,
+  "native_graph": 9,
+  "decode_scheduled": 20,
+  "reconstruct": 8,
+  "reasonable": 8,
+  "confirmed_relax": 6,
+  "unique": 8,
+  "novel_unique": 8,
+  "element_set_Jaccard_distance": 0.9288265306122447,
+  "failure_status": {
+    "SYNTAX_FAIL": 9,
+    "FULL_ENDPOINT": 8,
+    "PARSER_FAIL": 2,
+    "RECONSTRUCTION_FAIL": 1
+  },
+  "decode_seconds_sum": 39.27815647935495,
+  "reasonable_per_sum_seconds_min": 12.22053281070596
+}

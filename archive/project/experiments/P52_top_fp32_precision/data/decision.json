@@ -1,0 +1,27 @@
+{
+  "verdict": "C · STOP",
+  "reason": "预注册首现排序学习门未过。保留生成和分 Seed 证据，关闭当前精度修复路线。",
+  "gates": {
+    "ranking": false,
+    "C0": false,
+    "C2": false,
+    "C2_K2": false,
+    "novel_K2_C0": false,
+    "train_match_K2_C0": false,
+    "geometry_K2_C0": true,
+    "novel_K2_C2": false,
+    "train_match_K2_C2": false,
+    "geometry_K2_C2": true,
+    "C2_W3": false,
+    "novel_W3_C0": false,
+    "train_match_W3_C0": false,
+    "geometry_W3_C0": true,
+    "novel_W3_C2": false,
+    "train_match_W3_C2": false,
+    "geometry_W3_C2": true,
+    "proxy_C0": false,
+    "coverage_C0": true,
+    "proxy_C2": false,
+    "coverage_C2": true
+  }
+}

@@ -1,0 +1,213 @@
+{
+  "verified_host": "compute-1",
+  "execution": {
+    "cpu_only": true,
+    "gpu_device_access": false,
+    "new_model_sampling": false,
+    "training": false,
+    "reconstruction": false,
+    "dft": false,
+    "native_strict_numpy_seed": 2601121
+  },
+  "upstream": {
+    "worktree": "@DIAGNOSTIC_ROOT@/upstream",
+    "head": "94ef8e079b69c37138159805e3c701b8df87a5d7",
+    "status_short": "",
+    "tag": "v4.0.2"
+  },
+  "historical_frozen_verification": "audit/hash_verification.json",
+  "inputs": [
+    {
+      "role": "request_attachment",
+      "path": "@ATTACHMENTS@/fae00d74-d632-44a9-92b2-2b7a5854d3cc/已粘贴的文本.txt",
+      "bytes": 15467,
+      "sha256": "9fcc1f07a71ab4d0f9590773ff42ad8aca82585a115eb786caacc6756b1168e2"
+    },
+    {
+      "role": "p0_entry",
+      "path": "@EARLY_EXPERIMENTS_ROOT@/20261120_compute-1_pgcd_amfr_p0/README.md",
+      "bytes": 1310,
+      "sha256": "d56994a3a9cb0ffb8d76cad154a5f56e1f73399b9f673c143fa746224d6135c8"
+    },
+    {
+      "role": "p1_entry",
+      "path": "@EARLY_EXPERIMENTS_ROOT@/20261121_compute-1_pgcd_p1/README.md",
+      "bytes": 1015,
+      "sha256": "a4dc31172cf5b34dfe1f1103b6ad45690f6da85272440b646b4b918b4f469478"
+    },
+    {
+      "role": "p1_m1_audit",
+      "path": "@EARLY_EXPERIMENTS_ROOT@/20261121_compute-1_pgcd_p1/reports/M1_Reserve_Source_Audit.md",
+      "bytes": 3547,
+      "sha256": "82e583e53a7321c355220440b3a8d8e0bac7ed5fc27d271af1e00ccf808c3571"
+    },
+    {
+      "role": "p1_real_strict_receipts",
+      "path": "@EARLY_EXPERIMENTS_ROOT@/20261121_compute-1_pgcd_p1/pgcd/results/prefix_rows.jsonl",
+      "bytes": 542077,
+      "sha256": "6b74381eae8d46114f5d6ca5ccea1e18c7f3aae87940f4d08913f7699ffe742b"
+    },
+    {
+      "role": "p1_b1_to_b3_grammar",
+      "path": "@EARLY_EXPERIMENTS_ROOT@/20261121_compute-1_pgcd_p1/pgcd/src/prefix_graph_state.py",
+      "bytes": 7217,
+      "sha256": "b1db5940eccf8567fd05d958996007b7270536e6153a7a1a110efba2fcebc635"
+    },
+    {
+      "role": "p2_decision",
+      "path": "@EARLY_EXPERIMENTS_ROOT@/20261121_compute-1_pgcd_p2/PGCD_P2_GO_STOP.md",
+      "bytes": 1405,
+      "sha256": "9f15d7a2e8f9a2d3621098663096fb030085fa52f54fe364d8a3f48ee6e0aa75"
+    },
+    {
+      "role": "p2_shared_endpoint",
+      "path": "@EARLY_EXPERIMENTS_ROOT@/20261121_compute-1_pgcd_p2/src/common_policy.py",
+      "bytes": 3714,
+      "sha256": "f0dc7c80f620e40d12231a16f507989421f44454065398a5300cb393b4d1a6f3"
+    },
+    {
+      "role": "p2_fixture_generator",
+      "path": "@EARLY_EXPERIMENTS_ROOT@/20261121_compute-1_pgcd_p2/src/test_common_policy.py",
+      "bytes": 13005,
+      "sha256": "73bd93ce8cb899bd1a627a6e1a1936f978c350e6cd01ec4f6963cf1c0691eab2"
+    },
+    {
+      "role": "p2_fixture_reference",
+      "path": "@EARLY_EXPERIMENTS_ROOT@/20261121_compute-1_pgcd_p2/results/prefix_cases.jsonl",
+      "bytes": 98928,
+      "sha256": "6aa2f4614327f117504a833078c52d3bc7689942d5bbb2a23a4d605f129c0e0c"
+    },
+    {
+      "role": "p2_13_archive_receipts",
+      "path": "@EARLY_EXPERIMENTS_ROOT@/20261121_compute-1_pgcd_p2/results/archive_cases.jsonl",
+      "bytes": 9474,
+      "sha256": "c34ae2f26ec4bbc4ea09c95de5939ef296b6b145a2447feefefc6986ed87a86b"
+    },
+    {
+      "role": "p2_common_protocol",
+      "path": "@EARLY_EXPERIMENTS_ROOT@/20261121_compute-1_pgcd_p2/M1_PGCD_Fair_Comparison_Protocol.md",
+      "bytes": 7242,
+      "sha256": "ecd8374ec827f3839d9807ce2cb52406a10ffa7b8a61ef0adf64a44622b03065"
+    },
+    {
+      "role": "p3_entry",
+      "path": "@EARLY_EXPERIMENTS_ROOT@/20261121_compute-1_pgcd_p3/README.md",
+      "bytes": 1074,
+      "sha256": "05ec7fea2c2a02eaa760905a4c9446dfcb6b55299b7242d067bc3604a502eb08"
+    },
+    {
+      "role": "p3_rank_fixtures",
+      "path": "@EARLY_EXPERIMENTS_ROOT@/20261121_compute-1_pgcd_p3/audit/rank_gate.json",
+      "bytes": 21251,
+      "sha256": "8c2ff80d3140133f2134be6fd2c9f9b6e67fc0ee0c0f6e77c11487f875391f95"
+    },
+    {
+      "role": "p3_rank0_original",
+      "path": "@EARLY_EXPERIMENTS_ROOT@/20261121_compute-1_pgcd_p3/audit/production_horizon_counterexample.json",
+      "bytes": 2098,
+      "sha256": "4082d02ce4f379845d1d5a7d95d85f3868582409d1bce4531e8d7fc365dd5d3e"
+    },
+    {
+      "role": "p4_entry",
+      "path": "@EARLY_EXPERIMENTS_ROOT@/20261121_compute-1_pgcd_p4/README.md",
+      "bytes": 1041,
+      "sha256": "11c0f7767d3fd891c999f99591f9b21927a8835f020b612d72bd273654c902b2"
+    },
+    {
+      "role": "p4_design",
+      "path": "@EARLY_EXPERIMENTS_ROOT@/20261121_compute-1_pgcd_p4/reports/P4_Algorithm_Design.md",
+      "bytes": 1686,
+      "sha256": "00c4b8576e4ad412d1579fc1402348f780350188d671933336950dac6da6b59e"
+    },
+    {
+      "role": "p4_decision",
+      "path": "@EARLY_EXPERIMENTS_ROOT@/20261121_compute-1_pgcd_p4/reports/P4_GO_STOP_Decision.md",
+      "bytes": 1497,
+      "sha256": "2aeb527300fcd0004e34255872f8973ec3a474376153990cd1aeff1e3fed6818"
+    },
+    {
+      "role": "v402_train",
+      "path": "@DIAGNOSTIC_ROOT@/upstream/MatterGPT/0_dataset/train_data.csv",
+      "bytes": 819701,
+      "sha256": "0ed5d240e466f2de3bb988b5c63dd34cf7aa6830e9aed40f713fc4e02134dd23"
+    },
+    {
+      "role": "v402_val",
+      "path": "@DIAGNOSTIC_ROOT@/upstream/MatterGPT/0_dataset/val_data.csv",
+      "bytes": 210048,
+      "sha256": "c919bde5283ab0e0c8197fcb731c84d749dc10181de48a37d9d20bc4b75496bc"
+    },
+    {
+      "role": "official_example",
+      "path": "@DIAGNOSTIC_ROOT@/upstream/MatterGPT/1_train_generate/test_slices.py",
+      "bytes": 637,
+      "sha256": "8aa17c91e2afdfa3008bc0493e245102db46c2f01bf242d51f87ca6d9bc6a9ba"
+    },
+    {
+      "role": "official_vocab",
+      "path": "@DIAGNOSTIC_ROOT@/upstream/MatterGPT/1_train_generate/model/eform_bandgap_vocab.json",
+      "bytes": 5672,
+      "sha256": "a01c4b8c2ed84f92291fd7e23195e0113f66b1a62ba9f56b8f7c12921c65b357"
+    },
+    {
+      "role": "official_training_tokenizer",
+      "path": "@DIAGNOSTIC_ROOT@/upstream/MatterGPT/1_train_generate/dataset.py",
+      "bytes": 3262,
+      "sha256": "33f745fd176c33846ed81b6608ae2c2d2022e832afb373c0f8f146e5bcce5567"
+    },
+    {
+      "role": "official_header_encoding",
+      "path": "@DIAGNOSTIC_ROOT@/upstream/MatterGPT/1_train_generate/utils_wyckoff.py",
+      "bytes": 38647,
+      "sha256": "7ddb229e9a006aacd0ce4641d8f2bfb53500da0c8a587f788bf76cedf0b62c4a"
+    },
+    {
+      "role": "native_endpoint",
+      "path": "@DIAGNOSTIC_ROOT@/upstream/src/slices/core.py",
+      "bytes": 102916,
+      "sha256": "62355c448989d174af7075ce867aadeeb4089edd0395597946b1831c67a52cd3"
+    },
+    {
+      "role": "native_graph_net",
+      "path": "@DIAGNOSTIC_ROOT@/upstream/src/slices/tobascco_net.py",
+      "bytes": 38831,
+      "sha256": "627f686e780a95dba00840ef01b93ffdde6b88e6c9ae5182031293e30c479c91"
+    },
+    {
+      "role": "legacy_m1_reserve",
+      "path": "@DIAGNOSTIC_ROOT@/p16_20261120/src/reserve_prefix.py",
+      "bytes": 1682,
+      "sha256": "78e69d88bb6c260d092d598561821e0eb41d1fb9468b497a232b3610455d144d"
+    },
+    {
+      "role": "legacy_m1_prefix",
+      "path": "@DIAGNOSTIC_ROOT@/p15_20261120/src/experimental/prefix_state_machine.py",
+      "bytes": 5267,
+      "sha256": "a37d564dd616ea29c1bec0335b6f1c67c96b7b4a9fecfe7a6f39b54f2fba8a0f"
+    },
+    {
+      "role": "archived_p16_samples",
+      "path": "@DIAGNOSTIC_ROOT@/p16_20261120/results/p16/B_samples/samples.csv",
+      "bytes": 9824408,
+      "sha256": "e9151be855fab145f760ed1c37e5409422a62243676e9f4fbdf7147067f7e2e5"
+    },
+    {
+      "role": "archived_p16_progress",
+      "path": "@DIAGNOSTIC_ROOT@/p16_20261120/results/p16/B_samples/sample_progress.jsonl",
+      "bytes": 11040189,
+      "sha256": "e5a2c63a1bd5af5afb3d2acff3350f6efb5e52dd312a7b7680886b857c7bbf07"
+    },
+    {
+      "role": "archived_raw_samples",
+      "path": "@DIAGNOSTIC_ROOT@/results/baseline/generated_candidates.jsonl",
+      "bytes": 3295203,
+      "sha256": "86f148f9a425264e09f9e3d116f783b89ba81353df55a103d2a4b4c5851e03b7"
+    },
+    {
+      "role": "p5_config",
+      "path": "@EARLY_EXPERIMENTS_ROOT@/20261121_compute-1_pgcd_p5/rapg/configs/analysis_contract.json",
+      "bytes": 1224,
+      "sha256": "89832228e729b68a45fd2f275eb4701f00f41c62873c9604667950ac3480a252"
+    }
+  ]
+}

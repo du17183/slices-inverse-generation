@@ -1,0 +1,55 @@
+{
+  "raw": {
+    "n": 1000,
+    "counts": {
+      "evaluated_common_grammar_proposals": 67616,
+      "both": 0,
+      "m1_only": 0,
+      "rapg_only": 5639,
+      "m1_not_rejecting_local": 67616,
+      "m1_viable_stream_proposals": 67616,
+      "rapg_only_while_m1_alive": 5639,
+      "grammar_first_rejected_sequences": 846,
+      "any_m1_mask": 0,
+      "any_rapg_mask": 149,
+      "first_RAPG_beyond_M1_sequences": 149
+    },
+    "first_only_rapg_reasons": {
+      "INDEX_COVERAGE": 149
+    }
+  },
+  "Base": {
+    "n": 1000,
+    "counts": {
+      "evaluated_common_grammar_proposals": 198879,
+      "both": 53,
+      "m1_only": 0,
+      "rapg_only": 11,
+      "m1_not_rejecting_local": 198826,
+      "m1_viable_stream_proposals": 198815,
+      "rapg_only_while_m1_alive": 0,
+      "grammar_first_rejected_sequences": 0,
+      "any_m1_mask": 31,
+      "any_rapg_mask": 31,
+      "first_RAPG_beyond_M1_sequences": 0
+    },
+    "first_only_rapg_reasons": {}
+  },
+  "Reserve": {
+    "n": 1000,
+    "counts": {
+      "evaluated_common_grammar_proposals": 198879,
+      "both": 0,
+      "m1_only": 0,
+      "rapg_only": 0,
+      "m1_not_rejecting_local": 198879,
+      "m1_viable_stream_proposals": 198879,
+      "rapg_only_while_m1_alive": 0,
+      "grammar_first_rejected_sequences": 0,
+      "any_m1_mask": 0,
+      "any_rapg_mask": 0,
+      "first_RAPG_beyond_M1_sequences": 0
+    },
+    "first_only_rapg_reasons": {}
+  }
+}

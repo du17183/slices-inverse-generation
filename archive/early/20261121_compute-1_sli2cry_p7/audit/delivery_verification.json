@@ -1,0 +1,30 @@
+{
+  "source_ast": "PASS",
+  "relative_links": "PASS",
+  "p6_preserved_sha256": 91,
+  "gpu_access": false,
+  "root_repeats_with_identical_trajectories": 15,
+  "trace_files": 21,
+  "gradient_check_rows": 80,
+  "cohort_disjoint_by_reduced_composition": true,
+  "arms": {
+    "validation": {
+      "rows": 144,
+      "fallback_exact_terminal": 6,
+      "absolute_guard_failures_B5": 1
+    },
+    "paired_48": {
+      "rows": 288,
+      "fallback_exact_terminal": 15,
+      "absolute_guard_failures_B5": 5
+    },
+    "independent_hard": {
+      "rows": 240,
+      "fallback_exact_terminal": 27,
+      "absolute_guard_failures_B5": 12
+    }
+  },
+  "frozen_protocol_verified": true,
+  "both_stage12_fresh_cohorts": "PASS",
+  "stop_respected_no_extended_cohort_or_stage3": true
+}

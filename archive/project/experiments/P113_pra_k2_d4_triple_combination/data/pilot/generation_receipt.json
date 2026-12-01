@@ -1,0 +1,180 @@
+{
+  "status": "PASS",
+  "requests": 1024,
+  "tapes": 256,
+  "timings": [
+    {
+      "model": {
+        "training_seed": 9301,
+        "method": "MLE",
+        "path": "@PROJECT_ROOT@/experiments/P93_pra_k2_synergy_validation/runs/9301/training/MLE/step_2000.pt",
+        "sha256": "f3714a035ae043cdc678cd1d0579df5e3428f235eb08acc64dcdc170bb14d191",
+        "step": 2000,
+        "tokens": 9203010,
+        "auxiliary_tokens": 0,
+        "exposures": 64000,
+        "gpu_event_s": 109.85175063705445,
+        "step_wall_s": 116.40852920943871
+      },
+      "requests": 256,
+      "wall_s": 36.74819933064282,
+      "chunks": [
+        {
+          "n": 208,
+          "parity": {
+            "points": 50,
+            "max_abs": 3.814697265625e-06
+          },
+          "sampling_seconds": 26.664678052067757,
+          "token_iterations": 1518,
+          "physical_rows": 28429
+        },
+        {
+          "n": 48,
+          "parity": null,
+          "sampling_seconds": 3.325518869329244,
+          "token_iterations": 339,
+          "physical_rows": 5337
+        }
+      ],
+      "teacher": {
+        "seconds": 0.42987852776423097,
+        "n": 32,
+        "sha256": "395347dbbf449112d339421de620ccf69c6e3b5fe8ccc22f092792cc9b2089ce"
+      },
+      "dense_check_seconds": 0.2215924607589841,
+      "peak_allocated_bytes": 1362699264,
+      "peak_reserved_bytes": 1530920960
+    },
+    {
+      "model": {
+        "training_seed": 9301,
+        "method": "K2",
+        "path": "@PROJECT_ROOT@/experiments/P93_pra_k2_synergy_validation/runs/9301/training/K2/step_2000.pt",
+        "sha256": "93525ac4bc3f22f909c1a7ed14b3e93499d82c7268896c64c194ccdc177b5bfe",
+        "step": 2000,
+        "tokens": 9203010,
+        "auxiliary_tokens": 9139010,
+        "exposures": 64000,
+        "gpu_event_s": 116.77106920242312,
+        "step_wall_s": 123.42842819774523
+      },
+      "requests": 256,
+      "wall_s": 32.46903850417584,
+      "chunks": [
+        {
+          "n": 208,
+          "parity": {
+            "points": 50,
+            "max_abs": 3.814697265625e-06
+          },
+          "sampling_seconds": 24.74392692791298,
+          "token_iterations": 1671,
+          "physical_rows": 28513
+        },
+        {
+          "n": 48,
+          "parity": null,
+          "sampling_seconds": 4.010015701409429,
+          "token_iterations": 476,
+          "physical_rows": 6194
+        }
+      ],
+      "teacher": {
+        "seconds": 0.6260078670457006,
+        "n": 32,
+        "sha256": "ce8076ca651057815f046e9af2c86c96552aab6efb5ef285afb6e3f9745ad49c"
+      },
+      "dense_check_seconds": 0.22117823734879494,
+      "peak_allocated_bytes": 2682381312,
+      "peak_reserved_bytes": 2967470080
+    },
+    {
+      "model": {
+        "training_seed": 9301,
+        "method": "PRA",
+        "path": "@PROJECT_ROOT@/experiments/P93_pra_k2_synergy_validation/runs/9301/training/PRA/step_2000.pt",
+        "sha256": "644721cd2f6084b2e53aed3474131804c552965b371cae4e23008a2b50f8fe08",
+        "step": 2000,
+        "tokens": 9203010,
+        "auxiliary_tokens": 0,
+        "exposures": 64000,
+        "gpu_event_s": 112.29799999999996,
+        "step_wall_s": 118.81990580679849
+      },
+      "requests": 256,
+      "wall_s": 37.053513871040195,
+      "chunks": [
+        {
+          "n": 208,
+          "parity": {
+            "points": 50,
+            "max_abs": 4.291534423828125e-06
+          },
+          "sampling_seconds": 28.74971911078319,
+          "token_iterations": 1413,
+          "physical_rows": 26856
+        },
+        {
+          "n": 48,
+          "parity": null,
+          "sampling_seconds": 4.16480252193287,
+          "token_iterations": 363,
+          "physical_rows": 5367
+        }
+      ],
+      "teacher": {
+        "seconds": 0.5478898109868169,
+        "n": 32,
+        "sha256": "0ea961be6519d0449a552a8ed3dc7dc2e87cdec47e7f9aa8e49fef20df37a41c"
+      },
+      "dense_check_seconds": 0.3822527606971562,
+      "peak_allocated_bytes": 3977273344,
+      "peak_reserved_bytes": 4385144832
+    },
+    {
+      "model": {
+        "training_seed": 9301,
+        "method": "PRA-K2",
+        "path": "@PROJECT_ROOT@/experiments/P93_pra_k2_synergy_validation/runs/9301/training/PRA-K2/step_2000.pt",
+        "sha256": "3c17b16caa0ac80f3149f0f40f0db08996dbff062a9475fbdf600fb069395baa",
+        "step": 2000,
+        "tokens": 9203010,
+        "auxiliary_tokens": 9139010,
+        "exposures": 64000,
+        "gpu_event_s": 118.81921260070791,
+        "step_wall_s": 125.53453385364264
+      },
+      "requests": 256,
+      "wall_s": 39.29370849207044,
+      "chunks": [
+        {
+          "n": 208,
+          "parity": {
+            "points": 50,
+            "max_abs": 4.0531158447265625e-06
+          },
+          "sampling_seconds": 29.44033754710108,
+          "token_iterations": 1674,
+          "physical_rows": 27097
+        },
+        {
+          "n": 48,
+          "parity": null,
+          "sampling_seconds": 4.644032802898437,
+          "token_iterations": 357,
+          "physical_rows": 5193
+        }
+      ],
+      "teacher": {
+        "seconds": 0.7835587160661817,
+        "n": 32,
+        "sha256": "602439fe1d9c77fe62ed867a6444752647b92052fc3c690b6ae401f7ad890529"
+      },
+      "dense_check_seconds": 0.2734927390702069,
+      "peak_allocated_bytes": 5284270592,
+      "peak_reserved_bytes": 5830082560
+    }
+  ],
+  "generated_sha256": "57546c0ad7a7c8a3678dbe0f825705c0f4e8878567bcae37aeb5fb5a0d4f9483"
+}

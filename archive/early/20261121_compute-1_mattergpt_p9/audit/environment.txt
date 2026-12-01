@@ -1,0 +1,16 @@
+2026-11-21T15:47:22+08:00
+compute-1
+180
+               total        used        free      shared  buff/cache   available
+Mem:           1.9Ti       104Gi       239Gi       349Gi       1.5Ti       1.4Ti
+Swap:             0B          0B          0B
+Filesystem               Size  Used Avail Use% Mounted on
+JuiceFS:datasets-livsyn  1.0P   59T  966T   6% @LOCAL_PATH@
+    PID COMMAND         %CPU %MEM
+      1 codex            0.0  0.0
+      2 bash             0.0  0.0
+     12 ps               0.0  0.0
+     13 head             0.0  0.0
+94ef8e079b69c37138159805e3c701b8df87a5d7
+3.10.12
+{'numpy': '2.2.6', 'scipy': '1.15.3', 'scikit-learn': '1.7.2', 'pandas': '2.3.3', 'pymatgen': '2025.6.14', 'matplotlib': '3.10.9', 'spglib': '2.7.0', 'torch': '2.9.0+cu128'}

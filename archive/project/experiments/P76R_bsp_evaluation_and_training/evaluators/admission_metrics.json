@@ -1,0 +1,66 @@
+{
+  "status": "STOP",
+  "eligibility": {
+    "minimum_n": true,
+    "complete_official_identity": true,
+    "inference_coverage": true,
+    "MAE": true,
+    "composition_comparator_ci": true,
+    "events": true,
+    "window_precision": false,
+    "window_recall": true
+  },
+  "same_composition_pass": true,
+  "D1": {
+    "panel": "D1",
+    "method": "ALIGNN",
+    "requested": 320,
+    "finite": 320,
+    "coverage": 1.0,
+    "mae": 0.0909141438465014,
+    "rmse": 0.13446304554050317,
+    "bias": -0.04638764083373696,
+    "r2": 0.9696509872780905,
+    "spearman": 0.9732941727946562,
+    "pearson": 0.9866306937613066,
+    "ridge_mae_minus_method_ci": [
+      0.13204394549482482,
+      0.18417694219130587
+    ]
+  },
+  "window": {
+    "panel": "D1",
+    "method": "ALIGNN",
+    "target": -1.0,
+    "half": 0.35,
+    "n": 320,
+    "tp": 71,
+    "fp": 18,
+    "fn": 14,
+    "tn": 217,
+    "failed": 0,
+    "positive_failed": 0,
+    "precision": 0.797752808988764,
+    "recall": 0.8352941176470589,
+    "false_positive_rate": 0.07659574468085106,
+    "accuracy": 0.9,
+    "boundary_n": 54,
+    "boundary_flip": 21
+  },
+  "D3": {
+    "panel": "D3",
+    "method": "ALIGNN",
+    "min_abs_dy": 0.05,
+    "groups": 60,
+    "pairs": 88,
+    "ranking_accuracy": 0.7666666666666667,
+    "ranking_ci": [
+      0.6610416666666666,
+      0.861111111111111
+    ],
+    "mean_group_kendall": 0.5111111111111111,
+    "mean_group_spearman": 0.5416666666666666,
+    "pair_difference_mae": 0.10923405753467302
+  },
+  "composition_train_n": 1847
+}

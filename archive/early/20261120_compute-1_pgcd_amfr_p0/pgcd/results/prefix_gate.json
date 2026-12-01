@@ -1,0 +1,159 @@
+{
+  "train": {
+    "rows": 1906,
+    "distribution": {
+      "all_rank": {
+        "3": 1906
+      },
+      "all_components": {
+        "1": 1905,
+        "2": 1
+      },
+      "raw_native_valid": {
+        "1": 1906
+      },
+      "canonical_native_valid": {
+        "1": 1906
+      },
+      "strict_rank": {
+        "3": 1906
+      },
+      "strict_components": {
+        "1": 1905,
+        "2": 1
+      },
+      "rank_monoclinic": {
+        "3": 283
+      },
+      "rank_cubic": {
+        "3": 465
+      },
+      "rank_orthorhombic": {
+        "3": 384
+      },
+      "rank_trigonal": {
+        "3": 188
+      },
+      "rank_hexagonal": {
+        "3": 199
+      },
+      "rank_tetragonal": {
+        "3": 299
+      },
+      "rank_triclinic": {
+        "3": 88
+      }
+    },
+    "coverable": 1906,
+    "out_of_vocab": 0,
+    "over_length": 0,
+    "replay": {
+      "1": {
+        "tokens_checked": 272317,
+        "sequences": 1906,
+        "failures": 0
+      },
+      "2": {
+        "tokens_checked": 272317,
+        "sequences": 1906,
+        "failures": 0
+      },
+      "3": {
+        "tokens_checked": 272317,
+        "sequences": 1906,
+        "failures": 0
+      },
+      "4": {
+        "tokens_checked": 272317,
+        "sequences": 1906,
+        "failures": 0
+      },
+      "5": {
+        "tokens_checked": 272317,
+        "sequences": 1906,
+        "failures": 0
+      }
+    }
+  },
+  "val": {
+    "rows": 477,
+    "distribution": {
+      "all_rank": {
+        "3": 477
+      },
+      "all_components": {
+        "1": 477
+      },
+      "raw_native_valid": {
+        "1": 477
+      },
+      "canonical_native_valid": {
+        "1": 477
+      },
+      "strict_rank": {
+        "3": 477
+      },
+      "strict_components": {
+        "1": 477
+      },
+      "rank_orthorhombic": {
+        "3": 93
+      },
+      "rank_cubic": {
+        "3": 118
+      },
+      "rank_hexagonal": {
+        "3": 31
+      },
+      "rank_tetragonal": {
+        "3": 80
+      },
+      "rank_trigonal": {
+        "3": 51
+      },
+      "rank_monoclinic": {
+        "3": 79
+      },
+      "rank_triclinic": {
+        "3": 25
+      }
+    },
+    "coverable": 477,
+    "out_of_vocab": 0,
+    "over_length": 0,
+    "replay": {
+      "1": {
+        "tokens_checked": 69783,
+        "sequences": 477,
+        "failures": 0
+      },
+      "2": {
+        "tokens_checked": 69783,
+        "sequences": 477,
+        "failures": 0
+      },
+      "3": {
+        "tokens_checked": 69783,
+        "sequences": 477,
+        "failures": 0
+      },
+      "4": {
+        "tokens_checked": 69783,
+        "sequences": 477,
+        "failures": 0
+      },
+      "5": {
+        "tokens_checked": 69783,
+        "sequences": 477,
+        "failures": 0
+      }
+    }
+  },
+  "min_train_rank": 3,
+  "train_connected_assumption": false,
+  "checks": {
+    "real_edge_prefix_crosschecks": 12636,
+    "tested_lower_bounds": 34534
+  },
+  "gate": true
+}

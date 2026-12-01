@@ -1,0 +1,12 @@
+{
+  "seed": 2601121,
+  "source": "SLICES v4.0.2 94ef8e079b69c37138159805e3c701b8df87a5d7, frozen folds 1903/238/238",
+  "neighbor_scope": ["econnn", "crystalnn", "brunnernn", "mininn"],
+  "same_input": "pymatgen Structure.from_str(cif); as stored; no relaxation or primitive conversion",
+  "native_checker_sample": "16 per frozen fold, chosen by hash of CIF index before graph construction; evaluate same cases for four methods",
+  "nonvariable_labels": "report statistical non-identifiability; never replace official graph labels silently",
+  "association_secondary": "descriptive mininn sensitivity if variable; preselected by method name regardless of outcome, remains a different target from SLICES rank",
+  "inference": "models train-only; fixed validation selection; one test evaluation; no generator training",
+  "representative_reconstruction": "P3 rank0 witness, P2 rank1/2 CIF graphs, two stored rank3 CIF-linked official controls, first by hash train-fold rank0 per alternative neighbor family with complete nonempty encodable graph and strict native True, if available",
+  "compute": "CPU only, max four graph workers, one reconstruction worker, one thread each"
+}

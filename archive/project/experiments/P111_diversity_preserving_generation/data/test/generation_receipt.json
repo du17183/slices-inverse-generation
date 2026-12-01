@@ -1,0 +1,77 @@
+{
+  "status": "PASS",
+  "requests": 4000,
+  "check": {
+    "reports/P111_Experiment_Protocol.md": "821923c3929419bc2819da95240bcfb12031659744607e222e5830bb690669e2",
+    "reports/P111_Metric_Protocol.md": "ac3a0f0f4319c54681a62d6a4ddea33b74267686e638a3853e06c9e9884efd7f"
+  },
+  "model_sha": "6c63a6ca5ca79043bb4ef16e9a5c6be8849dd4d18016fbe3450fb3cb2057bfa6",
+  "inference_updates": 0,
+  "timings": [
+    {
+      "mode": "greedy",
+      "seed": 0,
+      "requests": 160,
+      "wall_s": 19.100356195122004,
+      "p50_s": 10.325508316978812,
+      "p95_s": 18.188545648707077,
+      "raw_path": "data/test/greedy_0.json",
+      "sha256": "fc6644c5cb992cb9fb990d12caba57523b9bb69e129cf83144af16a894e3c783",
+      "peak_bytes": 831246848,
+      "allocated_prompt_tokens": 3333,
+      "raw_terminal": {
+        "EOS_FINISHED": 159,
+        "TOKEN_LIMIT": 1
+      }
+    },
+    {
+      "mode": "default",
+      "seed": 11101,
+      "requests": 1280,
+      "wall_s": 143.95032274909317,
+      "p50_s": 71.7589923935011,
+      "p95_s": 138.28271042534615,
+      "raw_path": "data/test/default_11101.json",
+      "sha256": "cc43561c9f358a30b2039a11d6ab0a640a93bc4cf9d37b25b6f8155d52a4cbb5",
+      "peak_bytes": 1376506368,
+      "allocated_prompt_tokens": 26664,
+      "raw_terminal": {
+        "EOS_FINISHED": 1278,
+        "TOKEN_LIMIT": 2
+      }
+    },
+    {
+      "mode": "default",
+      "seed": 11102,
+      "requests": 1280,
+      "wall_s": 144.32536777900532,
+      "p50_s": 70.99268384114839,
+      "p95_s": 138.75905387508683,
+      "raw_path": "data/test/default_11102.json",
+      "sha256": "fa38d73091d046e7ef8d76b7e8fedd73718bc5fedacc905a521c56b70f3b61ea",
+      "peak_bytes": 1921765888,
+      "allocated_prompt_tokens": 26664,
+      "raw_terminal": {
+        "EOS_FINISHED": 1279,
+        "TOKEN_LIMIT": 1
+      }
+    },
+    {
+      "mode": "default",
+      "seed": 11103,
+      "requests": 1280,
+      "wall_s": 145.4503413666971,
+      "p50_s": 71.30041970964521,
+      "p95_s": 139.11758087242487,
+      "raw_path": "data/test/default_11103.json",
+      "sha256": "2e2ccfad93f22f7fab7deadf2e822351035ff9feb9b8da2d76a2b68fe591e7d4",
+      "peak_bytes": 1376506368,
+      "allocated_prompt_tokens": 26664,
+      "raw_terminal": {
+        "EOS_FINISHED": 1277,
+        "TOKEN_LIMIT": 3
+      }
+    }
+  ],
+  "clock": "GPU decode and independent prompt prefill; no reconstruction"
+}

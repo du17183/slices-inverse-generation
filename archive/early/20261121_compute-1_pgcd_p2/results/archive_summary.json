@@ -1,0 +1,24 @@
+{
+  "outside_P1_archived_cases": {
+    "Base": 6,
+    "Reserve": 6
+  },
+  "screen": {
+    "out_of_vocab_or_native_reject": 1,
+    "empty_duplicate_or_too_long": 6
+  },
+  "checks": {
+    "prefix_tokens_checked": 11404,
+    "independent_prefix_graph": 3328,
+    "independent_prefix_eos": 3328,
+    "closed_has_no_tokens": 52,
+    "independent_index": 52,
+    "expected_endpoint": 52,
+    "four_arm_terminal_agreement": 13,
+    "archive_target_per_arm": 1,
+    "official_example_strict": 1
+  },
+  "failures": [],
+  "gpu_used": false,
+  "models_called": 0
+}

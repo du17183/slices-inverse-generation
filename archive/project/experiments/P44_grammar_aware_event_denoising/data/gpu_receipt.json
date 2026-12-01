@@ -1,0 +1,157 @@
+{
+  "card": {
+    "index": 1,
+    "uuid": "GPU-REDACTED",
+    "name": "NVIDIA H20",
+    "used_mib": 0,
+    "util_pct": 0
+  },
+  "started": 1795427450.4854493,
+  "ended": 1795428164.7285924,
+  "held_s": 714.243143081665,
+  "prior_conservative_seconds": 7.86191463470459,
+  "gpu_hours": 0.19840087307824028,
+  "conservative_cumulative_gpu_hours": 0.20058473825454712,
+  "status": "PASS",
+  "subprocesses": [
+    {
+      "script": "train44",
+      "arm": "M0",
+      "wall_s": 197.30554342269897,
+      "log": "logs/train44_M0.log"
+    },
+    {
+      "script": "train44",
+      "arm": "M1",
+      "wall_s": 192.60620021820068,
+      "log": "logs/train44_M1.log"
+    },
+    {
+      "script": "train44",
+      "arm": "M2",
+      "wall_s": 206.68494963645935,
+      "log": "logs/train44_M2.log"
+    },
+    {
+      "script": "sample44",
+      "arm": "M0",
+      "wall_s": 39.71405029296875,
+      "log": "logs/sample44_M0.log"
+    },
+    {
+      "script": "sample44",
+      "arm": "M1",
+      "wall_s": 39.18522357940674,
+      "log": "logs/sample44_M1.log"
+    },
+    {
+      "script": "sample44",
+      "arm": "M2",
+      "wall_s": 38.745707273483276,
+      "log": "logs/sample44_M2.log"
+    }
+  ],
+  "exit_snapshot": {
+    "time": 1795428164.9355187,
+    "cards": [
+      {
+        "index": 0,
+        "uuid": "GPU-REDACTED",
+        "name": "NVIDIA H20",
+        "used_mib": 5903,
+        "util_pct": 0
+      },
+      {
+        "index": 1,
+        "uuid": "GPU-REDACTED",
+        "name": "NVIDIA H20",
+        "used_mib": 0,
+        "util_pct": 0
+      },
+      {
+        "index": 2,
+        "uuid": "GPU-REDACTED",
+        "name": "NVIDIA H20",
+        "used_mib": 86249,
+        "util_pct": 100
+      },
+      {
+        "index": 3,
+        "uuid": "GPU-REDACTED",
+        "name": "NVIDIA H20",
+        "used_mib": 2029,
+        "util_pct": 40
+      },
+      {
+        "index": 4,
+        "uuid": "GPU-REDACTED",
+        "name": "NVIDIA H20",
+        "used_mib": 2029,
+        "util_pct": 40
+      },
+      {
+        "index": 5,
+        "uuid": "GPU-REDACTED",
+        "name": "NVIDIA H20",
+        "used_mib": 80761,
+        "util_pct": 100
+      },
+      {
+        "index": 6,
+        "uuid": "GPU-REDACTED",
+        "name": "NVIDIA H20",
+        "used_mib": 80701,
+        "util_pct": 100
+      },
+      {
+        "index": 7,
+        "uuid": "GPU-REDACTED",
+        "name": "NVIDIA H20",
+        "used_mib": 83703,
+        "util_pct": 100
+      }
+    ],
+    "processes": [
+      {
+        "uuid": "GPU-REDACTED",
+        "pid": 34559,
+        "used_mib": 5896
+      },
+      {
+        "uuid": "GPU-REDACTED",
+        "pid": 3138121,
+        "used_mib": 5082
+      },
+      {
+        "uuid": "GPU-REDACTED",
+        "pid": 3115282,
+        "used_mib": 81150
+      },
+      {
+        "uuid": "GPU-REDACTED",
+        "pid": 1006300,
+        "used_mib": 2022
+      },
+      {
+        "uuid": "GPU-REDACTED",
+        "pid": 1006299,
+        "used_mib": 2022
+      },
+      {
+        "uuid": "GPU-REDACTED",
+        "pid": 3115284,
+        "used_mib": 80750
+      },
+      {
+        "uuid": "GPU-REDACTED",
+        "pid": 3115285,
+        "used_mib": 80690
+      },
+      {
+        "uuid": "GPU-REDACTED",
+        "pid": 3115286,
+        "used_mib": 83692
+      }
+    ]
+  }
+}

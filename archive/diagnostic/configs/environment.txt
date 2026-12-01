@@ -1,0 +1,11 @@
+host compute-2
+gpu physical index 0
+gpu uuid GPU-REDACTED
+driver 580.178.04
+gpu capacity 97871 MiB
+CPU 180 logical
+system RAM 1.9 TiB
+Python @WORKSPACE@/alm/.venv/bin/python (3.10.12)
+PyTorch 2.9.0+cu128
+upstream 94ef8e079b69c37138159805e3c701b8df87a5d7
+all task outputs and caches under this project on JuiceFS

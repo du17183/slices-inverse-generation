@@ -1,0 +1,86 @@
+{
+  "seed": 42,
+  "objective": "eform",
+  "smoke": true,
+  "params": {
+    "n_layer": 8,
+    "n_head": 8,
+    "n_embd": 512,
+    "sym_dim": 7,
+    "vocab_size": 183,
+    "block_size": 415,
+    "num_props": 1
+  },
+  "parameters": 51370496,
+  "scope": "Repository development corpus, original implementation of the v4.0.2 variant. Full paper cohort separately gated by exact author archive.",
+  "smoke_epochs": 220,
+  "gpu": "3",
+  "gpu_uuid": "2039727b-863c-3e9b-1afd-e86dcf85faa3",
+  "torch": "2.9.0+cu128",
+  "causal_prefix_max_difference": 0.0,
+  "precision": "FP32",
+  "configuration": {
+    "training": {
+      "n_layer": 8,
+      "n_head": 8,
+      "n_embd": 512,
+      "sym_dim": 7,
+      "batch": 36,
+      "epochs": 20,
+      "learning_rate": 0.00033,
+      "seeds": [
+        42,
+        43,
+        44
+      ]
+    },
+    "sampling": {
+      "temperature": 0.9,
+      "top_k": 50,
+      "top_p": 0.9,
+      "count": 100,
+      "batch": 20
+    },
+    "objectives": {
+      "eform": {
+        "labels": [
+          "formation_energy_per_atom"
+        ],
+        "target": [
+          -1.0
+        ]
+      },
+      "bandgap": {
+        "labels": [
+          "band_gap"
+        ],
+        "target": [
+          2.0
+        ]
+      },
+      "joint": {
+        "labels": [
+          "formation_energy_per_atom",
+          "band_gap"
+        ],
+        "target": [
+          -1.0,
+          2.0
+        ]
+      }
+    },
+    "reconstruction": {
+      "source": "SLICES v4.0.2 (94ef8e079b69c37138159805e3c701b8df87a5d7)",
+      "backend": "nequip",
+      "wall_timeout_s": 90,
+      "graph_method": "econnn",
+      "smoke_attempts": 24
+    },
+    "property_bounds": {
+      "formation_energy_per_atom": 0.35,
+      "band_gap": 0.35
+    },
+    "scope": "Repository development corpus, original implementation of the v4.0.2 variant. Full paper cohort separately gated by exact author archive."
+  },
+  "split_sha256": "2e330bf90597b4a4057d9b4bd24164ee10655574d674deb9b99089264716fe5a"
+}

@@ -1,0 +1,1 @@
+Missing per-seed log directories blocked both workers after device binding and before weight construction. No training update or checkpoint. Created directories only. Card time remains on the shared ledger.

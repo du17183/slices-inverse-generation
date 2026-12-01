@@ -1,0 +1,306 @@
+[
+  {
+    "path": "@DIAGNOSTIC_ROOT@/p15_20261120/results/p15/clean_baseline_gpu/clean.pt",
+    "size": 216641091,
+    "sha256": "f22726be537ab1551d389e57c2370bfe00a28fa2f21f471a9160e4cbe210a506",
+    "provenance": "Local clean training in P1.5; original M1-Reserve uses clean_baseline_gpu seed 42",
+    "publisher_available": false,
+    "configuration": {
+      "vocab_size": "183",
+      "block_size": "415",
+      "num_props": "2",
+      "n_layer": "8",
+      "n_head": "8",
+      "n_embd": "512",
+      "sym_dim": "7"
+    },
+    "config_sha256": "b72309e8545bbac505626b8f2f23360ff8288ccdde11a53bc32a29a14ce680ea",
+    "vocabulary_sha256": "1e2e6404e4cd947a8cb5bea7f7fa9aaa13cfbde72880dfae51dd389d06df798a",
+    "vocabulary_exact": true,
+    "vocabulary_size": 183,
+    "tensor_metadata": {
+      "tok_emb.weight": [
+        183,
+        512
+      ],
+      "pos_emb": [
+        1,
+        415,
+        512
+      ],
+      "head.weight": [
+        183,
+        512
+      ],
+      "sym_nn.weight": [
+        512,
+        7
+      ],
+      "prop_nn.weight": [
+        512,
+        2
+      ],
+      "linear.weight": [
+        512,
+        1024
+      ]
+    },
+    "n_tensor_keys": 284,
+    "verdict": "REJECTED_NONAUTHOR"
+  },
+  {
+    "path": "@DIAGNOSTIC_ROOT@/p16_20261120/results/p16/C_train/seed_43/clean.pt",
+    "size": 216641091,
+    "sha256": "a6cf30662333c84543444adb2f80a292ac71b1dac8e4a4fcc431ddcc7b41cbc7",
+    "provenance": "Local clean training in P1.6; P1.7 Reserve uses training seeds 43, 44, 45",
+    "publisher_available": false,
+    "configuration": {
+      "vocab_size": "183",
+      "block_size": "415",
+      "num_props": "2",
+      "n_layer": "8",
+      "n_head": "8",
+      "n_embd": "512",
+      "sym_dim": "7"
+    },
+    "config_sha256": "b72309e8545bbac505626b8f2f23360ff8288ccdde11a53bc32a29a14ce680ea",
+    "vocabulary_sha256": "1e2e6404e4cd947a8cb5bea7f7fa9aaa13cfbde72880dfae51dd389d06df798a",
+    "vocabulary_exact": true,
+    "vocabulary_size": 183,
+    "tensor_metadata": {
+      "tok_emb.weight": [
+        183,
+        512
+      ],
+      "pos_emb": [
+        1,
+        415,
+        512
+      ],
+      "head.weight": [
+        183,
+        512
+      ],
+      "sym_nn.weight": [
+        512,
+        7
+      ],
+      "prop_nn.weight": [
+        512,
+        2
+      ],
+      "linear.weight": [
+        512,
+        1024
+      ]
+    },
+    "n_tensor_keys": 284,
+    "verdict": "REJECTED_NONAUTHOR"
+  },
+  {
+    "path": "@DIAGNOSTIC_ROOT@/p16_20261120/results/p16/C_train/seed_44/clean.pt",
+    "size": 216641091,
+    "sha256": "aac630af66253df7d8544168ed4f66db66a207cf3fd5877b1d9d93177079f628",
+    "provenance": "Local clean training in P1.6; P1.7 Reserve uses training seeds 43, 44, 45",
+    "publisher_available": false,
+    "configuration": {
+      "vocab_size": "183",
+      "block_size": "415",
+      "num_props": "2",
+      "n_layer": "8",
+      "n_head": "8",
+      "n_embd": "512",
+      "sym_dim": "7"
+    },
+    "config_sha256": "b72309e8545bbac505626b8f2f23360ff8288ccdde11a53bc32a29a14ce680ea",
+    "vocabulary_sha256": "1e2e6404e4cd947a8cb5bea7f7fa9aaa13cfbde72880dfae51dd389d06df798a",
+    "vocabulary_exact": true,
+    "vocabulary_size": 183,
+    "tensor_metadata": {
+      "tok_emb.weight": [
+        183,
+        512
+      ],
+      "pos_emb": [
+        1,
+        415,
+        512
+      ],
+      "head.weight": [
+        183,
+        512
+      ],
+      "sym_nn.weight": [
+        512,
+        7
+      ],
+      "prop_nn.weight": [
+        512,
+        2
+      ],
+      "linear.weight": [
+        512,
+        1024
+      ]
+    },
+    "n_tensor_keys": 284,
+    "verdict": "REJECTED_NONAUTHOR"
+  },
+  {
+    "path": "@DIAGNOSTIC_ROOT@/p16_20261120/results/p16/C_train/seed_45/clean.pt",
+    "size": 216641091,
+    "sha256": "4c8eafdd7d472d1effd2c01dc592e72e97fc2786599486deccf20dbbb716631e",
+    "provenance": "Local clean training in P1.6; P1.7 Reserve uses training seeds 43, 44, 45",
+    "publisher_available": false,
+    "configuration": {
+      "vocab_size": "183",
+      "block_size": "415",
+      "num_props": "2",
+      "n_layer": "8",
+      "n_head": "8",
+      "n_embd": "512",
+      "sym_dim": "7"
+    },
+    "config_sha256": "b72309e8545bbac505626b8f2f23360ff8288ccdde11a53bc32a29a14ce680ea",
+    "vocabulary_sha256": "1e2e6404e4cd947a8cb5bea7f7fa9aaa13cfbde72880dfae51dd389d06df798a",
+    "vocabulary_exact": true,
+    "vocabulary_size": 183,
+    "tensor_metadata": {
+      "tok_emb.weight": [
+        183,
+        512
+      ],
+      "pos_emb": [
+        1,
+        415,
+        512
+      ],
+      "head.weight": [
+        183,
+        512
+      ],
+      "sym_nn.weight": [
+        512,
+        7
+      ],
+      "prop_nn.weight": [
+        512,
+        2
+      ],
+      "linear.weight": [
+        512,
+        1024
+      ]
+    },
+    "n_tensor_keys": 284,
+    "verdict": "REJECTED_NONAUTHOR"
+  },
+  {
+    "path": "@DIAGNOSTIC_ROOT@/results/baseline/formal_train/model/eform_bandgap.pt",
+    "size": 216661587,
+    "sha256": "b531efb0f3299df92dca3eab3334b8a5d5f65046b58a588de33b97cd6d476599",
+    "provenance": "Local original GPU smoke or full training from scratch in results/baseline",
+    "publisher_available": false,
+    "configuration": {
+      "vocab_size": "183",
+      "block_size": "415",
+      "num_props": "2",
+      "n_layer": "8",
+      "n_head": "8",
+      "n_embd": "512",
+      "sym_dim": "7"
+    },
+    "config_sha256": "b72309e8545bbac505626b8f2f23360ff8288ccdde11a53bc32a29a14ce680ea",
+    "vocabulary_sha256": "a01c4b8c2ed84f92291fd7e23195e0113f66b1a62ba9f56b8f7c12921c65b357",
+    "vocabulary_exact": true,
+    "vocabulary_size": 183,
+    "tensor_metadata": {
+      "tok_emb.weight": [
+        183,
+        512
+      ],
+      "pos_emb": [
+        1,
+        415,
+        512
+      ],
+      "head.weight": [
+        183,
+        512
+      ],
+      "sym_nn.weight": [
+        512,
+        7
+      ],
+      "prop_nn.weight": [
+        512,
+        2
+      ],
+      "linear.weight": [
+        512,
+        1024
+      ]
+    },
+    "n_tensor_keys": 284,
+    "verdict": "REJECTED_NONAUTHOR"
+  },
+  {
+    "path": "@DIAGNOSTIC_ROOT@/results/baseline/smoke_train/model/eform_bandgap.pt",
+    "size": 216661587,
+    "sha256": "dd3248a3892a0152a889232219b3c9748c21bee875897a817f139da05f8b539a",
+    "provenance": "Local original GPU smoke or full training from scratch in results/baseline",
+    "publisher_available": false,
+    "configuration": {
+      "vocab_size": "183",
+      "block_size": "415",
+      "num_props": "2",
+      "n_layer": "8",
+      "n_head": "8",
+      "n_embd": "512",
+      "sym_dim": "7"
+    },
+    "config_sha256": "b72309e8545bbac505626b8f2f23360ff8288ccdde11a53bc32a29a14ce680ea",
+    "vocabulary_sha256": "a01c4b8c2ed84f92291fd7e23195e0113f66b1a62ba9f56b8f7c12921c65b357",
+    "vocabulary_exact": true,
+    "vocabulary_size": 183,
+    "tensor_metadata": {
+      "tok_emb.weight": [
+        183,
+        512
+      ],
+      "pos_emb": [
+        1,
+        415,
+        512
+      ],
+      "head.weight": [
+        183,
+        512
+      ],
+      "sym_nn.weight": [
+        512,
+        7
+      ],
+      "prop_nn.weight": [
+        512,
+        2
+      ],
+      "linear.weight": [
+        512,
+        1024
+      ]
+    },
+    "n_tensor_keys": 284,
+    "verdict": "REJECTED_NONAUTHOR"
+  },
+  {
+    "path": "@DIAGNOSTIC_ROOT@/runtime/assets/bandgap/hts_model_state_only.pt",
+    "size": 48489800,
+    "sha256": "fd7fbc2db86d0b0b5a85bd62729b8b39c4a1ed5848fc3fba26317e4ee3e67c12",
+    "provenance": "HTS band-gap predictor. Separate physical-property evaluator, never MatterGPT",
+    "publisher_available": false,
+    "tensor_metadata": {},
+    "n_tensor_keys": 0,
+    "verdict": "OUT_OF_SCOPE_PROPERTY_MODEL"
+  }
+]

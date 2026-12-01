@@ -1,0 +1,32 @@
+{
+  "passed": true,
+  "counts": {
+    "steps": 200,
+    "positions": 239697,
+    "rollouts": 1600,
+    "violation": 739,
+    "empty": 0,
+    "eos": 861,
+    "quarantined": 23
+  },
+  "max_errors": {
+    "teacher_probability": 2.980232238769531e-07,
+    "sampled_logp": 1.5735626220703125e-05,
+    "jsd": 2.384185791015625e-07,
+    "kv_inference": 2.002716064453125e-05
+  },
+  "reasons": {
+    "WRONG_PERIODIC_TOKEN_OR_BUDGET": 26,
+    "EARLY_EOS": 422,
+    "NODE_OUT_OF_RANGE": 241,
+    "WRONG_EDGE_ROLE_OR_BUDGET": 7,
+    "VOCABULARY_PHASE_OR_BUDGET": 43
+  },
+  "first_violation_position_quantiles": [
+    3.0,
+    81.5,
+    151.0,
+    242.5,
+    412.0
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "decision": "STOP_AFTER_PILOT",
+  "mechanism": {
+    "K0": {
+      "own_mass_ci": true,
+      "violation_gain": false
+    },
+    "K3": {
+      "own_mass_ci": true,
+      "violation_gain": false
+    }
+  },
+  "quality": {
+    "K1": {
+      "min_gain_CI": false,
+      "reasonable_gain": false,
+      "diversity": true,
+      "mae": true
+    },
+    "K2": {
+      "min_gain_CI": false,
+      "reasonable_gain": false,
+      "diversity": false,
+      "mae": false
+    },
+    "K3": {
+      "min_gain_CI": false,
+      "reasonable_gain": true,
+      "diversity": true,
+      "mae": true
+    }
+  },
+  "pilot_pass": false,
+  "matched_run_seed_count": 1,
+  "requests_per_arm_mode": 128,
+  "formal_seed_gate": false
+}

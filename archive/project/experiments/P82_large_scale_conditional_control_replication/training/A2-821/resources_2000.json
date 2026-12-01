@@ -1,0 +1,33 @@
+{
+  "total": 0.1897979974746704,
+  "generation": 0.1897979974746704,
+  "auxiliary": null,
+  "gradient_norm": 2.810476779937744,
+  "gpu_event_s": 0.05454582214355469,
+  "step_wall_s": 0.05782006913796067,
+  "tokens": 4721,
+  "auxiliary_tokens": 0,
+  "batch_select_s": 1.9195955246686935e-05,
+  "padded_slots": 11008,
+  "batch_min_targets": 36,
+  "batch_max_targets": 344,
+  "step": 2000,
+  "totals": {
+    "gpu_event_s": 108.89141277694706,
+    "step_wall_s": 115.42326694820076,
+    "tokens": 9266242,
+    "auxiliary_tokens": 0,
+    "exposures": 64000,
+    "padded_slots": 21377920,
+    "batch_select_s": 0.04488820722326636
+  },
+  "peak_allocated": 5744472576,
+  "peak_reserved": 8336179200,
+  "snapshot_wall_s": 156.20216710865498,
+  "validation": {
+    "nll": 1.9284088141914273,
+    "wrong_nll": 2.0420226264429977,
+    "condition_delta": 0.11361381225157019,
+    "valid_tokens": 34152
+  }
+}

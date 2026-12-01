@@ -1,0 +1,25 @@
+seed,arm,source,rows,positions,class_a,archived_per_token_logits,archived_mask_format,class_b,class_c
+42,M1,C0,500,65711,0,0,no mask,500,0
+42,M1,C2,500,69097,0,0,aggregate+EOS mask indices,500,0
+42,M3,C0,500,72827,0,0,no mask,500,0
+42,M3,C2,500,75112,0,0,aggregate+EOS mask indices,500,0
+43,M1,C0,500,72603,0,0,no mask,500,0
+43,M1,C2,500,73542,0,0,aggregate+EOS mask indices,500,0
+43,M3,C0,500,78027,0,0,no mask,500,0
+43,M3,C2,500,80697,0,0,aggregate+EOS mask indices,500,0
+44,M1,C0,500,76683,0,0,no mask,500,0
+44,M1,C2,500,78248,0,0,aggregate+EOS mask indices,500,0
+44,M3,C0,500,77029,0,0,no mask,500,0
+44,M3,C2,500,80852,0,0,aggregate+EOS mask indices,500,0
+42,M1,A_train,1847,267455,0,0,P46 NLL by sequence/role only,1847,0
+42,M3,A_train,1847,267455,0,0,P46 NLL by sequence/role only,1847,0
+43,M1,A_train,1847,267455,0,0,P46 NLL by sequence/role only,1847,0
+43,M3,A_train,1847,267455,0,0,P46 NLL by sequence/role only,1847,0
+44,M1,A_train,1847,267455,0,0,P46 NLL by sequence/role only,1847,0
+44,M3,A_train,1847,267455,0,0,P46 NLL by sequence/role only,1847,0
+42,M1,A_val,238,34152,0,0,P46 NLL by sequence/role only,238,0
+42,M3,A_val,238,34152,0,0,P46 NLL by sequence/role only,238,0
+43,M1,A_val,238,34152,0,0,P46 NLL by sequence/role only,238,0
+43,M3,A_val,238,34152,0,0,P46 NLL by sequence/role only,238,0
+44,M1,A_val,238,34152,0,0,P46 NLL by sequence/role only,238,0
+44,M3,A_val,238,34152,0,0,P46 NLL by sequence/role only,238,0

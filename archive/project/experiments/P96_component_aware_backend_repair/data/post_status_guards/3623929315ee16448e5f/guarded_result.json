@@ -1,0 +1,627 @@
+{
+  "input_sha256": "536d066d9ab7e4cf701c7b9422b2f54f80d1f0ea43bce8fa2f6172df75bae380",
+  "graph_cert_sha256": "2683a8f83927ce2f696490f6ebd256e47aaaa49ad904b2baa066962f478086b7",
+  "native_pass": true,
+  "matrix_constructed": true,
+  "matrix_solved": true,
+  "geometry_endpoint": false,
+  "cif": null,
+  "cif_sha256": null,
+  "family": null,
+  "diagnostics": {
+    "exact_rank": 78,
+    "incidence_rank": 17,
+    "edge_residual": 2.4424906541753444e-15,
+    "system_residual": 5.551115123125783e-16,
+    "residual_limit": 2e-09,
+    "scalar_vertex_nullity": 1,
+    "construct_s": 0.0026168092153966427,
+    "solve_s": 0.001090887002646923,
+    "component_diagnostics": [
+      {
+        "nodes": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17
+        ],
+        "edge_slots": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71,
+          72,
+          73,
+          74,
+          75,
+          76,
+          77
+        ],
+        "rank": 78,
+        "incidence_rank": 17,
+        "internal_scalar_nullity": 1,
+        "condition": 10.552726027107449
+      }
+    ],
+    "gfnff_policy": "certified_signed_slot_alias",
+    "gfnff_negative": {
+      "slot": [
+        75,
+        74
+      ],
+      "rows": [
+        240,
+        241,
+        240
+      ],
+      "source_index": 550,
+      "sign": 1,
+      "theta": 1.7453292519943295,
+      "weight": 0.50265826716159,
+      "sqrt_inputs": [
+        0.58662,
+        -0.10186549398297466
+      ]
+    },
+    "gfnff_zero_voltage_loops": [
+      [
+        14,
+        14,
+        0,
+        0,
+        0
+      ]
+    ],
+    "gfnff_conflicts": [
+      {
+        "slot": [
+          74,
+          74
+        ],
+        "rows": [
+          240,
+          240,
+          240
+        ],
+        "source_index": 548,
+        "sign": 1,
+        "theta": 1.7453292519943295,
+        "weight": 0.5311182254160788,
+        "radial": 0.58662,
+        "projected_value": -0.10186549398297466,
+        "compatible": false,
+        "tolerance": 3.552713678800501e-15,
+        "before": 0.58662
+      }
+    ],
+    "legacy_parser_certificate": "2683a8f83927ce2f696490f6ebd256e47aaaa49ad904b2baa066962f478086b7",
+    "phase_seconds": {
+      "get_inner_p_target": 2.477156422100961,
+      "get_metric_tensor": 0,
+      "lbfgsb": 0,
+      "relax": 0,
+      "relax_large_cell1": 0,
+      "relax_large_cell2": 0
+    },
+    "legacy_status": "RECONSTRUCTION_FAIL",
+    "legacy_error": "ConstraintConflict('GFN-FF angle and positive radial-square constraints conflict')",
+    "legacy_traceback": "Traceback (most recent call last):\n  File \"@PROJECT_ROOT@/scripts/evaluate.py\", line 90, in calculate\n    stages,energy=DECODER.to_structures()\n  File \"@PROJECT_ROOT@/experiments/P95_reconstruction_property_bottleneck_attribution/src/replay95.py\", line 141, in to\n    try: return self.span(\"to_structures\",old_to,*x,**kw)\n  File \"@PROJECT_ROOT@/experiments/P95_reconstruction_property_bottleneck_attribution/src/replay95.py\", line 110, in span\n    out=fn(*args,**kwargs)\n  File \"@PROJECT_ROOT@/repositories/SLICES-v4.0.2/src/slices/core.py\", line 1816, in to_structures\n    inner_p_target, colattice_inds, colattice_weights = self.get_inner_p_target(bond_scaling)\n  File \"@PROJECT_ROOT@/experiments/P96_component_aware_backend_repair/src/numerical_guards.py\", line 69, in protected\n    raise ConstraintConflict(\"GFN-FF angle and positive radial-square constraints conflict\")\nstatus_contract.ConstraintConflict: GFN-FF angle and positive radial-square constraints conflict\n",
+    "relax_converged": null,
+    "relax_ran": false,
+    "L_BFGS_B": null,
+    "legacy_lattice_return": 1,
+    "worker_log": "@PROJECT_ROOT@/experiments/P96_component_aware_backend_repair/data/post_status_guards/3623929315ee16448e5f/worker_logs/0005.log",
+    "failure_stage": "gfnff_target"
+  },
+  "final_energy_evaluated": false,
+  "components": [
+    [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17
+    ]
+  ],
+  "periodic_lift": 1,
+  "voltage_subgroups": [
+    {
+      "nodes": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "cycles": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60
+      ],
+      "voltage_generators": [
+        [
+          1,
+          -1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          2
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          -1,
+          2,
+          1
+        ],
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          -1,
+          1,
+          1
+        ],
+        [
+          -1,
+          2,
+          1
+        ],
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          -1,
+          2,
+          1
+        ],
+        [
+          -1,
+          1,
+          0
+        ],
+        [
+          0,
+          2,
+          2
+        ],
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          -1,
+          1,
+          0
+        ],
+        [
+          -1,
+          2,
+          0
+        ],
+        [
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          -1
+        ],
+        [
+          0,
+          0,
+          -1
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          -1
+        ],
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          -1
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          -1,
+          -1
+        ],
+        [
+          0,
+          0,
+          -1
+        ],
+        [
+          0,
+          -1,
+          -1
+        ],
+        [
+          0,
+          -1,
+          -1
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          -1
+        ],
+        [
+          0,
+          -2,
+          -1
+        ],
+        [
+          0,
+          -1,
+          -1
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          -1,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          -1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          -1
+        ]
+      ],
+      "smith_invariants": [
+        1,
+        1,
+        1
+      ],
+      "rank": 3,
+      "lift_components": 1,
+      "free_quotient_rank": 0
+    }
+  ],
+  "status": "NUMERIC_FAILURE",
+  "reason": "Native graph passed. Force-field radial and angular targets conflict.",
+  "wall_s": 2.981806824915111
+}

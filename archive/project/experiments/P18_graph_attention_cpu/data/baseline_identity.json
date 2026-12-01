@@ -1,0 +1,245 @@
+{
+  "models": [
+    {
+      "task": "eform",
+      "seed": 42,
+      "M0": "experiments/baseline_eform_seed42/baseline.pt",
+      "M0_sha": "9ad96e171646421ddf61bed23ec85a90f61217054cc565aa5773df33901858ab",
+      "M1": "experiments/P17_cross_attention/runs/eform/42/M1/model.pt",
+      "M1_sha": "ec952a4de9e207b4686e3ae16f195243f64dc3b0f88ebe1108aa63aaa8f5230e",
+      "config": {
+        "n_layer": 8,
+        "n_head": 8,
+        "n_embd": 512,
+        "sym_dim": 7,
+        "vocab_size": 183,
+        "block_size": 415,
+        "num_props": 1
+      },
+      "same_tensor_schema": true,
+      "updates": 500,
+      "state_entries": 284
+    },
+    {
+      "task": "eform",
+      "seed": 43,
+      "M0": "experiments/baseline_eform_seed43/baseline.pt",
+      "M0_sha": "a59aff4646239c4a903ced93a7da4e9904de180537ac186208a739f035015fc8",
+      "M1": "experiments/P17_cross_attention/runs/eform/43/M1/model.pt",
+      "M1_sha": "43e7c0daa1d9f098e19597cab46c56f4c5135d38f48c5c014e047854804cb088",
+      "config": {
+        "n_layer": 8,
+        "n_head": 8,
+        "n_embd": 512,
+        "sym_dim": 7,
+        "vocab_size": 183,
+        "block_size": 415,
+        "num_props": 1
+      },
+      "same_tensor_schema": true,
+      "updates": 500,
+      "state_entries": 284
+    },
+    {
+      "task": "eform",
+      "seed": 44,
+      "M0": "experiments/baseline_eform_seed44/baseline.pt",
+      "M0_sha": "0dab3a2be95145ef62619c00c0af12a51b2f06a9859c75b477254a1b771b68dc",
+      "M1": "experiments/P17_cross_attention/runs/eform/44/M1/model.pt",
+      "M1_sha": "abffc692e4a4227592e865bc9ef45b7fb8652391da30b4a4c100dbd635c532d1",
+      "config": {
+        "n_layer": 8,
+        "n_head": 8,
+        "n_embd": 512,
+        "sym_dim": 7,
+        "vocab_size": 183,
+        "block_size": 415,
+        "num_props": 1
+      },
+      "same_tensor_schema": true,
+      "updates": 500,
+      "state_entries": 284
+    },
+    {
+      "task": "bandgap",
+      "seed": 42,
+      "M0": "experiments/baseline_bandgap_seed42/baseline.pt",
+      "M0_sha": "ad409397ef4f64398c3563f45a7c92fb57647d6140e114232e1e59336f1754b3",
+      "M1": "experiments/P17_cross_attention/runs/bandgap/42/M1/model.pt",
+      "M1_sha": "ac3c0072658d18f93d080463a30e6ed071e2a327033b559a03e19294ecd4ec76",
+      "config": {
+        "n_layer": 8,
+        "n_head": 8,
+        "n_embd": 512,
+        "sym_dim": 7,
+        "vocab_size": 183,
+        "block_size": 415,
+        "num_props": 1
+      },
+      "same_tensor_schema": true,
+      "updates": 500,
+      "state_entries": 284
+    },
+    {
+      "task": "bandgap",
+      "seed": 43,
+      "M0": "experiments/baseline_bandgap_seed43/baseline.pt",
+      "M0_sha": "7abb4be41104364ba40ada156f6c6ca4b167d407b34ebfe8003083ca16785a1d",
+      "M1": "experiments/P17_cross_attention/runs/bandgap/43/M1/model.pt",
+      "M1_sha": "a8b2b75e6197c807cc4b5669bb79214e4237ff3dd66bbbc66b26a93e38b54bc4",
+      "config": {
+        "n_layer": 8,
+        "n_head": 8,
+        "n_embd": 512,
+        "sym_dim": 7,
+        "vocab_size": 183,
+        "block_size": 415,
+        "num_props": 1
+      },
+      "same_tensor_schema": true,
+      "updates": 500,
+      "state_entries": 284
+    },
+    {
+      "task": "bandgap",
+      "seed": 44,
+      "M0": "experiments/baseline_bandgap_seed44/baseline.pt",
+      "M0_sha": "7815977f1dd78358bca83232c4e33a28913f6149cbc5a8ef2638ff1e6d0f0b87",
+      "M1": "experiments/P17_cross_attention/runs/bandgap/44/M1/model.pt",
+      "M1_sha": "2bf41b086334b4d196bd2762b8b86973f3e2f4d6efdc99e79f9fd336324e7b96",
+      "config": {
+        "n_layer": 8,
+        "n_head": 8,
+        "n_embd": 512,
+        "sym_dim": 7,
+        "vocab_size": 183,
+        "block_size": 415,
+        "num_props": 1
+      },
+      "same_tensor_schema": true,
+      "updates": 500,
+      "state_entries": 284
+    },
+    {
+      "task": "joint",
+      "seed": 42,
+      "M0": "experiments/baseline_joint_seed42/baseline.pt",
+      "M0_sha": "0e754948f630b655ecb002632c8cb2c7b702cbfe0e5c3782b5f5bbb2b92ff0b2",
+      "M1": "experiments/P17_cross_attention/runs/joint/42/M1/model.pt",
+      "M1_sha": "54f6997e6c5c7b392b72c81826e5b1ad3c6e0e2fbeaca293e27e1fa3d9875ba1",
+      "config": {
+        "n_layer": 8,
+        "n_head": 8,
+        "n_embd": 512,
+        "sym_dim": 7,
+        "vocab_size": 183,
+        "block_size": 415,
+        "num_props": 2
+      },
+      "same_tensor_schema": true,
+      "updates": 500,
+      "state_entries": 284
+    },
+    {
+      "task": "joint",
+      "seed": 43,
+      "M0": "experiments/baseline_joint_seed43/baseline.pt",
+      "M0_sha": "e674bde478800ae2d7b3e759826c60aa148763f72ddf32f6d1cd2ffdd98aa29e",
+      "M1": "experiments/P17_cross_attention/runs/joint/43/M1/model.pt",
+      "M1_sha": "0926a0f2d89e9116460d43d7443843a09a8cad1130d5d0ba9ae19a4d18b48a2f",
+      "config": {
+        "n_layer": 8,
+        "n_head": 8,
+        "n_embd": 512,
+        "sym_dim": 7,
+        "vocab_size": 183,
+        "block_size": 415,
+        "num_props": 2
+      },
+      "same_tensor_schema": true,
+      "updates": 500,
+      "state_entries": 284
+    },
+    {
+      "task": "joint",
+      "seed": 44,
+      "M0": "experiments/baseline_joint_seed44/baseline.pt",
+      "M0_sha": "006e8c3d9bd48c9f2415039aa44a4a5af54c3f71e215481b6aa65c1a54254ee7",
+      "M1": "experiments/P17_cross_attention/runs/joint/44/M1/model.pt",
+      "M1_sha": "9caaaecd2bd6e093856f3bd3fe9258132bae617a39f158d1c2512154f2292005",
+      "config": {
+        "n_layer": 8,
+        "n_head": 8,
+        "n_embd": 512,
+        "sym_dim": 7,
+        "vocab_size": 183,
+        "block_size": 415,
+        "num_props": 2
+      },
+      "same_tensor_schema": true,
+      "updates": 500,
+      "state_entries": 284
+    }
+  ],
+  "train_plan": {
+    "scope": "MatterGPT v4.0.2 engineering baseline on frozen 1903/238/238 split",
+    "stages": {
+      "pilot": [
+        "joint:42:M1",
+        "joint:42:M2",
+        "joint:42:M3"
+      ],
+      "full_tasks": [
+        "eform",
+        "bandgap",
+        "joint"
+      ],
+      "train_seeds": [
+        42,
+        43,
+        44
+      ],
+      "main_arms": [
+        "M0",
+        "M1",
+        "M2",
+        "M3"
+      ],
+      "matched_joint_arm": "M4"
+    },
+    "updates": 500,
+    "batch": 16,
+    "precision": "amp_bfloat16_fp32_weights",
+    "optimizer": {
+      "lr": 5e-05,
+      "warmup": 25,
+      "lr_floor": 1e-05,
+      "betas": [
+        0.9,
+        0.95
+      ],
+      "decay": 0.1,
+      "clip": 1.0
+    },
+    "sites": [
+      3,
+      6,
+      8
+    ],
+    "sample_count": 100,
+    "sample_batch": 20,
+    "temperature": 0.9,
+    "top_k": 50,
+    "top_p": 0.9,
+    "horizon": 415,
+    "decoders": [
+      "C0",
+      "C2"
+    ],
+    "reference_cpu_workers": 24,
+    "sampling_seed_base": 2711221000,
+    "bootstrap_seed": 2711221990,
+    "bootstrap_reps": 20000
+  },
+  "vocab_size": 183
+}

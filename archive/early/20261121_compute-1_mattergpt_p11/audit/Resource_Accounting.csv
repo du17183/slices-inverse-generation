@@ -1,0 +1,12 @@
+stage,scope,rows_with_timing,n_request_rows,recorded_seconds,recorded_unit,GPU_device_hours,CPU_core_hours,DFT_node_hours
+generation,historical_legacy_1000,1000,1000,501.9663789183818,sum of archived request-amortized seconds; no dedup/concurrency inference,,,
+generation,p16_C_eval,1200,1200,145.98015966452672,sum of archived request-amortized seconds; no dedup/concurrency inference,,,
+generation,p17_A_eval,3000,3000,282.2442628024118,sum of archived request-amortized seconds; no dedup/concurrency inference,,,
+whole_SLI2Cry_work_item,all linked physical decoder receipts,2502,5200,12556.616621000692,"sum of job wall seconds, sum across unique jobs; includes components below",,,
+SLICES_parse_inside_decoder,all linked physical decoder receipts,2502,5200,7.217546305153519,"sum of job wall seconds, nested, not all prior validation checks",,,
+SLI2Cry_topological_embedding,all linked physical decoder receipts,2502,5200,128.03171813953668,"sum of job wall seconds, nested",,,
+GFN_FF,all linked physical decoder receipts,2502,5200,3505.801011033356,"sum of job wall seconds, nested",,,
+Stage_2_fit,all linked physical decoder receipts,2499,5200,3797.4308333089575,"sum of job wall seconds, nested",,,
+MLIP_refinement,all linked physical decoder receipts,2499,5200,3817.5535998451523,"sum of job wall seconds, nested; does not include unrelated old MLIP jobs",,,
+DFT,P11 new execution,0,,0,no P11 solver runs,,,0
+total,historical plus independent validation,,,,incomplete; wall time components cannot be summed,,,

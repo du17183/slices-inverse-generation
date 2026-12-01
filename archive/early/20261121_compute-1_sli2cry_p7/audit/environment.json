@@ -1,0 +1,38 @@
+{
+  "precheck": {
+    "date_local": "2026-11-21T14:44:05+08:00",
+    "hostname": "compute-1",
+    "logical_cpus": 180,
+    "load_1_5_15min": [
+      35.61,
+      34.45,
+      34.53
+    ],
+    "memory_available_tib": 1.4,
+    "filesystem_available_tib": 967
+  },
+  "post": {
+    "date": "2026-11-21T14:55:34+08:00",
+    "hostname": "compute-1",
+    "uptime": "14:55:34 up 27 days, 13:34, 12 users,  load average: 40.69, 38.33, 36.13",
+    "files_free_bytes": 1062070404124672,
+    "python": "3.10.12 (main, Jul 15 2026, 23:40:17) [GCC 11.4.0]",
+    "python_exe": "@WORKSPACE@/alm/.venv/bin/python",
+    "versions": {
+      "scipy": "1.15.3",
+      "numpy": "2.2.6",
+      "pymatgen": "2025.6.14",
+      "ase": "3.29.0"
+    }
+  },
+  "scope": {
+    "cuda_visible_devices": "",
+    "gpu_access": false,
+    "stage3_mlip": false,
+    "dft": false,
+    "model_training": false,
+    "generation": false,
+    "blas_threads_per_process": 1,
+    "cpu_workers_per_batch": 4
+  }
+}

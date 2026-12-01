@@ -1,0 +1,43 @@
+{
+  "passed": true,
+  "request_count": 192,
+  "device": "cuda:0",
+  "real_uuid": "GPU-REDACTED",
+  "architectures": {
+    "F0": {
+      "source": "experiments/P27_pretrain_transfer/runs/42/pretrain/model.pt",
+      "weight_sha": "6d2a6b047bb112470af0f5d0c5395d3df7f7dd9fc3403b1d7d0fb0d6f467ed28",
+      "label_free": true
+    },
+    "F1_a05": {
+      "source": "experiments/P27_pretrain_transfer/runs/42/pretrain/model.pt",
+      "weight_sha": "6d2a6b047bb112470af0f5d0c5395d3df7f7dd9fc3403b1d7d0fb0d6f467ed28",
+      "label_free": true
+    },
+    "F1_a1": {
+      "source": "experiments/P27_pretrain_transfer/runs/42/pretrain/model.pt",
+      "weight_sha": "6d2a6b047bb112470af0f5d0c5395d3df7f7dd9fc3403b1d7d0fb0d6f467ed28",
+      "label_free": true
+    },
+    "F1_a2": {
+      "source": "experiments/P27_pretrain_transfer/runs/42/pretrain/model.pt",
+      "weight_sha": "6d2a6b047bb112470af0f5d0c5395d3df7f7dd9fc3403b1d7d0fb0d6f467ed28",
+      "label_free": true
+    },
+    "F3_logodds": {
+      "source": "experiments/P27_pretrain_transfer/runs/42/pretrain/model.pt",
+      "weight_sha": "6d2a6b047bb112470af0f5d0c5395d3df7f7dd9fc3403b1d7d0fb0d6f467ed28",
+      "label_free": true
+    },
+    "P14_conditional": {
+      "source": "experiments/baseline_eform_seed42/baseline.pt",
+      "weight_sha": "9ad96e171646421ddf61bed23ec85a90f61217054cc565aa5773df33901858ab",
+      "label_free": false
+    }
+  },
+  "discriminator_sha": "7cb0a3eb09dc818ee8c7057d93479e36219a40a03b82adac3a0755c3fd537a10",
+  "wall_s": 53.39895880501717,
+  "reported_sampling_seed": 28112042,
+  "alpha0_exact_cache_reference": false,
+  "method": "bias-only P27 model plus calibrated time-conditioned Gaussian event ratio"
+}

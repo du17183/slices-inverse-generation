@@ -1,0 +1,72 @@
+Reading package lists...
+Building dependency tree...
+Reading state information...
+The following packages were automatically installed and are no longer required:
+  collectx-clxapidev doca-samples doca-services dpa-compiler dpacc
+  dpacc-extract flexio ibacm iser-dkms isert-dkms knem knem-dkms libbsd-dev
+  libdbus-1-dev libdoca-libs-dev libelf-dev libgrpc-dev libibverbs-dev
+  libjansson-dev libjson-c-dev libmagic-dev libmd-dev libmnl-dev libnl-3-dev
+  libnl-route-3-dev libnuma-dev libopensm-devel libpcap-dev libpcap0.8-dev
+  libyara-dev libzip-dev mlnx-dpdk-dev mlnx-ethtool mlnx-iproute2
+  mlnx-nvme-dkms mlnx-ofed-kernel-dkms mlnx-ofed-kernel-utils mlnx-tools
+  python3-grpcio python3-protobuf rdma-core srp-dkms
+Use 'apt autoremove' to remove them.
+The following additional packages will be installed:
+  libevent-core-2.1-7 libevent-pthreads-2.1-7 libfabric1 libhwloc-plugins
+  libhwloc15 libopenmpi3 libpmix2 libpsm-infinipath1 libpsm2-2
+  libscalapack-openmpi2.1 libucx0 libxnvctrl0 mpi-default-bin openmpi-common
+Suggested packages:
+  libhwloc-contrib-plugins scalapack-doc gfortran | fortran-compiler
+Recommended packages:
+  quantum-espresso-data
+The following packages will be REMOVED:
+  doca-apps doca-apps-dev doca-grpc doca-grpc-dev doca-prime-runtime
+  doca-prime-sdk doca-runtime doca-sdk ucx
+The following NEW packages will be installed:
+  libevent-pthreads-2.1-7 libfabric1 libhwloc-plugins libhwloc15 libopenmpi3
+  libpmix2 libpsm-infinipath1 libpsm2-2 libscalapack-openmpi2.1 libucx0
+  libxnvctrl0 mpi-default-bin openmpi-bin openmpi-common quantum-espresso
+The following packages will be upgraded:
+  libevent-core-2.1-7
+1 upgraded, 15 newly installed, 9 to remove and 353 not upgraded.
+Remv doca-sdk [2.5.0-0.0.1]
+Remv doca-grpc-dev [2.5.0108-1]
+Remv doca-prime-sdk [2.5.0108-1]
+Remv doca-apps-dev [2.5.0108-1]
+Remv doca-runtime [2.5.0-0.0.1]
+Remv doca-prime-runtime [2.5.0108-1] [doca-grpc:amd64 ]
+Remv doca-apps [2.5.0108-1] [doca-grpc:amd64 ]
+Remv doca-grpc [2.5.0108-1]
+Remv ucx [1.16.0-1.2310119]
+Inst libevent-core-2.1-7 [2.1.12-stable-1build3] (2.1.12-stable-1ubuntu0.2 Ubuntu:22.04/jammy-security, Ubuntu:22.04/jammy-updates [amd64])
+Inst libevent-pthreads-2.1-7 (2.1.12-stable-1ubuntu0.2 Ubuntu:22.04/jammy-security, Ubuntu:22.04/jammy-updates [amd64])
+Inst libpsm-infinipath1 (3.3+20.604758e7-6.1 Ubuntu:22.04/jammy [amd64])
+Inst libpsm2-2 (11.2.185-1 Ubuntu:22.04/jammy [amd64])
+Inst libfabric1 (1.11.0-3 Ubuntu:22.04/jammy [amd64])
+Inst libhwloc15 (2.7.0-2ubuntu1 Ubuntu:22.04/jammy-updates [amd64])
+Inst libxnvctrl0 (620.70.06-1ubuntu1 NVIDIA CUDA:developer.download.nvidia.com [amd64])
+Inst libhwloc-plugins (2.7.0-2ubuntu1 Ubuntu:22.04/jammy-updates [amd64])
+Inst libpmix2 (4.1.2-2ubuntu1 Ubuntu:22.04/jammy [amd64])
+Inst libucx0 (1.12.1~rc2-1 Ubuntu:22.04/jammy [amd64])
+Inst libopenmpi3 (4.1.2-2ubuntu1 Ubuntu:22.04/jammy [amd64])
+Inst openmpi-common (4.1.2-2ubuntu1 Ubuntu:22.04/jammy [all])
+Inst openmpi-bin (4.1.2-2ubuntu1 Ubuntu:22.04/jammy [amd64])
+Inst mpi-default-bin (1.14 Ubuntu:22.04/jammy [amd64])
+Inst libscalapack-openmpi2.1 (2.1.0-4 Ubuntu:22.04/jammy [amd64])
+Inst quantum-espresso (6.7-2build1 Ubuntu:22.04/jammy [amd64])
+Conf libevent-core-2.1-7 (2.1.12-stable-1ubuntu0.2 Ubuntu:22.04/jammy-security, Ubuntu:22.04/jammy-updates [amd64])
+Conf libevent-pthreads-2.1-7 (2.1.12-stable-1ubuntu0.2 Ubuntu:22.04/jammy-security, Ubuntu:22.04/jammy-updates [amd64])
+Conf libpsm-infinipath1 (3.3+20.604758e7-6.1 Ubuntu:22.04/jammy [amd64])
+Conf libpsm2-2 (11.2.185-1 Ubuntu:22.04/jammy [amd64])
+Conf libfabric1 (1.11.0-3 Ubuntu:22.04/jammy [amd64])
+Conf libhwloc15 (2.7.0-2ubuntu1 Ubuntu:22.04/jammy-updates [amd64])
+Conf libxnvctrl0 (620.70.06-1ubuntu1 NVIDIA CUDA:developer.download.nvidia.com [amd64])
+Conf libhwloc-plugins (2.7.0-2ubuntu1 Ubuntu:22.04/jammy-updates [amd64])
+Conf libpmix2 (4.1.2-2ubuntu1 Ubuntu:22.04/jammy [amd64])
+Conf libucx0 (1.12.1~rc2-1 Ubuntu:22.04/jammy [amd64])
+Conf libopenmpi3 (4.1.2-2ubuntu1 Ubuntu:22.04/jammy [amd64])
+Conf openmpi-common (4.1.2-2ubuntu1 Ubuntu:22.04/jammy [all])
+Conf openmpi-bin (4.1.2-2ubuntu1 Ubuntu:22.04/jammy [amd64])
+Conf mpi-default-bin (1.14 Ubuntu:22.04/jammy [amd64])
+Conf libscalapack-openmpi2.1 (2.1.0-4 Ubuntu:22.04/jammy [amd64])
+Conf quantum-espresso (6.7-2build1 Ubuntu:22.04/jammy [amd64])

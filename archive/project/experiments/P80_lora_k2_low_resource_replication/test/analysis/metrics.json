@@ -1,0 +1,887 @@
+{
+  "F0s0000": {
+    "n": 500,
+    "reasonable": 466,
+    "unique": 452,
+    "novel": 440,
+    "exposure": {
+      "train": 2.4,
+      "val": 0.0,
+      "test": 0.0,
+      "pretrain_known": 2.4,
+      "old1903": 2.4,
+      "union23583": 7.4
+    },
+    "duplicate_pp": 2.8,
+    "statuses": {
+      "NATIVE_GRAPH_REJECTED": 5,
+      "FULL_ENDPOINT": 466,
+      "RECONSTRUCTION_FAIL": 26,
+      "SYNTAX_FAIL": 2,
+      "NO_REFINED_ENDPOINT": 1
+    },
+    "mean_tokens": 163.104,
+    "composition_count": 441,
+    "diag": {
+      "e2_parseable": 466,
+      "e2_unique": 453,
+      "e3_unique": 452,
+      "e3_repeat_classes": 11,
+      "geometry_mean": 0.40951403380343954,
+      "geometry_n": 452,
+      "train_exact_token_rows": 3,
+      "train_match_witness_graphs": {
+        "EQUAL": 11,
+        "DIFFERENT": 1
+      },
+      "local_match_unresolved": 0,
+      "e2_unresolved": 0
+    },
+    "metrics": {
+      "ALIGNN": {
+        "novel": 88.0,
+        "joint": 40.0,
+        "unique": 90.4,
+        "hits": 43.6,
+        "reasonable": 93.2,
+        "expanded_novel": 83.6,
+        "expanded_joint": 38.2,
+        "funnel": {
+          "r": 0.932,
+          "u": 0.9699570815450643,
+          "n": 0.9734513274336283,
+          "h": 0.45454545454545453
+        },
+        "valid": 466,
+        "mae": 0.4027891972545902
+      },
+      "P0": {
+        "novel": 88.0,
+        "joint": 24.8,
+        "unique": 90.4,
+        "hits": 28.2,
+        "reasonable": 93.2,
+        "expanded_novel": 83.6,
+        "expanded_joint": 22.8,
+        "funnel": {
+          "r": 0.932,
+          "u": 0.9699570815450643,
+          "n": 0.9734513274336283,
+          "h": 0.2818181818181818
+        },
+        "valid": 466,
+        "mae": 0.5395882300278444
+      }
+    },
+    "exposed_matches_pct": 0.0,
+    "cpu_worker_s": 1429.726477591999,
+    "gpu_decode_s": 52.70190077694133,
+    "gpu_event_s": 52.60648071289064,
+    "gpu_load_and_decode_s": 54.991312058176845,
+    "match_wall_s": 8.842359296046197
+  },
+  "F1s0000": {
+    "n": 500,
+    "reasonable": 459,
+    "unique": 450,
+    "novel": 438,
+    "exposure": {
+      "train": 2.4,
+      "val": 0.0,
+      "test": 0.0,
+      "pretrain_known": 2.4,
+      "old1903": 2.4,
+      "union23583": 6.8
+    },
+    "duplicate_pp": 1.8,
+    "statuses": {
+      "FULL_ENDPOINT": 461,
+      "RECONSTRUCTION_FAIL": 31,
+      "NATIVE_GRAPH_REJECTED": 3,
+      "SYNTAX_FAIL": 3,
+      "NO_REFINED_ENDPOINT": 2
+    },
+    "mean_tokens": 152.586,
+    "composition_count": 447,
+    "diag": {
+      "e2_parseable": 459,
+      "e2_unique": 451,
+      "e3_unique": 450,
+      "e3_repeat_classes": 7,
+      "geometry_mean": 0.4195541522745082,
+      "geometry_n": 450,
+      "train_exact_token_rows": 2,
+      "train_match_witness_graphs": {
+        "EQUAL": 10,
+        "DIFFERENT": 2
+      },
+      "local_match_unresolved": 0,
+      "e2_unresolved": 0
+    },
+    "metrics": {
+      "ALIGNN": {
+        "novel": 87.6,
+        "joint": 37.4,
+        "unique": 90.0,
+        "hits": 40.2,
+        "reasonable": 91.8,
+        "expanded_novel": 83.6,
+        "expanded_joint": 35.6,
+        "funnel": {
+          "r": 0.918,
+          "u": 0.9803921568627451,
+          "n": 0.9733333333333334,
+          "h": 0.4269406392694064
+        },
+        "valid": 459,
+        "mae": 0.4325183519935296
+      },
+      "P0": {
+        "novel": 87.6,
+        "joint": 23.6,
+        "unique": 90.0,
+        "hits": 26.2,
+        "reasonable": 91.8,
+        "expanded_novel": 83.6,
+        "expanded_joint": 21.4,
+        "funnel": {
+          "r": 0.918,
+          "u": 0.9803921568627451,
+          "n": 0.9733333333333334,
+          "h": 0.2694063926940639
+        },
+        "valid": 459,
+        "mae": 0.5663222362532128
+      }
+    },
+    "exposed_matches_pct": 0.0,
+    "cpu_worker_s": 1310.0906252309983,
+    "gpu_decode_s": 85.32130028307438,
+    "gpu_event_s": 85.22628759765625,
+    "gpu_load_and_decode_s": 87.79666489176452,
+    "match_wall_s": 8.673044061753899
+  },
+  "11s0500": {
+    "n": 500,
+    "reasonable": 489,
+    "unique": 427,
+    "novel": 401,
+    "exposure": {
+      "train": 8.6,
+      "val": 0.0,
+      "test": 0.0,
+      "pretrain_known": 8.6,
+      "old1903": 8.6,
+      "union23583": 10.4
+    },
+    "duplicate_pp": 12.4,
+    "statuses": {
+      "FULL_ENDPOINT": 489,
+      "RECONSTRUCTION_FAIL": 7,
+      "SYNTAX_FAIL": 1,
+      "NATIVE_GRAPH_REJECTED": 2,
+      "NO_REFINED_ENDPOINT": 1
+    },
+    "mean_tokens": 139.844,
+    "composition_count": 359,
+    "diag": {
+      "e2_parseable": 489,
+      "e2_unique": 433,
+      "e3_unique": 427,
+      "e3_repeat_classes": 29,
+      "geometry_mean": 0.3908080995759669,
+      "geometry_n": 427,
+      "train_exact_token_rows": 26,
+      "train_match_witness_graphs": {
+        "EQUAL": 32,
+        "DIFFERENT": 11
+      },
+      "local_match_unresolved": 0,
+      "e2_unresolved": 0
+    },
+    "metrics": {
+      "ALIGNN": {
+        "novel": 80.2,
+        "joint": 46.4,
+        "unique": 85.4,
+        "hits": 59.4,
+        "reasonable": 97.8,
+        "expanded_novel": 78.8,
+        "expanded_joint": 45.2,
+        "funnel": {
+          "r": 0.978,
+          "u": 0.8732106339468303,
+          "n": 0.9391100702576113,
+          "h": 0.5785536159600998
+        },
+        "valid": 489,
+        "mae": 0.33411185449495884
+      },
+      "P0": {
+        "novel": 80.2,
+        "joint": 22.6,
+        "unique": 85.4,
+        "hits": 35.0,
+        "reasonable": 97.8,
+        "expanded_novel": 78.8,
+        "expanded_joint": 21.6,
+        "funnel": {
+          "r": 0.978,
+          "u": 0.8732106339468303,
+          "n": 0.9391100702576113,
+          "h": 0.2817955112219451
+        },
+        "valid": 489,
+        "mae": 0.49883755548282044
+      }
+    },
+    "exposed_matches_pct": 8.6,
+    "cpu_worker_s": 1148.5040126,
+    "gpu_decode_s": 52.3026415030472,
+    "gpu_event_s": 52.214855834960936,
+    "gpu_load_and_decode_s": 54.41242695506662,
+    "match_wall_s": 10.219094534870237
+  },
+  "12s0250": {
+    "n": 500,
+    "reasonable": 468,
+    "unique": 457,
+    "novel": 446,
+    "exposure": {
+      "train": 1.8,
+      "val": 0.0,
+      "test": 0.0,
+      "pretrain_known": 2.0,
+      "old1903": 2.0,
+      "union23583": 6.4
+    },
+    "duplicate_pp": 2.2,
+    "statuses": {
+      "FULL_ENDPOINT": 468,
+      "RECONSTRUCTION_FAIL": 23,
+      "NATIVE_GRAPH_REJECTED": 8,
+      "SYNTAX_FAIL": 1
+    },
+    "mean_tokens": 151.174,
+    "composition_count": 449,
+    "diag": {
+      "e2_parseable": 468,
+      "e2_unique": 458,
+      "e3_unique": 457,
+      "e3_repeat_classes": 8,
+      "geometry_mean": 0.4246926789731285,
+      "geometry_n": 457,
+      "train_exact_token_rows": 3,
+      "train_match_witness_graphs": {
+        "EQUAL": 7,
+        "DIFFERENT": 2
+      },
+      "local_match_unresolved": 0,
+      "e2_unresolved": 0
+    },
+    "metrics": {
+      "ALIGNN": {
+        "novel": 89.2,
+        "joint": 43.6,
+        "unique": 91.4,
+        "hits": 46.6,
+        "reasonable": 93.6,
+        "expanded_novel": 86.0,
+        "expanded_joint": 42.2,
+        "funnel": {
+          "r": 0.936,
+          "u": 0.9764957264957265,
+          "n": 0.975929978118162,
+          "h": 0.48878923766816146
+        },
+        "valid": 468,
+        "mae": 0.3953384650218436
+      },
+      "P0": {
+        "novel": 89.2,
+        "joint": 26.8,
+        "unique": 91.4,
+        "hits": 29.4,
+        "reasonable": 93.6,
+        "expanded_novel": 86.0,
+        "expanded_joint": 25.4,
+        "funnel": {
+          "r": 0.936,
+          "u": 0.9764957264957265,
+          "n": 0.975929978118162,
+          "h": 0.3004484304932735
+        },
+        "valid": 468,
+        "mae": 0.5259804459373184
+      }
+    },
+    "exposed_matches_pct": 0.2,
+    "cpu_worker_s": 1330.4697896399998,
+    "gpu_decode_s": 52.47835658071563,
+    "gpu_event_s": 52.38667871093749,
+    "gpu_load_and_decode_s": 54.12046385416761,
+    "match_wall_s": 8.43394800182432
+  },
+  "13s1000": {
+    "n": 500,
+    "reasonable": 483,
+    "unique": 468,
+    "novel": 449,
+    "exposure": {
+      "train": 4.6,
+      "val": 0.0,
+      "test": 0.0,
+      "pretrain_known": 4.6,
+      "old1903": 4.6,
+      "union23583": 7.2
+    },
+    "duplicate_pp": 3.0,
+    "statuses": {
+      "FULL_ENDPOINT": 483,
+      "RECONSTRUCTION_FAIL": 13,
+      "SYNTAX_FAIL": 1,
+      "NATIVE_GRAPH_REJECTED": 3
+    },
+    "mean_tokens": 166.364,
+    "composition_count": 440,
+    "diag": {
+      "e2_parseable": 483,
+      "e2_unique": 469,
+      "e3_unique": 468,
+      "e3_repeat_classes": 10,
+      "geometry_mean": 0.40008549164096147,
+      "geometry_n": 468,
+      "train_exact_token_rows": 13,
+      "train_match_witness_graphs": {
+        "DIFFERENT": 6,
+        "EQUAL": 17
+      },
+      "local_match_unresolved": 0,
+      "e2_unresolved": 0
+    },
+    "metrics": {
+      "ALIGNN": {
+        "novel": 89.8,
+        "joint": 51.8,
+        "unique": 93.6,
+        "hits": 56.6,
+        "reasonable": 96.6,
+        "expanded_novel": 87.8,
+        "expanded_joint": 50.8,
+        "funnel": {
+          "r": 0.966,
+          "u": 0.968944099378882,
+          "n": 0.9594017094017094,
+          "h": 0.576837416481069
+        },
+        "valid": 483,
+        "mae": 0.349684147083241
+      },
+      "P0": {
+        "novel": 89.8,
+        "joint": 30.8,
+        "unique": 93.6,
+        "hits": 35.2,
+        "reasonable": 96.6,
+        "expanded_novel": 87.8,
+        "expanded_joint": 29.8,
+        "funnel": {
+          "r": 0.966,
+          "u": 0.968944099378882,
+          "n": 0.9594017094017094,
+          "h": 0.3429844097995546
+        },
+        "valid": 483,
+        "mae": 0.4871130380980022
+      }
+    },
+    "exposed_matches_pct": 4.6,
+    "cpu_worker_s": 1540.1479572889998,
+    "gpu_decode_s": 84.17125845560804,
+    "gpu_event_s": 84.07273291015625,
+    "gpu_load_and_decode_s": 86.37718273000792,
+    "match_wall_s": 9.60596121987328
+  },
+  "21s0250": {
+    "n": 500,
+    "reasonable": 478,
+    "unique": 466,
+    "novel": 458,
+    "exposure": {
+      "train": 2.4,
+      "val": 0.0,
+      "test": 0.0,
+      "pretrain_known": 2.4,
+      "old1903": 2.4,
+      "union23583": 4.2
+    },
+    "duplicate_pp": 2.4,
+    "statuses": {
+      "FULL_ENDPOINT": 478,
+      "SYNTAX_FAIL": 2,
+      "NATIVE_GRAPH_REJECTED": 4,
+      "RECONSTRUCTION_FAIL": 16
+    },
+    "mean_tokens": 165.46,
+    "composition_count": 421,
+    "diag": {
+      "e2_parseable": 478,
+      "e2_unique": 468,
+      "e3_unique": 466,
+      "e3_repeat_classes": 8,
+      "geometry_mean": 0.3690100447931187,
+      "geometry_n": 466,
+      "train_exact_token_rows": 6,
+      "train_match_witness_graphs": {
+        "EQUAL": 9,
+        "DIFFERENT": 3
+      },
+      "local_match_unresolved": 1,
+      "e2_unresolved": 0
+    },
+    "metrics": {
+      "ALIGNN": {
+        "novel": 91.6,
+        "joint": 51.4,
+        "unique": 93.2,
+        "hits": 54.2,
+        "reasonable": 95.6,
+        "expanded_novel": 90.2,
+        "expanded_joint": 50.2,
+        "funnel": {
+          "r": 0.956,
+          "u": 0.9748953974895398,
+          "n": 0.9828326180257511,
+          "h": 0.5611353711790393
+        },
+        "valid": 478,
+        "mae": 0.36399281957034785
+      },
+      "P0": {
+        "novel": 91.6,
+        "joint": 28.6,
+        "unique": 93.2,
+        "hits": 31.0,
+        "reasonable": 95.6,
+        "expanded_novel": 90.2,
+        "expanded_joint": 27.4,
+        "funnel": {
+          "r": 0.956,
+          "u": 0.9748953974895398,
+          "n": 0.9828326180257511,
+          "h": 0.31222707423580787
+        },
+        "valid": 478,
+        "mae": 0.5280367854137631
+      }
+    },
+    "exposed_matches_pct": 2.0,
+    "cpu_worker_s": 1471.1511218370001,
+    "gpu_decode_s": 52.503491442184895,
+    "gpu_event_s": 52.40722290039061,
+    "gpu_load_and_decode_s": 54.39116061292589,
+    "match_wall_s": 10.238347066100687
+  },
+  "22s0500": {
+    "n": 500,
+    "reasonable": 471,
+    "unique": 464,
+    "novel": 455,
+    "exposure": {
+      "train": 1.8,
+      "val": 0.0,
+      "test": 0.0,
+      "pretrain_known": 1.8,
+      "old1903": 1.8,
+      "union23583": 6.0
+    },
+    "duplicate_pp": 1.4,
+    "statuses": {
+      "FULL_ENDPOINT": 471,
+      "RECONSTRUCTION_FAIL": 21,
+      "NATIVE_GRAPH_REJECTED": 5,
+      "SYNTAX_FAIL": 2,
+      "NO_REFINED_ENDPOINT": 1
+    },
+    "mean_tokens": 160.72,
+    "composition_count": 451,
+    "diag": {
+      "e2_parseable": 471,
+      "e2_unique": 464,
+      "e3_unique": 464,
+      "e3_repeat_classes": 5,
+      "geometry_mean": 0.4121692083211014,
+      "geometry_n": 464,
+      "train_exact_token_rows": 2,
+      "train_match_witness_graphs": {
+        "EQUAL": 8,
+        "DIFFERENT": 1
+      },
+      "local_match_unresolved": 0,
+      "e2_unresolved": 0
+    },
+    "metrics": {
+      "ALIGNN": {
+        "novel": 91.0,
+        "joint": 44.0,
+        "unique": 92.8,
+        "hits": 46.4,
+        "reasonable": 94.2,
+        "expanded_novel": 87.4,
+        "expanded_joint": 42.2,
+        "funnel": {
+          "r": 0.942,
+          "u": 0.9851380042462845,
+          "n": 0.9806034482758621,
+          "h": 0.4835164835164835
+        },
+        "valid": 471,
+        "mae": 0.3970411681192443
+      },
+      "P0": {
+        "novel": 91.0,
+        "joint": 28.0,
+        "unique": 92.8,
+        "hits": 30.2,
+        "reasonable": 94.2,
+        "expanded_novel": 87.4,
+        "expanded_joint": 26.2,
+        "funnel": {
+          "r": 0.942,
+          "u": 0.9851380042462845,
+          "n": 0.9806034482758621,
+          "h": 0.3076923076923077
+        },
+        "valid": 471,
+        "mae": 0.536611353281523
+      }
+    },
+    "exposed_matches_pct": 0.0,
+    "cpu_worker_s": 1512.544602731,
+    "gpu_decode_s": 97.50076041556895,
+    "gpu_event_s": 97.40573754882813,
+    "gpu_load_and_decode_s": 99.14144734572619,
+    "match_wall_s": 9.601250016596168
+  },
+  "23s1500": {
+    "n": 500,
+    "reasonable": 487,
+    "unique": 458,
+    "novel": 435,
+    "exposure": {
+      "train": 6.2,
+      "val": 0.0,
+      "test": 0.0,
+      "pretrain_known": 6.2,
+      "old1903": 6.2,
+      "union23583": 8.0
+    },
+    "duplicate_pp": 5.8,
+    "statuses": {
+      "FULL_ENDPOINT": 488,
+      "RECONSTRUCTION_FAIL": 10,
+      "SYNTAX_FAIL": 1,
+      "NATIVE_GRAPH_REJECTED": 1
+    },
+    "mean_tokens": 154.36,
+    "composition_count": 427,
+    "diag": {
+      "e2_parseable": 487,
+      "e2_unique": 459,
+      "e3_unique": 458,
+      "e3_repeat_classes": 12,
+      "geometry_mean": 0.38496517218889315,
+      "geometry_n": 458,
+      "train_exact_token_rows": 19,
+      "train_match_witness_graphs": {
+        "EQUAL": 25,
+        "DIFFERENT": 6
+      },
+      "local_match_unresolved": 0,
+      "e2_unresolved": 0
+    },
+    "metrics": {
+      "ALIGNN": {
+        "novel": 87.0,
+        "joint": 48.4,
+        "unique": 91.6,
+        "hits": 58.0,
+        "reasonable": 97.4,
+        "expanded_novel": 85.0,
+        "expanded_joint": 47.0,
+        "funnel": {
+          "r": 0.974,
+          "u": 0.9404517453798767,
+          "n": 0.9497816593886463,
+          "h": 0.5563218390804597
+        },
+        "valid": 487,
+        "mae": 0.33191245818774556
+      },
+      "P0": {
+        "novel": 87.0,
+        "joint": 27.0,
+        "unique": 91.6,
+        "hits": 36.4,
+        "reasonable": 97.4,
+        "expanded_novel": 85.0,
+        "expanded_joint": 25.6,
+        "funnel": {
+          "r": 0.974,
+          "u": 0.9404517453798767,
+          "n": 0.9497816593886463,
+          "h": 0.3103448275862069
+        },
+        "valid": 487,
+        "mae": 0.497292740727098
+      }
+    },
+    "exposed_matches_pct": 6.2,
+    "cpu_worker_s": 1517.1061341870022,
+    "gpu_decode_s": 53.81407576240599,
+    "gpu_event_s": 53.72113427734375,
+    "gpu_load_and_decode_s": 55.83273905934766,
+    "match_wall_s": 11.112648212816566
+  },
+  "31s0250": {
+    "n": 500,
+    "reasonable": 468,
+    "unique": 441,
+    "novel": 429,
+    "exposure": {
+      "train": 4.0,
+      "val": 0.0,
+      "test": 0.0,
+      "pretrain_known": 4.0,
+      "old1903": 4.0,
+      "union23583": 5.0
+    },
+    "duplicate_pp": 5.4,
+    "statuses": {
+      "FULL_ENDPOINT": 469,
+      "RECONSTRUCTION_FAIL": 18,
+      "NATIVE_GRAPH_REJECTED": 6,
+      "SYNTAX_FAIL": 4,
+      "NO_REFINED_ENDPOINT": 3
+    },
+    "mean_tokens": 159.494,
+    "composition_count": 411,
+    "diag": {
+      "e2_parseable": 468,
+      "e2_unique": 443,
+      "e3_unique": 441,
+      "e3_repeat_classes": 13,
+      "geometry_mean": 0.3716700945152571,
+      "geometry_n": 441,
+      "train_exact_token_rows": 15,
+      "train_match_witness_graphs": {
+        "EQUAL": 16,
+        "DIFFERENT": 4
+      },
+      "local_match_unresolved": 0,
+      "e2_unresolved": 0
+    },
+    "metrics": {
+      "ALIGNN": {
+        "novel": 85.8,
+        "joint": 46.2,
+        "unique": 88.2,
+        "hits": 51.2,
+        "reasonable": 93.6,
+        "expanded_novel": 85.0,
+        "expanded_joint": 45.8,
+        "funnel": {
+          "r": 0.936,
+          "u": 0.9423076923076923,
+          "n": 0.9727891156462585,
+          "h": 0.5384615384615384
+        },
+        "valid": 468,
+        "mae": 0.363424659650932
+      },
+      "P0": {
+        "novel": 85.8,
+        "joint": 31.6,
+        "unique": 88.2,
+        "hits": 37.2,
+        "reasonable": 93.6,
+        "expanded_novel": 85.0,
+        "expanded_joint": 31.2,
+        "funnel": {
+          "r": 0.936,
+          "u": 0.9423076923076923,
+          "n": 0.9727891156462585,
+          "h": 0.3682983682983683
+        },
+        "valid": 468,
+        "mae": 0.4773620614504735
+      }
+    },
+    "exposed_matches_pct": 3.6,
+    "cpu_worker_s": 1456.7019732949993,
+    "gpu_decode_s": 52.56219347566366,
+    "gpu_event_s": 52.4672451171875,
+    "gpu_load_and_decode_s": 54.6403651968576,
+    "match_wall_s": 9.169595254119486
+  },
+  "32s1000": {
+    "n": 500,
+    "reasonable": 466,
+    "unique": 460,
+    "novel": 451,
+    "exposure": {
+      "train": 2.0,
+      "val": 0.0,
+      "test": 0.0,
+      "pretrain_known": 2.0,
+      "old1903": 2.0,
+      "union23583": 5.0
+    },
+    "duplicate_pp": 1.2,
+    "statuses": {
+      "FULL_ENDPOINT": 469,
+      "RECONSTRUCTION_FAIL": 23,
+      "NATIVE_GRAPH_REJECTED": 6,
+      "NO_REFINED_ENDPOINT": 2
+    },
+    "mean_tokens": 155.562,
+    "composition_count": 444,
+    "diag": {
+      "e2_parseable": 466,
+      "e2_unique": 460,
+      "e3_unique": 460,
+      "e3_repeat_classes": 6,
+      "geometry_mean": 0.41548162331824784,
+      "geometry_n": 460,
+      "train_exact_token_rows": 5,
+      "train_match_witness_graphs": {
+        "EQUAL": 9,
+        "DIFFERENT": 1
+      },
+      "local_match_unresolved": 0,
+      "e2_unresolved": 0
+    },
+    "metrics": {
+      "ALIGNN": {
+        "novel": 90.2,
+        "joint": 44.0,
+        "unique": 92.0,
+        "hits": 46.4,
+        "reasonable": 93.2,
+        "expanded_novel": 87.4,
+        "expanded_joint": 42.2,
+        "funnel": {
+          "r": 0.932,
+          "u": 0.9871244635193133,
+          "n": 0.9804347826086957,
+          "h": 0.4878048780487805
+        },
+        "valid": 466,
+        "mae": 0.39718513900629954
+      },
+      "P0": {
+        "novel": 90.2,
+        "joint": 28.4,
+        "unique": 92.0,
+        "hits": 30.6,
+        "reasonable": 93.2,
+        "expanded_novel": 87.4,
+        "expanded_joint": 26.4,
+        "funnel": {
+          "r": 0.932,
+          "u": 0.9871244635193133,
+          "n": 0.9804347826086957,
+          "h": 0.3148558758314856
+        },
+        "valid": 466,
+        "mae": 0.5386868657608155
+      }
+    },
+    "exposed_matches_pct": 0.6,
+    "cpu_worker_s": 1387.000266278,
+    "gpu_decode_s": 99.33550135046244,
+    "gpu_event_s": 99.24013110351561,
+    "gpu_load_and_decode_s": 101.8138255351223,
+    "match_wall_s": 8.367720637936145
+  },
+  "33s2000": {
+    "n": 500,
+    "reasonable": 486,
+    "unique": 440,
+    "novel": 408,
+    "exposure": {
+      "train": 8.2,
+      "val": 0.0,
+      "test": 0.0,
+      "pretrain_known": 8.2,
+      "old1903": 8.2,
+      "union23583": 10.6
+    },
+    "duplicate_pp": 9.2,
+    "statuses": {
+      "FULL_ENDPOINT": 487,
+      "RECONSTRUCTION_FAIL": 6,
+      "NATIVE_GRAPH_REJECTED": 4,
+      "SYNTAX_FAIL": 3
+    },
+    "mean_tokens": 152.522,
+    "composition_count": 375,
+    "diag": {
+      "e2_parseable": 486,
+      "e2_unique": 442,
+      "e3_unique": 440,
+      "e3_repeat_classes": 30,
+      "geometry_mean": 0.3883629840956956,
+      "geometry_n": 440,
+      "train_exact_token_rows": 24,
+      "train_match_witness_graphs": {
+        "DIFFERENT": 10,
+        "EQUAL": 31
+      },
+      "local_match_unresolved": 0,
+      "e2_unresolved": 0
+    },
+    "metrics": {
+      "ALIGNN": {
+        "novel": 81.6,
+        "joint": 49.8,
+        "unique": 88.0,
+        "hits": 60.8,
+        "reasonable": 97.2,
+        "expanded_novel": 80.0,
+        "expanded_joint": 48.8,
+        "funnel": {
+          "r": 0.972,
+          "u": 0.9053497942386831,
+          "n": 0.9272727272727272,
+          "h": 0.6102941176470589
+        },
+        "valid": 486,
+        "mae": 0.317913024299184
+      },
+      "P0": {
+        "novel": 81.6,
+        "joint": 24.6,
+        "unique": 88.0,
+        "hits": 33.8,
+        "reasonable": 97.2,
+        "expanded_novel": 80.0,
+        "expanded_joint": 23.6,
+        "funnel": {
+          "r": 0.972,
+          "u": 0.9053497942386831,
+          "n": 0.9272727272727272,
+          "h": 0.3014705882352941
+        },
+        "valid": 486,
+        "mae": 0.4701488198218387
+      }
+    },
+    "exposed_matches_pct": 8.2,
+    "cpu_worker_s": 1425.1501328030006,
+    "gpu_decode_s": 52.6490850658156,
+    "gpu_event_s": 52.556256103515615,
+    "gpu_load_and_decode_s": 54.794646920170635,
+    "match_wall_s": 11.108793657273054
+  }
+}

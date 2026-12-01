@@ -1,0 +1,320 @@
+{
+  "git": {
+    "mamba": {
+      "repo": "https://github.com/state-spaces/mamba",
+      "requested_ref": "main",
+      "date": "2026-11-25",
+      "files": {
+        "tree.json": {
+          "http": "HTTP Error 403: rate limit exceeded",
+          "url": "https://api.github.com/repos/state-spaces/mamba/git/trees/e9594ce1c732d97440f0332fdc43170a2294dbfa?recursive=1"
+        },
+        "mamba_ssm/modules/mamba_simple.py": {
+          "http": "200",
+          "url": "https://raw.githubusercontent.com/state-spaces/mamba/e9594ce1c732d97440f0332fdc43170a2294dbfa/mamba_ssm/modules/mamba_simple.py",
+          "sha256": "a17e4c51b582dc0d4d690a649eba521cd0c1ee3dc8f0473a0967cdc9ec0874e3",
+          "bytes": 11710
+        },
+        "mamba_ssm/modules/mamba2.py": {
+          "http": "200",
+          "url": "https://raw.githubusercontent.com/state-spaces/mamba/e9594ce1c732d97440f0332fdc43170a2294dbfa/mamba_ssm/modules/mamba2.py",
+          "sha256": "605e4439ff0baec8d8acaf4a191d9f0570eea9900065a065909124c472b08707",
+          "bytes": 17479
+        },
+        "mamba_ssm/modules/mamba2_simple.py": {
+          "http": "200",
+          "url": "https://raw.githubusercontent.com/state-spaces/mamba/e9594ce1c732d97440f0332fdc43170a2294dbfa/mamba_ssm/modules/mamba2_simple.py",
+          "sha256": "61149f49cf58cfaeeeef6476dfb25468ad0260760c1ab240fdae97ec93c170f5",
+          "bytes": 7608
+        },
+        "mamba_ssm/modules/mamba3.py": {
+          "http": "200",
+          "url": "https://raw.githubusercontent.com/state-spaces/mamba/e9594ce1c732d97440f0332fdc43170a2294dbfa/mamba_ssm/modules/mamba3.py",
+          "sha256": "930c3dfa04dea8444b1c9ee8b6ac9cbbc7ef492dc5ae1f4c83051ef953eca33c",
+          "bytes": 20953
+        },
+        "mamba_ssm/models/mixer_seq_simple.py": {
+          "http": "200",
+          "url": "https://raw.githubusercontent.com/state-spaces/mamba/e9594ce1c732d97440f0332fdc43170a2294dbfa/mamba_ssm/models/mixer_seq_simple.py",
+          "sha256": "e79b400dd2de7fcfe59001b6247bd817d1994d780c52b0857c18446827bfe700",
+          "bytes": 11820
+        },
+        "mamba_ssm/utils/generation.py": {
+          "http": "200",
+          "url": "https://raw.githubusercontent.com/state-spaces/mamba/e9594ce1c732d97440f0332fdc43170a2294dbfa/mamba_ssm/utils/generation.py",
+          "sha256": "ae59067ba50941640e34129149daa55dd13b98c25db47d8e2cc432d876ba34f4",
+          "bytes": 15331
+        },
+        "mamba_ssm/ops/triton/ssd_combined.py": {
+          "http": "200",
+          "url": "https://raw.githubusercontent.com/state-spaces/mamba/e9594ce1c732d97440f0332fdc43170a2294dbfa/mamba_ssm/ops/triton/ssd_combined.py",
+          "sha256": "0b7c4cfa9e994278860e7254c27baa31ca32019a808a423ed24b80eabcbe919d",
+          "bytes": 57617
+        },
+        "mamba_ssm/ops/triton/selective_state_update.py": {
+          "http": "200",
+          "url": "https://raw.githubusercontent.com/state-spaces/mamba/e9594ce1c732d97440f0332fdc43170a2294dbfa/mamba_ssm/ops/triton/selective_state_update.py",
+          "sha256": "4bc67389730c9fd0ad40569b9ee48de88c699bc9612fbc4607eb5d38c1b4a9b9",
+          "bytes": 11582
+        },
+        "mamba_ssm/ops/triton/mamba3/mamba3_siso_combined.py": {
+          "http": "200",
+          "url": "https://raw.githubusercontent.com/state-spaces/mamba/e9594ce1c732d97440f0332fdc43170a2294dbfa/mamba_ssm/ops/triton/mamba3/mamba3_siso_combined.py",
+          "sha256": "410ad57555b5841fba7bd76fdafdc3ddf82741176489c3e3493f5c6f3c0c6012",
+          "bytes": 17287
+        },
+        "mamba_ssm/ops/cute/mamba3/mamba3_step_fn.py": {
+          "http": "200",
+          "url": "https://raw.githubusercontent.com/state-spaces/mamba/e9594ce1c732d97440f0332fdc43170a2294dbfa/mamba_ssm/ops/cute/mamba3/mamba3_step_fn.py",
+          "sha256": "5c82f3936308cfc90bb3bcdfd410c60fc80dfc3afe72c4338831341398cd7ca4",
+          "bytes": 41533
+        },
+        "setup.py": {
+          "http": "200",
+          "url": "https://raw.githubusercontent.com/state-spaces/mamba/e9594ce1c732d97440f0332fdc43170a2294dbfa/setup.py",
+          "sha256": "b05de6862bba5221ba0d5be3150d6a5c316a07685a6add60a51cece8ca4c99c2",
+          "bytes": 15069
+        },
+        "README.md": {
+          "http": "200",
+          "url": "https://raw.githubusercontent.com/state-spaces/mamba/e9594ce1c732d97440f0332fdc43170a2294dbfa/README.md",
+          "sha256": "46f3e7412d724fb9bedba32130b73df53625483ece8df92d29146e690434acb9",
+          "bytes": 14833
+        },
+        "pyproject.toml": {
+          "http": "200",
+          "url": "https://raw.githubusercontent.com/state-spaces/mamba/e9594ce1c732d97440f0332fdc43170a2294dbfa/pyproject.toml",
+          "sha256": "8a8f46a77bd0ef108d08673a89daacc0112308c3f6fb7f758014dab21a08b0ae",
+          "bytes": 1323
+        },
+        "LICENSE": {
+          "http": "200",
+          "url": "https://raw.githubusercontent.com/state-spaces/mamba/e9594ce1c732d97440f0332fdc43170a2294dbfa/LICENSE",
+          "sha256": "760939b000194d04548ede6a857bbe735d1695d8422ec85955c8e2bd7f4b95c5",
+          "bytes": 11348
+        }
+      },
+      "commit": "e9594ce1c732d97440f0332fdc43170a2294dbfa",
+      "status": "git ls-remote"
+    },
+    "hymba": {
+      "repo": "https://github.com/NVlabs/hymba",
+      "requested_ref": "HEAD",
+      "date": "2026-11-25",
+      "files": {
+        "tree.json": {
+          "http": "HTTP Error 403: rate limit exceeded",
+          "url": "https://api.github.com/repos/NVlabs/hymba/git/trees/df5b2a95b9905534eb162305a5414bc43e37e84b?recursive=1"
+        },
+        "README.md": {
+          "http": "200",
+          "url": "https://raw.githubusercontent.com/NVlabs/hymba/df5b2a95b9905534eb162305a5414bc43e37e84b/README.md",
+          "sha256": "3644ab57aef4ac507f782f7691143856bf1abeb25189bfe203ac31a6d8a7d438",
+          "bytes": 7673
+        },
+        "LICENSE": {
+          "http": "HTTP Error 404: Not Found",
+          "url": "https://raw.githubusercontent.com/NVlabs/hymba/df5b2a95b9905534eb162305a5414bc43e37e84b/LICENSE"
+        },
+        "setup.py": {
+          "http": "HTTP Error 404: Not Found",
+          "url": "https://raw.githubusercontent.com/NVlabs/hymba/df5b2a95b9905534eb162305a5414bc43e37e84b/setup.py"
+        },
+        "requirements.txt": {
+          "http": "HTTP Error 404: Not Found",
+          "url": "https://raw.githubusercontent.com/NVlabs/hymba/df5b2a95b9905534eb162305a5414bc43e37e84b/requirements.txt"
+        }
+      },
+      "commit": "df5b2a95b9905534eb162305a5414bc43e37e84b",
+      "status": "git ls-remote"
+    },
+    "jamba": {
+      "repo": "https://github.com/huggingface/transformers",
+      "requested_ref": "v4.57.1",
+      "date": "2026-11-25",
+      "files": {
+        "tree.json": {
+          "http": "HTTP Error 403: rate limit exceeded",
+          "url": "https://api.github.com/repos/huggingface/transformers/git/trees/8cb5963cc22174954e7dca2c0a3320b7dc2f4edc?recursive=1"
+        },
+        "src/transformers/models/jamba/modeling_jamba.py": {
+          "http": "200",
+          "url": "https://raw.githubusercontent.com/huggingface/transformers/8cb5963cc22174954e7dca2c0a3320b7dc2f4edc/src/transformers/models/jamba/modeling_jamba.py",
+          "sha256": "e5979bd84d076e56f4eb0d04d5cebad4a4205ce84d7e631a930489c5d19c4883",
+          "bytes": 68890
+        },
+        "src/transformers/models/jamba/configuration_jamba.py": {
+          "http": "200",
+          "url": "https://raw.githubusercontent.com/huggingface/transformers/8cb5963cc22174954e7dca2c0a3320b7dc2f4edc/src/transformers/models/jamba/configuration_jamba.py",
+          "sha256": "fed02758507b0f11afe0c17776adab4a6cc9dd8b3ef236a6904b4debb9933d64",
+          "bytes": 11745
+        },
+        "docs/source/en/model_doc/jamba.md": {
+          "http": "200",
+          "url": "https://raw.githubusercontent.com/huggingface/transformers/8cb5963cc22174954e7dca2c0a3320b7dc2f4edc/docs/source/en/model_doc/jamba.md",
+          "sha256": "1559976f17d1af8d962ef4563a3bd0be4c04cfb86a3fc3f9e01712f76c56af72",
+          "bytes": 7946
+        },
+        "setup.py": {
+          "http": "200",
+          "url": "https://raw.githubusercontent.com/huggingface/transformers/8cb5963cc22174954e7dca2c0a3320b7dc2f4edc/setup.py",
+          "sha256": "3280fde7567deb6eeb0b2fb3609058c0109498e0c9a334ed69f45ecea0d6c38e",
+          "bytes": 18156
+        }
+      },
+      "commit": "8cb5963cc22174954e7dca2c0a3320b7dc2f4edc",
+      "status": "git ls-remote"
+    },
+    "graphormer": {
+      "repo": "https://github.com/microsoft/Graphormer",
+      "requested_ref": "HEAD",
+      "date": "2026-11-25",
+      "files": {
+        "tree.json": {
+          "http": "HTTP Error 403: rate limit exceeded",
+          "url": "https://api.github.com/repos/microsoft/Graphormer/git/trees/c55f56923c2d7cd654161a6c84b28a2db65b5f3d?recursive=1"
+        },
+        "README.md": {
+          "http": "200",
+          "url": "https://raw.githubusercontent.com/microsoft/Graphormer/c55f56923c2d7cd654161a6c84b28a2db65b5f3d/README.md",
+          "sha256": "3c6ab4a63630343099dd8b440985656df8f477cb08169d9981c16f5f3bac0593",
+          "bytes": 6872
+        },
+        "graphormer/modules/graphormer_layers.py": {
+          "http": "200",
+          "url": "https://raw.githubusercontent.com/microsoft/Graphormer/c55f56923c2d7cd654161a6c84b28a2db65b5f3d/graphormer/modules/graphormer_layers.py",
+          "sha256": "a15f06dcb2733a60c48a84103dcf54347cd307d906917d2d24ed75ff6d538fd5",
+          "bytes": 6068
+        },
+        "graphormer/models/graphormer.py": {
+          "http": "200",
+          "url": "https://raw.githubusercontent.com/microsoft/Graphormer/c55f56923c2d7cd654161a6c84b28a2db65b5f3d/graphormer/models/graphormer.py",
+          "sha256": "abe767fcc1a42c5da5d7f214d8447438ca67fecef4a4ded6ad4dec62b0cca6c3",
+          "bytes": 13430
+        }
+      },
+      "commit": "c55f56923c2d7cd654161a6c84b28a2db65b5f3d",
+      "status": "git ls-remote"
+    },
+    "maskgae": {
+      "repo": "https://github.com/EdisonLeeeee/MaskGAE",
+      "requested_ref": "HEAD",
+      "date": "2026-11-25",
+      "files": {
+        "tree.json": {
+          "http": "HTTP Error 403: rate limit exceeded",
+          "url": "https://api.github.com/repos/EdisonLeeeee/MaskGAE/git/trees/343ced7028681f052b7e9ea47945be7fc5166213?recursive=1"
+        },
+        "README.md": {
+          "http": "200",
+          "url": "https://raw.githubusercontent.com/EdisonLeeeee/MaskGAE/343ced7028681f052b7e9ea47945be7fc5166213/README.md",
+          "sha256": "23f513b66726dc7e1f1598d96a4edbf57f6551543c3ab21d27512d12d0bd63f0",
+          "bytes": 7686
+        },
+        "maskgae/model.py": {
+          "http": "200",
+          "url": "https://raw.githubusercontent.com/EdisonLeeeee/MaskGAE/343ced7028681f052b7e9ea47945be7fc5166213/maskgae/model.py",
+          "sha256": "052e086ae78c76d7a7e2e25394bcf5f486e208272be22552f7e44211769615b5",
+          "bytes": 12811
+        }
+      },
+      "commit": "343ced7028681f052b7e9ea47945be7fc5166213",
+      "status": "git ls-remote"
+    },
+    "matformer": {
+      "repo": "https://github.com/YKQ98/Matformer",
+      "requested_ref": "HEAD",
+      "date": "2026-11-25",
+      "files": {
+        "tree.json": {
+          "http": "HTTP Error 403: rate limit exceeded",
+          "url": "https://api.github.com/repos/YKQ98/Matformer/git/trees/9fd30550829b313ff6a1bf819ebe6bcaaeb72b52?recursive=1"
+        },
+        "README.md": {
+          "http": "200",
+          "url": "https://raw.githubusercontent.com/YKQ98/Matformer/9fd30550829b313ff6a1bf819ebe6bcaaeb72b52/README.md",
+          "sha256": "70fc14a6451fba413b7227a7d4e7a685e7f5b33750f2813ee99009417cdafea0",
+          "bytes": 3961
+        },
+        "matformer/models/pyg_att.py": {
+          "http": "200",
+          "url": "https://raw.githubusercontent.com/YKQ98/Matformer/9fd30550829b313ff6a1bf819ebe6bcaaeb72b52/matformer/models/pyg_att.py",
+          "sha256": "34faa925c8a40b87c7151345a8249c65f394448a2a04239d16fac9eed372e655",
+          "bytes": 7811
+        }
+      },
+      "commit": "9fd30550829b313ff6a1bf819ebe6bcaaeb72b52",
+      "status": "git ls-remote"
+    },
+    "llamppl": {
+      "repo": "https://github.com/probcomp/hfppl",
+      "requested_ref": "HEAD",
+      "date": "2026-11-25",
+      "files": {
+        "tree.json": {
+          "http": "HTTP Error 403: rate limit exceeded",
+          "url": "https://api.github.com/repos/probcomp/hfppl/git/trees/79a1d783b13881399c75d200985841d79f8c2d98?recursive=1"
+        },
+        "README.md": {
+          "http": "200",
+          "url": "https://raw.githubusercontent.com/probcomp/hfppl/79a1d783b13881399c75d200985841d79f8c2d98/README.md",
+          "sha256": "8972c82ef6b2a11a4a5b7b795fbb72b2eabfa95855f28c172afb553485bbf66c",
+          "bytes": 5204
+        },
+        "hfppl/__init__.py": {
+          "http": "HTTP Error 404: Not Found",
+          "url": "https://raw.githubusercontent.com/probcomp/hfppl/79a1d783b13881399c75d200985841d79f8c2d98/hfppl/__init__.py"
+        }
+      },
+      "commit": "79a1d783b13881399c75d200985841d79f8c2d98",
+      "status": "git ls-remote"
+    },
+    "faenet": {
+      "repo": "https://github.com/vict0rsch/faenet",
+      "requested_ref": "HEAD",
+      "date": "2026-11-25",
+      "files": {
+        "tree.json": {
+          "http": "HTTP Error 403: rate limit exceeded",
+          "url": "https://api.github.com/repos/vict0rsch/faenet/git/trees/1f725cfabb0ef47a44662eac7bc39325249226b2?recursive=1"
+        },
+        "README.md": {
+          "http": "200",
+          "url": "https://raw.githubusercontent.com/vict0rsch/faenet/1f725cfabb0ef47a44662eac7bc39325249226b2/README.md",
+          "sha256": "a96c96e7f9558f232ba12b4b3f3d437a5a750744ebf2f4ebed6ca4903631f31f",
+          "bytes": 7076
+        },
+        "faenet/model.py": {
+          "http": "200",
+          "url": "https://raw.githubusercontent.com/vict0rsch/faenet/1f725cfabb0ef47a44662eac7bc39325249226b2/faenet/model.py",
+          "sha256": "d8a1da76f5db2ff84d4fdff9c0ccd536fa823ac52279e0db1cddb1ab9f0c87fd",
+          "bytes": 23633
+        }
+      },
+      "commit": "1f725cfabb0ef47a44662eac7bc39325249226b2",
+      "status": "git ls-remote"
+    }
+  },
+  "hub": [
+    {
+      "repo": "state-spaces/mamba-130m",
+      "http": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1007)>"
+    },
+    {
+      "repo": "state-spaces/mamba2-130m",
+      "http": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1007)>"
+    },
+    {
+      "repo": "state-spaces/mamba3-siso-893m",
+      "http": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1007)>"
+    },
+    {
+      "repo": "nvidia/Hymba-1.5B-Base",
+      "http": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1007)>"
+    },
+    {
+      "repo": "ai21labs/Jamba-v0.1",
+      "http": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1007)>"
+    }
+  ]
+}

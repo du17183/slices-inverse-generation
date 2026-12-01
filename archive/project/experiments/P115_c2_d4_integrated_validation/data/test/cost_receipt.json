@@ -1,0 +1,104 @@
+{
+  "C0_new_lease": {
+    "status": "PASS",
+    "stage": "test",
+    "host": "compute-1",
+    "card": {
+      "index": 1,
+      "uuid": "GPU-REDACTED",
+      "name": "NVIDIA H20",
+      "used_mib": 4,
+      "free_mib": 97619,
+      "utilization": 0
+    },
+    "seconds": 284.4345435248688,
+    "gpu_h": 0.07900959542357466,
+    "cap_s": 856.5499409576878,
+    "reason": null,
+    "returncode": 0,
+    "device_released": true,
+    "pre": [],
+    "all_preflight_apps": [
+      {
+        "uuid": "GPU-REDACTED",
+        "pid": 2609642,
+        "mib": 77780
+      },
+      {
+        "uuid": "GPU-REDACTED",
+        "pid": 1383989,
+        "mib": 5074
+      },
+      {
+        "uuid": "GPU-REDACTED",
+        "pid": 2609643,
+        "mib": 77322
+      },
+      {
+        "uuid": "GPU-REDACTED",
+        "pid": 2609644,
+        "mib": 77262
+      },
+      {
+        "uuid": "GPU-REDACTED",
+        "pid": 2609645,
+        "mib": 77238
+      }
+    ],
+    "after": [],
+    "begin": "2026-12-01T03:30:29.960089+00:00",
+    "end": "2026-12-01T03:35:14.394624+00:00"
+  },
+  "C2_historical_full_lease": {
+    "status": "PASS",
+    "returncode": 0,
+    "reason": null,
+    "seconds": 1281.5508343577385,
+    "gpu_h": 0.3559863428771496,
+    "card": {
+      "index": 1,
+      "uuid": "GPU-REDACTED",
+      "name": "NVIDIA H20",
+      "used_mib": 4,
+      "free_mib": 97619,
+      "utilization": 0
+    },
+    "pre": [],
+    "after": [],
+    "device_released": true,
+    "begin": "2026-11-30T14:02:34.742974+00:00",
+    "end": "2026-11-30T14:27:47.389109+00:00",
+    "command": [
+      "src/generate113.py",
+      "test",
+      "resume"
+    ],
+    "cap_seconds": 3101.216877607163,
+    "attempts": [
+      "test_lease.json",
+      "test_continuation_lease.json"
+    ],
+    "raw_stopped_gpu_h": 0.08433351458942828,
+    "recovery_gpu_h": 0.2716528282877213,
+    "original_saved_requests": 2288
+  },
+  "C2_mle_proportional_gpu_h": 0.08095254055516501,
+  "historical_c2_cpu_attribution": {
+    "full_s": 2087.5745188291185,
+    "allocated_s": 521.8936297072796,
+    "source_path": "@PROJECT_ROOT@/experiments/P113_pra_k2_d4_triple_combination/data/test",
+    "p96_s": 1388.311722010374,
+    "eval_critical_s": 481.3315156637691,
+    "fingerprints_s": 217.9312811549753
+  },
+  "new_c0_cpu": {
+    "full_s": 1102.4575965963304,
+    "allocated_s": 1102.4575965963304,
+    "source_path": "@PROJECT_ROOT@/experiments/P115_c2_d4_integrated_validation/data/test",
+    "p96_s": 953.9753487757407,
+    "eval_critical_s": 119.10732879396528,
+    "fingerprints_s": 29.37491902662441
+  },
+  "timing_causal_comparison_supported": false,
+  "reason": "different hosts and lease windows; exact K/R and decoding RNG supported"
+}

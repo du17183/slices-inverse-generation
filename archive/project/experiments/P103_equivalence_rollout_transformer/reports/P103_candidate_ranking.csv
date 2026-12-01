@@ -1,0 +1,7 @@
+candidate,novelty_0_to_5,history_0_to_5,expected_free_generation_0_to_5,supervision_0_to_5,c2_complementarity_0_to_5,cost_0_to_5,weighted_out_of_100,decision,decisive_gate
+REVA,1,4,1,4,4,5,55,STOP,Already P29 and no demonstrated free generation benefit
+ECML,2,4,1,3,4,2,51,STOP,P63 found collapse to one active view and no gain against hard controls
+CST,1,3,1,3,4,4,46,STOP,P66 and P67 show no robust independent gain or geometry guarantee
+SACL,3,2,1,1,4,2,42,STOP,Insufficient causal local alignment and hard negative evidence
+Rollout-Aware,2,2,1,2,4,1,38,STOP,No oracle or identified causal error propagation and negative P37
+Combination,2,1,1,1,4,1,31,STOP,Neither constituent axis passed

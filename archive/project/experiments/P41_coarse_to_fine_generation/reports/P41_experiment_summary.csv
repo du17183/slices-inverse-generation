@@ -1,0 +1,17 @@
+stage,scope,planned_or_observed_n,result,main_metric,point,ci_low,ci_high,gpu_hours
+A,frozen_group_parity_and_cif_count,2085,PASS,identical_count,2085,,,0
+B,P8_logistic_vs_P3_logistic_validation,238,PASS,joint_delta_nll_nat,-0.266849548664,-0.335365079360,-0.195005588414,0
+B,P5_logistic_vs_P4_logistic_validation,238,FAIL,joint_delta_nll_nat,-0.009808286783,-0.034448334573,0.010014495019,0
+B,P7_logistic_vs_P6_logistic_validation,238,FAIL,joint_delta_nll_nat,-0.007453483702,-0.019152530389,0.003464604047,0
+C,F2_vs_F1_historical_endpoint,100,DESCRIPTIVE,delta_nll_nat,-0.011342518198,-0.028295775539,0.004938230244,0
+C,F2_vs_F1_causal_early_prefix,267,FAIL,delta_nll_nat,0.000985551801,-0.001483806174,0.003674982271,0
+D,archived_oracle_logits,40,DESCRIPTIVE,delta_logp_nat_per_token,0.000312642841,0.000172668574,0.000462245527,0
+D,archived_predicted_logits,40,DESCRIPTIVE,delta_logp_nat_per_token,-0.000176716041,-0.000417904885,0.000042576877,0
+D,archived_permuted_logits,40,DESCRIPTIVE,delta_logp_nat_per_token,-0.000099544711,-0.000336593565,0.000120446104,0
+E,M0_validation_groups,238,PASS,C2_legal_set_parity,238,,,0
+F,G0,128,NOT_RUN,generated_requests,0,,,0
+F,G1,128,NOT_RUN,generated_requests,0,,,0
+F,G2,128,NOT_RUN,generated_requests,0,,,0
+F,G3,128,NOT_RUN,generated_requests,0,,,0
+F,G4_alias_of_G2,0,NOT_RUN,generated_requests,0,,,0
+I,total_GPU_wall_clock,0,STOP,gpu_hours,0,,,0

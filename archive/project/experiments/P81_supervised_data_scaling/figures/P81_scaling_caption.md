@@ -1,0 +1,5 @@
+# P81 scaling figure
+
+**Fig. 1 | Supervised data size and crystal generation yield.** Panels a and b show the percentage of requests yielding a reasonable, unique structure outside the shared audited reference library that meets the ALIGNN formation-energy target of −1.00±0.35 eV per atom. Panels c and d show the same yield before the proxy target criterion. The left column uses independently selected checkpoints and 500 fresh requests per method and scale. The right column uses exactly two million main-task training tokens and 100 separate paired requests per point. Error bars show centered 95% intervals from 4,000 paired request-batch resamples, clipped to the possible range. Each batch contains 20 requests. One training seed was used. The x-axis shows the allocated training pool. The 1,847-structure MLE arm selects the initial checkpoint in the left column. The common reference library is shared by all methods. ALIGNN is a proxy for formation energy. No multiple-comparison adjustment was used for this exploratory figure.
+
+[Source data](P81_scaling_source.csv) · [Analysis and paired comparisons](../reports/P81_generation_results.md).

@@ -1,0 +1,47 @@
+{
+  "candidate_duplicates_same_condition": 0,
+  "candidate_duplicates_any_condition": 5,
+  "status": {
+    "FULL_ENDPOINT": 950,
+    "NATIVE_GRAPH_REJECTED": 632,
+    "PARSER_FAIL": 346,
+    "SYNTAX_FAIL": 104,
+    "RECONSTRUCTION_FAIL": 8,
+    "EOS_MISSING": 8
+  },
+  "readout": {
+    "OK": 2040,
+    "EOS_MISSING": 8
+  },
+  "mixed_sizes": {
+    "('train', 8)": 119,
+    "('validation', 8)": 24,
+    "('validation', 6)": 1,
+    "('train', 7)": 55,
+    "('train', 6)": 16,
+    "('train', 5)": 7,
+    "('validation', 7)": 4
+  },
+  "labels": {
+    "('train', '0')": 783,
+    "('train', '1')": 886,
+    "('train', 'None')": 123,
+    "('validation', '0')": 120,
+    "('validation', '1')": 129,
+    "('validation', 'None')": 7
+  },
+  "train_validation_group_overlap": [],
+  "labels_length": {
+    "0": {
+      "n": 903,
+      "mean": 152.82613510520488,
+      "median": 134
+    },
+    "1": {
+      "n": 1015,
+      "mean": 191.00689655172414,
+      "median": 176
+    }
+  },
+  "raw_with_eform_proxy": 950
+}

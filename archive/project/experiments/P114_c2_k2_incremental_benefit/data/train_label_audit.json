@@ -1,0 +1,134 @@
+[
+  {
+    "seed": 9301,
+    "fold_data": {
+      "start_sha256": "ec952a4de9e207b4686e3ae16f195243f64dc3b0f88ebe1108aa63aaa8f5230e",
+      "D20000_sha256": "2b3f4e34ce7f34bc6933977f315b5ae48426a34990452b41106cba2044888bc2",
+      "validation_sha256": "37f6fc9a6b65e4815153ca18740b46dfebe58ef0af180524b199b51a2895be13",
+      "tape_sha256": "70bedc5c1f560eb2d53829f341953059e5bd166c669e88788376d246894c629b"
+    },
+    "examples": 64000,
+    "packbit_masks": "PASS",
+    "real_eos_h1": 64000,
+    "real_eos_h2": 64000,
+    "beyond_eos_supervised": 0,
+    "budgets": {
+      "MLE": {
+        "updates": 2000,
+        "main": 9203010,
+        "aux": 0,
+        "last_update_clock_s": 176.91066145896912,
+        "isolated_head_gradient_cosines_available": false
+      },
+      "K2": {
+        "updates": 2000,
+        "main": 9203010,
+        "aux": 9139010,
+        "last_update_clock_s": 182.83550238609314,
+        "isolated_head_gradient_cosines_available": false
+      },
+      "PRA": {
+        "updates": 2000,
+        "main": 9203010,
+        "aux": 0,
+        "last_update_clock_s": 161.66414618492126,
+        "isolated_head_gradient_cosines_available": false
+      },
+      "PRA-K2": {
+        "updates": 2000,
+        "main": 9203010,
+        "aux": 9139010,
+        "last_update_clock_s": 168.89854788780212,
+        "isolated_head_gradient_cosines_available": false
+      }
+    }
+  },
+  {
+    "seed": 9302,
+    "fold_data": {
+      "start_sha256": "ec952a4de9e207b4686e3ae16f195243f64dc3b0f88ebe1108aa63aaa8f5230e",
+      "D20000_sha256": "2b3f4e34ce7f34bc6933977f315b5ae48426a34990452b41106cba2044888bc2",
+      "validation_sha256": "37f6fc9a6b65e4815153ca18740b46dfebe58ef0af180524b199b51a2895be13",
+      "tape_sha256": "5a97ec07a1f078b95b5573f9128f77f3a22cdfa54b34300020919cd625654bf9"
+    },
+    "examples": 64000,
+    "packbit_masks": "PASS",
+    "real_eos_h1": 64000,
+    "real_eos_h2": 64000,
+    "beyond_eos_supervised": 0,
+    "budgets": {
+      "MLE": {
+        "updates": 2000,
+        "main": 9201316,
+        "aux": 0,
+        "last_update_clock_s": 171.9113006591797,
+        "isolated_head_gradient_cosines_available": false
+      },
+      "K2": {
+        "updates": 2000,
+        "main": 9201316,
+        "aux": 9137316,
+        "last_update_clock_s": 179.9187626838684,
+        "isolated_head_gradient_cosines_available": false
+      },
+      "PRA": {
+        "updates": 2000,
+        "main": 9201316,
+        "aux": 0,
+        "last_update_clock_s": 164.41304445266724,
+        "isolated_head_gradient_cosines_available": false
+      },
+      "PRA-K2": {
+        "updates": 2000,
+        "main": 9201316,
+        "aux": 9137316,
+        "last_update_clock_s": 171.73833751678467,
+        "isolated_head_gradient_cosines_available": false
+      }
+    }
+  },
+  {
+    "seed": 9303,
+    "fold_data": {
+      "start_sha256": "ec952a4de9e207b4686e3ae16f195243f64dc3b0f88ebe1108aa63aaa8f5230e",
+      "D20000_sha256": "2b3f4e34ce7f34bc6933977f315b5ae48426a34990452b41106cba2044888bc2",
+      "validation_sha256": "37f6fc9a6b65e4815153ca18740b46dfebe58ef0af180524b199b51a2895be13",
+      "tape_sha256": "f4405d4a98fe5a9dea88e64f73c14f2ebcac615278df7c75a46632b39b7c4a6a"
+    },
+    "examples": 64000,
+    "packbit_masks": "PASS",
+    "real_eos_h1": 64000,
+    "real_eos_h2": 64000,
+    "beyond_eos_supervised": 0,
+    "budgets": {
+      "MLE": {
+        "updates": 2000,
+        "main": 9202382,
+        "aux": 0,
+        "last_update_clock_s": 171.78813076019287,
+        "isolated_head_gradient_cosines_available": false
+      },
+      "K2": {
+        "updates": 2000,
+        "main": 9202382,
+        "aux": 9138382,
+        "last_update_clock_s": 180.36855673789978,
+        "isolated_head_gradient_cosines_available": false
+      },
+      "PRA": {
+        "updates": 2000,
+        "main": 9202382,
+        "aux": 0,
+        "last_update_clock_s": 164.0870876312256,
+        "isolated_head_gradient_cosines_available": false
+      },
+      "PRA-K2": {
+        "updates": 2000,
+        "main": 9202382,
+        "aux": 9138382,
+        "last_update_clock_s": 170.37593936920166,
+        "isolated_head_gradient_cosines_available": false
+      }
+    }
+  }
+]

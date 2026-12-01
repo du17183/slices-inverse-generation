@@ -1,0 +1,149 @@
+{
+  "fixtures": 11,
+  "result_counts": {
+    "UNDERDETERMINED": 4,
+    "UNIQUE_RECONSTRUCTION": 14,
+    "PARAMETERIZED_RECONSTRUCTION": 34,
+    "UNSUPPORTED_INPUT": 2,
+    "INCONSISTENT_CONSTRAINTS": 1,
+    "NUMERICAL_FAILURE": 1
+  },
+  "typed_cases": 3,
+  "old_connected_controls": 145,
+  "live_control": {
+    "sample": "P71:natural_051_01:C2",
+    "match": true,
+    "original_standard": {
+      "status": "UNDERDETERMINED",
+      "stage1": true,
+      "stage": "LEGACY_STANDARD_ONLY",
+      "log": "",
+      "structure": {
+        "@module": "pymatgen.core.structure",
+        "@class": "Structure",
+        "charge": 0.0,
+        "lattice": {
+          "matrix": [
+            [
+              6.995329560278173,
+              0.0,
+              0.0
+            ],
+            [
+              5.82944130023181,
+              3.8668139060540865,
+              0.0
+            ],
+            [
+              5.829441300231814,
+              1.7576426845700381,
+              3.4442621818657595
+            ]
+          ],
+          "pbc": [
+            true,
+            true,
+            true
+          ],
+          "a": 6.995329560278173,
+          "b": 6.995329560278172,
+          "c": 6.995329560278174,
+          "alpha": 33.5573097619207,
+          "beta": 33.55730976192069,
+          "gamma": 33.55730976192071,
+          "volume": 93.16604389157919
+        },
+        "properties": {},
+        "sites": [
+          {
+            "species": [
+              {
+                "element": "K",
+                "occu": 1
+              }
+            ],
+            "abc": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "properties": {},
+            "label": "K",
+            "xyz": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "species": [
+              {
+                "element": "Sm",
+                "occu": 1
+              }
+            ],
+            "abc": [
+              -0.4999999999999999,
+              0.49999999999999994,
+              -0.5
+            ],
+            "properties": {},
+            "label": "Sm",
+            "xyz": [
+              -3.497664780139088,
+              1.054585610742024,
+              -1.7221310909328797
+            ]
+          },
+          {
+            "species": [
+              {
+                "element": "S",
+                "occu": 1
+              }
+            ],
+            "abc": [
+              -0.75,
+              0.24999999999999994,
+              0.2500000000000002
+            ],
+            "properties": {},
+            "label": "S",
+            "xyz": [
+              -2.331776520092723,
+              1.4061141476560313,
+              0.8610655454664407
+            ]
+          },
+          {
+            "species": [
+              {
+                "element": "S",
+                "occu": 1
+              }
+            ],
+            "abc": [
+              -0.24999999999999994,
+              -0.24999999999999997,
+              0.7499999999999999
+            ],
+            "properties": {},
+            "label": "S",
+            "xyz": [
+              1.1658882600463645,
+              0.3515285369140069,
+              2.583196636399319
+            ]
+          }
+        ]
+      },
+      "structure_sha256": "dceedef5cfb703330eb8615e8524dc5171e82ac2d3c1274e39008584d7b46d9f",
+      "cif_roundtrip": true,
+      "geometry_checked": false,
+      "diagnostic_cif_sha256": "2607c6aa53b8aefb66f7c73f49cdfe1497e6c3ed06710747a4aa9e9142da1273",
+      "frozen_matcher_roundtrip": true
+    }
+  },
+  "native_rejects": 44,
+  "seconds": 41.206939617637545
+}

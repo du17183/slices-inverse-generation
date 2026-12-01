@@ -1,0 +1,15 @@
+panel,type,split,groups,prefixes,unique_structures,unique_requests,average_group_size,mismatch_token_groups,mismatch_event_groups,support_mismatch_groups,distinct_graph_groups,position_range,legal_support_range,nodes_range,edges_range
+P104,same_complete_event_state,test,252,504,238,,2.0,1,3,0,0,"[21,371]","[2,21]","[1,20]","[2,114]"
+P104,same_complete_event_state,train,2800,5625,1844,,2.0089285714285716,6,44,0,0,"[18,414]","[1,21]","[1,20]","[2,129]"
+P104,same_complete_event_state,val,245,490,238,,2.0,0,0,0,0,"[29,381]","[2,21]","[1,20]","[6,118]"
+P104,same_live_event_state,test,25,50,10,,2.0,2,3,0,0,"[40,209]","[2,27]","[2,20]","[8,60]"
+P104,same_live_event_state,train,1865,3730,87,,2.0,38,41,0,0,"[20,396]","[2,27]","[2,20]","[2,122]"
+P104,same_live_event_state,val,14,28,7,,2.0,0,0,0,0,"[65,254]","[4,27]","[4,18]","[15,75]"
+P104,same_structure_equivalent,test,277,554,238,,2.0,3,6,0,0,"[21,371]","[2,27]","[1,20]","[2,114]"
+P104,same_structure_equivalent,train,4665,9355,1844,,2.005359056806002,44,85,0,0,"[18,414]","[1,27]","[1,20]","[2,129]"
+P104,same_structure_equivalent,val,259,518,238,,2.0,0,0,0,0,"[29,381]","[2,27]","[1,20]","[6,118]"
+P38,same_local_semantics,archived_rollout,129,372,,243,2.883720930232558,89,114,4,129,"[16,256]","[3,99]","[1,20]","[0,77]"
+P38,same_property,archived_rollout,63,1179,,300,18.714285714285715,63,63,63,63,"[16,256]","[2,104]","[0,20]","[0,79]"
+P38,same_property_different_stage,archived_rollout,63,1179,,300,18.714285714285715,63,63,63,63,"[16,256]","[2,104]","[0,20]","[0,79]"
+D20000,same_partial_graph,train,0,0,0,,,,,,,,,,
+P38,same_partial_graph,archived_rollout,0,0,0,,,,,,,,,,

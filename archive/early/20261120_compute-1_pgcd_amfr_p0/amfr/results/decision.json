@@ -1,0 +1,2149 @@
+{
+  "gpu4_charged_upper_bound": {
+    "CUDA 探针": 43.0,
+    "原生/分拆默认冒烟": 76.0,
+    "确定性冒烟": 82.0,
+    "正式 GPU 对照": 1648.0,
+    "CUDA 势载体编译": 131.0,
+    "job_bound_gpu4_hours": 0.55
+  },
+  "AMFR": "STOP",
+  "reason": "未通过 time。通过 match。通过 qualified。通过 energy。通过 fallback。",
+  "PGCD": "BLOCKED_MISSING_VERSION_MATCHED_AUTHOR_CHECKPOINT",
+  "gpu3_cuda_started": false,
+  "cpu_dissect_profile": {
+    "n": 500,
+    "geometry_hash_equal": 498,
+    "handoff": 498,
+    "邻接与配对势构造": {
+      "n": 498,
+      "median": 0.0003243931569159031,
+      "sum": 0.2061942764557898,
+      "p95": 0.0009139518951997158
+    },
+    "原生 GFN-FF helper": {
+      "n": 498,
+      "median": 0.7570380228571594,
+      "sum": 588.3129541845992,
+      "p95": 4.386169769940897
+    },
+    "拓扑与度量": {
+      "n": 498,
+      "median": 0.031730045564472675,
+      "sum": 21.95085112657398,
+      "p95": 0.1394995721755549
+    }
+  },
+  "full_calls": {
+    "all": {
+      "n": 500,
+      "repeats": [],
+      "route_layers": {
+        "SHORT": 136,
+        "FULL": 352,
+        "SHORT_THEN_FULL": 10,
+        "MISSING": 2
+      },
+      "arms": {
+        "B0": {
+          "requests": 500,
+          "attempted": 498,
+          "relax_wall_seconds": 588.9584444779903,
+          "total_candidate_work_seconds": 1779.2429189872928,
+          "posthoc_evaluation_seconds": 6.295235619414598,
+          "returned": 498,
+          "qualified": 488,
+          "matched": 469,
+          "converged": 496,
+          "candidate_cost_sec_per_qualified": 3.6459895880887148,
+          "optimizer_steps_with_rejected_short_budget": 6232,
+          "failure_ids": [
+            "mp-754382",
+            "mp-1179962",
+            "mp-545346",
+            "mp-1244572",
+            "mp-22414",
+            "mp-1215629",
+            "mp-753192",
+            "mp-755529",
+            "mp-1104659",
+            "mp-1215773",
+            "mp-38322",
+            "mp-23456"
+          ],
+          "routing_compute_seconds_median_p95_max": [
+            0.8968026346992701,
+            2.9822809534380212,
+            9.013089949265122
+          ],
+          "max_force_median_p95_max": [
+            0.07510449299589517,
+            0.18212128802332844,
+            1.9526834617765603
+          ],
+          "min_distance_median_p95_max": [
+            2.419855723858954,
+            3.230931083958242,
+            4.318119075481361
+          ],
+          "steps_median_p95_max": [
+            9.0,
+            33.0,
+            100.0
+          ],
+          "energy_eV_atom_median_p95_max": [
+            -5.770220492848656,
+            -2.5325258403793383,
+            -0.05586111732032163
+          ]
+        },
+        "B1": {
+          "requests": 500,
+          "attempted": 498,
+          "relax_wall_seconds": 418.8340030168183,
+          "total_candidate_work_seconds": 1609.1184775261208,
+          "posthoc_evaluation_seconds": 6.077615279238671,
+          "returned": 498,
+          "qualified": 314,
+          "matched": 460,
+          "converged": 315,
+          "candidate_cost_sec_per_qualified": 5.124581138618219,
+          "optimizer_steps_with_rejected_short_budget": 4270,
+          "failure_ids": [
+            "mp-754382",
+            "mp-1181502",
+            "mp-11359",
+            "mp-1064952",
+            "mp-1216592",
+            "mp-1179962",
+            "mp-1101405",
+            "mp-1232213",
+            "mp-1184708",
+            "mp-32884",
+            "mp-2763",
+            "mp-11021",
+            "mp-1086669",
+            "mvc-16811",
+            "mp-1238847",
+            "mp-1079307",
+            "mp-22145",
+            "mp-1218336",
+            "mp-9321",
+            "mp-8287",
+            "mp-1094090",
+            "mp-11703",
+            "mp-1224823",
+            "mp-9198",
+            "mp-1347",
+            "mp-1180711",
+            "mp-1104160",
+            "mp-1102139",
+            "mp-1103747",
+            "mp-1213070",
+            "mp-568195",
+            "mp-574338",
+            "mp-1096882",
+            "mp-1205742",
+            "mp-1104369",
+            "mp-558430",
+            "mp-625477",
+            "mp-1216108",
+            "mp-780535",
+            "mp-21521",
+            "mp-1209288",
+            "mp-8896",
+            "mp-9210",
+            "mp-29157",
+            "mp-28688",
+            "mp-6179",
+            "mp-545346",
+            "mp-555331",
+            "mp-1221275",
+            "mp-1221085",
+            "mp-1104533",
+            "mp-18733",
+            "mp-9844",
+            "mp-1218722",
+            "mp-1239306",
+            "mp-1208877",
+            "mp-1239",
+            "mp-1189887",
+            "mp-1189779",
+            "mp-16180",
+            "mp-16272",
+            "mp-20381",
+            "mp-28983",
+            "mp-1212860",
+            "mp-7404",
+            "mp-1224996",
+            "mp-1244572",
+            "mp-1223003",
+            "mp-29982",
+            "mp-1181033",
+            "mp-21437",
+            "mp-30927",
+            "mp-1246370",
+            "mp-30146",
+            "mp-1226586",
+            "mp-675179",
+            "mp-1221415",
+            "mp-1189061",
+            "mp-752743",
+            "mp-1220955",
+            "mp-1216623",
+            "mp-23959",
+            "mp-6144",
+            "mp-1106129",
+            "mp-862560",
+            "mp-7035",
+            "mp-1225973",
+            "mp-1218719",
+            "mp-1228298",
+            "mp-653811",
+            "mp-1105769",
+            "mp-22126",
+            "mp-557997",
+            "mp-3615",
+            "mp-1286841",
+            "mp-568864",
+            "mp-1188435",
+            "mp-22414",
+            "mp-20507",
+            "mp-3822",
+            "mp-1106369",
+            "mp-550220",
+            "mvc-16572",
+            "mp-1173962",
+            "mp-850956",
+            "mp-556375",
+            "mp-558849",
+            "mp-1179258",
+            "mp-1208987",
+            "mp-753735",
+            "mp-1227569",
+            "mp-755786",
+            "mp-1189143",
+            "mp-1522279",
+            "mp-1215629",
+            "mp-1251981",
+            "mp-20790",
+            "mp-753192",
+            "mp-491",
+            "mp-1276532",
+            "mp-3144",
+            "mp-29976",
+            "mp-19434",
+            "mp-1208362",
+            "mp-675590",
+            "mp-1104447",
+            "mp-1223506",
+            "mp-1209159",
+            "mp-10062",
+            "mp-1105838",
+            "mp-7441",
+            "mp-561418",
+            "mp-16431",
+            "mp-780883",
+            "mp-14659",
+            "mp-1188762",
+            "mp-1208480",
+            "mp-1222825",
+            "mp-559094",
+            "mp-1177394",
+            "mp-1188121",
+            "mp-643036",
+            "mp-1215947",
+            "mp-755529",
+            "mp-8850",
+            "mp-559736",
+            "mp-569911",
+            "mp-16478",
+            "mp-754833",
+            "mp-1104659",
+            "mp-754023",
+            "mp-998786",
+            "mp-1228792",
+            "mvc-15272",
+            "mp-1216628",
+            "mp-553374",
+            "mp-755142",
+            "mp-1095583",
+            "mp-1215773",
+            "mp-753804",
+            "mp-546757",
+            "mp-1210556",
+            "mp-1189726",
+            "mp-38322",
+            "mp-754667",
+            "mp-1179773",
+            "mp-754178",
+            "mp-558572",
+            "mp-27063",
+            "mp-23456",
+            "mp-24818",
+            "mp-1222944",
+            "mp-1220382",
+            "mp-1206629",
+            "mp-28421",
+            "mp-1206300",
+            "mp-21144",
+            "mp-1217143",
+            "mp-504751",
+            "mp-1217936",
+            "mp-997504",
+            "mp-1295063",
+            "mp-1210309",
+            "mp-3603",
+            "mp-757956",
+            "mp-1246413"
+          ],
+          "routing_compute_seconds_median_p95_max": [
+            0.8877297264989465,
+            1.2092194796539844,
+            1.3344196788966656
+          ],
+          "max_force_median_p95_max": [
+            0.10449805394902577,
+            1.0231580752924474,
+            5.079191674787787
+          ],
+          "min_distance_median_p95_max": [
+            2.4203929495357577,
+            3.228242984906485,
+            4.318119075481361
+          ],
+          "steps_median_p95_max": [
+            9.0,
+            12.0,
+            12.0
+          ],
+          "energy_eV_atom_median_p95_max": [
+            -5.768871711281507,
+            -2.492606415628829,
+            3.351603458073407e+16
+          ]
+        },
+        "B3": {
+          "requests": 500,
+          "attempted": 498,
+          "relax_wall_seconds": 607.6360945524648,
+          "total_candidate_work_seconds": 1797.9205690617673,
+          "posthoc_evaluation_seconds": 6.183382057584822,
+          "returned": 498,
+          "qualified": 488,
+          "matched": 469,
+          "converged": 496,
+          "candidate_cost_sec_per_qualified": 3.6842634611921463,
+          "optimizer_steps_with_rejected_short_budget": 6349,
+          "failure_ids": [
+            "mp-754382",
+            "mp-1179962",
+            "mp-545346",
+            "mp-1244572",
+            "mp-22414",
+            "mp-1215629",
+            "mp-753192",
+            "mp-755529",
+            "mp-1104659",
+            "mp-1215773",
+            "mp-38322",
+            "mp-23456"
+          ],
+          "routing_compute_seconds_median_p95_max": [
+            0.9219994749873877,
+            3.1064468440599735,
+            10.115979228168726
+          ],
+          "max_force_median_p95_max": [
+            0.07510449299589517,
+            0.18212128802332844,
+            1.9526834617765603
+          ],
+          "min_distance_median_p95_max": [
+            2.419855723858954,
+            3.230931083958242,
+            4.3181190896491275
+          ],
+          "steps_median_p95_max": [
+            9.0,
+            33.0,
+            100.0
+          ],
+          "energy_eV_atom_median_p95_max": [
+            -5.770220492848656,
+            -2.5325258403793383,
+            -0.055861161388379654
+          ]
+        }
+      }
+    },
+    "train": {
+      "n": 100,
+      "repeats": [],
+      "route_layers": {
+        "SHORT": 38,
+        "FULL": 59,
+        "SHORT_THEN_FULL": 3
+      },
+      "arms": {
+        "B0": {
+          "requests": 100,
+          "attempted": 100,
+          "relax_wall_seconds": 92.20422789920121,
+          "total_candidate_work_seconds": 163.9419440785423,
+          "posthoc_evaluation_seconds": 0.9205880230292678,
+          "returned": 100,
+          "qualified": 98,
+          "matched": 93,
+          "converged": 98,
+          "candidate_cost_sec_per_qualified": 1.6728769803932888,
+          "optimizer_steps_with_rejected_short_budget": 970,
+          "failure_ids": [
+            "mp-754382",
+            "mp-1179962"
+          ],
+          "routing_compute_seconds_median_p95_max": [
+            0.689166815020144,
+            1.9402104600798336,
+            9.013089949265122
+          ],
+          "max_force_median_p95_max": [
+            0.04210368748637432,
+            0.17423944924752174,
+            1.9526834617765603
+          ],
+          "min_distance_median_p95_max": [
+            2.5398799564051036,
+            3.2550977216172408,
+            4.318119075481361
+          ],
+          "steps_median_p95_max": [
+            7.0,
+            21.099999999999994,
+            100.0
+          ],
+          "energy_eV_atom_median_p95_max": [
+            -5.202685172535872,
+            -1.9883335166621663,
+            -0.05586111732032163
+          ]
+        },
+        "B1": {
+          "requests": 100,
+          "attempted": 100,
+          "relax_wall_seconds": 69.34256564825773,
+          "total_candidate_work_seconds": 141.0802818275988,
+          "posthoc_evaluation_seconds": 0.9006374473683536,
+          "returned": 100,
+          "qualified": 80,
+          "matched": 92,
+          "converged": 80,
+          "candidate_cost_sec_per_qualified": 1.7635035228449851,
+          "optimizer_steps_with_rejected_short_budget": 704,
+          "failure_ids": [
+            "mp-754382",
+            "mp-1181502",
+            "mp-11359",
+            "mp-1064952",
+            "mp-1216592",
+            "mp-1179962",
+            "mp-1101405",
+            "mp-1232213",
+            "mp-1184708",
+            "mp-32884",
+            "mp-2763",
+            "mp-11021",
+            "mp-1086669",
+            "mvc-16811",
+            "mp-1238847",
+            "mp-1079307",
+            "mp-22145",
+            "mp-1218336",
+            "mp-9321",
+            "mp-8287"
+          ],
+          "routing_compute_seconds_median_p95_max": [
+            0.70525121409446,
+            1.1359521330567077,
+            1.2188908457756042
+          ],
+          "max_force_median_p95_max": [
+            0.04810402242460503,
+            0.25921490326950586,
+            1.0370919363142086
+          ],
+          "min_distance_median_p95_max": [
+            2.5660034490226877,
+            3.2550977216172408,
+            4.318119075481361
+          ],
+          "steps_median_p95_max": [
+            7.0,
+            12.0,
+            12.0
+          ],
+          "energy_eV_atom_median_p95_max": [
+            -5.150612454250407,
+            -1.9298402987368979,
+            3.351603458073407e+16
+          ]
+        },
+        "B3": {
+          "requests": 100,
+          "attempted": 100,
+          "relax_wall_seconds": 101.72074540099129,
+          "total_candidate_work_seconds": 173.45846158033237,
+          "posthoc_evaluation_seconds": 0.9183167293667793,
+          "returned": 100,
+          "qualified": 98,
+          "matched": 93,
+          "converged": 98,
+          "candidate_cost_sec_per_qualified": 1.7699843018401262,
+          "optimizer_steps_with_rejected_short_budget": 1006,
+          "failure_ids": [
+            "mp-754382",
+            "mp-1179962"
+          ],
+          "routing_compute_seconds_median_p95_max": [
+            0.7508742667268962,
+            2.645594154763966,
+            10.115979228168726
+          ],
+          "max_force_median_p95_max": [
+            0.04210368748637432,
+            0.17423944924752174,
+            1.9526834617765603
+          ],
+          "min_distance_median_p95_max": [
+            2.5398799564051036,
+            3.2550977594528416,
+            4.3181190896491275
+          ],
+          "steps_median_p95_max": [
+            7.0,
+            21.099999999999994,
+            100.0
+          ],
+          "energy_eV_atom_median_p95_max": [
+            -5.202685172535872,
+            -1.9883335166621663,
+            -0.055861161388379654
+          ]
+        }
+      }
+    },
+    "val": {
+      "n": 400,
+      "repeats": [],
+      "route_layers": {
+        "FULL": 293,
+        "SHORT": 98,
+        "SHORT_THEN_FULL": 7,
+        "MISSING": 2
+      },
+      "arms": {
+        "B0": {
+          "requests": 400,
+          "attempted": 398,
+          "relax_wall_seconds": 496.75421657878906,
+          "total_candidate_work_seconds": 1615.3009749087505,
+          "posthoc_evaluation_seconds": 5.37464759638533,
+          "returned": 398,
+          "qualified": 390,
+          "matched": 376,
+          "converged": 398,
+          "candidate_cost_sec_per_qualified": 4.141797371560899,
+          "optimizer_steps_with_rejected_short_budget": 5262,
+          "failure_ids": [
+            "mp-545346",
+            "mp-1244572",
+            "mp-22414",
+            "mp-1215629",
+            "mp-753192",
+            "mp-755529",
+            "mp-1104659",
+            "mp-1215773",
+            "mp-38322",
+            "mp-23456"
+          ],
+          "routing_compute_seconds_median_p95_max": [
+            0.9705230242107064,
+            3.1356511791935184,
+            7.743331734556705
+          ],
+          "max_force_median_p95_max": [
+            0.08174470598253283,
+            0.18347999813992846,
+            0.2576845227449589
+          ],
+          "min_distance_median_p95_max": [
+            2.3491160078760753,
+            3.216358019882037,
+            4.236937105091711
+          ],
+          "steps_median_p95_max": [
+            10.0,
+            34.14999999999998,
+            89.0
+          ],
+          "energy_eV_atom_median_p95_max": [
+            -5.844458947771956,
+            -2.688779338810907,
+            -0.695090864879658
+          ]
+        },
+        "B1": {
+          "requests": 400,
+          "attempted": 398,
+          "relax_wall_seconds": 349.4914373685606,
+          "total_candidate_work_seconds": 1468.038195698522,
+          "posthoc_evaluation_seconds": 5.1769778318703175,
+          "returned": 398,
+          "qualified": 234,
+          "matched": 368,
+          "converged": 235,
+          "candidate_cost_sec_per_qualified": 6.273667502985137,
+          "optimizer_steps_with_rejected_short_budget": 3566,
+          "failure_ids": [
+            "mp-1094090",
+            "mp-11703",
+            "mp-1224823",
+            "mp-9198",
+            "mp-1347",
+            "mp-1180711",
+            "mp-1104160",
+            "mp-1102139",
+            "mp-1103747",
+            "mp-1213070",
+            "mp-568195",
+            "mp-574338",
+            "mp-1096882",
+            "mp-1205742",
+            "mp-1104369",
+            "mp-558430",
+            "mp-625477",
+            "mp-1216108",
+            "mp-780535",
+            "mp-21521",
+            "mp-1209288",
+            "mp-8896",
+            "mp-9210",
+            "mp-29157",
+            "mp-28688",
+            "mp-6179",
+            "mp-545346",
+            "mp-555331",
+            "mp-1221275",
+            "mp-1221085",
+            "mp-1104533",
+            "mp-18733",
+            "mp-9844",
+            "mp-1218722",
+            "mp-1239306",
+            "mp-1208877",
+            "mp-1239",
+            "mp-1189887",
+            "mp-1189779",
+            "mp-16180",
+            "mp-16272",
+            "mp-20381",
+            "mp-28983",
+            "mp-1212860",
+            "mp-7404",
+            "mp-1224996",
+            "mp-1244572",
+            "mp-1223003",
+            "mp-29982",
+            "mp-1181033",
+            "mp-21437",
+            "mp-30927",
+            "mp-1246370",
+            "mp-30146",
+            "mp-1226586",
+            "mp-675179",
+            "mp-1221415",
+            "mp-1189061",
+            "mp-752743",
+            "mp-1220955",
+            "mp-1216623",
+            "mp-23959",
+            "mp-6144",
+            "mp-1106129",
+            "mp-862560",
+            "mp-7035",
+            "mp-1225973",
+            "mp-1218719",
+            "mp-1228298",
+            "mp-653811",
+            "mp-1105769",
+            "mp-22126",
+            "mp-557997",
+            "mp-3615",
+            "mp-1286841",
+            "mp-568864",
+            "mp-1188435",
+            "mp-22414",
+            "mp-20507",
+            "mp-3822",
+            "mp-1106369",
+            "mp-550220",
+            "mvc-16572",
+            "mp-1173962",
+            "mp-850956",
+            "mp-556375",
+            "mp-558849",
+            "mp-1179258",
+            "mp-1208987",
+            "mp-753735",
+            "mp-1227569",
+            "mp-755786",
+            "mp-1189143",
+            "mp-1522279",
+            "mp-1215629",
+            "mp-1251981",
+            "mp-20790",
+            "mp-753192",
+            "mp-491",
+            "mp-1276532",
+            "mp-3144",
+            "mp-29976",
+            "mp-19434",
+            "mp-1208362",
+            "mp-675590",
+            "mp-1104447",
+            "mp-1223506",
+            "mp-1209159",
+            "mp-10062",
+            "mp-1105838",
+            "mp-7441",
+            "mp-561418",
+            "mp-16431",
+            "mp-780883",
+            "mp-14659",
+            "mp-1188762",
+            "mp-1208480",
+            "mp-1222825",
+            "mp-559094",
+            "mp-1177394",
+            "mp-1188121",
+            "mp-643036",
+            "mp-1215947",
+            "mp-755529",
+            "mp-8850",
+            "mp-559736",
+            "mp-569911",
+            "mp-16478",
+            "mp-754833",
+            "mp-1104659",
+            "mp-754023",
+            "mp-998786",
+            "mp-1228792",
+            "mvc-15272",
+            "mp-1216628",
+            "mp-553374",
+            "mp-755142",
+            "mp-1095583",
+            "mp-1215773",
+            "mp-753804",
+            "mp-546757",
+            "mp-1210556",
+            "mp-1189726",
+            "mp-38322",
+            "mp-754667",
+            "mp-1179773",
+            "mp-754178",
+            "mp-558572",
+            "mp-27063",
+            "mp-23456",
+            "mp-24818",
+            "mp-1222944",
+            "mp-1220382",
+            "mp-1206629",
+            "mp-28421",
+            "mp-1206300",
+            "mp-21144",
+            "mp-1217143",
+            "mp-504751",
+            "mp-1217936",
+            "mp-997504",
+            "mp-1295063",
+            "mp-1210309",
+            "mp-3603",
+            "mp-757956",
+            "mp-1246413"
+          ],
+          "routing_compute_seconds_median_p95_max": [
+            0.962899214355275,
+            1.211511919577606,
+            1.3344196788966656
+          ],
+          "max_force_median_p95_max": [
+            0.1190396031389078,
+            1.1409632952029758,
+            5.079191674787787
+          ],
+          "min_distance_median_p95_max": [
+            2.346306268827978,
+            3.208498741757994,
+            4.236937105091711
+          ],
+          "steps_median_p95_max": [
+            10.0,
+            12.0,
+            12.0
+          ],
+          "energy_eV_atom_median_p95_max": [
+            -5.8379663133560165,
+            -2.6877071138444086,
+            -0.695090864879658
+          ]
+        },
+        "B3": {
+          "requests": 400,
+          "attempted": 398,
+          "relax_wall_seconds": 505.9153491514735,
+          "total_candidate_work_seconds": 1624.462107481435,
+          "posthoc_evaluation_seconds": 5.265065328218043,
+          "returned": 398,
+          "qualified": 390,
+          "matched": 376,
+          "converged": 398,
+          "candidate_cost_sec_per_qualified": 4.165287455080603,
+          "optimizer_steps_with_rejected_short_budget": 5343,
+          "failure_ids": [
+            "mp-545346",
+            "mp-1244572",
+            "mp-22414",
+            "mp-1215629",
+            "mp-753192",
+            "mp-755529",
+            "mp-1104659",
+            "mp-1215773",
+            "mp-38322",
+            "mp-23456"
+          ],
+          "routing_compute_seconds_median_p95_max": [
+            0.968024336732924,
+            3.126073027658276,
+            8.065935988910496
+          ],
+          "max_force_median_p95_max": [
+            0.08174470598253283,
+            0.18347999813992846,
+            0.2576845227449589
+          ],
+          "min_distance_median_p95_max": [
+            2.3491160078760753,
+            3.216358019882037,
+            4.236937105091711
+          ],
+          "steps_median_p95_max": [
+            10.0,
+            34.14999999999998,
+            89.0
+          ],
+          "energy_eV_atom_median_p95_max": [
+            -5.844458947771956,
+            -2.688779338810907,
+            -0.695090864879658
+          ]
+        }
+      }
+    },
+    "gates": {
+      "time": false,
+      "match": true,
+      "qualified": true,
+      "energy": true,
+      "fallback": true
+    },
+    "descriptive_strata": {
+      "原子数 1–5": {
+        "n": 60,
+        "repeats": [],
+        "route_layers": {
+          "FULL": 33,
+          "SHORT": 27
+        },
+        "arms": {
+          "B0": {
+            "requests": 60,
+            "attempted": 60,
+            "relax_wall_seconds": 33.354539134074,
+            "total_candidate_work_seconds": 59.95542186032981,
+            "posthoc_evaluation_seconds": 0.47942966409027576,
+            "returned": 60,
+            "qualified": 60,
+            "matched": 60,
+            "converged": 60,
+            "candidate_cost_sec_per_qualified": 0.9992570310054968,
+            "optimizer_steps_with_rejected_short_budget": 322,
+            "failure_ids": [],
+            "routing_compute_seconds_median_p95_max": [
+              0.5040188964921981,
+              1.0911246369825673,
+              3.301864455919713
+            ],
+            "max_force_median_p95_max": [
+              0.013533960293544497,
+              0.1680578729518781,
+              0.18421257550120534
+            ],
+            "min_distance_median_p95_max": [
+              2.8032767145753805,
+              3.377463592548275,
+              4.236937105091711
+            ],
+            "steps_median_p95_max": [
+              5.0,
+              11.049999999999997,
+              37.0
+            ],
+            "energy_eV_atom_median_p95_max": [
+              -4.576893479583617,
+              -1.6231330456717834,
+              -0.695090864879658
+            ]
+          },
+          "B1": {
+            "requests": 60,
+            "attempted": 60,
+            "relax_wall_seconds": 31.06037985580042,
+            "total_candidate_work_seconds": 57.661262582056224,
+            "posthoc_evaluation_seconds": 0.4324396816082299,
+            "returned": 60,
+            "qualified": 58,
+            "matched": 60,
+            "converged": 58,
+            "candidate_cost_sec_per_qualified": 0.9941596996906246,
+            "optimizer_steps_with_rejected_short_budget": 296,
+            "failure_ids": [
+              "mp-1094090",
+              "mp-998786"
+            ],
+            "routing_compute_seconds_median_p95_max": [
+              0.5014996104873717,
+              1.1290919112972915,
+              1.1859698840416968
+            ],
+            "max_force_median_p95_max": [
+              0.013533960293544497,
+              0.1769214034294661,
+              1.3653014239347168
+            ],
+            "min_distance_median_p95_max": [
+              2.8032767145753805,
+              3.377463592548275,
+              4.236937105091711
+            ],
+            "steps_median_p95_max": [
+              5.0,
+              11.049999999999997,
+              12.0
+            ],
+            "energy_eV_atom_median_p95_max": [
+              -4.576893479583617,
+              -1.6231330456717834,
+              -0.695090864879658
+            ]
+          },
+          "B3": {
+            "requests": 60,
+            "attempted": 60,
+            "relax_wall_seconds": 33.583946741651744,
+            "total_candidate_work_seconds": 60.18482946790755,
+            "posthoc_evaluation_seconds": 0.6034044246189296,
+            "returned": 60,
+            "qualified": 60,
+            "matched": 60,
+            "converged": 60,
+            "candidate_cost_sec_per_qualified": 1.0030804911317925,
+            "optimizer_steps_with_rejected_short_budget": 322,
+            "failure_ids": [],
+            "routing_compute_seconds_median_p95_max": [
+              0.503672962076962,
+              1.117558252159506,
+              3.3466558260843158
+            ],
+            "max_force_median_p95_max": [
+              0.013533960293544497,
+              0.1680578729518781,
+              0.18421257550120534
+            ],
+            "min_distance_median_p95_max": [
+              2.8032767145753805,
+              3.377463592548275,
+              4.236937105091711
+            ],
+            "steps_median_p95_max": [
+              5.0,
+              11.049999999999997,
+              37.0
+            ],
+            "energy_eV_atom_median_p95_max": [
+              -4.576893479583617,
+              -1.6231330456717834,
+              -0.695090864879658
+            ]
+          }
+        }
+      },
+      "原子数 6–10": {
+        "n": 128,
+        "repeats": [],
+        "route_layers": {
+          "FULL": 74,
+          "SHORT": 52,
+          "SHORT_THEN_FULL": 2
+        },
+        "arms": {
+          "B0": {
+            "requests": 128,
+            "attempted": 128,
+            "relax_wall_seconds": 99.66517859743908,
+            "total_candidate_work_seconds": 250.6273724641651,
+            "posthoc_evaluation_seconds": 1.4958362989127636,
+            "returned": 128,
+            "qualified": 126,
+            "matched": 126,
+            "converged": 128,
+            "candidate_cost_sec_per_qualified": 1.989106130667977,
+            "optimizer_steps_with_rejected_short_budget": 1008,
+            "failure_ids": [
+              "mp-1215629",
+              "mp-753192"
+            ],
+            "routing_compute_seconds_median_p95_max": [
+              0.7109095039777458,
+              1.4379403725499287,
+              2.014351730234921
+            ],
+            "max_force_median_p95_max": [
+              0.06540110539624422,
+              0.17640480643811227,
+              0.2113700640061604
+            ],
+            "min_distance_median_p95_max": [
+              2.4600574713815,
+              3.291568766471406,
+              3.7952784624495153
+            ],
+            "steps_median_p95_max": [
+              7.0,
+              16.0,
+              22.0
+            ],
+            "energy_eV_atom_median_p95_max": [
+              -5.330330554661814,
+              -2.5815485666593525,
+              -1.3147585925094123
+            ]
+          },
+          "B1": {
+            "requests": 128,
+            "attempted": 128,
+            "relax_wall_seconds": 94.03804189804941,
+            "total_candidate_work_seconds": 245.00023576477543,
+            "posthoc_evaluation_seconds": 1.5258142231032252,
+            "returned": 128,
+            "qualified": 112,
+            "matched": 127,
+            "converged": 113,
+            "candidate_cost_sec_per_qualified": 2.1875021050426375,
+            "optimizer_steps_with_rejected_short_budget": 941,
+            "failure_ids": [
+              "mp-11703",
+              "mp-1224823",
+              "mp-9198",
+              "mp-1096882",
+              "mp-1205742",
+              "mp-1221275",
+              "mp-1215629",
+              "mp-1251981",
+              "mp-20790",
+              "mp-753192",
+              "mvc-15272",
+              "mp-1220382",
+              "mp-1206629",
+              "mp-1217143",
+              "mp-1217936",
+              "mp-3603"
+            ],
+            "routing_compute_seconds_median_p95_max": [
+              0.7150604310445487,
+              1.1557699896162374,
+              1.2436064602807164
+            ],
+            "max_force_median_p95_max": [
+              0.06895925333812121,
+              0.2778865506683066,
+              2.1331237122520275
+            ],
+            "min_distance_median_p95_max": [
+              2.4602450117941332,
+              3.291568766471406,
+              3.7952784624495153
+            ],
+            "steps_median_p95_max": [
+              7.0,
+              12.0,
+              12.0
+            ],
+            "energy_eV_atom_median_p95_max": [
+              -5.329389325161639,
+              -2.5815485666593525,
+              -1.3147585925094123
+            ]
+          },
+          "B3": {
+            "requests": 128,
+            "attempted": 128,
+            "relax_wall_seconds": 101.99556506006047,
+            "total_candidate_work_seconds": 252.95775892678648,
+            "posthoc_evaluation_seconds": 1.5902423760853708,
+            "returned": 128,
+            "qualified": 126,
+            "matched": 126,
+            "converged": 128,
+            "candidate_cost_sec_per_qualified": 2.0076012613237024,
+            "optimizer_steps_with_rejected_short_budget": 1029,
+            "failure_ids": [
+              "mp-1215629",
+              "mp-753192"
+            ],
+            "routing_compute_seconds_median_p95_max": [
+              0.7026909366250038,
+              1.5924784557661027,
+              2.277180705219507
+            ],
+            "max_force_median_p95_max": [
+              0.06540110539624422,
+              0.17640480643811227,
+              0.2113700640061604
+            ],
+            "min_distance_median_p95_max": [
+              2.4600574713815,
+              3.291568766471406,
+              3.7952784624495153
+            ],
+            "steps_median_p95_max": [
+              7.0,
+              16.0,
+              22.0
+            ],
+            "energy_eV_atom_median_p95_max": [
+              -5.330330554661814,
+              -2.5815485666593525,
+              -1.3147585925094123
+            ]
+          }
+        }
+      },
+      "原子数 11–15": {
+        "n": 97,
+        "repeats": [],
+        "route_layers": {
+          "FULL": 85,
+          "SHORT_THEN_FULL": 3,
+          "SHORT": 9
+        },
+        "arms": {
+          "B0": {
+            "requests": 97,
+            "attempted": 97,
+            "relax_wall_seconds": 137.0462552215904,
+            "total_candidate_work_seconds": 389.6734138093889,
+            "posthoc_evaluation_seconds": 1.5449391473084688,
+            "returned": 97,
+            "qualified": 94,
+            "matched": 92,
+            "converged": 97,
+            "candidate_cost_sec_per_qualified": 4.145461849036052,
+            "optimizer_steps_with_rejected_short_budget": 1462,
+            "failure_ids": [
+              "mp-545346",
+              "mp-1244572",
+              "mp-1215773"
+            ],
+            "routing_compute_seconds_median_p95_max": [
+              1.2931821239180863,
+              2.411037938017398,
+              5.084356768988073
+            ],
+            "max_force_median_p95_max": [
+              0.0982684813429282,
+              0.18557469346907526,
+              0.21338439041972843
+            ],
+            "min_distance_median_p95_max": [
+              2.172842081619085,
+              2.8835113826668035,
+              3.508994459359682
+            ],
+            "steps_median_p95_max": [
+              14.0,
+              27.399999999999977,
+              56.0
+            ],
+            "energy_eV_atom_median_p95_max": [
+              -6.3950532704714425,
+              -4.258472676017591,
+              -2.215600248984346
+            ]
+          },
+          "B1": {
+            "requests": 97,
+            "attempted": 97,
+            "relax_wall_seconds": 101.15797414584085,
+            "total_candidate_work_seconds": 353.78513273363933,
+            "posthoc_evaluation_seconds": 1.543990721926093,
+            "returned": 97,
+            "qualified": 39,
+            "matched": 91,
+            "converged": 39,
+            "candidate_cost_sec_per_qualified": 9.071413659836907,
+            "optimizer_steps_with_rejected_short_budget": 1053,
+            "failure_ids": [
+              "mp-1347",
+              "mp-1180711",
+              "mp-1104160",
+              "mp-1102139",
+              "mp-1103747",
+              "mp-1213070",
+              "mp-568195",
+              "mp-574338",
+              "mp-1104369",
+              "mp-558430",
+              "mp-625477",
+              "mp-1216108",
+              "mp-780535",
+              "mp-21521",
+              "mp-1209288",
+              "mp-8896",
+              "mp-9210",
+              "mp-29157",
+              "mp-28688",
+              "mp-6179",
+              "mp-545346",
+              "mp-555331",
+              "mp-1221085",
+              "mp-1104533",
+              "mp-18733",
+              "mp-9844",
+              "mp-1218722",
+              "mp-1239306",
+              "mp-1208877",
+              "mp-1244572",
+              "mp-1223003",
+              "mp-1221415",
+              "mp-1220955",
+              "mp-491",
+              "mp-1276532",
+              "mp-3144",
+              "mp-29976",
+              "mp-19434",
+              "mp-1208362",
+              "mp-675590",
+              "mp-1104447",
+              "mp-1223506",
+              "mp-1209159",
+              "mp-10062",
+              "mp-1228792",
+              "mp-1216628",
+              "mp-553374",
+              "mp-755142",
+              "mp-1095583",
+              "mp-1215773",
+              "mp-753804",
+              "mp-546757",
+              "mp-28421",
+              "mp-1206300",
+              "mp-21144",
+              "mp-504751",
+              "mp-757956",
+              "mp-1246413"
+            ],
+            "routing_compute_seconds_median_p95_max": [
+              1.1152066886425018,
+              1.20896425768733,
+              1.2479952308349311
+            ],
+            "max_force_median_p95_max": [
+              0.14624005582348537,
+              1.0682837807611074,
+              5.079191674787787
+            ],
+            "min_distance_median_p95_max": [
+              2.1691247529602165,
+              2.8866606860253756,
+              3.508994459359682
+            ],
+            "steps_median_p95_max": [
+              12.0,
+              12.0,
+              12.0
+            ],
+            "energy_eV_atom_median_p95_max": [
+              -6.354708797209222,
+              -4.2535246625461935,
+              -2.2105048545304693
+            ]
+          },
+          "B3": {
+            "requests": 97,
+            "attempted": 97,
+            "relax_wall_seconds": 140.71777450246736,
+            "total_candidate_work_seconds": 393.34493309026584,
+            "posthoc_evaluation_seconds": 1.3153223157860339,
+            "returned": 97,
+            "qualified": 94,
+            "matched": 92,
+            "converged": 97,
+            "candidate_cost_sec_per_qualified": 4.184520564790062,
+            "optimizer_steps_with_rejected_short_budget": 1498,
+            "failure_ids": [
+              "mp-545346",
+              "mp-1244572",
+              "mp-1215773"
+            ],
+            "routing_compute_seconds_median_p95_max": [
+              1.3053018441423774,
+              2.903457828145474,
+              5.042599973734468
+            ],
+            "max_force_median_p95_max": [
+              0.0982684813429282,
+              0.18557469346907526,
+              0.21338439041972843
+            ],
+            "min_distance_median_p95_max": [
+              2.172842081619085,
+              2.8835113826668035,
+              3.508994459359682
+            ],
+            "steps_median_p95_max": [
+              14.0,
+              27.399999999999977,
+              56.0
+            ],
+            "energy_eV_atom_median_p95_max": [
+              -6.3950532704714425,
+              -4.258472676017591,
+              -2.215600248984346
+            ]
+          }
+        }
+      },
+      "原子数 16–20": {
+        "n": 115,
+        "repeats": [],
+        "route_layers": {
+          "FULL": 101,
+          "SHORT": 10,
+          "SHORT_THEN_FULL": 2,
+          "MISSING": 2
+        },
+        "arms": {
+          "B0": {
+            "requests": 115,
+            "attempted": 113,
+            "relax_wall_seconds": 226.68824362568557,
+            "total_candidate_work_seconds": 915.0447667748667,
+            "posthoc_evaluation_seconds": 1.8544424860738218,
+            "returned": 113,
+            "qualified": 110,
+            "matched": 98,
+            "converged": 113,
+            "candidate_cost_sec_per_qualified": 8.318588788862424,
+            "optimizer_steps_with_rejected_short_budget": 2470,
+            "failure_ids": [
+              "mp-22414",
+              "mp-755529",
+              "mp-1104659",
+              "mp-38322",
+              "mp-23456"
+            ],
+            "routing_compute_seconds_median_p95_max": [
+              1.743210290092975,
+              4.221341247018425,
+              7.743331734556705
+            ],
+            "max_force_median_p95_max": [
+              0.10542264511884873,
+              0.18904139111921145,
+              0.2576845227449589
+            ],
+            "min_distance_median_p95_max": [
+              1.9898507339879496,
+              2.980343338391215,
+              3.2887140714828935
+            ],
+            "steps_median_p95_max": [
+              19.0,
+              46.199999999999974,
+              89.0
+            ],
+            "energy_eV_atom_median_p95_max": [
+              -6.11346912510553,
+              -3.4533345057751563,
+              -1.6223158189918665
+            ]
+          },
+          "B1": {
+            "requests": 115,
+            "attempted": 113,
+            "relax_wall_seconds": 123.2350414688699,
+            "total_candidate_work_seconds": 811.591564618051,
+            "posthoc_evaluation_seconds": 1.6747332052327693,
+            "returned": 113,
+            "qualified": 25,
+            "matched": 90,
+            "converged": 25,
+            "candidate_cost_sec_per_qualified": 32.463662584722044,
+            "optimizer_steps_with_rejected_short_budget": 1276,
+            "failure_ids": [
+              "mp-1239",
+              "mp-1189887",
+              "mp-1189779",
+              "mp-16180",
+              "mp-16272",
+              "mp-20381",
+              "mp-28983",
+              "mp-1212860",
+              "mp-7404",
+              "mp-1224996",
+              "mp-29982",
+              "mp-1181033",
+              "mp-21437",
+              "mp-30927",
+              "mp-1246370",
+              "mp-30146",
+              "mp-1226586",
+              "mp-675179",
+              "mp-1189061",
+              "mp-752743",
+              "mp-1216623",
+              "mp-23959",
+              "mp-6144",
+              "mp-1106129",
+              "mp-862560",
+              "mp-7035",
+              "mp-1225973",
+              "mp-1218719",
+              "mp-1228298",
+              "mp-653811",
+              "mp-1105769",
+              "mp-22126",
+              "mp-557997",
+              "mp-3615",
+              "mp-1286841",
+              "mp-568864",
+              "mp-1188435",
+              "mp-22414",
+              "mp-20507",
+              "mp-3822",
+              "mp-1106369",
+              "mp-550220",
+              "mvc-16572",
+              "mp-1173962",
+              "mp-850956",
+              "mp-556375",
+              "mp-558849",
+              "mp-1179258",
+              "mp-1208987",
+              "mp-753735",
+              "mp-1227569",
+              "mp-755786",
+              "mp-1189143",
+              "mp-1522279",
+              "mp-1105838",
+              "mp-7441",
+              "mp-561418",
+              "mp-16431",
+              "mp-780883",
+              "mp-14659",
+              "mp-1188762",
+              "mp-1208480",
+              "mp-1222825",
+              "mp-559094",
+              "mp-1177394",
+              "mp-1188121",
+              "mp-643036",
+              "mp-1215947",
+              "mp-755529",
+              "mp-8850",
+              "mp-559736",
+              "mp-569911",
+              "mp-16478",
+              "mp-754833",
+              "mp-1104659",
+              "mp-754023",
+              "mp-1210556",
+              "mp-1189726",
+              "mp-38322",
+              "mp-754667",
+              "mp-1179773",
+              "mp-754178",
+              "mp-558572",
+              "mp-27063",
+              "mp-23456",
+              "mp-24818",
+              "mp-1222944",
+              "mp-997504",
+              "mp-1295063",
+              "mp-1210309"
+            ],
+            "routing_compute_seconds_median_p95_max": [
+              1.1338973939418793,
+              1.2382784942165017,
+              1.3344196788966656
+            ],
+            "max_force_median_p95_max": [
+              0.35542751183394605,
+              1.679987246743858,
+              3.6976336341089686
+            ],
+            "min_distance_median_p95_max": [
+              1.9898507339879496,
+              2.980343338391215,
+              3.2887140714828935
+            ],
+            "steps_median_p95_max": [
+              12.0,
+              12.0,
+              12.0
+            ],
+            "energy_eV_atom_median_p95_max": [
+              -6.112791390071303,
+              -3.448029847124172,
+              -1.6223158189918665
+            ]
+          },
+          "B3": {
+            "requests": 115,
+            "attempted": 113,
+            "relax_wall_seconds": 229.6180628472939,
+            "total_candidate_work_seconds": 917.9745859964751,
+            "posthoc_evaluation_seconds": 1.7560962117277086,
+            "returned": 113,
+            "qualified": 110,
+            "matched": 98,
+            "converged": 113,
+            "candidate_cost_sec_per_qualified": 8.345223509058865,
+            "optimizer_steps_with_rejected_short_budget": 2494,
+            "failure_ids": [
+              "mp-22414",
+              "mp-755529",
+              "mp-1104659",
+              "mp-38322",
+              "mp-23456"
+            ],
+            "routing_compute_seconds_median_p95_max": [
+              1.76361322728917,
+              4.205779039673506,
+              8.065935988910496
+            ],
+            "max_force_median_p95_max": [
+              0.10542264511884873,
+              0.18904139111921145,
+              0.2576845227449589
+            ],
+            "min_distance_median_p95_max": [
+              1.9898507339879496,
+              2.980343338391215,
+              3.2887140714828935
+            ],
+            "steps_median_p95_max": [
+              19.0,
+              46.199999999999974,
+              89.0
+            ],
+            "energy_eV_atom_median_p95_max": [
+              -6.11346912510553,
+              -3.4533345057751563,
+              -1.6223158189918665
+            ]
+          }
+        }
+      },
+      "最大商图度 1–7": {
+        "n": 112,
+        "repeats": [],
+        "route_layers": {
+          "SHORT": 21,
+          "FULL": 90,
+          "MISSING": 1
+        },
+        "arms": {
+          "B0": {
+            "requests": 112,
+            "attempted": 111,
+            "relax_wall_seconds": 158.80708801187575,
+            "total_candidate_work_seconds": 419.94613301055506,
+            "posthoc_evaluation_seconds": 1.7517716558650136,
+            "returned": 111,
+            "qualified": 104,
+            "matched": 99,
+            "converged": 111,
+            "candidate_cost_sec_per_qualified": 4.037943586639953,
+            "optimizer_steps_with_rejected_short_budget": 1696,
+            "failure_ids": [
+              "mp-545346",
+              "mp-1244572",
+              "mp-22414",
+              "mp-1215629",
+              "mp-755529",
+              "mp-1215773",
+              "mp-38322",
+              "mp-23456"
+            ],
+            "routing_compute_seconds_median_p95_max": [
+              1.278237319085747,
+              3.5948878170456737,
+              5.006593029946089
+            ],
+            "max_force_median_p95_max": [
+              0.10250305019650754,
+              0.20157457444224433,
+              0.2576845227449589
+            ],
+            "min_distance_median_p95_max": [
+              2.0113391287437823,
+              2.8807072578174964,
+              3.1639365544030853
+            ],
+            "steps_median_p95_max": [
+              13.0,
+              40.0,
+              57.0
+            ],
+            "energy_eV_atom_median_p95_max": [
+              -5.957012687321122,
+              -3.3753046095594765,
+              -2.674131267005523
+            ]
+          },
+          "B1": {
+            "requests": 112,
+            "attempted": 111,
+            "relax_wall_seconds": 103.27128892252222,
+            "total_candidate_work_seconds": 364.4103339212015,
+            "posthoc_evaluation_seconds": 1.4406764758750796,
+            "returned": 111,
+            "qualified": 53,
+            "matched": 94,
+            "converged": 53,
+            "candidate_cost_sec_per_qualified": 6.875666677758519,
+            "optimizer_steps_with_rejected_short_budget": 1061,
+            "failure_ids": [
+              "mp-11703",
+              "mp-9198",
+              "mp-1096882",
+              "mp-1104369",
+              "mp-21521",
+              "mp-29157",
+              "mp-28688",
+              "mp-545346",
+              "mp-1239",
+              "mp-16180",
+              "mp-28983",
+              "mp-7404",
+              "mp-1244572",
+              "mp-21437",
+              "mp-1246370",
+              "mp-752743",
+              "mp-862560",
+              "mp-7035",
+              "mp-557997",
+              "mp-1286841",
+              "mp-22414",
+              "mp-550220",
+              "mp-1173962",
+              "mp-850956",
+              "mp-558849",
+              "mp-753735",
+              "mp-755786",
+              "mp-1215629",
+              "mp-1251981",
+              "mp-20790",
+              "mp-1276532",
+              "mp-675590",
+              "mp-561418",
+              "mp-780883",
+              "mp-1222825",
+              "mp-559094",
+              "mp-1177394",
+              "mp-755529",
+              "mp-559736",
+              "mp-754833",
+              "mp-754023",
+              "mp-1228792",
+              "mvc-15272",
+              "mp-1215773",
+              "mp-753804",
+              "mp-546757",
+              "mp-38322",
+              "mp-754178",
+              "mp-27063",
+              "mp-23456",
+              "mp-24818",
+              "mp-1217143",
+              "mp-504751",
+              "mp-1217936",
+              "mp-997504",
+              "mp-1295063",
+              "mp-1210309",
+              "mp-757956",
+              "mp-1246413"
+            ],
+            "routing_compute_seconds_median_p95_max": [
+              1.1124500068835914,
+              1.2118406125809997,
+              1.2600482781417668
+            ],
+            "max_force_median_p95_max": [
+              0.15646289093402102,
+              1.4145517532632206,
+              2.9678489890263444
+            ],
+            "min_distance_median_p95_max": [
+              2.0007465781961655,
+              2.8807072578174964,
+              3.1639365544030853
+            ],
+            "steps_median_p95_max": [
+              12.0,
+              12.0,
+              12.0
+            ],
+            "energy_eV_atom_median_p95_max": [
+              -5.937930444383557,
+              -3.3686737862457465,
+              -2.666983100562198
+            ]
+          },
+          "B3": {
+            "requests": 112,
+            "attempted": 111,
+            "relax_wall_seconds": 159.2251347443089,
+            "total_candidate_work_seconds": 420.3641797429882,
+            "posthoc_evaluation_seconds": 1.5410479232668877,
+            "returned": 111,
+            "qualified": 104,
+            "matched": 99,
+            "converged": 111,
+            "candidate_cost_sec_per_qualified": 4.041963266759502,
+            "optimizer_steps_with_rejected_short_budget": 1696,
+            "failure_ids": [
+              "mp-545346",
+              "mp-1244572",
+              "mp-22414",
+              "mp-1215629",
+              "mp-755529",
+              "mp-1215773",
+              "mp-38322",
+              "mp-23456"
+            ],
+            "routing_compute_seconds_median_p95_max": [
+              1.2262224610894918,
+              3.6541984595824033,
+              5.338744633831084
+            ],
+            "max_force_median_p95_max": [
+              0.10250305019650754,
+              0.20157457444224433,
+              0.2576845227449589
+            ],
+            "min_distance_median_p95_max": [
+              2.0113391287437823,
+              2.8807072578174964,
+              3.1639365544030853
+            ],
+            "steps_median_p95_max": [
+              13.0,
+              40.0,
+              57.0
+            ],
+            "energy_eV_atom_median_p95_max": [
+              -5.957012687321122,
+              -3.3753046095594765,
+              -2.674131267005523
+            ]
+          }
+        }
+      },
+      "最大商图度 8–12": {
+        "n": 159,
+        "repeats": [],
+        "route_layers": {
+          "FULL": 119,
+          "SHORT": 38,
+          "SHORT_THEN_FULL": 1,
+          "MISSING": 1
+        },
+        "arms": {
+          "B0": {
+            "requests": 159,
+            "attempted": 158,
+            "relax_wall_seconds": 192.00004890933633,
+            "total_candidate_work_seconds": 603.4491675212048,
+            "posthoc_evaluation_seconds": 2.037940680515021,
+            "returned": 158,
+            "qualified": 157,
+            "matched": 151,
+            "converged": 158,
+            "candidate_cost_sec_per_qualified": 3.8436252708356995,
+            "optimizer_steps_with_rejected_short_budget": 2031,
+            "failure_ids": [
+              "mp-753192",
+              "mp-1104659"
+            ],
+            "routing_compute_seconds_median_p95_max": [
+              0.9388651638291776,
+              3.000066425441765,
+              7.743331734556705
+            ],
+            "max_force_median_p95_max": [
+              0.08466698027499843,
+              0.1802347834843074,
+              0.21131738441489967
+            ],
+            "min_distance_median_p95_max": [
+              2.4904877182887653,
+              3.394275647615462,
+              3.7952784624495153
+            ],
+            "steps_median_p95_max": [
+              10.0,
+              33.150000000000006,
+              89.0
+            ],
+            "energy_eV_atom_median_p95_max": [
+              -5.6889217252731274,
+              -2.182832678539258,
+              -0.695090864879658
+            ]
+          },
+          "B1": {
+            "requests": 159,
+            "attempted": 158,
+            "relax_wall_seconds": 137.16634614905342,
+            "total_candidate_work_seconds": 548.6154647609219,
+            "posthoc_evaluation_seconds": 1.9768486618995667,
+            "returned": 158,
+            "qualified": 97,
+            "matched": 149,
+            "converged": 98,
+            "candidate_cost_sec_per_qualified": 5.6558295336177515,
+            "optimizer_steps_with_rejected_short_budget": 1392,
+            "failure_ids": [
+              "mp-1094090",
+              "mp-1347",
+              "mp-1180711",
+              "mp-1104160",
+              "mp-1102139",
+              "mp-1205742",
+              "mp-558430",
+              "mp-1216108",
+              "mp-780535",
+              "mp-1209288",
+              "mp-9210",
+              "mp-555331",
+              "mp-1221275",
+              "mp-1221085",
+              "mp-1104533",
+              "mp-18733",
+              "mp-1218722",
+              "mp-20381",
+              "mp-1212860",
+              "mp-1223003",
+              "mp-29982",
+              "mp-30927",
+              "mp-30146",
+              "mp-1226586",
+              "mp-675179",
+              "mp-1221415",
+              "mp-1218719",
+              "mp-653811",
+              "mp-1105769",
+              "mp-22126",
+              "mp-3615",
+              "mp-20507",
+              "mp-3822",
+              "mvc-16572",
+              "mp-556375",
+              "mp-1227569",
+              "mp-1189143",
+              "mp-1522279",
+              "mp-753192",
+              "mp-491",
+              "mp-3144",
+              "mp-29976",
+              "mp-19434",
+              "mp-1208362",
+              "mp-1104447",
+              "mp-1223506",
+              "mp-1209159",
+              "mp-7441",
+              "mp-14659",
+              "mp-1188762",
+              "mp-8850",
+              "mp-1104659",
+              "mp-998786",
+              "mp-1216628",
+              "mp-553374",
+              "mp-755142",
+              "mp-754667",
+              "mp-558572",
+              "mp-1222944",
+              "mp-1220382",
+              "mp-28421",
+              "mp-3603"
+            ],
+            "routing_compute_seconds_median_p95_max": [
+              0.9485618539620191,
+              1.209916974743828,
+              1.2475581439211965
+            ],
+            "max_force_median_p95_max": [
+              0.11817055749666208,
+              0.7884344662789777,
+              3.6976336341089686
+            ],
+            "min_distance_median_p95_max": [
+              2.489992414541062,
+              3.394275647615462,
+              3.7952784624495153
+            ],
+            "steps_median_p95_max": [
+              10.0,
+              12.0,
+              12.0
+            ],
+            "energy_eV_atom_median_p95_max": [
+              -5.687111945327011,
+              -2.178501593253463,
+              -0.695090864879658
+            ]
+          },
+          "B3": {
+            "requests": 159,
+            "attempted": 158,
+            "relax_wall_seconds": 193.1669121994637,
+            "total_candidate_work_seconds": 604.6160308113322,
+            "posthoc_evaluation_seconds": 2.0562937650829554,
+            "returned": 158,
+            "qualified": 157,
+            "matched": 151,
+            "converged": 158,
+            "candidate_cost_sec_per_qualified": 3.851057521091288,
+            "optimizer_steps_with_rejected_short_budget": 2040,
+            "failure_ids": [
+              "mp-753192",
+              "mp-1104659"
+            ],
+            "routing_compute_seconds_median_p95_max": [
+              0.9564790830481797,
+              3.0349439730402086,
+              8.065935988910496
+            ],
+            "max_force_median_p95_max": [
+              0.08466698027499843,
+              0.1802347834843074,
+              0.21131738441489967
+            ],
+            "min_distance_median_p95_max": [
+              2.4904877182887653,
+              3.394275647615462,
+              3.7952784624495153
+            ],
+            "steps_median_p95_max": [
+              10.0,
+              33.150000000000006,
+              89.0
+            ],
+            "energy_eV_atom_median_p95_max": [
+              -5.6889217252731274,
+              -2.182832678539258,
+              -0.695090864879658
+            ]
+          }
+        }
+      },
+      "最大商图度 13–24": {
+        "n": 129,
+        "repeats": [],
+        "route_layers": {
+          "FULL": 84,
+          "SHORT": 39,
+          "SHORT_THEN_FULL": 6
+        },
+        "arms": {
+          "B0": {
+            "requests": 129,
+            "attempted": 129,
+            "relax_wall_seconds": 145.94707965757698,
+            "total_candidate_work_seconds": 591.9056743769906,
+            "posthoc_evaluation_seconds": 1.5849352600052953,
+            "returned": 129,
+            "qualified": 129,
+            "matched": 126,
+            "converged": 129,
+            "candidate_cost_sec_per_qualified": 4.588416080441788,
+            "optimizer_steps_with_rejected_short_budget": 1535,
+            "failure_ids": [],
+            "routing_compute_seconds_median_p95_max": [
+              0.9209936270490289,
+              2.8057386015541836,
+              5.745550029911101
+            ],
+            "max_force_median_p95_max": [
+              0.06669719376285264,
+              0.1690957778539396,
+              0.19850532462895726
+            ],
+            "min_distance_median_p95_max": [
+              2.4606609512855853,
+              3.211303228514741,
+              4.236937105091711
+            ],
+            "steps_median_p95_max": [
+              9.0,
+              30.399999999999977,
+              65.0
+            ],
+            "energy_eV_atom_median_p95_max": [
+              -5.844373061334841,
+              -2.717556348995865,
+              -1.6223158189918665
+            ]
+          },
+          "B1": {
+            "requests": 129,
+            "attempted": 129,
+            "relax_wall_seconds": 109.05380229698494,
+            "total_candidate_work_seconds": 555.0123970163986,
+            "posthoc_evaluation_seconds": 1.7594526940956712,
+            "returned": 129,
+            "qualified": 84,
+            "matched": 125,
+            "converged": 84,
+            "candidate_cost_sec_per_qualified": 6.607290440671412,
+            "optimizer_steps_with_rejected_short_budget": 1113,
+            "failure_ids": [
+              "mp-1224823",
+              "mp-1103747",
+              "mp-1213070",
+              "mp-568195",
+              "mp-574338",
+              "mp-625477",
+              "mp-8896",
+              "mp-6179",
+              "mp-9844",
+              "mp-1239306",
+              "mp-1208877",
+              "mp-1189887",
+              "mp-1189779",
+              "mp-16272",
+              "mp-1224996",
+              "mp-1181033",
+              "mp-1189061",
+              "mp-1220955",
+              "mp-1216623",
+              "mp-23959",
+              "mp-6144",
+              "mp-1106129",
+              "mp-1225973",
+              "mp-1228298",
+              "mp-568864",
+              "mp-1188435",
+              "mp-1106369",
+              "mp-1179258",
+              "mp-1208987",
+              "mp-10062",
+              "mp-1105838",
+              "mp-16431",
+              "mp-1208480",
+              "mp-1188121",
+              "mp-643036",
+              "mp-1215947",
+              "mp-569911",
+              "mp-16478",
+              "mp-1095583",
+              "mp-1210556",
+              "mp-1189726",
+              "mp-1179773",
+              "mp-1206629",
+              "mp-1206300",
+              "mp-21144"
+            ],
+            "routing_compute_seconds_median_p95_max": [
+              0.9327385891228914,
+              1.211767828464508,
+              1.3344196788966656
+            ],
+            "max_force_median_p95_max": [
+              0.08623944510995668,
+              1.0193012418095184,
+              5.079191674787787
+            ],
+            "min_distance_median_p95_max": [
+              2.4606609512855853,
+              3.209405746831148,
+              4.236937105091711
+            ],
+            "steps_median_p95_max": [
+              9.0,
+              12.0,
+              12.0
+            ],
+            "energy_eV_atom_median_p95_max": [
+              -5.8443058659760245,
+              -2.717556348995865,
+              -1.6223158189918665
+            ]
+          },
+          "B3": {
+            "requests": 129,
+            "attempted": 129,
+            "relax_wall_seconds": 153.5233022077009,
+            "total_candidate_work_seconds": 599.4818969271146,
+            "posthoc_evaluation_seconds": 1.6677236398681998,
+            "returned": 129,
+            "qualified": 129,
+            "matched": 126,
+            "converged": 129,
+            "candidate_cost_sec_per_qualified": 4.64714648780709,
+            "optimizer_steps_with_rejected_short_budget": 1607,
+            "failure_ids": [],
+            "routing_compute_seconds_median_p95_max": [
+              0.9344825921580195,
+              2.967356273625046,
+              5.786607900168747
+            ],
+            "max_force_median_p95_max": [
+              0.06669719376285264,
+              0.1690957778539396,
+              0.19850532462895726
+            ],
+            "min_distance_median_p95_max": [
+              2.4606609512855853,
+              3.211303228514741,
+              4.236937105091711
+            ],
+            "steps_median_p95_max": [
+              9.0,
+              30.399999999999977,
+              65.0
+            ],
+            "energy_eV_atom_median_p95_max": [
+              -5.844373061334841,
+              -2.717556348995865,
+              -1.6223158189918665
+            ]
+          }
+        }
+      }
+    }
+  }
+}

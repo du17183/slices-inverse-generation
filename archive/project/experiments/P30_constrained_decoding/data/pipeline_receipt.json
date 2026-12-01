@@ -1,0 +1,70 @@
+{
+  "parts": [
+    {
+      "arm": "C0",
+      "pipeline_s": 64.13206607988104,
+      "cpu_workers": 24,
+      "seconds_wait_despatch": 0.37514113867655396
+    },
+    {
+      "arm": "C1",
+      "pipeline_s": 72.84037442598492,
+      "cpu_workers": 24,
+      "seconds_wait_despatch": 0.35805854806676507
+    },
+    {
+      "arm": "N1",
+      "pipeline_s": 69.30876214103773,
+      "cpu_workers": 24,
+      "seconds_wait_despatch": 0.39492139779031277
+    },
+    {
+      "arm": "N2",
+      "pipeline_s": 79.38691001664847,
+      "cpu_workers": 24,
+      "seconds_wait_despatch": 0.4147804332897067
+    },
+    {
+      "arm": "C2",
+      "pipeline_s": 83.56846211012453,
+      "cpu_workers": 24,
+      "seconds_wait_despatch": 46.7138703269884
+    },
+    {
+      "arm": "C3",
+      "pipeline_s": 146.45214054267853,
+      "cpu_workers": 24,
+      "seconds_wait_despatch": 0.39303648797795177
+    }
+  ],
+  "uuid": "GPU-REDACTED",
+  "cuda_seconds": 582.4775195736438,
+  "warming_s": 20.69211013102904,
+  "queue_high_water": 32,
+  "cpu_ids": [
+    0,
+    2,
+    4,
+    6,
+    8,
+    10,
+    12,
+    14,
+    16,
+    18,
+    20,
+    22,
+    24,
+    26,
+    28,
+    30,
+    32,
+    34,
+    36,
+    38,
+    40,
+    42,
+    44,
+    46
+  ]
+}

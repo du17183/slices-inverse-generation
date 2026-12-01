@@ -1,0 +1,10 @@
+{
+  "official_scope": "P2 rank-agnostic EndpointPolicy(0, native_strict), P0 levels B1 to B3, first EOS or exact horizon, no connectivity constraint",
+  "horizon": 415,
+  "exhaustive": {"atoms": ["Si"],"n_atoms": [1,2],"labels": ["ooo","+oo","o+o","oo+"],"horizons": [10,11,12],"order": "all ordered edge token paths under the restricted vocabulary, including incomplete records"},
+  "archive": "P1.6 B all 1000 M0 rows, actual first EOS/cap endpoints and prefix under common grammar, no new model forwards",
+  "benchmark": "64 P1 archived true strings fixed by sorted hash, six alternating timed repeats, validate masks with full 183 token set; test timed common-terminator-independent overhead for all arms",
+  "decision": "Positive support requires zero false prunes and an incremental mechanism relative to the P2 common-terminator M1 coverage arm. GO also needs material measured or conservatively bounded net benefit; saved historical prefixes cannot prove new generation throughput.",
+  "hardware": "CPU only",
+  "seed": 2601121
+}

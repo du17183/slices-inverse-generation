@@ -1,0 +1,47 @@
+{
+  "admission": {
+    "train_n_structures": 1847,
+    "train_alt_views": 6904,
+    "train_alt_groups": 1734,
+    "val_n_structures": 238,
+    "val_alt_views": 884,
+    "val_alt_groups": 223
+  },
+  "scanned": 10738,
+  "sources": 2379,
+  "negative_admission_reasons": {
+    "SOURCE_3D_NOT_BIDIRECTIONAL": 374,
+    "CANONICAL_GEOMETRY_NOT_CERTIFIED": 424,
+    "PARENT_NONTRANSITIVE_OR_AMBIGUOUS": 8,
+    "P26_TEST_ENDPOINT_MATCH": 4
+  },
+  "cross_split_exact_keys": [],
+  "admitted_train_view_text_overlap_with_heldout_source": 0,
+  "quarantined_paired": 11,
+  "quarantined_groups": [
+    "cif_0308",
+    "cif_1081",
+    "cif_1478"
+  ],
+  "read_only_geometry_recheck": {
+    "groups_rechecked": 8,
+    "source_certified": 40,
+    "failures_rechecked": 11,
+    "source_ids": [
+      "cif_2053",
+      "cif_1671",
+      "cif_1249",
+      "cif_1036",
+      "cif_1271",
+      "cif_2030",
+      "cif_0804",
+      "cif_0697"
+    ]
+  },
+  "historical_equivalence_attempts_by_state": {
+    "CERTIFIED": 10455,
+    "NOT_CERTIFIED": 283
+  },
+  "failures": {},
+  "wall_s": 32.819982525892556
+}

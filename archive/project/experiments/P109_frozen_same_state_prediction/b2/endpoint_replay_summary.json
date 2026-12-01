@@ -1,0 +1,47 @@
+{
+  "status": "PASS",
+  "measured": {
+    "requests": 240,
+    "workers": 16,
+    "reconstruction_wall_s": 90.85977974021807,
+    "matching_wall_s": 2.4140565008856356,
+    "serial_total_cpu_wall_s": 95.45293772500008,
+    "p96_states": {
+      "UNIQUE_CIF": 200,
+      "PARAMETERIZED_FAMILY": 28,
+      "INVALID_STRUCTURE": 10,
+      "NUMERIC_FAILURE": 1,
+      "GEOMETRY_REJECTED": 1
+    },
+    "e2_classes": 200,
+    "novel": 190,
+    "unique": 200,
+    "reasonable": 200,
+    "ALIGNN": "NOT AVAILABLE: same request/endpoint evidence absent",
+    "P0": "NOT AVAILABLE: same request/endpoint evidence absent"
+  },
+  "reference": {
+    "requests": 240,
+    "workers": 16,
+    "reconstruction_wall_s": 103.01275134179741,
+    "matching_wall_s": 2.580401015933603,
+    "serial_total_cpu_wall_s": 107.85600300785154,
+    "p96_states": {
+      "UNIQUE_CIF": 200,
+      "PARAMETERIZED_FAMILY": 28,
+      "INVALID_STRUCTURE": 10,
+      "NUMERIC_FAILURE": 1,
+      "GEOMETRY_REJECTED": 1
+    },
+    "e2_classes": 200,
+    "novel": 190,
+    "unique": 200,
+    "reasonable": 200,
+    "ALIGNN": "NOT AVAILABLE: same request/endpoint evidence absent",
+    "P0": "NOT AVAILABLE: same request/endpoint evidence absent"
+  },
+  "status_differences": [],
+  "differing_cif_sha": [],
+  "reused_one_common_readout_reason": "Current B0 and B2 token/source receipts are identical per request.",
+  "source_sha256": "d6b592fc1a5b57518e9b81d4e864f792261628a4b0b3b762eb0e60e439a2baf0"
+}

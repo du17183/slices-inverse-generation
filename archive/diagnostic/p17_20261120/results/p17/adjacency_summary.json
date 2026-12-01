@@ -1,0 +1,124 @@
+{
+  "controls": {
+    "N": 20,
+    "formula_mismatch_count": 0,
+    "pure_representation_pass": 20,
+    "generic_graph_search_inconclusive": 1,
+    "generic_geometry_search_inconclusive": 1,
+    "recomputed_representation_pass": 20
+  },
+  "rows": [
+    {
+      "group": "\u751f\u6210",
+      "stage": "S0",
+      "n": 32,
+      "n_ok": 31,
+      "changes_core": 18,
+      "changes_full": 27,
+      "changes_previous": 0,
+      "edge_counts": {
+        "stable_present": 746,
+        "stable_absent": 1543,
+        "sensitive": 178
+      }
+    },
+    {
+      "group": "\u751f\u6210",
+      "stage": "S1",
+      "n": 32,
+      "n_ok": 32,
+      "changes_core": 21,
+      "changes_full": 27,
+      "changes_previous": 22,
+      "edge_counts": {
+        "stable_present": 771,
+        "stable_absent": 1549,
+        "sensitive": 187
+      }
+    },
+    {
+      "group": "\u751f\u6210",
+      "stage": "S2",
+      "n": 32,
+      "n_ok": 32,
+      "changes_core": 19,
+      "changes_full": 26,
+      "changes_previous": 24,
+      "edge_counts": {
+        "stable_present": 1106,
+        "stable_absent": 1348,
+        "sensitive": 194
+      }
+    },
+    {
+      "group": "\u751f\u6210",
+      "stage": "S3",
+      "n": 32,
+      "n_ok": 32,
+      "changes_core": 19,
+      "changes_full": 26,
+      "changes_previous": 0,
+      "edge_counts": {
+        "stable_present": 1106,
+        "stable_absent": 1348,
+        "sensitive": 194
+      }
+    },
+    {
+      "group": "CIF",
+      "stage": "S0",
+      "n": 12,
+      "n_ok": 12,
+      "changes_core": 2,
+      "changes_full": 5,
+      "changes_previous": 0,
+      "edge_counts": {
+        "sensitive": 68,
+        "stable_present": 496,
+        "stable_absent": 374
+      }
+    },
+    {
+      "group": "CIF",
+      "stage": "S1",
+      "n": 12,
+      "n_ok": 12,
+      "changes_core": 4,
+      "changes_full": 5,
+      "changes_previous": 5,
+      "edge_counts": {
+        "stable_present": 519,
+        "sensitive": 38,
+        "stable_absent": 416
+      }
+    },
+    {
+      "group": "CIF",
+      "stage": "S2",
+      "n": 12,
+      "n_ok": 12,
+      "changes_core": 3,
+      "changes_full": 5,
+      "changes_previous": 4,
+      "edge_counts": {
+        "stable_present": 492,
+        "sensitive": 91,
+        "stable_absent": 391
+      }
+    },
+    {
+      "group": "CIF",
+      "stage": "S3",
+      "n": 12,
+      "n_ok": 12,
+      "changes_core": 3,
+      "changes_full": 5,
+      "changes_previous": 0,
+      "edge_counts": {
+        "stable_present": 492,
+        "sensitive": 91,
+        "stable_absent": 391
+      }
+    }
+  ]
+}

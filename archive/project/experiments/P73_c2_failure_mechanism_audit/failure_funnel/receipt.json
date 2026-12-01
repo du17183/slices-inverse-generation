@@ -1,0 +1,83 @@
+{
+  "wall_s": 67.37829382205382,
+  "counts": {
+    "C0:S4": 895,
+    "C0:PASS": 500,
+    "C0:S1": 15,
+    "C2:PASS": 1247,
+    "C2:S4": 44,
+    "C2:S5": 161,
+    "C0:S2": 84,
+    "C2:S6": 11,
+    "C2:S1": 34,
+    "C0:S5": 4,
+    "C0:S7": 2,
+    "C2:S7": 3
+  },
+  "tags": {
+    "C0": {
+      "NATIVE_GRAPH_REJECTED": 680,
+      "C2_TOKEN_EXCLUDED": 979,
+      "EARLY_EOS_UNCOVERED": 964,
+      "UNCOVERED_NODE": 662,
+      "PARSER_FAIL": 215,
+      "V_ADDRESS": 204,
+      "EOS_MISSING": 15,
+      "HORIZON_NO_EOS": 15,
+      "NODE_LIMIT_EXCEEDED": 205,
+      "NONSTANDARD_ENVELOPE": 15,
+      "MAX_LENGTH_REACHED": 15,
+      "HISTORICAL_SYNTAX_FAIL": 84,
+      "PERIOD_LABEL": 47,
+      "PERIOD_AXIS_ABSENT": 15,
+      "OPTIMIZER_NONCONVERGED_ENDPOINT_RETAINED": 67,
+      "V_TOKEN": 23,
+      "E3_DUPLICATE": 8,
+      "CYCLE_COUNT_LT3": 3,
+      "INVALID_HEADER_SPAN": 10,
+      "U_TOKEN": 10,
+      "ELEMENT_TOKEN": 3,
+      "CPU_WATCHDOG_SUBSTAGE_UNKNOWN": 1,
+      "BACKEND_NONE_ARITHMETIC": 3,
+      "U_ADDRESS": 1,
+      "REASONABLENESS_FILTER": 2,
+      "rule_no_collision": 1,
+      "EDGE_EVENT_TRUNCATED": 1,
+      "rule_volume": 1
+    },
+    "C2": {
+      "NATIVE_GRAPH_REJECTED": 44,
+      "PERIOD_AXIS_ABSENT": 43,
+      "DISCONNECTED_QUOTIENT_GRAPH": 145,
+      "PERIODIC_MATRIX_DIMENSION_MISMATCH": 142,
+      "BACKEND_RETURNED_NONE": 6,
+      "REFINEMENT_CELL_COLLAPSE_LOG": 11,
+      "OPTIMIZER_NONCONVERGED_ENDPOINT_RETAINED": 175,
+      "E3_DUPLICATE": 10,
+      "BACKEND_NONE_ARITHMETIC": 9,
+      "HORIZON_NO_EOS": 34,
+      "EOS_MISSING": 34,
+      "NONSTANDARD_ENVELOPE": 34,
+      "MAX_LENGTH_REACHED": 34,
+      "PROVEN_C2_NO_EOS_ROUTE": 34,
+      "COCYCLE_BASIS_NONE_WITH_EXCEPTION": 3,
+      "CPU_WATCHDOG_SUBSTAGE_UNKNOWN": 1,
+      "REASONABLENESS_FILTER": 3,
+      "rule_no_collision": 1,
+      "rule_volume": 2,
+      "CYCLE_COUNT_LT3": 1
+    }
+  },
+  "verdict_counts": {
+    "C0:DIAGNOSTIC_FAIL_ILLEGAL_TOKEN": 979,
+    "C0:DIAGNOSTIC_PASS": 521,
+    "C2:PASS": 1466,
+    "C2:INCOMPLETE_NO_EOS": 34
+  },
+  "timing_action_cost_ns": {
+    "n": 305021,
+    "mean": 1405.566347890801,
+    "p95": 1696.0,
+    "max": 693455
+  }
+}

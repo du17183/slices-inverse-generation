@@ -1,0 +1,79 @@
+{
+  "all": {
+    "n": 1000,
+    "audit_accept": 374,
+    "statuses": {
+      "FULL_STRUCTURE_RETURNED": 373,
+      "REJECTED_NATIVE_GATE": 624,
+      "FAILED": 3
+    },
+    "winding_indices": {
+      "1": 803,
+      "NA": 179,
+      "null": 17,
+      "2": 1
+    },
+    "failed_fields": {
+      "duplicate_edge_valid": 667,
+      "index_valid": 116,
+      "node_coverage_valid": 437,
+      "connectivity_valid": 437,
+      "nondecimal edge index": 14,
+      "zero_self_valid": 8,
+      "periodic_rank_valid": 17,
+      "invalid translation token": 18,
+      "enc 03nOOEbOODeOOD0 not found in sg_encoding.": 1,
+      "missing or partial edge triple": 22,
+      "enc 03aECCnOOOeOOD0 not found in sg_encoding.": 3,
+      "enc 03nOOOiOODeOOD0 not found in sg_encoding.": 1,
+      "enc 13aDDDbOOOcOOD0 not found in sg_encoding.": 1,
+      "enc 02aDDOcOOD0 not found in sg_encoding.": 2,
+      "enc 03nOOEbOODkOOO0 not found in sg_encoding.": 1,
+      "proper_winding_sublattice": 1
+    },
+    "reverse_rows": 3,
+    "exact_repeat_rows": 773
+  },
+  "official_only": {
+    "n": 243,
+    "audit_accept": 241,
+    "statuses": {
+      "FULL_STRUCTURE_RETURNED": 241,
+      "FAILED": 2
+    },
+    "winding_indices": {
+      "1": 242,
+      "2": 1
+    },
+    "failed_fields": {
+      "duplicate_edge_valid": 243,
+      "zero_self_valid": 1,
+      "proper_winding_sublattice": 1
+    },
+    "reverse_rows": 0,
+    "exact_repeat_rows": 243
+  },
+  "old_strict_only": {
+    "n": 0,
+    "audit_accept": 0,
+    "statuses": {},
+    "winding_indices": {},
+    "failed_fields": {},
+    "reverse_rows": 0,
+    "exact_repeat_rows": 0
+  },
+  "old_strict": {
+    "n": 133,
+    "audit_accept": 133,
+    "statuses": {
+      "FULL_STRUCTURE_RETURNED": 132,
+      "FAILED": 1
+    },
+    "winding_indices": {
+      "1": 133
+    },
+    "failed_fields": {},
+    "reverse_rows": 0,
+    "exact_repeat_rows": 0
+  }
+}

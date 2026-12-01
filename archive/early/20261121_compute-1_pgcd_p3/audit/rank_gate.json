@@ -1,0 +1,760 @@
+{
+  "production_gate": "STOP",
+  "reason": "Shared native EOS admits periodic ranks 0 through 3 in controls. No reliable conditional lower rank contract is available. Positive global floor changes support; floor zero makes rank contrasts exactly identical.",
+  "best_safe_universal_periodic_rank_floor": 0,
+  "universal_ordinary_cycle_rank_floor": 3,
+  "zero_floor_pairwise_mask_checks": 2088,
+  "model_forwards": 0,
+  "cases": [
+    {
+      "case": "K4_zero_periodic_voltage_rank",
+      "provenance": "constructed quotient graph, not a recovered 3D structure",
+      "text": "Si Si Si Si 0 1 +oo 0 2 o+o 0 3 oo+ 1 2 -+o 1 3 -o+ 2 3 o-+",
+      "rank": 0,
+      "ordinary_cycle_rank": 3,
+      "n_components": 1,
+      "lattice_index": null,
+      "n_tokens": 22,
+      "native": true,
+      "native_True_across_seeds_of_12": 12,
+      "tests": {
+        "production_limit": {
+          "0": {
+            "A0": {
+              "first_mask_rejection": null,
+              "terminal": true
+            },
+            "A1": {
+              "first_mask_rejection": null,
+              "terminal": true
+            },
+            "A2": {
+              "first_mask_rejection": null,
+              "terminal": true
+            },
+            "A3": {
+              "first_mask_rejection": null,
+              "terminal": true
+            }
+          },
+          "3": {
+            "A0": {
+              "first_mask_rejection": null,
+              "terminal": false
+            },
+            "A1": {
+              "first_mask_rejection": null,
+              "terminal": false
+            },
+            "A2": {
+              "first_mask_rejection": null,
+              "terminal": false
+            },
+            "A3": {
+              "first_mask_rejection": null,
+              "terminal": false
+            }
+          }
+        },
+        "tight_content_budget": {
+          "0": {
+            "A0": {
+              "first_mask_rejection": null,
+              "terminal": true
+            },
+            "A1": {
+              "first_mask_rejection": null,
+              "terminal": true
+            },
+            "A2": {
+              "first_mask_rejection": null,
+              "terminal": true
+            },
+            "A3": {
+              "first_mask_rejection": null,
+              "terminal": true
+            }
+          },
+          "3": {
+            "A0": {
+              "first_mask_rejection": null,
+              "terminal": false
+            },
+            "A1": {
+              "first_mask_rejection": null,
+              "terminal": false
+            },
+            "A2": {
+              "first_mask_rejection": {
+                "token_index": 15,
+                "token": "-+o"
+              },
+              "terminal": false
+            },
+            "A3": {
+              "first_mask_rejection": {
+                "token_index": 15,
+                "token": "-+o"
+              },
+              "terminal": false
+            }
+          }
+        }
+      }
+    },
+    {
+      "case": "v402_cif_278_distance_2.20",
+      "provenance": "P2 alternative neighbor graph from frozen CIF",
+      "text": "Li Li Fe Fe C C C C O O O O O O O O O O O O 0 10 ooo 0 11 ooo 0 14 ooo 1 8 oo- 1 15 ooo 1 18 ooo 2 9 ooo 2 12 o+o 2 13 -oo 2 14 ooo 2 15 o+o 2 18 -oo 3 8 oo- 3 10 +o- 3 11 o-- 3 16 o-o 3 17 ooo 3 19 +oo 4 8 ooo 4 9 +oo 4 13 ooo 5 10 +oo 5 11 o-o 5 12 +oo 6 14 ooo 6 16 ooo 6 17 o+o 7 15 o+o 7 18 -oo 7 19 o+o",
+      "rank": 3,
+      "ordinary_cycle_rank": 11,
+      "n_components": 1,
+      "lattice_index": 1,
+      "n_tokens": 110,
+      "native": true,
+      "native_True_across_seeds_of_12": 12,
+      "tests": {
+        "production_limit": {
+          "0": {
+            "A0": {
+              "first_mask_rejection": null,
+              "terminal": true
+            },
+            "A1": {
+              "first_mask_rejection": null,
+              "terminal": true
+            },
+            "A2": {
+              "first_mask_rejection": null,
+              "terminal": true
+            },
+            "A3": {
+              "first_mask_rejection": null,
+              "terminal": true
+            }
+          },
+          "3": {
+            "A0": {
+              "first_mask_rejection": null,
+              "terminal": true
+            },
+            "A1": {
+              "first_mask_rejection": null,
+              "terminal": true
+            },
+            "A2": {
+              "first_mask_rejection": null,
+              "terminal": true
+            },
+            "A3": {
+              "first_mask_rejection": null,
+              "terminal": true
+            }
+          }
+        },
+        "tight_content_budget": {
+          "0": {
+            "A0": {
+              "first_mask_rejection": null,
+              "terminal": true
+            },
+            "A1": {
+              "first_mask_rejection": null,
+              "terminal": true
+            },
+            "A2": {
+              "first_mask_rejection": null,
+              "terminal": true
+            },
+            "A3": {
+              "first_mask_rejection": null,
+              "terminal": true
+            }
+          },
+          "3": {
+            "A0": {
+              "first_mask_rejection": null,
+              "terminal": true
+            },
+            "A1": {
+              "first_mask_rejection": null,
+              "terminal": true
+            },
+            "A2": {
+              "first_mask_rejection": null,
+              "terminal": true
+            },
+            "A3": {
+              "first_mask_rejection": null,
+              "terminal": true
+            }
+          }
+        }
+      }
+    },
+    {
+      "case": "v402_cif_2188_distance_2.80",
+      "provenance": "P2 alternative neighbor graph from frozen CIF",
+      "text": "Mn Ni Sn Rh 0 1 -oo 0 1 o-o 0 1 oo- 0 1 ooo 0 3 --- 0 3 --o 0 3 -o- 0 3 o-- 1 2 -oo 1 2 o-o 1 2 oo- 1 2 ooo 2 3 -oo 2 3 o-o 2 3 oo- 2 3 ooo",
+      "rank": 3,
+      "ordinary_cycle_rank": 13,
+      "n_components": 1,
+      "lattice_index": 1,
+      "n_tokens": 52,
+      "native": true,
+      "native_True_across_seeds_of_12": 12,
+      "tests": {
+        "production_limit": {
+          "0": {
+            "A0": {
+              "first_mask_rejection": null,
+              "terminal": true
+            },
+            "A1": {
+              "first_mask_rejection": null,
+              "terminal": true
+            },
+            "A2": {
+              "first_mask_rejection": null,
+              "terminal": true
+            },
+            "A3": {
+              "first_mask_rejection": null,
+              "terminal": true
+            }
+          },
+          "3": {
+            "A0": {
+              "first_mask_rejection": null,
+              "terminal": true
+            },
+            "A1": {
+              "first_mask_rejection": null,
+              "terminal": true
+            },
+            "A2": {
+              "first_mask_rejection": null,
+              "terminal": true
+            },
+            "A3": {
+              "first_mask_rejection": null,
+              "terminal": true
+            }
+          }
+        },
+        "tight_content_budget": {
+          "0": {
+            "A0": {
+              "first_mask_rejection": null,
+              "terminal": true
+            },
+            "A1": {
+              "first_mask_rejection": null,
+              "terminal": true
+            },
+            "A2": {
+              "first_mask_rejection": null,
+              "terminal": true
+            },
+            "A3": {
+              "first_mask_rejection": null,
+              "terminal": true
+            }
+          },
+          "3": {
+            "A0": {
+              "first_mask_rejection": null,
+              "terminal": true
+            },
+            "A1": {
+              "first_mask_rejection": null,
+              "terminal": true
+            },
+            "A2": {
+              "first_mask_rejection": null,
+              "terminal": true
+            },
+            "A3": {
+              "first_mask_rejection": null,
+              "terminal": true
+            }
+          }
+        }
+      }
+    },
+    {
+      "case": "v402_cif_431_distance_2.80",
+      "provenance": "P2 alternative neighbor graph from frozen CIF",
+      "text": "Pm Pm Pm Pm S S S S S S 0 4 o+o 0 5 +oo 0 6 oo+ 1 4 ooo 1 5 ooo 1 6 ooo 2 7 ooo 2 8 ooo 2 9 ooo 3 7 oo- 3 8 -oo 3 9 o-o",
+      "rank": 2,
+      "ordinary_cycle_rank": 4,
+      "n_components": 2,
+      "lattice_index": null,
+      "n_tokens": 46,
+      "native": true,
+      "native_True_across_seeds_of_12": 12,
+      "tests": {
+        "production_limit": {
+          "0": {
+            "A0": {
+              "first_mask_rejection": null,
+              "terminal": true
+            },
+            "A1": {
+              "first_mask_rejection": null,
+              "terminal": true
+            },
+            "A2": {
+              "first_mask_rejection": null,
+              "terminal": true
+            },
+            "A3": {
+              "first_mask_rejection": null,
+              "terminal": true
+            }
+          },
+          "3": {
+            "A0": {
+              "first_mask_rejection": null,
+              "terminal": false
+            },
+            "A1": {
+              "first_mask_rejection": null,
+              "terminal": false
+            },
+            "A2": {
+              "first_mask_rejection": null,
+              "terminal": false
+            },
+            "A3": {
+              "first_mask_rejection": null,
+              "terminal": false
+            }
+          }
+        },
+        "tight_content_budget": {
+          "0": {
+            "A0": {
+              "first_mask_rejection": null,
+              "terminal": true
+            },
+            "A1": {
+              "first_mask_rejection": null,
+              "terminal": true
+            },
+            "A2": {
+              "first_mask_rejection": null,
+              "terminal": true
+            },
+            "A3": {
+              "first_mask_rejection": null,
+              "terminal": true
+            }
+          },
+          "3": {
+            "A0": {
+              "first_mask_rejection": null,
+              "terminal": false
+            },
+            "A1": {
+              "first_mask_rejection": null,
+              "terminal": false
+            },
+            "A2": {
+              "first_mask_rejection": {
+                "token_index": 45,
+                "token": "o-o"
+              },
+              "terminal": false
+            },
+            "A3": {
+              "first_mask_rejection": {
+                "token_index": 45,
+                "token": "o-o"
+              },
+              "terminal": false
+            }
+          }
+        }
+      }
+    },
+    {
+      "case": "v402_cif_1583_distance_3.10",
+      "provenance": "P2 alternative neighbor graph from frozen CIF",
+      "text": "Cs Cs Mg H H H H 0 3 oo- 0 3 o+o 0 4 oo- 0 4 +oo 0 6 oo- 0 6 o+o 0 6 +oo 0 6 +++ 1 3 oo- 1 3 o+o 1 4 oo- 1 4 +oo 1 5 --- 1 5 -oo 1 5 o-o 1 5 oo+ 2 3 -o- 2 3 ooo 2 4 o-- 2 4 ooo 2 5 --o 2 6 ooo 3 4 o-- 3 4 ooo 3 4 +-o 3 4 +o+ 3 5 --o 3 5 o-+ 3 6 ooo 3 6 +o+ 4 5 --o 4 5 -o+ 4 6 ooo 4 6 o++",
+      "rank": 2,
+      "ordinary_cycle_rank": 28,
+      "n_components": 1,
+      "lattice_index": null,
+      "n_tokens": 109,
+      "native": true,
+      "native_True_across_seeds_of_12": 12,
+      "tests": {
+        "production_limit": {
+          "0": {
+            "A0": {
+              "first_mask_rejection": null,
+              "terminal": true
+            },
+            "A1": {
+              "first_mask_rejection": null,
+              "terminal": true
+            },
+            "A2": {
+              "first_mask_rejection": null,
+              "terminal": true
+            },
+            "A3": {
+              "first_mask_rejection": null,
+              "terminal": true
+            }
+          },
+          "3": {
+            "A0": {
+              "first_mask_rejection": null,
+              "terminal": false
+            },
+            "A1": {
+              "first_mask_rejection": null,
+              "terminal": false
+            },
+            "A2": {
+              "first_mask_rejection": null,
+              "terminal": false
+            },
+            "A3": {
+              "first_mask_rejection": null,
+              "terminal": false
+            }
+          }
+        },
+        "tight_content_budget": {
+          "0": {
+            "A0": {
+              "first_mask_rejection": null,
+              "terminal": true
+            },
+            "A1": {
+              "first_mask_rejection": null,
+              "terminal": true
+            },
+            "A2": {
+              "first_mask_rejection": null,
+              "terminal": true
+            },
+            "A3": {
+              "first_mask_rejection": null,
+              "terminal": true
+            }
+          },
+          "3": {
+            "A0": {
+              "first_mask_rejection": null,
+              "terminal": false
+            },
+            "A1": {
+              "first_mask_rejection": null,
+              "terminal": false
+            },
+            "A2": {
+              "first_mask_rejection": {
+                "token_index": 108,
+                "token": "o++"
+              },
+              "terminal": false
+            },
+            "A3": {
+              "first_mask_rejection": {
+                "token_index": 108,
+                "token": "o++"
+              },
+              "terminal": false
+            }
+          }
+        }
+      }
+    },
+    {
+      "case": "v402_cif_456_distance_3.40",
+      "provenance": "P2 alternative neighbor graph from frozen CIF",
+      "text": "K K Pt Se Se 0 3 -oo 0 4 ooo 1 3 ooo 1 4 +oo 2 3 --- 2 3 -oo 2 4 o-- 2 4 ooo 3 4 +oo",
+      "rank": 1,
+      "ordinary_cycle_rank": 5,
+      "n_components": 1,
+      "lattice_index": null,
+      "n_tokens": 32,
+      "native": true,
+      "native_True_across_seeds_of_12": 12,
+      "tests": {
+        "production_limit": {
+          "0": {
+            "A0": {
+              "first_mask_rejection": null,
+              "terminal": true
+            },
+            "A1": {
+              "first_mask_rejection": null,
+              "terminal": true
+            },
+            "A2": {
+              "first_mask_rejection": null,
+              "terminal": true
+            },
+            "A3": {
+              "first_mask_rejection": null,
+              "terminal": true
+            }
+          },
+          "3": {
+            "A0": {
+              "first_mask_rejection": null,
+              "terminal": false
+            },
+            "A1": {
+              "first_mask_rejection": null,
+              "terminal": false
+            },
+            "A2": {
+              "first_mask_rejection": null,
+              "terminal": false
+            },
+            "A3": {
+              "first_mask_rejection": null,
+              "terminal": false
+            }
+          }
+        },
+        "tight_content_budget": {
+          "0": {
+            "A0": {
+              "first_mask_rejection": null,
+              "terminal": true
+            },
+            "A1": {
+              "first_mask_rejection": null,
+              "terminal": true
+            },
+            "A2": {
+              "first_mask_rejection": null,
+              "terminal": true
+            },
+            "A3": {
+              "first_mask_rejection": null,
+              "terminal": true
+            }
+          },
+          "3": {
+            "A0": {
+              "first_mask_rejection": null,
+              "terminal": false
+            },
+            "A1": {
+              "first_mask_rejection": null,
+              "terminal": false
+            },
+            "A2": {
+              "first_mask_rejection": {
+                "token_index": 28,
+                "token": "ooo"
+              },
+              "terminal": false
+            },
+            "A3": {
+              "first_mask_rejection": {
+                "token_index": 28,
+                "token": "ooo"
+              },
+              "terminal": false
+            }
+          }
+        }
+      }
+    },
+    {
+      "case": "v402_cif_429_distance_3.40",
+      "provenance": "P2 alternative neighbor graph from frozen CIF",
+      "text": "K K K K P P Au Au 0 5 ooo 1 4 ooo 2 4 ooo 3 5 ooo 4 6 ooo 4 7 ooo 5 6 ooo 5 7 oo+ 6 7 ooo 6 7 oo+",
+      "rank": 1,
+      "ordinary_cycle_rank": 3,
+      "n_components": 1,
+      "lattice_index": null,
+      "n_tokens": 38,
+      "native": false,
+      "native_True_across_seeds_of_12": 0,
+      "tests": {
+        "production_limit": {
+          "0": {
+            "A0": {
+              "first_mask_rejection": null,
+              "terminal": false
+            },
+            "A1": {
+              "first_mask_rejection": null,
+              "terminal": false
+            },
+            "A2": {
+              "first_mask_rejection": null,
+              "terminal": false
+            },
+            "A3": {
+              "first_mask_rejection": null,
+              "terminal": false
+            }
+          },
+          "3": {
+            "A0": {
+              "first_mask_rejection": null,
+              "terminal": false
+            },
+            "A1": {
+              "first_mask_rejection": null,
+              "terminal": false
+            },
+            "A2": {
+              "first_mask_rejection": null,
+              "terminal": false
+            },
+            "A3": {
+              "first_mask_rejection": null,
+              "terminal": false
+            }
+          }
+        },
+        "tight_content_budget": {
+          "0": {
+            "A0": {
+              "first_mask_rejection": null,
+              "terminal": false
+            },
+            "A1": {
+              "first_mask_rejection": null,
+              "terminal": false
+            },
+            "A2": {
+              "first_mask_rejection": null,
+              "terminal": false
+            },
+            "A3": {
+              "first_mask_rejection": null,
+              "terminal": false
+            }
+          },
+          "3": {
+            "A0": {
+              "first_mask_rejection": null,
+              "terminal": false
+            },
+            "A1": {
+              "first_mask_rejection": null,
+              "terminal": false
+            },
+            "A2": {
+              "first_mask_rejection": {
+                "token_index": 34,
+                "token": "ooo"
+              },
+              "terminal": false
+            },
+            "A3": {
+              "first_mask_rejection": {
+                "token_index": 34,
+                "token": "ooo"
+              },
+              "terminal": false
+            }
+          }
+        }
+      }
+    },
+    {
+      "case": "original_train_line_280",
+      "provenance": "frozen v4.0.2 exact sequence, two components",
+      "text": "o w a DDD b OOO j OOO o Zn Zn Zn Zn Si Si H H H H O O O O O O O O O O 0 14 oo- 0 16 ooo 0 10 o+o 0 11 +oo 1 10 -oo 1 11 oo+ 1 15 ooo 1 17 ooo 2 13 ooo 2 17 ooo 2 14 ooo 2 12 o++ 3 15 oo- 3 13 ooo 3 12 ooo 3 16 ooo 4 12 ooo 4 18 o-o 4 14 ooo 4 10 ooo 5 11 ooo 5 15 o+o 5 13 ooo 5 18 ooo 6 16 ooo 7 17 ooo 8 19 +oo 9 19 ooo",
+      "rank": 3,
+      "ordinary_cycle_rank": 10,
+      "n_components": 2,
+      "lattice_index": 1,
+      "n_tokens": 113,
+      "native": true,
+      "native_True_across_seeds_of_12": 12,
+      "tests": {
+        "production_limit": {
+          "0": {
+            "A0": {
+              "first_mask_rejection": null,
+              "terminal": true
+            },
+            "A1": {
+              "first_mask_rejection": null,
+              "terminal": true
+            },
+            "A2": {
+              "first_mask_rejection": null,
+              "terminal": true
+            },
+            "A3": {
+              "first_mask_rejection": null,
+              "terminal": true
+            }
+          },
+          "3": {
+            "A0": {
+              "first_mask_rejection": null,
+              "terminal": true
+            },
+            "A1": {
+              "first_mask_rejection": null,
+              "terminal": true
+            },
+            "A2": {
+              "first_mask_rejection": null,
+              "terminal": true
+            },
+            "A3": {
+              "first_mask_rejection": null,
+              "terminal": true
+            }
+          }
+        },
+        "tight_content_budget": {
+          "0": {
+            "A0": {
+              "first_mask_rejection": null,
+              "terminal": true
+            },
+            "A1": {
+              "first_mask_rejection": null,
+              "terminal": true
+            },
+            "A2": {
+              "first_mask_rejection": null,
+              "terminal": true
+            },
+            "A3": {
+              "first_mask_rejection": null,
+              "terminal": true
+            }
+          },
+          "3": {
+            "A0": {
+              "first_mask_rejection": null,
+              "terminal": true
+            },
+            "A1": {
+              "first_mask_rejection": null,
+              "terminal": true
+            },
+            "A2": {
+              "first_mask_rejection": null,
+              "terminal": true
+            },
+            "A3": {
+              "first_mask_rejection": null,
+              "terminal": true
+            }
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "status": "PASS",
+  "inputs": {
+    "@EARLY_EXPERIMENTS_ROOT@/20261121_compute-1_mattergpt_p9/FILES_SHA256SUMS": "510f294965d0321e55bd50176ab6fe965c4947cf59a1641c3c11d3d95c214f6b",
+    "@EARLY_EXPERIMENTS_ROOT@/20261121_compute-1_mattergpt_p10/FILES_SHA256SUMS": "e384252322ffd4e928cc715d80f55074d5b15f8c5ffa61f0b714097b3abf8aaa",
+    "@EARLY_EXPERIMENTS_ROOT@/20261121_compute-1_mattergpt_p10/audit/mapping_inputs.sha256": "cf77904e790077bc1749ff5cf9acfa7dfdd35c4f9b59366f4db68f392a4a6d14",
+    "@EARLY_EXPERIMENTS_ROOT@/20261121_compute-1_mattergpt_p10/equivalence/request_endpoint_classes.csv": "db6faface45f0d0299955a3ed7e927b608fa7b98cacf67ebfa11b3162b971563",
+    "@WORKSPACE@/mattergen_v1/data-release/alex-mp/reference_MP2020correction.gz": "c722f72c7d0cd398fc382870f0b731425b54bd4492b089ca36e3119e49f469b5",
+    "@DIAGNOSTIC_ROOT@/upstream/MatterGPT/0_dataset/cifs_filtered.json": "33d467d00c0478a9f8dacccb2551d7c322dec6186ebe5ea61ac0fcf6bafcdda5",
+    "@DIAGNOSTIC_ROOT@/upstream/MatterGPT/raw_mp20_dataset_mini.csv": "889dfda365876656d8782a560eacf703fafaec5182a3162d087cf6c914aa6d96",
+    "@DIAGNOSTIC_ROOT@/p15_20261120/configs/split_manifest_v2.json": "2e330bf90597b4a4057d9b4bd24164ee10655574d674deb9b99089264716fe5a",
+    "@DIAGNOSTIC_ROOT@/upstream/MatterGPT/1_train_generate/model.py": "706e9651c0bf704d001d508593deec5cb0b85416605f2553738e3bf7745464cc",
+    "@DIAGNOSTIC_ROOT@/upstream/MatterGPT/1_train_generate/dataset.py": "33f745fd176c33846ed81b6608ae2c2d2022e832afb373c0f8f146e5bcce5567",
+    "@DIAGNOSTIC_ROOT@/results/baseline/decode_results.csv": "8bc9dce77db0f318f9d24d8a5f629911d83abaece0a5f01a08b39033aedb0ad1",
+    "@DIAGNOSTIC_ROOT@/p16_20261120/results/p16/C_eval/request_outcomes.csv": "e5540009b3fe25b1aa6aebce241083549f0ccc8f6110d37fcf50439d88d0d294",
+    "@DIAGNOSTIC_ROOT@/p17_20261120/results/p17/A_eval/request_outcomes.csv": "7ce96a1794ed88e514282374ffb6be476a0690d795da2a91c13861e8aae706a2"
+  },
+  "verified_prior_archive_manifests": 2,
+  "stage_cif_hashes_verified_via_P10": 2449,
+  "sample_geometry_identities_validated": 301,
+  "pilot_geometry_identities_validated": 4,
+  "DFT_executions": 0,
+  "SLICES_commit": "94ef8e079b69c37138159805e3c701b8df87a5d7"
+}

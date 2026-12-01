@@ -1,0 +1,44 @@
+{
+  "decision": "STOP",
+  "gates": {
+    "H2\u2212H1 U": false,
+    "H2\u2212H1 U support": false,
+    "H2\u2212H1 V": false,
+    "H2\u2212H1 V support": false,
+    "H3\u2212H0 U:all:top1": false,
+    "H3\u2212H0 V:all:top1": false,
+    "H3\u2212H0 edge_exact": false,
+    "H3\u2212H0 edge_nll": false,
+    "H3\u2212H4 U:all:top1": false,
+    "H3\u2212H4 V:all:top1": false,
+    "H3\u2212H4 edge_exact": false,
+    "H3\u2212H4 edge_nll": false,
+    "tau harm": true
+  },
+  "engineering_pass": true,
+  "full_token_nll_gate": false,
+  "test_opened": false,
+  "group_n": 238,
+  "bootstrap_draws": 10000,
+  "seed": 350001,
+  "budget": {
+    "supervised_tokens": 229867,
+    "U": 65488,
+    "V": 65488,
+    "tau": 65488
+  },
+  "h3_key_swap": [
+    {
+      "change": 6.660994052886963,
+      "permutation_error": 0.0
+    },
+    {
+      "change": 8.332738876342773,
+      "permutation_error": 0.0
+    },
+    {
+      "change": 3.576143264770508,
+      "permutation_error": 0.0
+    }
+  ]
+}

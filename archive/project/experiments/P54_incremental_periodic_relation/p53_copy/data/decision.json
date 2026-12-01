@@ -1,0 +1,10 @@
+{
+  "verdict": "CONDITIONAL GO",
+  "scope": "仅继续 CPU 标签及目标验证，GPU Pilot 未放行。",
+  "gates": {
+    "representation": true,
+    "causality": true,
+    "information": true,
+    "real_early_alignment": false
+  }
+}

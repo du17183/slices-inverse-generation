@@ -1,0 +1,74 @@
+{
+  "status": "PASS",
+  "requests": 512,
+  "check": {
+    "reports/P111_Experiment_Protocol.md": "821923c3929419bc2819da95240bcfb12031659744607e222e5830bb690669e2",
+    "reports/P111_Metric_Protocol.md": "ac3a0f0f4319c54681a62d6a4ddea33b74267686e638a3853e06c9e9884efd7f"
+  },
+  "model_sha": "6c63a6ca5ca79043bb4ef16e9a5c6be8849dd4d18016fbe3450fb3cb2057bfa6",
+  "inference_updates": 0,
+  "timings": [
+    {
+      "mode": "greedy",
+      "seed": 0,
+      "requests": 64,
+      "wall_s": 7.405184228904545,
+      "p50_s": 4.593057328602299,
+      "p95_s": 7.185212509124538,
+      "raw_path": "data/pilot/greedy_0.json",
+      "sha256": "9d66cb9e58dae5ea456881905604c20c4f8f9e66555d8afa4d4f8d896add8a23",
+      "peak_bytes": 1347253760,
+      "allocated_prompt_tokens": 1323,
+      "raw_terminal": {
+        "EOS_FINISHED": 63,
+        "TOKEN_LIMIT": 1
+      }
+    },
+    {
+      "mode": "default",
+      "seed": 11100,
+      "requests": 256,
+      "wall_s": 30.535198193974793,
+      "p50_s": 15.738450406352058,
+      "p95_s": 29.256293077138253,
+      "raw_path": "data/pilot/default_11100.json",
+      "sha256": "b7a90cde55918bac102c8a93cfd358836e5af5c880b8270be900ad119488746e",
+      "peak_bytes": 1376506368,
+      "allocated_prompt_tokens": 5292,
+      "raw_terminal": {
+        "EOS_FINISHED": 256
+      }
+    },
+    {
+      "mode": "nucleus",
+      "seed": 11100,
+      "requests": 96,
+      "wall_s": 10.991009797900915,
+      "p50_s": 5.802407355979085,
+      "p95_s": 10.455424353480339,
+      "raw_path": "data/pilot/nucleus_11100.json",
+      "sha256": "2185cdc6aed9a0e09b8bb06c883b311d514c5fb66f8cb6492b7a252b7e4512f0",
+      "peak_bytes": 1921765888,
+      "allocated_prompt_tokens": 2048,
+      "raw_terminal": {
+        "EOS_FINISHED": 96
+      }
+    },
+    {
+      "mode": "temperature",
+      "seed": 11100,
+      "requests": 96,
+      "wall_s": 10.76634346600622,
+      "p50_s": 6.1010726999957114,
+      "p95_s": 10.434596872073598,
+      "raw_path": "data/pilot/temperature_11100.json",
+      "sha256": "f38496284f74a4a9a07853804f3d85476d8d80a11cdc928a63852c5a76eb7b78",
+      "peak_bytes": 2467025408,
+      "allocated_prompt_tokens": 2048,
+      "raw_terminal": {
+        "EOS_FINISHED": 96
+      }
+    }
+  ],
+  "clock": "GPU decode and independent prompt prefill; no reconstruction"
+}

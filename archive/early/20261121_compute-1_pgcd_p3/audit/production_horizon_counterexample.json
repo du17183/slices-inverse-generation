@@ -1,0 +1,40 @@
+{
+  "fixture": "gauge-consistent K17 subgraph",
+  "content_len": 413,
+  "generation_horizon": 415,
+  "exact_periodic_rank": 0,
+  "ordinary_cycle_rank": 116,
+  "native_strict": true,
+  "source": "Si Si Si Si Si Si Si Si Si Si Si Si Si Si Si Si Si 0 1 +oo 0 2 o+o 0 3 oo+ 0 4 ooo 0 5 +oo 0 6 o+o 0 7 oo+ 0 8 ooo 0 9 +oo 0 10 o+o 0 11 oo+ 0 12 ooo 0 13 +oo 0 14 o+o 0 15 oo+ 0 16 ooo 1 2 -+o 1 3 -o+ 1 4 -oo 1 5 ooo 1 6 -+o 1 7 -o+ 1 8 -oo 1 9 ooo 1 10 -+o 1 11 -o+ 1 12 -oo 1 13 ooo 1 14 -+o 1 15 -o+ 1 16 -oo 2 3 o-+ 2 4 o-o 2 5 +-o 2 6 ooo 2 7 o-+ 2 8 o-o 2 9 +-o 2 10 ooo 2 11 o-+ 2 12 o-o 2 13 +-o 2 14 ooo 2 15 o-+ 2 16 o-o 3 4 oo- 3 5 +o- 3 6 o+- 3 7 ooo 3 8 oo- 3 9 +o- 3 10 o+- 3 11 ooo 3 12 oo- 3 13 +o- 3 14 o+- 3 15 ooo 3 16 oo- 4 5 +oo 4 6 o+o 4 7 oo+ 4 8 ooo 4 9 +oo 4 10 o+o 4 11 oo+ 4 12 ooo 4 13 +oo 4 14 o+o 4 15 oo+ 4 16 ooo 5 6 -+o 5 7 -o+ 5 8 -oo 5 9 ooo 5 10 -+o 5 11 -o+ 5 12 -oo 5 13 ooo 5 14 -+o 5 15 -o+ 5 16 -oo 6 7 o-+ 6 8 o-o 6 9 +-o 6 10 ooo 6 11 o-+ 6 12 o-o 6 13 +-o 6 14 ooo 6 15 o-+ 6 16 o-o 7 8 oo- 7 9 +o- 7 10 o+- 7 11 ooo 7 12 oo- 7 13 +o- 7 14 o+- 7 15 ooo 7 16 oo- 8 9 +oo 8 10 o+o 8 11 oo+ 8 12 ooo 8 13 +oo 8 14 o+o 8 15 oo+ 8 16 ooo 9 10 -+o 9 11 -o+ 9 12 -oo 9 13 ooo 9 14 -+o 9 15 -o+ 9 16 -oo 10 11 o-+ 10 12 o-o 10 13 +-o 10 14 ooo 10 15 o-+ 10 16 o-o 11 12 oo- 11 13 +o- 11 14 o+- 11 15 ooo 11 16 oo- 12 13 +oo 12 14 o+o 12 15 oo+ 12 16 ooo 13 14 -+o 13 15 -o+",
+  "sha256": "8d9e1d1e4fea564053a6b573be9db5672e55c6fa1f60a89a87d429064c14e36f",
+  "by_floor": {
+    "0": {
+      "first_content_rejection": null,
+      "EOS_allowed": true
+    },
+    "1": {
+      "first_content_rejection": {
+        "index_zero_based": 412,
+        "token": "-o+",
+        "remaining": 3
+      },
+      "EOS_allowed": false
+    },
+    "2": {
+      "first_content_rejection": {
+        "index_zero_based": 409,
+        "token": "-+o",
+        "remaining": 6
+      },
+      "EOS_allowed": false
+    },
+    "3": {
+      "first_content_rejection": {
+        "index_zero_based": 406,
+        "token": "ooo",
+        "remaining": 9
+      },
+      "EOS_allowed": false
+    }
+  }
+}

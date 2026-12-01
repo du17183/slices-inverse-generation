@@ -1,0 +1,218 @@
+[
+  {
+    "id": "P15_seed42",
+    "checkpoint": "@DIAGNOSTIC_ROOT@/p15_20261120/results/p15/clean_baseline_gpu/clean.pt",
+    "bytes": 216641091,
+    "sha256": "f22726be537ab1551d389e57c2370bfe00a28fa2f21f471a9160e4cbe210a506",
+    "previous_sha": null,
+    "config_file": "@DIAGNOSTIC_ROOT@/p15_20261120/results/p15/clean_baseline_gpu/clean.ini",
+    "config_sha256": "b72309e8545bbac505626b8f2f23360ff8288ccdde11a53bc32a29a14ce680ea",
+    "config": {
+      "vocab_size": 183,
+      "block_size": 415,
+      "num_props": 2,
+      "n_layer": 8,
+      "n_head": 8,
+      "n_embd": 512,
+      "sym_dim": 7
+    },
+    "vocab_file": "@DIAGNOSTIC_ROOT@/p15_20261120/results/p15/clean_baseline_gpu/clean_vocab.json",
+    "vocab_sha256": "1e2e6404e4cd947a8cb5bea7f7fa9aaa13cfbde72880dfae51dd389d06df798a",
+    "matches_split_full_vocab": true,
+    "training_protocol": "fixed disjoint P15 folds",
+    "validated_forward_in_P9": false,
+    "strict_cpu_tensor_load": "PASS",
+    "state_keys": 284,
+    "n_parameters": 51371008,
+    "position_keys": {
+      "pos_emb": [
+        1,
+        415,
+        512
+      ]
+    },
+    "dtype_set": [
+      "torch.float32"
+    ]
+  },
+  {
+    "id": "P16_seed43",
+    "checkpoint": "@DIAGNOSTIC_ROOT@/p16_20261120/results/p16/C_train/seed_43/clean.pt",
+    "bytes": 216641091,
+    "sha256": "a6cf30662333c84543444adb2f80a292ac71b1dac8e4a4fcc431ddcc7b41cbc7",
+    "previous_sha": "a6cf30662333c84543444adb2f80a292ac71b1dac8e4a4fcc431ddcc7b41cbc7",
+    "config_file": "@DIAGNOSTIC_ROOT@/p16_20261120/results/p16/C_train/seed_43/clean.ini",
+    "config_sha256": "b72309e8545bbac505626b8f2f23360ff8288ccdde11a53bc32a29a14ce680ea",
+    "config": {
+      "vocab_size": 183,
+      "block_size": 415,
+      "num_props": 2,
+      "n_layer": 8,
+      "n_head": 8,
+      "n_embd": 512,
+      "sym_dim": 7
+    },
+    "vocab_file": "@DIAGNOSTIC_ROOT@/p16_20261120/results/p16/C_train/seed_43/clean_vocab.json",
+    "vocab_sha256": "1e2e6404e4cd947a8cb5bea7f7fa9aaa13cfbde72880dfae51dd389d06df798a",
+    "matches_split_full_vocab": true,
+    "training_protocol": "fixed disjoint P15 folds",
+    "validated_forward_in_P9": false,
+    "strict_cpu_tensor_load": "PASS",
+    "state_keys": 284,
+    "n_parameters": 51371008,
+    "position_keys": {
+      "pos_emb": [
+        1,
+        415,
+        512
+      ]
+    },
+    "dtype_set": [
+      "torch.float32"
+    ]
+  },
+  {
+    "id": "P16_seed44",
+    "checkpoint": "@DIAGNOSTIC_ROOT@/p16_20261120/results/p16/C_train/seed_44/clean.pt",
+    "bytes": 216641091,
+    "sha256": "aac630af66253df7d8544168ed4f66db66a207cf3fd5877b1d9d93177079f628",
+    "previous_sha": "aac630af66253df7d8544168ed4f66db66a207cf3fd5877b1d9d93177079f628",
+    "config_file": "@DIAGNOSTIC_ROOT@/p16_20261120/results/p16/C_train/seed_44/clean.ini",
+    "config_sha256": "b72309e8545bbac505626b8f2f23360ff8288ccdde11a53bc32a29a14ce680ea",
+    "config": {
+      "vocab_size": 183,
+      "block_size": 415,
+      "num_props": 2,
+      "n_layer": 8,
+      "n_head": 8,
+      "n_embd": 512,
+      "sym_dim": 7
+    },
+    "vocab_file": "@DIAGNOSTIC_ROOT@/p16_20261120/results/p16/C_train/seed_44/clean_vocab.json",
+    "vocab_sha256": "1e2e6404e4cd947a8cb5bea7f7fa9aaa13cfbde72880dfae51dd389d06df798a",
+    "matches_split_full_vocab": true,
+    "training_protocol": "fixed disjoint P15 folds",
+    "validated_forward_in_P9": false,
+    "strict_cpu_tensor_load": "PASS",
+    "state_keys": 284,
+    "n_parameters": 51371008,
+    "position_keys": {
+      "pos_emb": [
+        1,
+        415,
+        512
+      ]
+    },
+    "dtype_set": [
+      "torch.float32"
+    ]
+  },
+  {
+    "id": "P16_seed45",
+    "checkpoint": "@DIAGNOSTIC_ROOT@/p16_20261120/results/p16/C_train/seed_45/clean.pt",
+    "bytes": 216641091,
+    "sha256": "4c8eafdd7d472d1effd2c01dc592e72e97fc2786599486deccf20dbbb716631e",
+    "previous_sha": "4c8eafdd7d472d1effd2c01dc592e72e97fc2786599486deccf20dbbb716631e",
+    "config_file": "@DIAGNOSTIC_ROOT@/p16_20261120/results/p16/C_train/seed_45/clean.ini",
+    "config_sha256": "b72309e8545bbac505626b8f2f23360ff8288ccdde11a53bc32a29a14ce680ea",
+    "config": {
+      "vocab_size": 183,
+      "block_size": 415,
+      "num_props": 2,
+      "n_layer": 8,
+      "n_head": 8,
+      "n_embd": 512,
+      "sym_dim": 7
+    },
+    "vocab_file": "@DIAGNOSTIC_ROOT@/p16_20261120/results/p16/C_train/seed_45/clean_vocab.json",
+    "vocab_sha256": "1e2e6404e4cd947a8cb5bea7f7fa9aaa13cfbde72880dfae51dd389d06df798a",
+    "matches_split_full_vocab": true,
+    "training_protocol": "fixed disjoint P15 folds",
+    "validated_forward_in_P9": false,
+    "strict_cpu_tensor_load": "PASS",
+    "state_keys": 284,
+    "n_parameters": 51371008,
+    "position_keys": {
+      "pos_emb": [
+        1,
+        415,
+        512
+      ]
+    },
+    "dtype_set": [
+      "torch.float32"
+    ]
+  },
+  {
+    "id": "P0_formal",
+    "checkpoint": "@DIAGNOSTIC_ROOT@/results/baseline/formal_train/model/eform_bandgap.pt",
+    "bytes": 216661587,
+    "sha256": "b531efb0f3299df92dca3eab3334b8a5d5f65046b58a588de33b97cd6d476599",
+    "previous_sha": null,
+    "config_file": "@DIAGNOSTIC_ROOT@/results/baseline/formal_train/model/eform_bandgap.ini",
+    "config_sha256": "b72309e8545bbac505626b8f2f23360ff8288ccdde11a53bc32a29a14ce680ea",
+    "config": {
+      "vocab_size": 183,
+      "block_size": 415,
+      "num_props": 2,
+      "n_layer": 8,
+      "n_head": 8,
+      "n_embd": 512,
+      "sym_dim": 7
+    },
+    "vocab_file": "@DIAGNOSTIC_ROOT@/results/baseline/formal_train/model/eform_bandgap_vocab.json",
+    "vocab_sha256": "a01c4b8c2ed84f92291fd7e23195e0113f66b1a62ba9f56b8f7c12921c65b357",
+    "matches_split_full_vocab": true,
+    "training_protocol": "legacy published train/validation files",
+    "validated_forward_in_P9": false,
+    "strict_cpu_tensor_load": "PASS",
+    "state_keys": 284,
+    "n_parameters": 51371008,
+    "position_keys": {
+      "pos_emb": [
+        1,
+        415,
+        512
+      ]
+    },
+    "dtype_set": [
+      "torch.float32"
+    ]
+  },
+  {
+    "id": "P0_smoke",
+    "checkpoint": "@DIAGNOSTIC_ROOT@/results/baseline/smoke_train/model/eform_bandgap.pt",
+    "bytes": 216661587,
+    "sha256": "dd3248a3892a0152a889232219b3c9748c21bee875897a817f139da05f8b539a",
+    "previous_sha": null,
+    "config_file": "@DIAGNOSTIC_ROOT@/results/baseline/smoke_train/model/eform_bandgap.ini",
+    "config_sha256": "b72309e8545bbac505626b8f2f23360ff8288ccdde11a53bc32a29a14ce680ea",
+    "config": {
+      "vocab_size": 183,
+      "block_size": 415,
+      "num_props": 2,
+      "n_layer": 8,
+      "n_head": 8,
+      "n_embd": 512,
+      "sym_dim": 7
+    },
+    "vocab_file": "@DIAGNOSTIC_ROOT@/results/baseline/smoke_train/model/eform_bandgap_vocab.json",
+    "vocab_sha256": "a01c4b8c2ed84f92291fd7e23195e0113f66b1a62ba9f56b8f7c12921c65b357",
+    "matches_split_full_vocab": true,
+    "training_protocol": "legacy published train/validation files",
+    "validated_forward_in_P9": false,
+    "strict_cpu_tensor_load": "PASS",
+    "state_keys": 284,
+    "n_parameters": 51371008,
+    "position_keys": {
+      "pos_emb": [
+        1,
+        415,
+        512
+      ]
+    },
+    "dtype_set": [
+      "torch.float32"
+    ]
+  }
+]

@@ -1,0 +1,54 @@
+{
+  "counts": {
+    "rows": 280033,
+    "vocab_eos_window_fit": 280026,
+    "body_has_explicit_eos": 0,
+    "parsed": 280033,
+    "coverage": 266154,
+    "c2_terminal_ready_with_appended_eos": 266151,
+    "with_sg_header": 0,
+    "native_audit_n": 1033,
+    "native_audit_accepted": 985,
+    "train_canon_body": 257,
+    "test_canon_body": 43,
+    "val_canon_body": 41
+  },
+  "raw_bytes": 76649321,
+  "raw_sha256": "d8ebaded17fbee195349fd91cda2134be178a5fe02c0591115ed7734d639870b",
+  "archive_sha256": {
+    "repositories/SLICES/data/alex_crystalnn_bandgap_nonmetal_shuffled.tar.xz": "3f0d64699c9f9c7f7cf8d8571895f5b1437e453b2cd555f41f56079b9b6bfab7",
+    "repositories/MatterGPT/data/alex_crystalnn_bandgap_nonmetal_shuffled.tar.xz": "3f0d64699c9f9c7f7cf8d8571895f5b1437e453b2cd555f41f56079b9b6bfab7"
+  },
+  "extracted_csv_sha256": {
+    "repositories/SLICES/data/alex_crystalnn_bandgap_nonmetal_shuffled.tar.xz": "d8ebaded17fbee195349fd91cda2134be178a5fe02c0591115ed7734d639870b",
+    "repositories/MatterGPT/data/alex_crystalnn_bandgap_nonmetal_shuffled.tar.xz": "d8ebaded17fbee195349fd91cda2134be178a5fe02c0591115ed7734d639870b"
+  },
+  "split_size": {
+    "train": 1903,
+    "val": 238,
+    "test": 238
+  },
+  "split_sha256": {
+    "train": "e6f32d6e900c2895e92f205cc818d2e56622ee48e41a210e805d981955006a77",
+    "val": "e232bec03542f5714547d9aac4c1efd2d0954ff269cdd30f9f61a5db06cef880",
+    "test": "8f983b8e358fb86d116a26be897e5a8c1299ae92927dc44af75d54f1aa75c502"
+  },
+  "exact_unique": 265616,
+  "exact_label_conflicts": 9213,
+  "canonical_distinct": 265601,
+  "absent_vocab_token_row_counts": {
+    "Xe": 3,
+    "Ar": 2,
+    "Ne": 2
+  },
+  "finite_labels": 280033,
+  "gap_quantiles": {
+    "min": 0.0101,
+    "p05": 0.0505,
+    "median": 1.2224,
+    "p95": 4.325119999999989,
+    "max": 8.7464
+  },
+  "zeros": 0,
+  "elapsed_s": 15.478610939811915
+}

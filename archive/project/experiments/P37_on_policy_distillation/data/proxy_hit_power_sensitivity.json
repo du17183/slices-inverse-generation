@@ -1,0 +1,71 @@
+{
+  "actual": "same 32 condition groups, 4 requests per group, paired proxy hit including failures",
+  "assumption": "Normal approximation, same group dispersion and same 4 nested requests, no variance across training seeds",
+  "interpretation": "Pilot sensitivity only, not a sample-size release decision",
+  "comparisons": {
+    "K0": {
+      "observed_cells": {
+        "00": 95,
+        "01": 7,
+        "10": 6,
+        "11": 20
+      },
+      "paired_groups": 32,
+      "group_difference_sd": 0.1849626706017434,
+      "illustrative_mde": {
+        "128": 0.09160368307298039,
+        "300": 0.059835275223580404,
+        "500": 0.04634820489133284,
+        "1000": 0.03277312997448496
+      }
+    },
+    "K1": {
+      "observed_cells": {
+        "00": 91,
+        "01": 11,
+        "10": 11,
+        "11": 15
+      },
+      "paired_groups": 32,
+      "group_difference_sd": 0.26940795304016235,
+      "illustrative_mde": {
+        "128": 0.13342562943832625,
+        "300": 0.0871532561956185,
+        "500": 0.06750862196267578,
+        "1000": 0.04773580437836714
+      }
+    },
+    "K2": {
+      "observed_cells": {
+        "00": 73,
+        "01": 29,
+        "10": 11,
+        "11": 15
+      },
+      "paired_groups": 32,
+      "group_difference_sd": 0.2905604983919983,
+      "illustrative_mde": {
+        "128": 0.14390153278840562,
+        "300": 0.0939960876095938,
+        "500": 0.07280905638412202,
+        "1000": 0.05148377750100638
+      }
+    },
+    "K3": {
+      "observed_cells": {
+        "00": 97,
+        "01": 5,
+        "10": 8,
+        "11": 18
+      },
+      "paired_groups": 32,
+      "group_difference_sd": 0.1722640391769228,
+      "illustrative_mde": {
+        "128": 0.08531462266573467,
+        "300": 0.05572727816776915,
+        "500": 0.04316616405464762,
+        "1000": 0.030523087320852328
+      }
+    }
+  }
+}

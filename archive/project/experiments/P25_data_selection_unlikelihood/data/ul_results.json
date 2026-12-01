@@ -1,0 +1,720 @@
+{
+  "training": {
+    "U0": {
+      "arm": "U0",
+      "steps": 160,
+      "seed": 42,
+      "optimizer": {
+        "lr": 5e-05,
+        "floor": 1e-05,
+        "warmup": 25,
+        "weight_decay": 0.1,
+        "beta": [
+          0.9,
+          0.95
+        ],
+        "clip": 1.0
+      },
+      "train_s": 7.048811011947691,
+      "wall_s": 8.916175690945238,
+      "initial": {
+        "source": "experiments/P17_cross_attention/runs/joint/42/M1/model.pt",
+        "sha256": "54f6997e6c5c7b392b72c81826e5b1ad3c6e0e2fbeaca293e27e1fa3d9875ba1",
+        "split": "2e330bf90597b4a4057d9b4bd24164ee10655574d674deb9b99089264716fe5a",
+        "parameters": 51371008
+      },
+      "weight_sha": "f7e4e770406e76dad1dcb948740f603ca302001e910426f89a5730651d64291f",
+      "gpu": {
+        "index": 3,
+        "uuid": "GPU-REDACTED",
+        "name": "NVIDIA H20",
+        "initial_used_mib": 0,
+        "initial_utilization_pct": 0,
+        "torch": "2.9.0+cu128"
+      },
+      "baseline": {
+        "full": {
+          "nll": 1.158711095385709,
+          "ppl": 3.185824404937659,
+          "accuracy": 0.6578238463340361,
+          "tokens": 34152
+        },
+        "eos": {
+          "nll": 0.8364398567495102,
+          "ppl": 2.308135040653688,
+          "accuracy": 0.7773109243697479,
+          "tokens": 238
+        },
+        "long": {
+          "nll": 1.5775108011865726,
+          "ppl": 4.842885889442577,
+          "accuracy": 0.53033359193173,
+          "tokens": 6445
+        },
+        "final_third": {
+          "nll": 1.1745372496800397,
+          "ppl": 3.2366448388056472,
+          "accuracy": 0.6387338681548657,
+          "tokens": 11468
+        },
+        "final_two_thirds": {
+          "nll": 1.1709772956866384,
+          "ppl": 3.225143017211518,
+          "accuracy": 0.6448847482832524,
+          "tokens": 22863
+        },
+        "native": {
+          "nll": 0.4006512202195,
+          "ppl": 1.49279652044931,
+          "accuracy": 0.8816847220816038,
+          "tokens": 98770
+        }
+      },
+      "final": {
+        "full": {
+          "nll": 1.160647132324653,
+          "ppl": 3.1919982531372715,
+          "accuracy": 0.65650620754275,
+          "tokens": 34152
+        },
+        "eos": {
+          "nll": 0.9239851457322776,
+          "ppl": 2.5193102298251406,
+          "accuracy": 0.7605042016806722,
+          "tokens": 238
+        },
+        "long": {
+          "nll": 1.5821751442872989,
+          "ppl": 4.865527533978375,
+          "accuracy": 0.5298681148176881,
+          "tokens": 6445
+        },
+        "final_third": {
+          "nll": 1.1783232987339176,
+          "ppl": 3.2489221615429833,
+          "accuracy": 0.6381234740146494,
+          "tokens": 11468
+        },
+        "final_two_thirds": {
+          "nll": 1.1719703402318726,
+          "ppl": 3.2283473186360623,
+          "accuracy": 0.6432226741897389,
+          "tokens": 22863
+        },
+        "native": {
+          "nll": 0.4013206363943312,
+          "ppl": 1.4937961571349843,
+          "accuracy": 0.8812291181532854,
+          "tokens": 98770
+        }
+      },
+      "cumulative": {
+        "real": 276889,
+        "labels": 0,
+        "forward": 1062400,
+        "real_samples": 1920,
+        "rollout_samples": 640
+      },
+      "mean_ul_per_selected": null
+    },
+    "U1": {
+      "arm": "U1",
+      "steps": 160,
+      "seed": 42,
+      "optimizer": {
+        "lr": 5e-05,
+        "floor": 1e-05,
+        "warmup": 25,
+        "weight_decay": 0.1,
+        "beta": [
+          0.9,
+          0.95
+        ],
+        "clip": 1.0
+      },
+      "train_s": 6.8761897892691195,
+      "wall_s": 8.699687728192657,
+      "initial": {
+        "source": "experiments/P17_cross_attention/runs/joint/42/M1/model.pt",
+        "sha256": "54f6997e6c5c7b392b72c81826e5b1ad3c6e0e2fbeaca293e27e1fa3d9875ba1",
+        "split": "2e330bf90597b4a4057d9b4bd24164ee10655574d674deb9b99089264716fe5a",
+        "parameters": 51371008
+      },
+      "weight_sha": "2d410e193c73a51861c1eda7a6a15512a2c3cf5774cf34485cca39b6a1b800ae",
+      "gpu": {
+        "index": 3,
+        "uuid": "GPU-REDACTED",
+        "name": "NVIDIA H20",
+        "initial_used_mib": 0,
+        "initial_utilization_pct": 0,
+        "torch": "2.9.0+cu128"
+      },
+      "baseline": {
+        "full": {
+          "nll": 1.158711095385709,
+          "ppl": 3.185824404937659,
+          "accuracy": 0.6578238463340361,
+          "tokens": 34152
+        },
+        "eos": {
+          "nll": 0.8364398567495102,
+          "ppl": 2.308135040653688,
+          "accuracy": 0.7773109243697479,
+          "tokens": 238
+        },
+        "long": {
+          "nll": 1.5775108011865726,
+          "ppl": 4.842885889442577,
+          "accuracy": 0.53033359193173,
+          "tokens": 6445
+        },
+        "final_third": {
+          "nll": 1.1745372496800397,
+          "ppl": 3.2366448388056472,
+          "accuracy": 0.6387338681548657,
+          "tokens": 11468
+        },
+        "final_two_thirds": {
+          "nll": 1.1709772956866384,
+          "ppl": 3.225143017211518,
+          "accuracy": 0.6448847482832524,
+          "tokens": 22863
+        },
+        "native": {
+          "nll": 0.4006512202195,
+          "ppl": 1.49279652044931,
+          "accuracy": 0.8816847220816038,
+          "tokens": 98770
+        }
+      },
+      "final": {
+        "full": {
+          "nll": 1.1607077292911228,
+          "ppl": 3.192191684409003,
+          "accuracy": 0.656857577887093,
+          "tokens": 34152
+        },
+        "eos": {
+          "nll": 0.9241410113660065,
+          "ppl": 2.519702934314444,
+          "accuracy": 0.7647058823529411,
+          "tokens": 238
+        },
+        "long": {
+          "nll": 1.5822618435666578,
+          "ppl": 4.865949389996313,
+          "accuracy": 0.5297129557796741,
+          "tokens": 6445
+        },
+        "final_third": {
+          "nll": 1.1784237344384394,
+          "ppl": 3.2492484857162394,
+          "accuracy": 0.6384722706662016,
+          "tokens": 11468
+        },
+        "final_two_thirds": {
+          "nll": 1.171991594010542,
+          "ppl": 3.2284159339446052,
+          "accuracy": 0.6437038009010191,
+          "tokens": 22863
+        },
+        "native": {
+          "nll": 0.40134159116908175,
+          "ppl": 1.4938274596249475,
+          "accuracy": 0.8813506125341702,
+          "tokens": 98770
+        }
+      },
+      "cumulative": {
+        "real": 276889,
+        "labels": 15360,
+        "forward": 1062400,
+        "real_samples": 1920,
+        "rollout_samples": 640
+      },
+      "mean_ul_per_selected": 7.57387090213039e-05
+    },
+    "U2": {
+      "arm": "U2",
+      "steps": 160,
+      "seed": 42,
+      "optimizer": {
+        "lr": 5e-05,
+        "floor": 1e-05,
+        "warmup": 25,
+        "weight_decay": 0.1,
+        "beta": [
+          0.9,
+          0.95
+        ],
+        "clip": 1.0
+      },
+      "train_s": 6.769973223563284,
+      "wall_s": 8.708609029650688,
+      "initial": {
+        "source": "experiments/P17_cross_attention/runs/joint/42/M1/model.pt",
+        "sha256": "54f6997e6c5c7b392b72c81826e5b1ad3c6e0e2fbeaca293e27e1fa3d9875ba1",
+        "split": "2e330bf90597b4a4057d9b4bd24164ee10655574d674deb9b99089264716fe5a",
+        "parameters": 51371008
+      },
+      "weight_sha": "4f5ead800a7585e970a88f022266b0417bb149d26f035a1b6ea2906634b6aa50",
+      "gpu": {
+        "index": 3,
+        "uuid": "GPU-REDACTED",
+        "name": "NVIDIA H20",
+        "initial_used_mib": 0,
+        "initial_utilization_pct": 0,
+        "torch": "2.9.0+cu128"
+      },
+      "baseline": {
+        "full": {
+          "nll": 1.158711095385709,
+          "ppl": 3.185824404937659,
+          "accuracy": 0.6578238463340361,
+          "tokens": 34152
+        },
+        "eos": {
+          "nll": 0.8364398567495102,
+          "ppl": 2.308135040653688,
+          "accuracy": 0.7773109243697479,
+          "tokens": 238
+        },
+        "long": {
+          "nll": 1.5775108011865726,
+          "ppl": 4.842885889442577,
+          "accuracy": 0.53033359193173,
+          "tokens": 6445
+        },
+        "final_third": {
+          "nll": 1.1745372496800397,
+          "ppl": 3.2366448388056472,
+          "accuracy": 0.6387338681548657,
+          "tokens": 11468
+        },
+        "final_two_thirds": {
+          "nll": 1.1709772956866384,
+          "ppl": 3.225143017211518,
+          "accuracy": 0.6448847482832524,
+          "tokens": 22863
+        },
+        "native": {
+          "nll": 0.4006512202195,
+          "ppl": 1.49279652044931,
+          "accuracy": 0.8816847220816038,
+          "tokens": 98770
+        }
+      },
+      "final": {
+        "full": {
+          "nll": 1.1604858891805907,
+          "ppl": 3.1914836067958063,
+          "accuracy": 0.6565940501288358,
+          "tokens": 34152
+        },
+        "eos": {
+          "nll": 0.9251808036138189,
+          "ppl": 2.52232426447555,
+          "accuracy": 0.7605042016806722,
+          "tokens": 238
+        },
+        "long": {
+          "nll": 1.581977409794869,
+          "ppl": 4.864565546473229,
+          "accuracy": 0.5295577967416601,
+          "tokens": 6445
+        },
+        "final_third": {
+          "nll": 1.1780911996956336,
+          "ppl": 3.2481681773367193,
+          "accuracy": 0.6382106731775375,
+          "tokens": 11468
+        },
+        "final_two_thirds": {
+          "nll": 1.171694856936338,
+          "ppl": 3.227458085367673,
+          "accuracy": 0.6433976293574771,
+          "tokens": 22863
+        },
+        "native": {
+          "nll": 0.40126488060800125,
+          "ppl": 1.4937128716774712,
+          "accuracy": 0.8812594917485066,
+          "tokens": 98770
+        }
+      },
+      "cumulative": {
+        "real": 276889,
+        "labels": 15360,
+        "forward": 1062400,
+        "real_samples": 1920,
+        "rollout_samples": 640
+      },
+      "mean_ul_per_selected": 0.02100004720268771
+    },
+    "U3": {
+      "arm": "U3",
+      "steps": 160,
+      "seed": 42,
+      "optimizer": {
+        "lr": 5e-05,
+        "floor": 1e-05,
+        "warmup": 25,
+        "weight_decay": 0.1,
+        "beta": [
+          0.9,
+          0.95
+        ],
+        "clip": 1.0
+      },
+      "train_s": 6.861259096302092,
+      "wall_s": 8.825281907338649,
+      "initial": {
+        "source": "experiments/P17_cross_attention/runs/joint/42/M1/model.pt",
+        "sha256": "54f6997e6c5c7b392b72c81826e5b1ad3c6e0e2fbeaca293e27e1fa3d9875ba1",
+        "split": "2e330bf90597b4a4057d9b4bd24164ee10655574d674deb9b99089264716fe5a",
+        "parameters": 51371008
+      },
+      "weight_sha": "c9d329a47daf8b880030d57f1a3747ca39247898046223bd6356b9d262640836",
+      "gpu": {
+        "index": 3,
+        "uuid": "GPU-REDACTED",
+        "name": "NVIDIA H20",
+        "initial_used_mib": 0,
+        "initial_utilization_pct": 0,
+        "torch": "2.9.0+cu128"
+      },
+      "baseline": {
+        "full": {
+          "nll": 1.158711095385709,
+          "ppl": 3.185824404937659,
+          "accuracy": 0.6578238463340361,
+          "tokens": 34152
+        },
+        "eos": {
+          "nll": 0.8364398567495102,
+          "ppl": 2.308135040653688,
+          "accuracy": 0.7773109243697479,
+          "tokens": 238
+        },
+        "long": {
+          "nll": 1.5775108011865726,
+          "ppl": 4.842885889442577,
+          "accuracy": 0.53033359193173,
+          "tokens": 6445
+        },
+        "final_third": {
+          "nll": 1.1745372496800397,
+          "ppl": 3.2366448388056472,
+          "accuracy": 0.6387338681548657,
+          "tokens": 11468
+        },
+        "final_two_thirds": {
+          "nll": 1.1709772956866384,
+          "ppl": 3.225143017211518,
+          "accuracy": 0.6448847482832524,
+          "tokens": 22863
+        },
+        "native": {
+          "nll": 0.4006512202195,
+          "ppl": 1.49279652044931,
+          "accuracy": 0.8816847220816038,
+          "tokens": 98770
+        }
+      },
+      "final": {
+        "full": {
+          "nll": 1.160597720814131,
+          "ppl": 3.1918405355785637,
+          "accuracy": 0.6564476458186929,
+          "tokens": 34152
+        },
+        "eos": {
+          "nll": 0.9310304914682191,
+          "ppl": 2.53712231387758,
+          "accuracy": 0.7563025210084033,
+          "tokens": 238
+        },
+        "long": {
+          "nll": 1.5820561328352283,
+          "ppl": 4.864948514937098,
+          "accuracy": 0.5294026377036463,
+          "tokens": 6445
+        },
+        "final_third": {
+          "nll": 1.1781461716529351,
+          "ppl": 3.2483467404070074,
+          "accuracy": 0.6377746773630973,
+          "tokens": 11468
+        },
+        "final_two_thirds": {
+          "nll": 1.17187359173566,
+          "ppl": 3.228034995996348,
+          "accuracy": 0.6432226741897389,
+          "tokens": 22863
+        },
+        "native": {
+          "nll": 0.40130355829553854,
+          "ppl": 1.4937706461544766,
+          "accuracy": 0.8812088690898046,
+          "tokens": 98770
+        }
+      },
+      "cumulative": {
+        "real": 276889,
+        "labels": 130,
+        "forward": 1062400,
+        "real_samples": 1920,
+        "rollout_samples": 640
+      },
+      "mean_ul_per_selected": 0.47238197323570674
+    }
+  },
+  "contrasts": {
+    "U1-U0": {
+      "full": {
+        "estimate": 6.059696646981006e-05,
+        "groups": 238,
+        "tokens": 34152,
+        "interval": [
+          -5.678337309255288e-05,
+          0.00017819232536340327
+        ]
+      },
+      "eos": {
+        "estimate": 0.00015586563372877406,
+        "groups": 238,
+        "tokens": 238,
+        "interval": [
+          -0.0012001731659920017,
+          0.001523651746659373
+        ]
+      },
+      "long": {
+        "estimate": 8.669927935899922e-05,
+        "groups": 22,
+        "tokens": 6445,
+        "interval": [
+          -0.0001458927383359489,
+          0.0003203881306245739
+        ]
+      },
+      "final_third": {
+        "estimate": 0.00010043570452168673,
+        "groups": 238,
+        "tokens": 11468,
+        "interval": [
+          -0.0001311873102743018,
+          0.0003322088909149956
+        ]
+      },
+      "final_two_thirds": {
+        "estimate": 2.1253778669551846e-05,
+        "groups": 238,
+        "tokens": 22863,
+        "interval": [
+          -0.00013675785185254284,
+          0.0001788182265174401
+        ]
+      },
+      "native": {
+        "estimate": 2.0954774750549928e-05,
+        "groups": 238,
+        "tokens": 98770,
+        "interval": [
+          -1.9611388526368842e-05,
+          6.160135873599708e-05
+        ]
+      }
+    },
+    "U2-U0": {
+      "full": {
+        "estimate": -0.00016124314406237017,
+        "groups": 238,
+        "tokens": 34152,
+        "interval": [
+          -0.0003086884135540854,
+          -1.433515214315003e-05
+        ]
+      },
+      "eos": {
+        "estimate": 0.0011956578815412637,
+        "groups": 238,
+        "tokens": 238,
+        "interval": [
+          -0.0008026175533439741,
+          0.0031498642725056284
+        ]
+      },
+      "long": {
+        "estimate": -0.000197734492429936,
+        "groups": 22,
+        "tokens": 6445,
+        "interval": [
+          -0.0005069328569833287,
+          9.835009013839487e-05
+        ]
+      },
+      "final_third": {
+        "estimate": -0.00023209903828402118,
+        "groups": 238,
+        "tokens": 11468,
+        "interval": [
+          -0.0005125798724905908,
+          5.0946173666637376e-05
+        ]
+      },
+      "final_two_thirds": {
+        "estimate": -0.00027548329553458967,
+        "groups": 238,
+        "tokens": 22863,
+        "interval": [
+          -0.00047062413375655065,
+          -8.353473090452815e-05
+        ]
+      },
+      "native": {
+        "estimate": -5.575578632993931e-05,
+        "groups": 238,
+        "tokens": 98770,
+        "interval": [
+          -0.00010710834962003467,
+          -4.939773467263758e-06
+        ]
+      }
+    },
+    "U2-U1": {
+      "full": {
+        "estimate": -0.00022184011053218023,
+        "groups": 238,
+        "tokens": 34152,
+        "interval": [
+          -0.0003620963748426446,
+          -8.423577601375187e-05
+        ]
+      },
+      "eos": {
+        "estimate": 0.0010397922478124896,
+        "groups": 238,
+        "tokens": 238,
+        "interval": [
+          -0.0010606993450919082,
+          0.003093780806034565
+        ]
+      },
+      "long": {
+        "estimate": -0.00028443377178893523,
+        "groups": 22,
+        "tokens": 6445,
+        "interval": [
+          -0.0005824826913610961,
+          -4.177618845950364e-06
+        ]
+      },
+      "final_third": {
+        "estimate": -0.0003325347428057079,
+        "groups": 238,
+        "tokens": 11468,
+        "interval": [
+          -0.0006164041905784925,
+          -5.3974599345117456e-05
+        ]
+      },
+      "final_two_thirds": {
+        "estimate": -0.0002967370742041415,
+        "groups": 238,
+        "tokens": 22863,
+        "interval": [
+          -0.0004869814961668886,
+          -0.00010989592377660529
+        ]
+      },
+      "native": {
+        "estimate": -7.671056108048924e-05,
+        "groups": 238,
+        "tokens": 98770,
+        "interval": [
+          -0.00012610444972374377,
+          -2.8847826387738408e-05
+        ]
+      }
+    },
+    "U3-U0": {
+      "full": {
+        "estimate": -4.9411510522037735e-05,
+        "groups": 238,
+        "tokens": 34152,
+        "interval": [
+          -0.00019658578484710532,
+          9.563696792786277e-05
+        ]
+      },
+      "eos": {
+        "estimate": 0.007045345735941508,
+        "groups": 238,
+        "tokens": 238,
+        "interval": [
+          0.0025885878320874144,
+          0.011822513958641671
+        ]
+      },
+      "long": {
+        "estimate": -0.00011901145207040341,
+        "groups": 22,
+        "tokens": 6445,
+        "interval": [
+          -0.0005071679752136182,
+          0.00022968473674730817
+        ]
+      },
+      "final_third": {
+        "estimate": -0.00017712708098250614,
+        "groups": 238,
+        "tokens": 11468,
+        "interval": [
+          -0.0004985615165424382,
+          0.00014485651694058906
+        ]
+      },
+      "final_two_thirds": {
+        "estimate": -9.674849621265604e-05,
+        "groups": 238,
+        "tokens": 22863,
+        "interval": [
+          -0.0002910892826876896,
+          9.505586209645458e-05
+        ]
+      },
+      "native": {
+        "estimate": -1.7078098792639703e-05,
+        "groups": 238,
+        "tokens": 98770,
+        "interval": [
+          -6.822494211570567e-05,
+          3.319508732240233e-05
+        ]
+      }
+    }
+  },
+  "gates": {
+    "U2": {
+      "passed": false,
+      "checks": {
+        "full_guard": true,
+        "eos_guard": true,
+        "C0-U0": false,
+        "C0-U1": false,
+        "C2-U0": false,
+        "C2-U1": false
+      }
+    },
+    "U3": {
+      "passed": false,
+      "checks": {
+        "full_guard": true,
+        "eos_guard": true,
+        "C0-U0": false,
+        "C2-U0": false
+      }
+    }
+  }
+}

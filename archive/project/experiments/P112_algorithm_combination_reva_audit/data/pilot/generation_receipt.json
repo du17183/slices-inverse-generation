@@ -1,0 +1,85 @@
+{
+  "status": "PASS",
+  "requests": 192,
+  "timings": [
+    {
+      "model": {
+        "training_seed": 9301,
+        "method": "MLE",
+        "path": "@PROJECT_ROOT@/experiments/P93_pra_k2_synergy_validation/runs/9301/training/MLE/step_2000.pt",
+        "sha256": "f3714a035ae043cdc678cd1d0579df5e3428f235eb08acc64dcdc170bb14d191",
+        "step": 2000
+      },
+      "wall_s": 9.528704203199595,
+      "timings": [
+        {
+          "requests": 64,
+          "seconds": 8.080592152196914,
+          "record_path": "9301_MLE_0000_records.json",
+          "record_sha256": "bf49c86db1e639d36de6149a8e749ed9bcc9ef27b3fca9426262b182d0b8b36a",
+          "trace_sha256": "509982be2b9613094e4f8832a4d061771dd79648a5faf81510753a4243925d91",
+          "trace_path": "9301_MLE_0000_trace.npz",
+          "parity": {
+            "points": 75,
+            "max_abs": 3.814697265625e-06
+          }
+        }
+      ],
+      "requests": 64,
+      "peak_allocated_bytes": 821422080
+    },
+    {
+      "model": {
+        "training_seed": 9301,
+        "method": "K2",
+        "path": "@PROJECT_ROOT@/experiments/P93_pra_k2_synergy_validation/runs/9301/training/K2/step_2000.pt",
+        "sha256": "93525ac4bc3f22f909c1a7ed14b3e93499d82c7268896c64c194ccdc177b5bfe",
+        "step": 2000
+      },
+      "wall_s": 9.928865864407271,
+      "timings": [
+        {
+          "requests": 64,
+          "seconds": 8.656064837239683,
+          "record_path": "9301_K2_0000_records.json",
+          "record_sha256": "99ab05efde47447aecff492052985a0a9abdf7d74747820348e2b3fa60299ea2",
+          "trace_sha256": "a9aa05fdfacd11974aec2bf26f703f04eb7788fb5d6b4f417bf3ab6ccb2f5fc8",
+          "trace_path": "9301_K2_0000_trace.npz",
+          "parity": {
+            "points": 75,
+            "max_abs": 5.0067901611328125e-06
+          }
+        }
+      ],
+      "requests": 64,
+      "peak_allocated_bytes": 1592982016
+    },
+    {
+      "model": {
+        "training_seed": 9301,
+        "method": "PRA",
+        "path": "@PROJECT_ROOT@/experiments/P93_pra_k2_synergy_validation/runs/9301/training/PRA/step_2000.pt",
+        "sha256": "644721cd2f6084b2e53aed3474131804c552965b371cae4e23008a2b50f8fe08",
+        "step": 2000
+      },
+      "wall_s": 9.647695349995047,
+      "timings": [
+        {
+          "requests": 64,
+          "seconds": 8.071865825913846,
+          "record_path": "9301_PRA_0000_records.json",
+          "record_sha256": "ce06ce0e573bf86fb14d45858d915264e5d49e480265e668c03580e92a44ab93",
+          "trace_sha256": "5a46ca7afd874f8a950287eb52ff30a36b39e2f8e398290b0c1b68a83e4651b1",
+          "trace_path": "9301_PRA_0000_trace.npz",
+          "parity": {
+            "points": 75,
+            "max_abs": 4.0531158447265625e-06
+          }
+        }
+      ],
+      "requests": 64,
+      "peak_allocated_bytes": 2351581184
+    }
+  ],
+  "generated_sha256": "d85330c20cdf16e962d505acb7b30333ed51b2fbd9444e17c9212ea1b804a9b9"
+}

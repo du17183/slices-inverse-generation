@@ -1,0 +1,49 @@
+{
+  "host": "compute-1",
+  "utc_local": "2026-11-21T14:06:57+08:00",
+  "affinity_cores": 180,
+  "uptime": "14:06:57 up 27 days, 12:45, 12 users,  load average: 40.52, 37.76, 35.92",
+  "disk_bytes": {
+    "total": 1125899906842624,
+    "used": 63847144333312,
+    "free": 1062052762509312
+  },
+  "memory": [
+    "MemTotal:       2022921592 kB",
+    "MemAvailable:   1533905084 kB"
+  ],
+  "python": "3.10.12 (main, Jul 15 2026, 23:40:17) [GCC 11.4.0]",
+  "python_path": "@WORKSPACE@/alm/.venv/bin/python",
+  "package_versions": {
+    "scipy": "1.15.3",
+    "numpy": "2.2.6",
+    "pymatgen": "2025.6.14",
+    "networkx": "3.4.2",
+    "torch": "2.9.0+cu128",
+    "jax": null,
+    "jaxlib": null,
+    "psutil": "7.2.2"
+  },
+  "observed_slices_tasks": [],
+  "environment": {
+    "CUDA_VISIBLE_DEVICES": "",
+    "SLICES_DEVICE": "cpu",
+    "OPENBLAS_NUM_THREADS": "1",
+    "OMP_NUM_THREADS": "1",
+    "SLICES_VENDOR_GFNFF_PARAM_MODE": "legacy86_overlay"
+  },
+  "pre_execution_host_receipt": {
+    "host": "compute-1",
+    "cpu": 180,
+    "load_1_5_15min": [
+      34.89,
+      35.02,
+      34.77
+    ],
+    "available_memory_tib": 1.4,
+    "disk_available_tib": 966,
+    "timestamp_local": "2026-11-21T14:02:28+08:00",
+    "prior_slices_tasks_observed": 0,
+    "prior_source": "pwd,nproc,uptime,free -h,df -h,ps (first tool output)"
+  }
+}

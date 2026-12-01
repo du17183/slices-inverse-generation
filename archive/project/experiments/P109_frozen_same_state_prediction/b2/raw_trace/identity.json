@@ -1,0 +1,28 @@
+{
+  "status": "PASS",
+  "checkpoint_sha256": "6c63a6ca5ca79043bb4ef16e9a5c6be8849dd4d18016fbe3450fb3cb2057bfa6",
+  "tokenizer_sha256": "55027afe9651cf41aa0736e58649a942cd8147cde0ebe054c00b05650a281001",
+  "raw_trace": {
+    "B0": {
+      "path": "b2/raw_trace/B0.npz",
+      "sha256": "0d59b5b504251ef3d972f8daf295f19544eb06d137fa31fc2f76c19012549817",
+      "shape": [
+        54118,
+        183
+      ],
+      "dtype": "float32"
+    },
+    "B2": {
+      "path": "b2/raw_trace/B2.npz",
+      "sha256": "2fe9ff7beec1819fe4aff73e4e65a9f862d395c9be1f90f9e43c971f06851600",
+      "shape": [
+        54118,
+        183
+      ],
+      "dtype": "float32"
+    }
+  },
+  "identical_requests": 240,
+  "paired_timings_affected": false,
+  "acceptance_passes": 240
+}

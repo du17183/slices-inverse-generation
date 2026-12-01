@@ -1,0 +1,30 @@
+{
+  "N": 336,
+  "groups": 84,
+  "counts": {
+    "ADMIT_RECONSTRUCTED": 314,
+    "ADMIT_WITH_DISJOINT_COMPOSITION": 14,
+    "PARSE_OR_C2_FAIL": 3,
+    "DUPLICATE": 3,
+    "HELDOUT_GEOMETRY": 2
+  },
+  "datasets": {
+    "D1_raw": 333,
+    "D2_raw": 319,
+    "D3_raw": 333,
+    "D4_raw": 14,
+    "D1": 328,
+    "D2": 314,
+    "D3": 328,
+    "D4": 14,
+    "D5": 2
+  },
+  "references": {
+    "train": 1903,
+    "val": 238,
+    "test": 238
+  },
+  "structure_match_s": 0.34912689961493015,
+  "D1_not_D2": 14,
+  "seed": 42
+}

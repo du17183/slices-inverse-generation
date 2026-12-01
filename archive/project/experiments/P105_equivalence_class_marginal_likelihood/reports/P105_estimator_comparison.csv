@@ -1,0 +1,9 @@
+estimator,target,q_computable,unbiased,variance,compute,trainability
+Exact enumeration,certified finite diagnostic scopes,not needed / finite uniform known,exact with all probabilities,0,24 / 6960 terms,diagnostic only
+Finite-view sum,known target subset,not needed,"exact on K observed, lower bound for full",0 on subset,K distinct sequence scores,differentiable; P63 prior and concentration
+Importance Sampling,target with computable full support,P104 two only,unbiased Z with full support; biased log,chi-square per draw / K,K draws and probability scores,full E2 BLOCKED
+Stratified IS,known disjoint partition,per stratum must be normalized,unbiased Z with full strata,sum of stratum variances / counts,allocation and view scores,true complete strata BLOCKED
+SIS/SMC,complete prefix state model,no exact real proposal,Z unbiased only under valid kernels/resampling,degeneracy possible,particles*steps,conditional theory
+AIS,defined bridge and base measure,not certified for full E2,normalizing ratio for valid kernels,mixing dependent,transition kernels and repeated scores,BLOCKED
+Variational ECML,full or known finite domain,"uniform finite, full unknown",bound lower than log target,score estimator variance,q and model updates,fixed q duplicates REVA; learn q BLOCKED
+REVA,expected NLL over known training views,uniform within finite group,unbiased estimate of that mean NLL,per-view gradient variability,one sequence/group per update,existing history STOP

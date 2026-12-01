@@ -1,0 +1,176 @@
+{
+  "status": "PASS",
+  "requests": 2496,
+  "generated_sha256": "36d408306fd5dd33c26315b4bf36ef4889fbbebc4f69c20eb80051f12c352e14",
+  "sampling_seconds": 257.4497374831699,
+  "full_runner_wall_s": 267.329583204817,
+  "timings": [
+    {
+      "model": {
+        "training_seed": 9301,
+        "method": "MLE",
+        "path": "@PROJECT_ROOT@/experiments/P93_pra_k2_synergy_validation/runs/9301/training/MLE/step_2000.pt",
+        "sha256": "f3714a035ae043cdc678cd1d0579df5e3428f235eb08acc64dcdc170bb14d191",
+        "step": 2000,
+        "tokens": 9203010,
+        "auxiliary_tokens": 0,
+        "exposures": 64000,
+        "gpu_event_s": 109.85175063705445,
+        "step_wall_s": 116.40852920943871
+      },
+      "requests": 832,
+      "chunks": [
+        {
+          "n": 208,
+          "sampling_seconds": 20.74145419569686,
+          "parity": {
+            "points": 35,
+            "max_abs": 3.814697265625e-06
+          },
+          "trace_sha256": "8ccdc36ed4efae701226a50e7af4cb62553fbe18377ec2007bb368cbc82168ed",
+          "token_iterations": 1236,
+          "physical_rows": 23205
+        },
+        {
+          "n": 208,
+          "sampling_seconds": 21.519067148212343,
+          "parity": null,
+          "trace_sha256": null,
+          "token_iterations": 1275,
+          "physical_rows": 24476
+        },
+        {
+          "n": 208,
+          "sampling_seconds": 21.070340416859835,
+          "parity": null,
+          "trace_sha256": null,
+          "token_iterations": 1221,
+          "physical_rows": 22314
+        },
+        {
+          "n": 208,
+          "sampling_seconds": 20.52523249015212,
+          "parity": null,
+          "trace_sha256": null,
+          "token_iterations": 1161,
+          "physical_rows": 22668
+        }
+      ],
+      "wall_s": 87.18814196297899,
+      "peak_allocated_bytes": 2459568640,
+      "peak_reserved_bytes": 2776629248
+    },
+    {
+      "model": {
+        "training_seed": 9302,
+        "method": "MLE",
+        "path": "@PROJECT_ROOT@/experiments/P93_pra_k2_synergy_validation/runs/9302/training/MLE/step_2000.pt",
+        "sha256": "1b95d126190f9a5f8b417def2bcb6c4367aaffbaaef0caf708b0fee2bd4ab5aa",
+        "step": 2000,
+        "tokens": 9201316,
+        "auxiliary_tokens": 0,
+        "exposures": 64000,
+        "gpu_event_s": 110.88403167724601,
+        "step_wall_s": 118.19682479929179
+      },
+      "requests": 832,
+      "chunks": [
+        {
+          "n": 208,
+          "sampling_seconds": 21.313074502162635,
+          "parity": {
+            "points": 35,
+            "max_abs": 3.0994415283203125e-06
+          },
+          "trace_sha256": "60c43b5b484752800948b9f7476940822182440c51aab623cd7d0d928ddfef1d",
+          "token_iterations": 1203,
+          "physical_rows": 22939
+        },
+        {
+          "n": 208,
+          "sampling_seconds": 23.232885392848402,
+          "parity": null,
+          "trace_sha256": null,
+          "token_iterations": 1365,
+          "physical_rows": 26063
+        },
+        {
+          "n": 208,
+          "sampling_seconds": 21.119033684954047,
+          "parity": null,
+          "trace_sha256": null,
+          "token_iterations": 1272,
+          "physical_rows": 22620
+        },
+        {
+          "n": 208,
+          "sampling_seconds": 19.569433505181223,
+          "parity": null,
+          "trace_sha256": null,
+          "token_iterations": 1125,
+          "physical_rows": 21834
+        }
+      ],
+      "wall_s": 88.34290896262974,
+      "peak_allocated_bytes": 2458093568,
+      "peak_reserved_bytes": 2900361216
+    },
+    {
+      "model": {
+        "training_seed": 9303,
+        "method": "MLE",
+        "path": "@PROJECT_ROOT@/experiments/P93_pra_k2_synergy_validation/runs/9303/training/MLE/step_2000.pt",
+        "sha256": "3cadb0e96d8c769139e777bc3e955784bce8b60dfb31bcf50eaa6ccbe33d877c",
+        "step": 2000,
+        "tokens": 9202382,
+        "auxiliary_tokens": 0,
+        "exposures": 64000,
+        "gpu_event_s": 109.89825696182257,
+        "step_wall_s": 116.63813432212919
+      },
+      "requests": 832,
+      "chunks": [
+        {
+          "n": 208,
+          "sampling_seconds": 22.09240341419354,
+          "parity": {
+            "points": 35,
+            "max_abs": 5.7220458984375e-06
+          },
+          "trace_sha256": "f0dcc10e6b4d656bd88f4589130e5c71bc9bf39727e7ca8f728cb54e64aeaa5f",
+          "token_iterations": 1251,
+          "physical_rows": 23338
+        },
+        {
+          "n": 208,
+          "sampling_seconds": 23.20744185289368,
+          "parity": null,
+          "trace_sha256": null,
+          "token_iterations": 1380,
+          "physical_rows": 26465
+        },
+        {
+          "n": 208,
+          "sampling_seconds": 23.022609379142523,
+          "parity": null,
+          "trace_sha256": null,
+          "token_iterations": 1305,
+          "physical_rows": 23736
+        },
+        {
+          "n": 208,
+          "sampling_seconds": 20.03676150087267,
+          "parity": null,
+          "trace_sha256": null,
+          "token_iterations": 1149,
+          "physical_rows": 22385
+        }
+      ],
+      "wall_s": 91.15747874882072,
+      "peak_allocated_bytes": 2458585600,
+      "peak_reserved_bytes": 2900361216
+    }
+  ],
+  "decode": "C0: full vocabulary",
+  "device": "GPU-REDACTED"
+}

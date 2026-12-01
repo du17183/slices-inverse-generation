@@ -1,0 +1,178 @@
+{
+  "uuid": "GPU-REDACTED",
+  "cuda_seconds": 545.4716323171742,
+  "trainings": [
+    {
+      "seed": 42,
+      "arm": "S0",
+      "initial_source": {
+        "source": "experiments/P17_cross_attention/runs/eform/42/M1/model.pt",
+        "sha256": "ec952a4de9e207b4686e3ae16f195243f64dc3b0f88ebe1108aa63aaa8f5230e",
+        "split": "2e330bf90597b4a4057d9b4bd24164ee10655574d674deb9b99089264716fe5a",
+        "parameters": 51370496
+      },
+      "weight_sha": "f8432f734a5dc4501f8f5af91186b720c4ad6004e768c79ca54ec5d60d90e529",
+      "updates": 357,
+      "exposures": 5541,
+      "tokens": 802365,
+      "padded": 1093438,
+      "active_s": 11.752798710949719,
+      "wall_s": 17.13500713603571,
+      "precision": "BF16 autocast / FP32 weights",
+      "peak_allocated": 3290222592
+    },
+    {
+      "seed": 42,
+      "arm": "S1",
+      "initial_source": {
+        "source": "experiments/P17_cross_attention/runs/eform/42/M1/model.pt",
+        "sha256": "ec952a4de9e207b4686e3ae16f195243f64dc3b0f88ebe1108aa63aaa8f5230e",
+        "split": "2e330bf90597b4a4057d9b4bd24164ee10655574d674deb9b99089264716fe5a",
+        "parameters": 51370496
+      },
+      "weight_sha": "5cb92b2618454967b36d88d9ca23caa54d2ef8db6f7610ecbb2c90aa64423c44",
+      "updates": 357,
+      "exposures": 5541,
+      "tokens": 802365,
+      "padded": 1093438,
+      "active_s": 10.869622512720525,
+      "wall_s": 15.57121439697221,
+      "precision": "BF16 autocast / FP32 weights",
+      "peak_allocated": 3283251200
+    },
+    {
+      "seed": 42,
+      "arm": "S2",
+      "initial_source": {
+        "source": "experiments/P17_cross_attention/runs/eform/42/M1/model.pt",
+        "sha256": "ec952a4de9e207b4686e3ae16f195243f64dc3b0f88ebe1108aa63aaa8f5230e",
+        "split": "2e330bf90597b4a4057d9b4bd24164ee10655574d674deb9b99089264716fe5a",
+        "parameters": 51370496
+      },
+      "weight_sha": "1661c4119bfbbf8049dd5f63190384721538ca434d4fa1b3c1127c0412e216fe",
+      "updates": 357,
+      "exposures": 5541,
+      "tokens": 802365,
+      "padded": 1093438,
+      "active_s": 10.82219839002937,
+      "wall_s": 15.63950406294316,
+      "precision": "BF16 autocast / FP32 weights",
+      "peak_allocated": 3285161984
+    },
+    {
+      "seed": 43,
+      "arm": "S0",
+      "initial_source": {
+        "source": "experiments/P17_cross_attention/runs/eform/43/M1/model.pt",
+        "sha256": "43e7c0daa1d9f098e19597cab46c56f4c5135d38f48c5c014e047854804cb088",
+        "split": "2e330bf90597b4a4057d9b4bd24164ee10655574d674deb9b99089264716fe5a",
+        "parameters": 51370496
+      },
+      "weight_sha": "254ff6692a941938cf2c3c3930259b3e515d4cc1a615c9fc2ce6119cb645b785",
+      "updates": 357,
+      "exposures": 5541,
+      "tokens": 802365,
+      "padded": 1095032,
+      "active_s": 11.286604281049222,
+      "wall_s": 16.105958236847073,
+      "precision": "BF16 autocast / FP32 weights",
+      "peak_allocated": 3287726592
+    },
+    {
+      "seed": 43,
+      "arm": "S1",
+      "initial_source": {
+        "source": "experiments/P17_cross_attention/runs/eform/43/M1/model.pt",
+        "sha256": "43e7c0daa1d9f098e19597cab46c56f4c5135d38f48c5c014e047854804cb088",
+        "split": "2e330bf90597b4a4057d9b4bd24164ee10655574d674deb9b99089264716fe5a",
+        "parameters": 51370496
+      },
+      "weight_sha": "47dc67e4747d5d9fe1cc871b34cf697418c2c69f7967daff5bb4beaaac247f73",
+      "updates": 357,
+      "exposures": 5541,
+      "tokens": 802365,
+      "padded": 1095032,
+      "active_s": 11.501916124019772,
+      "wall_s": 16.473001399077475,
+      "precision": "BF16 autocast / FP32 weights",
+      "peak_allocated": 3282699264
+    },
+    {
+      "seed": 43,
+      "arm": "S2",
+      "initial_source": {
+        "source": "experiments/P17_cross_attention/runs/eform/43/M1/model.pt",
+        "sha256": "43e7c0daa1d9f098e19597cab46c56f4c5135d38f48c5c014e047854804cb088",
+        "split": "2e330bf90597b4a4057d9b4bd24164ee10655574d674deb9b99089264716fe5a",
+        "parameters": 51370496
+      },
+      "weight_sha": "5ed13b190a5ebdd1cf4c0c9c51f38b1293c98665e0654314d012019d4a4e4c93",
+      "updates": 357,
+      "exposures": 5541,
+      "tokens": 802365,
+      "padded": 1095032,
+      "active_s": 11.351740599609911,
+      "wall_s": 16.61078217206523,
+      "precision": "BF16 autocast / FP32 weights",
+      "peak_allocated": 3282565632
+    },
+    {
+      "seed": 44,
+      "arm": "S0",
+      "initial_source": {
+        "source": "experiments/P17_cross_attention/runs/eform/44/M1/model.pt",
+        "sha256": "abffc692e4a4227592e865bc9ef45b7fb8652391da30b4a4c100dbd635c532d1",
+        "split": "2e330bf90597b4a4057d9b4bd24164ee10655574d674deb9b99089264716fe5a",
+        "parameters": 51370496
+      },
+      "weight_sha": "5e6e37fe380b374d9ec3da078f1c7d187096b75b3b5cf5e36883ec4785f0b0c5",
+      "updates": 357,
+      "exposures": 5541,
+      "tokens": 802365,
+      "padded": 1090368,
+      "active_s": 11.177049082703888,
+      "wall_s": 16.150936344172806,
+      "precision": "BF16 autocast / FP32 weights",
+      "peak_allocated": 3158721024
+    },
+    {
+      "seed": 44,
+      "arm": "S1",
+      "initial_source": {
+        "source": "experiments/P17_cross_attention/runs/eform/44/M1/model.pt",
+        "sha256": "abffc692e4a4227592e865bc9ef45b7fb8652391da30b4a4c100dbd635c532d1",
+        "split": "2e330bf90597b4a4057d9b4bd24164ee10655574d674deb9b99089264716fe5a",
+        "parameters": 51370496
+      },
+      "weight_sha": "a7b3f3ee1ffc7dd6a76e2f4e9753f1f4f837b7ee0bf1fda8a31176a4ca359c52",
+      "updates": 357,
+      "exposures": 5541,
+      "tokens": 802365,
+      "padded": 1090368,
+      "active_s": 11.04450047109276,
+      "wall_s": 15.81410891795531,
+      "precision": "BF16 autocast / FP32 weights",
+      "peak_allocated": 3155200512
+    },
+    {
+      "seed": 44,
+      "arm": "S2",
+      "initial_source": {
+        "source": "experiments/P17_cross_attention/runs/eform/44/M1/model.pt",
+        "sha256": "abffc692e4a4227592e865bc9ef45b7fb8652391da30b4a4c100dbd635c532d1",
+        "split": "2e330bf90597b4a4057d9b4bd24164ee10655574d674deb9b99089264716fe5a",
+        "parameters": 51370496
+      },
+      "weight_sha": "669389c5a8efece11604f46774d5bbc6a0bc1c55d02633717425bab9c4b7b74e",
+      "updates": 357,
+      "exposures": 5541,
+      "tokens": 802365,
+      "padded": 1090368,
+      "active_s": 10.938982346560806,
+      "wall_s": 15.68783865775913,
+      "precision": "BF16 autocast / FP32 weights",
+      "peak_allocated": 3158721024
+    }
+  ],
+  "requests": 1800
+}

@@ -1,0 +1,164 @@
+{
+  "full_pipeline": {
+    "n": 48,
+    "same_x0": 48,
+    "matcher_same": 48,
+    "B0_wall": {
+      "n": 48,
+      "mean": 2.9055792231229134,
+      "median": 1.685626834165305,
+      "p95": 9.685116241080685,
+      "maximum": 13.234728396870196,
+      "sum": 139.46780270989984
+    },
+    "B2_wall": {
+      "n": 48,
+      "mean": 1.5463977884792257,
+      "median": 0.9404921564273536,
+      "p95": 5.300127507420257,
+      "maximum": 8.123557673767209,
+      "sum": 74.22709384700283
+    },
+    "B0_cpu": {
+      "n": 48,
+      "mean": 2.904002097104167,
+      "median": 1.685453359500002,
+      "p95": 9.683581510349997,
+      "maximum": 13.234498967000002,
+      "sum": 139.39210066100003
+    },
+    "B2_cpu": {
+      "n": 48,
+      "mean": 1.5444927136666668,
+      "median": 0.9392386469999989,
+      "p95": 5.299310640650001,
+      "maximum": 8.122981961,
+      "sum": 74.135650256
+    },
+    "wall_speedup": {
+      "n": 48,
+      "mean": 2.4029116825394037,
+      "median": 1.2650845474326688,
+      "p95": 8.61831184372809,
+      "maximum": 15.121960018709522,
+      "sum": 115.33976076189137
+    },
+    "ratio_of_sum": 1.878933897066904,
+    "median_speedup_ci95": [
+      1.1319561623231336,
+      1.5368995609012885
+    ],
+    "median_savings_ci95": [
+      0.12183984322473407,
+      0.7035757510457188
+    ],
+    "total_cpu_savings_ci95": [
+      0.31784413270543843,
+      0.6036694152177807
+    ]
+  },
+  "initializer": {
+    "midpoint": {
+      "planned": 48,
+      "observed": 48,
+      "blocked": 0,
+      "changed_start": 48,
+      "native_matches": 47,
+      "reference_matches": 36,
+      "B2_native_start_reference_matches": 35,
+      "converged": 48,
+      "p50_delta_nit": 9.5,
+      "p50_delta_wall_s": 0.001800043974071741,
+      "objective_worse_count": 0
+    },
+    "historical_scale": {
+      "planned": 48,
+      "observed": 24,
+      "blocked": 24,
+      "changed_start": 0,
+      "native_matches": 24,
+      "reference_matches": 18,
+      "B2_native_start_reference_matches": 18,
+      "converged": 24,
+      "p50_delta_nit": 0.0,
+      "p50_delta_wall_s": 1.508975401520729e-05,
+      "objective_worse_count": 0
+    },
+    "fixed_cocycle_exact_scale": {
+      "planned": 48,
+      "observed": 48,
+      "blocked": 0,
+      "changed_start": 5,
+      "native_matches": 48,
+      "reference_matches": 35,
+      "B2_native_start_reference_matches": 35,
+      "converged": 48,
+      "p50_delta_nit": 0.0,
+      "p50_delta_wall_s": -2.114381641149521e-05,
+      "objective_worse_count": 0
+    }
+  },
+  "geometry_components": {
+    "number_of_rows": 288,
+    "rebuild_obj_max_relative": 1.6003633842370376e-14,
+    "unreliable_at_cutoff": []
+  },
+  "tracing_fractions": {
+    "other": 0.006429826675872848,
+    "metric_unpack": 0.08876800691867774,
+    "bond_angle_python_loop_inclusive": 0.4751182092928901,
+    "dense_arc_and_inner_matrix": 0.012457151569224377,
+    "repeated_python_spanning_paths": 0.1599468824599129,
+    "cartesian_transform": 0.0027886556279394553,
+    "numpy_pair_distance_matrix": 0.023941961250021057,
+    "repulsion_python_loop_inclusive": 0.23054930620546152
+  },
+  "microbench": {
+    "native": {
+      "per_call_us": {
+        "n": 12,
+        "mean": 379.93226708333333,
+        "median": 244.9601775,
+        "p95": 1009.0351109999998,
+        "maximum": 1139.535635,
+        "sum": 4559.187205
+      },
+      "tracemalloc_peak_bytes": {
+        "n": 12,
+        "mean": 33778.0,
+        "median": 30244.0,
+        "p95": 75633.59999999996,
+        "maximum": 101400.0,
+        "sum": 405336.0
+      }
+    },
+    "vector": {
+      "per_call_us": {
+        "n": 12,
+        "mean": 31.557602916666667,
+        "median": 30.198542500000002,
+        "p95": 40.434040249999995,
+        "maximum": 43.644855,
+        "sum": 378.691235
+      },
+      "tracemalloc_peak_bytes": {
+        "n": 12,
+        "mean": 9592.0,
+        "median": 8976.0,
+        "p95": 15467.599999999999,
+        "maximum": 16704.0,
+        "sum": 115104.0
+      }
+    },
+    "analytic_FG": {
+      "per_call_us": {
+        "n": 12,
+        "mean": 93.62551041666667,
+        "median": 87.127195,
+        "p95": 122.77929649999999,
+        "maximum": 137.56922,
+        "sum": 1123.506125
+      }
+    }
+  }
+}

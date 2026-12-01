@@ -1,0 +1,40 @@
+{
+  "active_limit_s": 10.818312090821564,
+  "passed": false,
+  "chosen": {
+    "K1": {
+      "train_s": 10.047591916751117,
+      "tokens": 216543,
+      "sha": "111b6c7fc7e6b8bae6662302d3fcbed53890d20cdbe9ea53269ace0bfaebe6c3",
+      "path": "runs/pilot/K1/step_160.pt",
+      "step": 160,
+      "gap_fraction": 0.07124218340163614
+    },
+    "K2": {
+      "train_s": 10.818312090821564,
+      "tokens": 270340,
+      "sha": "a6c2995724e2cffa2a5a58919e1379ac12c6276d5c0d9abf0e88495cbc8d078d",
+      "path": "runs/pilot/K2/step_200.pt",
+      "step": 200,
+      "gap_fraction": 0.0
+    },
+    "K3": {
+      "train_s": 9.75269850390032,
+      "tokens": 243549,
+      "sha": "a6f75cc220990aa04cd77b14bffb7385f869ecb84b9172e36d4a948a6436bbcd",
+      "path": "runs/pilot/K3/step_180.pt",
+      "step": 180,
+      "gap_fraction": 0.09850091012121283
+    },
+    "K4": {
+      "train_s": 9.872851963154972,
+      "tokens": 243549,
+      "sha": "0b26763dc627cf7f1bb07abf488a259db255a272837950164341ede9c327f371",
+      "path": "runs/pilot/K4/step_180.pt",
+      "step": 180,
+      "gap_fraction": 0.08739442158160113
+    }
+  },
+  "tolerance": 0.08,
+  "costs_included": "forward, backward, update, transfer and per-step guard; excludes snapshot storage, validation and teacher"
+}

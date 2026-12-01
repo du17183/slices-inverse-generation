@@ -1,0 +1,484 @@
+{
+  "status": "PASS",
+  "requests": 7488,
+  "timings": [
+    {
+      "model": {
+        "training_seed": 9301,
+        "method": "MLE",
+        "path": "@PROJECT_ROOT@/experiments/P93_pra_k2_synergy_validation/runs/9301/training/MLE/step_2000.pt",
+        "sha256": "f3714a035ae043cdc678cd1d0579df5e3428f235eb08acc64dcdc170bb14d191",
+        "step": 2000
+      },
+      "wall_s": 92.64891628595069,
+      "timings": [
+        {
+          "requests": 208,
+          "seconds": 23.889393338002264,
+          "record_path": "9301_MLE_0000_records.json",
+          "record_sha256": "5e8f27461cc9c0245b4847f3ea906c95e220454716d8038083750be9406f1536",
+          "trace_sha256": "99908148be69b8017bab9801b40a27ff62aa8c407955604846cd653eb4a40569",
+          "trace_path": "9301_MLE_0000_trace.npz",
+          "parity": {
+            "points": 75,
+            "max_abs": 5.7220458984375e-06
+          }
+        },
+        {
+          "requests": 208,
+          "seconds": 23.41653827065602,
+          "record_path": "9301_MLE_0208_records.json",
+          "record_sha256": "96a0685f707ec080f998ac30d9da6ad8a4895dec806ed2e545592635ba23edc9",
+          "trace_sha256": null,
+          "trace_path": null,
+          "parity": null
+        },
+        {
+          "requests": 208,
+          "seconds": 23.150846695061773,
+          "record_path": "9301_MLE_0416_records.json",
+          "record_sha256": "91b9bae5ad5d3ada7f5f376b6fe6f5d811b9698734bf168ec53c1937c4569756",
+          "trace_sha256": null,
+          "trace_path": null,
+          "parity": null
+        },
+        {
+          "requests": 208,
+          "seconds": 20.540121093858033,
+          "record_path": "9301_MLE_0624_records.json",
+          "record_sha256": "82cb1c44cb8c48c24bbfd838dd1048a9529906ad20d534cce288017d25428bf2",
+          "trace_sha256": null,
+          "trace_path": null,
+          "parity": null
+        }
+      ],
+      "requests": 832,
+      "peak_allocated_bytes": 2466501632
+    },
+    {
+      "model": {
+        "training_seed": 9301,
+        "method": "K2",
+        "path": "@PROJECT_ROOT@/experiments/P93_pra_k2_synergy_validation/runs/9301/training/K2/step_2000.pt",
+        "sha256": "93525ac4bc3f22f909c1a7ed14b3e93499d82c7268896c64c194ccdc177b5bfe",
+        "step": 2000
+      },
+      "wall_s": 92.81720773596317,
+      "timings": [
+        {
+          "requests": 208,
+          "seconds": 23.094726053997874,
+          "record_path": "9301_K2_0000_records.json",
+          "record_sha256": "301f28e20634d78b16f1cf697e440a639a6d1eda109b98e980b09aafa6e94370",
+          "trace_sha256": "c833b6ec317f46d8bcfecf2ab14896885e226fda19f624953f7c7cf3b1a5428a",
+          "trace_path": "9301_K2_0000_trace.npz",
+          "parity": {
+            "points": 75,
+            "max_abs": 4.76837158203125e-06
+          }
+        },
+        {
+          "requests": 208,
+          "seconds": 24.713140869047493,
+          "record_path": "9301_K2_0208_records.json",
+          "record_sha256": "cb0ee15300f2273af84fe025459782234bb5dc8c2541e2a34cd75bb20281320c",
+          "trace_sha256": null,
+          "trace_path": null,
+          "parity": null
+        },
+        {
+          "requests": 208,
+          "seconds": 23.638008173089474,
+          "record_path": "9301_K2_0416_records.json",
+          "record_sha256": "ed4baf8e4e768b8fed31b2c9064d5e5359463a21ea948007e64fef22f110ec82",
+          "trace_sha256": null,
+          "trace_path": null,
+          "parity": null
+        },
+        {
+          "requests": 208,
+          "seconds": 20.13419813569635,
+          "record_path": "9301_K2_0624_records.json",
+          "record_sha256": "a19bd4f7b3de0000bb188e5cdc34ca6e951687e48140fec37e3987102e49a77b",
+          "trace_sha256": null,
+          "trace_path": null,
+          "parity": null
+        }
+      ],
+      "requests": 832,
+      "peak_allocated_bytes": 4855246848
+    },
+    {
+      "model": {
+        "training_seed": 9301,
+        "method": "PRA",
+        "path": "@PROJECT_ROOT@/experiments/P93_pra_k2_synergy_validation/runs/9301/training/PRA/step_2000.pt",
+        "sha256": "644721cd2f6084b2e53aed3474131804c552965b371cae4e23008a2b50f8fe08",
+        "step": 2000
+      },
+      "wall_s": 107.97895258199424,
+      "timings": [
+        {
+          "requests": 208,
+          "seconds": 26.845727630890906,
+          "record_path": "9301_PRA_0000_records.json",
+          "record_sha256": "29e44877a5c51e87af5db0e5f3a34080b27542ad6979a4254060587d547ea7e6",
+          "trace_sha256": "9c8d178bea76aca0e776ebbe3dcbf6f10f2e7a36f23596bfd7ed75ad1766b624",
+          "trace_path": "9301_PRA_0000_trace.npz",
+          "parity": {
+            "points": 75,
+            "max_abs": 6.4373016357421875e-06
+          }
+        },
+        {
+          "requests": 208,
+          "seconds": 27.615405172109604,
+          "record_path": "9301_PRA_0208_records.json",
+          "record_sha256": "f351fb3deee62e61062bab2c6093391abb0be888684959104137465d27e575ae",
+          "trace_sha256": null,
+          "trace_path": null,
+          "parity": null
+        },
+        {
+          "requests": 208,
+          "seconds": 27.819393173325807,
+          "record_path": "9301_PRA_0416_records.json",
+          "record_sha256": "110ffbc7970ab4280978c3a22bf085f909f7d0a29260b2f5a7a07332e4cd7ed7",
+          "trace_sha256": null,
+          "trace_path": null,
+          "parity": null
+        },
+        {
+          "requests": 208,
+          "seconds": 23.773255994077772,
+          "record_path": "9301_PRA_0624_records.json",
+          "record_sha256": "acb10d354777bcf6e99c4304903de1aba7d3ebc680dcdb39058231eb996ea430",
+          "trace_sha256": null,
+          "trace_path": null,
+          "parity": null
+        }
+      ],
+      "requests": 832,
+      "peak_allocated_bytes": 2463538688
+    },
+    {
+      "model": {
+        "training_seed": 9302,
+        "method": "MLE",
+        "path": "@PROJECT_ROOT@/experiments/P93_pra_k2_synergy_validation/runs/9302/training/MLE/step_2000.pt",
+        "sha256": "1b95d126190f9a5f8b417def2bcb6c4367aaffbaaef0caf708b0fee2bd4ab5aa",
+        "step": 2000
+      },
+      "wall_s": 90.4521041251719,
+      "timings": [
+        {
+          "requests": 208,
+          "seconds": 23.34974142210558,
+          "record_path": "9302_MLE_0000_records.json",
+          "record_sha256": "53425b17397286bf522b44b162d861e05a049142ce59e8e28a868c0fc61b8fbc",
+          "trace_sha256": "b0ceaf82a50b547dd1e85237ae1f96ba146dd7b8aa4f613b3cc152909d5f4728",
+          "trace_path": "9302_MLE_0000_trace.npz",
+          "parity": {
+            "points": 75,
+            "max_abs": 3.814697265625e-06
+          }
+        },
+        {
+          "requests": 208,
+          "seconds": 23.056311884429306,
+          "record_path": "9302_MLE_0208_records.json",
+          "record_sha256": "86a7338ff75d3c9d5b937bafdab1cc4c58482474a1b057c7993bb11f1f62c9e4",
+          "trace_sha256": null,
+          "trace_path": null,
+          "parity": null
+        },
+        {
+          "requests": 208,
+          "seconds": 22.62053431291133,
+          "record_path": "9302_MLE_0416_records.json",
+          "record_sha256": "d4964822b0290a32648c0e04297b02e2f8cc921712b84b51cf4761c744ea6d52",
+          "trace_sha256": null,
+          "trace_path": null,
+          "parity": null
+        },
+        {
+          "requests": 208,
+          "seconds": 20.248775626998395,
+          "record_path": "9302_MLE_0624_records.json",
+          "record_sha256": "adf947dbdba2b811cd5499584a029f386cbe1b482db87383c3953c86119ce10c",
+          "trace_sha256": null,
+          "trace_path": null,
+          "parity": null
+        }
+      ],
+      "requests": 832,
+      "peak_allocated_bytes": 4857697792
+    },
+    {
+      "model": {
+        "training_seed": 9302,
+        "method": "K2",
+        "path": "@PROJECT_ROOT@/experiments/P93_pra_k2_synergy_validation/runs/9302/training/K2/step_2000.pt",
+        "sha256": "017a68ee57d6dc4cd2d72c123015a2b1d73c0310b2e9a4ad15388084c714f586",
+        "step": 2000
+      },
+      "wall_s": 92.19102918589488,
+      "timings": [
+        {
+          "requests": 208,
+          "seconds": 23.645655366126448,
+          "record_path": "9302_K2_0000_records.json",
+          "record_sha256": "43ba8586ca608b1b7409dc6e86aa98e69686ba77679a013ce5f9fd40f0de0ffc",
+          "trace_sha256": "f016063db31bbbd214d98e8c32a9021591bb36bfc61ef5a2a9bbf1f02f6e8504",
+          "trace_path": "9302_K2_0000_trace.npz",
+          "parity": {
+            "points": 75,
+            "max_abs": 5.7220458984375e-06
+          }
+        },
+        {
+          "requests": 208,
+          "seconds": 25.7595381741412,
+          "record_path": "9302_K2_0208_records.json",
+          "record_sha256": "c4f77e228754ca5a2f5e535e6cefd0e9672d17b412ee768214097b7ab975a230",
+          "trace_sha256": null,
+          "trace_path": null,
+          "parity": null
+        },
+        {
+          "requests": 208,
+          "seconds": 22.092141172848642,
+          "record_path": "9302_K2_0416_records.json",
+          "record_sha256": "8f61f9aa688001b821ab539427c530b76b53ba292228f58f84d460104906c6d2",
+          "trace_sha256": null,
+          "trace_path": null,
+          "parity": null
+        },
+        {
+          "requests": 208,
+          "seconds": 19.41186094423756,
+          "record_path": "9302_K2_0624_records.json",
+          "record_sha256": "2bcb6dadd80dd0b32a00df6b18d2d87c163b236863a40bb2328bda1e84eb41a4",
+          "trace_sha256": null,
+          "trace_path": null,
+          "parity": null
+        }
+      ],
+      "requests": 832,
+      "peak_allocated_bytes": 6152811008
+    },
+    {
+      "model": {
+        "training_seed": 9302,
+        "method": "PRA",
+        "path": "@PROJECT_ROOT@/experiments/P93_pra_k2_synergy_validation/runs/9302/training/PRA/step_2000.pt",
+        "sha256": "e3d98973039385f4266b2753bb0092b9fe2fc6b85441323f58105488bbbab204",
+        "step": 2000
+      },
+      "wall_s": 107.55407943483442,
+      "timings": [
+        {
+          "requests": 208,
+          "seconds": 26.94634846318513,
+          "record_path": "9302_PRA_0000_records.json",
+          "record_sha256": "0f94ace491e0c003b3423edc3f16c61aa9c497be8b6744c46356cea0306e6447",
+          "trace_sha256": "338d2758efc3e519b6c0d3e0464b9a22ea8675751c38962de42e314f0d9ddaeb",
+          "trace_path": "9302_PRA_0000_trace.npz",
+          "parity": {
+            "points": 75,
+            "max_abs": 4.76837158203125e-06
+          }
+        },
+        {
+          "requests": 208,
+          "seconds": 28.006990374997258,
+          "record_path": "9302_PRA_0208_records.json",
+          "record_sha256": "2618f1957af4772b50a5c6b47d2e5db82b0385372f3aaa0a05f0968d80670bd8",
+          "trace_sha256": null,
+          "trace_path": null,
+          "parity": null
+        },
+        {
+          "requests": 208,
+          "seconds": 26.66055908612907,
+          "record_path": "9302_PRA_0416_records.json",
+          "record_sha256": "c1ed06241236187f8980d27c0b2f222d4a4246b89f6a282d6a05c52ee155eac2",
+          "trace_sha256": null,
+          "trace_path": null,
+          "parity": null
+        },
+        {
+          "requests": 208,
+          "seconds": 24.237214371096343,
+          "record_path": "9302_PRA_0624_records.json",
+          "record_sha256": "ae389d740c4ac81c3937edde661d0dce94fbb5564745b6126a71fc8d972116b4",
+          "trace_sha256": null,
+          "trace_path": null,
+          "parity": null
+        }
+      ],
+      "requests": 832,
+      "peak_allocated_bytes": 4313088512
+    },
+    {
+      "model": {
+        "training_seed": 9303,
+        "method": "MLE",
+        "path": "@PROJECT_ROOT@/experiments/P93_pra_k2_synergy_validation/runs/9303/training/MLE/step_2000.pt",
+        "sha256": "3cadb0e96d8c769139e777bc3e955784bce8b60dfb31bcf50eaa6ccbe33d877c",
+        "step": 2000
+      },
+      "wall_s": 92.44297685427591,
+      "timings": [
+        {
+          "requests": 208,
+          "seconds": 23.567743085324764,
+          "record_path": "9303_MLE_0000_records.json",
+          "record_sha256": "63d7ca8d3b00de2df7a9d3c567d18a165fded8ce0df4268ec3f7ce5aba91f4d1",
+          "trace_sha256": "ad594cd03299a50bd4cff04de9cd4c7d5745b99d867779ab02af56f4bc000814",
+          "trace_path": "9303_MLE_0000_trace.npz",
+          "parity": {
+            "points": 75,
+            "max_abs": 5.7220458984375e-06
+          }
+        },
+        {
+          "requests": 208,
+          "seconds": 24.366371996235102,
+          "record_path": "9303_MLE_0208_records.json",
+          "record_sha256": "bff8ddb7dd3a1204b0cfa830d6e8ddd2c59d06693a6575ebe6ff33aed4d37c32",
+          "trace_sha256": null,
+          "trace_path": null,
+          "parity": null
+        },
+        {
+          "requests": 208,
+          "seconds": 24.108246107120067,
+          "record_path": "9303_MLE_0416_records.json",
+          "record_sha256": "f1973db29e7880b5bf73f9dbe46c5caf9a586f63629894aebfaad79f585df32e",
+          "trace_sha256": null,
+          "trace_path": null,
+          "parity": null
+        },
+        {
+          "requests": 208,
+          "seconds": 19.250656904187053,
+          "record_path": "9303_MLE_0624_records.json",
+          "record_sha256": "77a2d5440bedb02836851d97286bfbdc2f455609142c22693ed50998ba7557b8",
+          "trace_sha256": null,
+          "trace_path": null,
+          "parity": null
+        }
+      ],
+      "requests": 832,
+      "peak_allocated_bytes": 6162316288
+    },
+    {
+      "model": {
+        "training_seed": 9303,
+        "method": "K2",
+        "path": "@PROJECT_ROOT@/experiments/P93_pra_k2_synergy_validation/runs/9303/training/K2/step_2000.pt",
+        "sha256": "3d552157e29cdc3c3c069524de86df9fabf7da7bb71aece7a8735db23dbc8df5",
+        "step": 2000
+      },
+      "wall_s": 95.66776637500152,
+      "timings": [
+        {
+          "requests": 208,
+          "seconds": 24.740289057139307,
+          "record_path": "9303_K2_0000_records.json",
+          "record_sha256": "9cd1c22701843ed26db0486b96fbabbb926885a01da3fec93f2b549d9a38f3a8",
+          "trace_sha256": "236a9c487c0a42f0b7dae480ab7992318628d803f41f376f809f6338fadcab00",
+          "trace_path": "9303_K2_0000_trace.npz",
+          "parity": {
+            "points": 75,
+            "max_abs": 3.814697265625e-06
+          }
+        },
+        {
+          "requests": 208,
+          "seconds": 25.005832329858094,
+          "record_path": "9303_K2_0208_records.json",
+          "record_sha256": "a1de6b10a9ea79886ec84e4b81eadc0acaa704b4d26cf6574e16ae020abed18f",
+          "trace_sha256": null,
+          "trace_path": null,
+          "parity": null
+        },
+        {
+          "requests": 208,
+          "seconds": 23.69544476410374,
+          "record_path": "9303_K2_0416_records.json",
+          "record_sha256": "4652d0c8c01e138352cb80ff424fd80988193b5c7b12f118c8525654bea9bab4",
+          "trace_sha256": null,
+          "trace_path": null,
+          "parity": null
+        },
+        {
+          "requests": 208,
+          "seconds": 20.94643938029185,
+          "record_path": "9303_K2_0624_records.json",
+          "record_sha256": "992dd8d0eef2154bab676df823aef98f408931da55742ee5c4ecc1d2c0a49287",
+          "trace_sha256": null,
+          "trace_path": null,
+          "parity": null
+        }
+      ],
+      "requests": 832,
+      "peak_allocated_bytes": 3764678656
+    },
+    {
+      "model": {
+        "training_seed": 9303,
+        "method": "PRA",
+        "path": "@PROJECT_ROOT@/experiments/P93_pra_k2_synergy_validation/runs/9303/training/PRA/step_2000.pt",
+        "sha256": "776147ef8274ec4ff9652ef1e48fca888326cda339026739f1b5322866100389",
+        "step": 2000
+      },
+      "wall_s": 111.24532157788053,
+      "timings": [
+        {
+          "requests": 208,
+          "seconds": 27.81973941018805,
+          "record_path": "9303_PRA_0000_records.json",
+          "record_sha256": "7962cf32b138ac418096b94d8102be07b8eaadc1f32b0469725d348935acd69d",
+          "trace_sha256": "0146b7485a1cccaebf5fc8ded69e485e6e915725effd7881b6a4a96bd9f96e35",
+          "trace_path": "9303_PRA_0000_trace.npz",
+          "parity": {
+            "points": 75,
+            "max_abs": 6.4373016357421875e-06
+          }
+        },
+        {
+          "requests": 208,
+          "seconds": 27.818685005884618,
+          "record_path": "9303_PRA_0208_records.json",
+          "record_sha256": "e606c98f2120bf27e492baa397503ac3208860a2e91fc68496f2bf8762833fa2",
+          "trace_sha256": null,
+          "trace_path": null,
+          "parity": null
+        },
+        {
+          "requests": 208,
+          "seconds": 27.717971863225102,
+          "record_path": "9303_PRA_0416_records.json",
+          "record_sha256": "3e7cc799cce12c3811c13a9f8e8329a5dce71c054b62e1518c2dc5d34fddbccb",
+          "trace_sha256": null,
+          "trace_path": null,
+          "parity": null
+        },
+        {
+          "requests": 208,
+          "seconds": 26.215192918200046,
+          "record_path": "9303_PRA_0624_records.json",
+          "record_sha256": "f636f37a2203fea7bd83f6879d53f9b3ce966afb049937e3af5c5fe60dd3ec8c",
+          "trace_sha256": null,
+          "trace_path": null,
+          "parity": null
+        }
+      ],
+      "requests": 832,
+      "peak_allocated_bytes": 6154280960
+    }
+  ],
+  "generated_sha256": "80a6e51fc611f2a1851ff3352c9024129b5ce68122d234c8afe9432a074df50d"
+}

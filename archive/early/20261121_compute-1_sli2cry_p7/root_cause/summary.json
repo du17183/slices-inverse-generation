@@ -1,0 +1,3100 @@
+{
+  "context_sha256": "3b390743486610c7fe1580894b708541795617effa7a96a7a97013040a57e101",
+  "x0_sha256": "a2edabd8b6783825851a3c9c3e859c6ef9e9731880e80dc8bfbe47a528aa0e99",
+  "all_repetitions_agree": true,
+  "p6_x_max_abs_difference": {
+    "A0": 0.0,
+    "A1": 0.0
+  },
+  "p6_objective_diff": {
+    "A0": 0.0,
+    "A1": 0.0
+  },
+  "rows": {
+    "A0": [
+      {
+        "variant": "A0",
+        "solver_x": [
+          11.601617911290155,
+          11.601617911290177,
+          11.60161791129016,
+          0.45,
+          0.45,
+          -0.45,
+          -0.4079198902517881,
+          0.45,
+          -0.45,
+          0.45,
+          0.45,
+          0.42429198155066505,
+          0.45,
+          -0.40796557243629644,
+          -0.45
+        ],
+        "initial_native": {
+          "value": 40.88768434906673,
+          "analytical_gradient_norm": 7.1348154448818875,
+          "analytic_projected_gradient": 0.45,
+          "bond_length_rms_A": 0.35184163619792336,
+          "angle_inner_product_rms_A2": 1.2356222584015077,
+          "weighted_angle_inner_product_rms_A2": 0.44220789072328953,
+          "angle_rms_degrees": 36.96845502136472,
+          "minimum_periodic_A": 1.7030573912298252,
+          "inter_site_min_A": 1.7030573912298252,
+          "minimum_pair": [
+            1,
+            2
+          ],
+          "minimum_pair_species": [
+            "Pd",
+            "F"
+          ],
+          "volume_A3": 39.5164422680941,
+          "minimum_metric_eigen_A2": 11.601617911290154,
+          "fixed_periodic_linear_residual": 3.6082248300317597e-16,
+          "active_uncovered": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "uncovered_cutoff_margin_A": [
+            -7.384618070184233,
+            -1.654013139823038,
+            -1.6540131398230375,
+            -1.654013139823038
+          ],
+          "uncovered_clamp_margin_A": [
+            2.949781919815767,
+            2.408486850176962,
+            2.4084868501769625,
+            2.408486850176962
+          ]
+        },
+        "initial_solver_f": 40.88768434906673,
+        "final_native": {
+          "value": 30.552496761042686,
+          "analytical_gradient_norm": 6.535038911714446,
+          "analytic_projected_gradient": 2.4715822475873672e-06,
+          "bond_length_rms_A": 0.2724561975827876,
+          "angle_inner_product_rms_A2": 1.7004200831947485,
+          "weighted_angle_inner_product_rms_A2": 0.5202458791351401,
+          "angle_rms_degrees": 25.549992757916815,
+          "minimum_periodic_A": 1.7131461362249716,
+          "inter_site_min_A": 1.7131461362249716,
+          "minimum_pair": [
+            3,
+            4
+          ],
+          "minimum_pair_species": [
+            "F",
+            "F"
+          ],
+          "volume_A3": 39.5164422680941,
+          "minimum_metric_eigen_A2": 11.601617911290154,
+          "fixed_periodic_linear_residual": 6.661338147750939e-16,
+          "active_uncovered": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "uncovered_cutoff_margin_A": [
+            -6.8371285106630975,
+            -1.5619629224976666,
+            -0.9652318746932664,
+            -1.5619402090308596
+          ],
+          "uncovered_clamp_margin_A": [
+            3.497271479336903,
+            2.5005370675023335,
+            3.0972681153067336,
+            2.5005597809691404
+          ]
+        },
+        "raw_solver_reported_f": 30.552496761042686,
+        "warnflag": 0,
+        "task": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+        "nit": 43,
+        "scipy_funcalls": 976,
+        "scipy_grad_calls": 61,
+        "actual_objective_calls": 976,
+        "probing_wall_s": 0.1962968590669334,
+        "FG_points": 61,
+        "FG_active_set_diff_from_initial": 0,
+        "initial_to_trial_cutoff_segments": 0,
+        "accepted_cutoff_crossings": 0,
+        "initial_gradient": [
+          1.548688871125322,
+          1.548690292210676,
+          1.5486895816679989,
+          -2.1070185596272495,
+          -2.074407490226804,
+          -2.074406779684068,
+          -0.568390134958463,
+          -2.2192253368302772,
+          -2.2192246262875415,
+          -2.2409665234590648,
+          -2.2192253368302772,
+          -0.5466468167014682,
+          -2.2409665234590648,
+          -0.546647527244204,
+          -2.2192239157448057
+        ],
+        "trajectory_sha256": "5e7d1d555eee04c088888cbfa6490c2e2fe95cffb87df3bf84f056e884a9a2d5",
+        "status_identity": "626fa1645db986599251475a6352ccc94ea6b48b977888cdedf0290af53884ba"
+      },
+      {
+        "variant": "A0",
+        "solver_x": [
+          11.601617911290155,
+          11.601617911290177,
+          11.60161791129016,
+          0.45,
+          0.45,
+          -0.45,
+          -0.4079198902517881,
+          0.45,
+          -0.45,
+          0.45,
+          0.45,
+          0.42429198155066505,
+          0.45,
+          -0.40796557243629644,
+          -0.45
+        ],
+        "initial_native": {
+          "value": 40.88768434906673,
+          "analytical_gradient_norm": 7.1348154448818875,
+          "analytic_projected_gradient": 0.45,
+          "bond_length_rms_A": 0.35184163619792336,
+          "angle_inner_product_rms_A2": 1.2356222584015077,
+          "weighted_angle_inner_product_rms_A2": 0.44220789072328953,
+          "angle_rms_degrees": 36.96845502136472,
+          "minimum_periodic_A": 1.7030573912298252,
+          "inter_site_min_A": 1.7030573912298252,
+          "minimum_pair": [
+            1,
+            2
+          ],
+          "minimum_pair_species": [
+            "Pd",
+            "F"
+          ],
+          "volume_A3": 39.5164422680941,
+          "minimum_metric_eigen_A2": 11.601617911290154,
+          "fixed_periodic_linear_residual": 3.6082248300317597e-16,
+          "active_uncovered": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "uncovered_cutoff_margin_A": [
+            -7.384618070184233,
+            -1.654013139823038,
+            -1.6540131398230375,
+            -1.654013139823038
+          ],
+          "uncovered_clamp_margin_A": [
+            2.949781919815767,
+            2.408486850176962,
+            2.4084868501769625,
+            2.408486850176962
+          ]
+        },
+        "initial_solver_f": 40.88768434906673,
+        "final_native": {
+          "value": 30.552496761042686,
+          "analytical_gradient_norm": 6.535038911714446,
+          "analytic_projected_gradient": 2.4715822475873672e-06,
+          "bond_length_rms_A": 0.2724561975827876,
+          "angle_inner_product_rms_A2": 1.7004200831947485,
+          "weighted_angle_inner_product_rms_A2": 0.5202458791351401,
+          "angle_rms_degrees": 25.549992757916815,
+          "minimum_periodic_A": 1.7131461362249716,
+          "inter_site_min_A": 1.7131461362249716,
+          "minimum_pair": [
+            3,
+            4
+          ],
+          "minimum_pair_species": [
+            "F",
+            "F"
+          ],
+          "volume_A3": 39.5164422680941,
+          "minimum_metric_eigen_A2": 11.601617911290154,
+          "fixed_periodic_linear_residual": 6.661338147750939e-16,
+          "active_uncovered": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "uncovered_cutoff_margin_A": [
+            -6.8371285106630975,
+            -1.5619629224976666,
+            -0.9652318746932664,
+            -1.5619402090308596
+          ],
+          "uncovered_clamp_margin_A": [
+            3.497271479336903,
+            2.5005370675023335,
+            3.0972681153067336,
+            2.5005597809691404
+          ]
+        },
+        "raw_solver_reported_f": 30.552496761042686,
+        "warnflag": 0,
+        "task": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+        "nit": 43,
+        "scipy_funcalls": 976,
+        "scipy_grad_calls": 61,
+        "actual_objective_calls": 976,
+        "probing_wall_s": 0.19098647730425,
+        "FG_points": 61,
+        "FG_active_set_diff_from_initial": 0,
+        "initial_to_trial_cutoff_segments": 0,
+        "accepted_cutoff_crossings": 0,
+        "initial_gradient": [
+          1.548688871125322,
+          1.548690292210676,
+          1.5486895816679989,
+          -2.1070185596272495,
+          -2.074407490226804,
+          -2.074406779684068,
+          -0.568390134958463,
+          -2.2192253368302772,
+          -2.2192246262875415,
+          -2.2409665234590648,
+          -2.2192253368302772,
+          -0.5466468167014682,
+          -2.2409665234590648,
+          -0.546647527244204,
+          -2.2192239157448057
+        ],
+        "trajectory_sha256": "5e7d1d555eee04c088888cbfa6490c2e2fe95cffb87df3bf84f056e884a9a2d5",
+        "status_identity": "626fa1645db986599251475a6352ccc94ea6b48b977888cdedf0290af53884ba"
+      },
+      {
+        "variant": "A0",
+        "solver_x": [
+          11.601617911290155,
+          11.601617911290177,
+          11.60161791129016,
+          0.45,
+          0.45,
+          -0.45,
+          -0.4079198902517881,
+          0.45,
+          -0.45,
+          0.45,
+          0.45,
+          0.42429198155066505,
+          0.45,
+          -0.40796557243629644,
+          -0.45
+        ],
+        "initial_native": {
+          "value": 40.88768434906673,
+          "analytical_gradient_norm": 7.1348154448818875,
+          "analytic_projected_gradient": 0.45,
+          "bond_length_rms_A": 0.35184163619792336,
+          "angle_inner_product_rms_A2": 1.2356222584015077,
+          "weighted_angle_inner_product_rms_A2": 0.44220789072328953,
+          "angle_rms_degrees": 36.96845502136472,
+          "minimum_periodic_A": 1.7030573912298252,
+          "inter_site_min_A": 1.7030573912298252,
+          "minimum_pair": [
+            1,
+            2
+          ],
+          "minimum_pair_species": [
+            "Pd",
+            "F"
+          ],
+          "volume_A3": 39.5164422680941,
+          "minimum_metric_eigen_A2": 11.601617911290154,
+          "fixed_periodic_linear_residual": 3.6082248300317597e-16,
+          "active_uncovered": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "uncovered_cutoff_margin_A": [
+            -7.384618070184233,
+            -1.654013139823038,
+            -1.6540131398230375,
+            -1.654013139823038
+          ],
+          "uncovered_clamp_margin_A": [
+            2.949781919815767,
+            2.408486850176962,
+            2.4084868501769625,
+            2.408486850176962
+          ]
+        },
+        "initial_solver_f": 40.88768434906673,
+        "final_native": {
+          "value": 30.552496761042686,
+          "analytical_gradient_norm": 6.535038911714446,
+          "analytic_projected_gradient": 2.4715822475873672e-06,
+          "bond_length_rms_A": 0.2724561975827876,
+          "angle_inner_product_rms_A2": 1.7004200831947485,
+          "weighted_angle_inner_product_rms_A2": 0.5202458791351401,
+          "angle_rms_degrees": 25.549992757916815,
+          "minimum_periodic_A": 1.7131461362249716,
+          "inter_site_min_A": 1.7131461362249716,
+          "minimum_pair": [
+            3,
+            4
+          ],
+          "minimum_pair_species": [
+            "F",
+            "F"
+          ],
+          "volume_A3": 39.5164422680941,
+          "minimum_metric_eigen_A2": 11.601617911290154,
+          "fixed_periodic_linear_residual": 6.661338147750939e-16,
+          "active_uncovered": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "uncovered_cutoff_margin_A": [
+            -6.8371285106630975,
+            -1.5619629224976666,
+            -0.9652318746932664,
+            -1.5619402090308596
+          ],
+          "uncovered_clamp_margin_A": [
+            3.497271479336903,
+            2.5005370675023335,
+            3.0972681153067336,
+            2.5005597809691404
+          ]
+        },
+        "raw_solver_reported_f": 30.552496761042686,
+        "warnflag": 0,
+        "task": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+        "nit": 43,
+        "scipy_funcalls": 976,
+        "scipy_grad_calls": 61,
+        "actual_objective_calls": 976,
+        "probing_wall_s": 0.195713363122195,
+        "FG_points": 61,
+        "FG_active_set_diff_from_initial": 0,
+        "initial_to_trial_cutoff_segments": 0,
+        "accepted_cutoff_crossings": 0,
+        "initial_gradient": [
+          1.548688871125322,
+          1.548690292210676,
+          1.5486895816679989,
+          -2.1070185596272495,
+          -2.074407490226804,
+          -2.074406779684068,
+          -0.568390134958463,
+          -2.2192253368302772,
+          -2.2192246262875415,
+          -2.2409665234590648,
+          -2.2192253368302772,
+          -0.5466468167014682,
+          -2.2409665234590648,
+          -0.546647527244204,
+          -2.2192239157448057
+        ],
+        "trajectory_sha256": "5e7d1d555eee04c088888cbfa6490c2e2fe95cffb87df3bf84f056e884a9a2d5",
+        "status_identity": "626fa1645db986599251475a6352ccc94ea6b48b977888cdedf0290af53884ba"
+      },
+      {
+        "variant": "A0",
+        "solver_x": [
+          11.601617911290155,
+          11.601617911290177,
+          11.60161791129016,
+          0.45,
+          0.45,
+          -0.45,
+          -0.4079198902517881,
+          0.45,
+          -0.45,
+          0.45,
+          0.45,
+          0.42429198155066505,
+          0.45,
+          -0.40796557243629644,
+          -0.45
+        ],
+        "initial_native": {
+          "value": 40.88768434906673,
+          "analytical_gradient_norm": 7.1348154448818875,
+          "analytic_projected_gradient": 0.45,
+          "bond_length_rms_A": 0.35184163619792336,
+          "angle_inner_product_rms_A2": 1.2356222584015077,
+          "weighted_angle_inner_product_rms_A2": 0.44220789072328953,
+          "angle_rms_degrees": 36.96845502136472,
+          "minimum_periodic_A": 1.7030573912298252,
+          "inter_site_min_A": 1.7030573912298252,
+          "minimum_pair": [
+            1,
+            2
+          ],
+          "minimum_pair_species": [
+            "Pd",
+            "F"
+          ],
+          "volume_A3": 39.5164422680941,
+          "minimum_metric_eigen_A2": 11.601617911290154,
+          "fixed_periodic_linear_residual": 3.6082248300317597e-16,
+          "active_uncovered": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "uncovered_cutoff_margin_A": [
+            -7.384618070184233,
+            -1.654013139823038,
+            -1.6540131398230375,
+            -1.654013139823038
+          ],
+          "uncovered_clamp_margin_A": [
+            2.949781919815767,
+            2.408486850176962,
+            2.4084868501769625,
+            2.408486850176962
+          ]
+        },
+        "initial_solver_f": 40.88768434906673,
+        "final_native": {
+          "value": 30.552496761042686,
+          "analytical_gradient_norm": 6.535038911714446,
+          "analytic_projected_gradient": 2.4715822475873672e-06,
+          "bond_length_rms_A": 0.2724561975827876,
+          "angle_inner_product_rms_A2": 1.7004200831947485,
+          "weighted_angle_inner_product_rms_A2": 0.5202458791351401,
+          "angle_rms_degrees": 25.549992757916815,
+          "minimum_periodic_A": 1.7131461362249716,
+          "inter_site_min_A": 1.7131461362249716,
+          "minimum_pair": [
+            3,
+            4
+          ],
+          "minimum_pair_species": [
+            "F",
+            "F"
+          ],
+          "volume_A3": 39.5164422680941,
+          "minimum_metric_eigen_A2": 11.601617911290154,
+          "fixed_periodic_linear_residual": 6.661338147750939e-16,
+          "active_uncovered": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "uncovered_cutoff_margin_A": [
+            -6.8371285106630975,
+            -1.5619629224976666,
+            -0.9652318746932664,
+            -1.5619402090308596
+          ],
+          "uncovered_clamp_margin_A": [
+            3.497271479336903,
+            2.5005370675023335,
+            3.0972681153067336,
+            2.5005597809691404
+          ]
+        },
+        "raw_solver_reported_f": 30.552496761042686,
+        "warnflag": 0,
+        "task": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+        "nit": 43,
+        "scipy_funcalls": 976,
+        "scipy_grad_calls": 61,
+        "actual_objective_calls": 976,
+        "probing_wall_s": 0.19145026709884405,
+        "FG_points": 61,
+        "FG_active_set_diff_from_initial": 0,
+        "initial_to_trial_cutoff_segments": 0,
+        "accepted_cutoff_crossings": 0,
+        "initial_gradient": [
+          1.548688871125322,
+          1.548690292210676,
+          1.5486895816679989,
+          -2.1070185596272495,
+          -2.074407490226804,
+          -2.074406779684068,
+          -0.568390134958463,
+          -2.2192253368302772,
+          -2.2192246262875415,
+          -2.2409665234590648,
+          -2.2192253368302772,
+          -0.5466468167014682,
+          -2.2409665234590648,
+          -0.546647527244204,
+          -2.2192239157448057
+        ],
+        "trajectory_sha256": "5e7d1d555eee04c088888cbfa6490c2e2fe95cffb87df3bf84f056e884a9a2d5",
+        "status_identity": "626fa1645db986599251475a6352ccc94ea6b48b977888cdedf0290af53884ba"
+      },
+      {
+        "variant": "A0",
+        "solver_x": [
+          11.601617911290155,
+          11.601617911290177,
+          11.60161791129016,
+          0.45,
+          0.45,
+          -0.45,
+          -0.4079198902517881,
+          0.45,
+          -0.45,
+          0.45,
+          0.45,
+          0.42429198155066505,
+          0.45,
+          -0.40796557243629644,
+          -0.45
+        ],
+        "initial_native": {
+          "value": 40.88768434906673,
+          "analytical_gradient_norm": 7.1348154448818875,
+          "analytic_projected_gradient": 0.45,
+          "bond_length_rms_A": 0.35184163619792336,
+          "angle_inner_product_rms_A2": 1.2356222584015077,
+          "weighted_angle_inner_product_rms_A2": 0.44220789072328953,
+          "angle_rms_degrees": 36.96845502136472,
+          "minimum_periodic_A": 1.7030573912298252,
+          "inter_site_min_A": 1.7030573912298252,
+          "minimum_pair": [
+            1,
+            2
+          ],
+          "minimum_pair_species": [
+            "Pd",
+            "F"
+          ],
+          "volume_A3": 39.5164422680941,
+          "minimum_metric_eigen_A2": 11.601617911290154,
+          "fixed_periodic_linear_residual": 3.6082248300317597e-16,
+          "active_uncovered": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "uncovered_cutoff_margin_A": [
+            -7.384618070184233,
+            -1.654013139823038,
+            -1.6540131398230375,
+            -1.654013139823038
+          ],
+          "uncovered_clamp_margin_A": [
+            2.949781919815767,
+            2.408486850176962,
+            2.4084868501769625,
+            2.408486850176962
+          ]
+        },
+        "initial_solver_f": 40.88768434906673,
+        "final_native": {
+          "value": 30.552496761042686,
+          "analytical_gradient_norm": 6.535038911714446,
+          "analytic_projected_gradient": 2.4715822475873672e-06,
+          "bond_length_rms_A": 0.2724561975827876,
+          "angle_inner_product_rms_A2": 1.7004200831947485,
+          "weighted_angle_inner_product_rms_A2": 0.5202458791351401,
+          "angle_rms_degrees": 25.549992757916815,
+          "minimum_periodic_A": 1.7131461362249716,
+          "inter_site_min_A": 1.7131461362249716,
+          "minimum_pair": [
+            3,
+            4
+          ],
+          "minimum_pair_species": [
+            "F",
+            "F"
+          ],
+          "volume_A3": 39.5164422680941,
+          "minimum_metric_eigen_A2": 11.601617911290154,
+          "fixed_periodic_linear_residual": 6.661338147750939e-16,
+          "active_uncovered": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "uncovered_cutoff_margin_A": [
+            -6.8371285106630975,
+            -1.5619629224976666,
+            -0.9652318746932664,
+            -1.5619402090308596
+          ],
+          "uncovered_clamp_margin_A": [
+            3.497271479336903,
+            2.5005370675023335,
+            3.0972681153067336,
+            2.5005597809691404
+          ]
+        },
+        "raw_solver_reported_f": 30.552496761042686,
+        "warnflag": 0,
+        "task": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+        "nit": 43,
+        "scipy_funcalls": 976,
+        "scipy_grad_calls": 61,
+        "actual_objective_calls": 976,
+        "probing_wall_s": 0.19069328531622887,
+        "FG_points": 61,
+        "FG_active_set_diff_from_initial": 0,
+        "initial_to_trial_cutoff_segments": 0,
+        "accepted_cutoff_crossings": 0,
+        "initial_gradient": [
+          1.548688871125322,
+          1.548690292210676,
+          1.5486895816679989,
+          -2.1070185596272495,
+          -2.074407490226804,
+          -2.074406779684068,
+          -0.568390134958463,
+          -2.2192253368302772,
+          -2.2192246262875415,
+          -2.2409665234590648,
+          -2.2192253368302772,
+          -0.5466468167014682,
+          -2.2409665234590648,
+          -0.546647527244204,
+          -2.2192239157448057
+        ],
+        "trajectory_sha256": "5e7d1d555eee04c088888cbfa6490c2e2fe95cffb87df3bf84f056e884a9a2d5",
+        "status_identity": "626fa1645db986599251475a6352ccc94ea6b48b977888cdedf0290af53884ba"
+      }
+    ],
+    "A1": [
+      {
+        "variant": "A1",
+        "solver_x": [
+          11.601617911290155,
+          11.601617911290177,
+          11.60161791129016,
+          0.45,
+          -0.24429090817855356,
+          -0.24429090819187593,
+          -0.3139435965726605,
+          -0.25277803967777585,
+          -0.2527780396954726,
+          0.45,
+          -0.25796310531688554,
+          0.20792972983085875,
+          0.45,
+          0.20792972982154168,
+          -0.25796310533214317
+        ],
+        "initial_native": {
+          "value": 40.88768434906673,
+          "analytical_gradient_norm": 7.1348154448818875,
+          "analytic_projected_gradient": 0.45,
+          "bond_length_rms_A": 0.35184163619792336,
+          "angle_inner_product_rms_A2": 1.2356222584015077,
+          "weighted_angle_inner_product_rms_A2": 0.44220789072328953,
+          "angle_rms_degrees": 36.96845502136472,
+          "minimum_periodic_A": 1.7030573912298252,
+          "inter_site_min_A": 1.7030573912298252,
+          "minimum_pair": [
+            1,
+            2
+          ],
+          "minimum_pair_species": [
+            "Pd",
+            "F"
+          ],
+          "volume_A3": 39.5164422680941,
+          "minimum_metric_eigen_A2": 11.601617911290154,
+          "fixed_periodic_linear_residual": 3.6082248300317597e-16,
+          "active_uncovered": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "uncovered_cutoff_margin_A": [
+            -7.384618070184233,
+            -1.654013139823038,
+            -1.6540131398230375,
+            -1.654013139823038
+          ],
+          "uncovered_clamp_margin_A": [
+            2.949781919815767,
+            2.408486850176962,
+            2.4084868501769625,
+            2.408486850176962
+          ]
+        },
+        "initial_solver_f": 40.887684349066724,
+        "final_native": {
+          "value": 34.43738979529284,
+          "analytical_gradient_norm": 10.493753416113606,
+          "analytic_projected_gradient": 7.57450231212986e-05,
+          "bond_length_rms_A": 0.30464725252709945,
+          "angle_inner_product_rms_A2": 1.5217873038918934,
+          "weighted_angle_inner_product_rms_A2": 0.5393922942934035,
+          "angle_rms_degrees": 26.177473530184663,
+          "minimum_periodic_A": 1.512001684572087,
+          "inter_site_min_A": 1.512001684572087,
+          "minimum_pair": [
+            1,
+            2
+          ],
+          "minimum_pair_species": [
+            "Pd",
+            "F"
+          ],
+          "volume_A3": 39.5164422680941,
+          "minimum_metric_eigen_A2": 11.601617911290154,
+          "fixed_periodic_linear_residual": 6.661338147750939e-16,
+          "active_uncovered": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "uncovered_cutoff_margin_A": [
+            -6.522722332975857,
+            -1.4849749587162608,
+            -1.4849749587076855,
+            -2.028045397060067
+          ],
+          "uncovered_clamp_margin_A": [
+            3.811677657024144,
+            2.577525031283739,
+            2.5775250312923146,
+            2.034454592939933
+          ]
+        },
+        "raw_solver_reported_f": 34.437389795292816,
+        "warnflag": 0,
+        "task": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+        "nit": 26,
+        "scipy_funcalls": 31,
+        "scipy_grad_calls": 31,
+        "actual_objective_calls": 31,
+        "probing_wall_s": 0.030475218780338764,
+        "FG_points": 31,
+        "FG_active_set_diff_from_initial": 0,
+        "initial_to_trial_cutoff_segments": 0,
+        "accepted_cutoff_crossings": 0,
+        "initial_gradient": [
+          1.5486895130994285,
+          1.5486895130994447,
+          1.5486895130994351,
+          -2.1070180155097464,
+          -2.0744069841043924,
+          -2.074406984104375,
+          -0.5683886192616542,
+          -2.2192255182367897,
+          -2.2192255182367773,
+          -2.2409662058403095,
+          -2.21922551823673,
+          -0.5466479316580859,
+          -2.2409662058403366,
+          -0.5466479316580883,
+          -2.2192255182367373
+        ],
+        "trajectory_sha256": "284d35c475b3f138ad95369af668f5fe85cdfac82c29dc67a9695452ac85d2ea",
+        "status_identity": "25402d062fa2e8ce8c2fc458b2d850edadf4b727b480b2ed31069a21465e2567"
+      },
+      {
+        "variant": "A1",
+        "solver_x": [
+          11.601617911290155,
+          11.601617911290177,
+          11.60161791129016,
+          0.45,
+          -0.24429090817855356,
+          -0.24429090819187593,
+          -0.3139435965726605,
+          -0.25277803967777585,
+          -0.2527780396954726,
+          0.45,
+          -0.25796310531688554,
+          0.20792972983085875,
+          0.45,
+          0.20792972982154168,
+          -0.25796310533214317
+        ],
+        "initial_native": {
+          "value": 40.88768434906673,
+          "analytical_gradient_norm": 7.1348154448818875,
+          "analytic_projected_gradient": 0.45,
+          "bond_length_rms_A": 0.35184163619792336,
+          "angle_inner_product_rms_A2": 1.2356222584015077,
+          "weighted_angle_inner_product_rms_A2": 0.44220789072328953,
+          "angle_rms_degrees": 36.96845502136472,
+          "minimum_periodic_A": 1.7030573912298252,
+          "inter_site_min_A": 1.7030573912298252,
+          "minimum_pair": [
+            1,
+            2
+          ],
+          "minimum_pair_species": [
+            "Pd",
+            "F"
+          ],
+          "volume_A3": 39.5164422680941,
+          "minimum_metric_eigen_A2": 11.601617911290154,
+          "fixed_periodic_linear_residual": 3.6082248300317597e-16,
+          "active_uncovered": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "uncovered_cutoff_margin_A": [
+            -7.384618070184233,
+            -1.654013139823038,
+            -1.6540131398230375,
+            -1.654013139823038
+          ],
+          "uncovered_clamp_margin_A": [
+            2.949781919815767,
+            2.408486850176962,
+            2.4084868501769625,
+            2.408486850176962
+          ]
+        },
+        "initial_solver_f": 40.887684349066724,
+        "final_native": {
+          "value": 34.43738979529284,
+          "analytical_gradient_norm": 10.493753416113606,
+          "analytic_projected_gradient": 7.57450231212986e-05,
+          "bond_length_rms_A": 0.30464725252709945,
+          "angle_inner_product_rms_A2": 1.5217873038918934,
+          "weighted_angle_inner_product_rms_A2": 0.5393922942934035,
+          "angle_rms_degrees": 26.177473530184663,
+          "minimum_periodic_A": 1.512001684572087,
+          "inter_site_min_A": 1.512001684572087,
+          "minimum_pair": [
+            1,
+            2
+          ],
+          "minimum_pair_species": [
+            "Pd",
+            "F"
+          ],
+          "volume_A3": 39.5164422680941,
+          "minimum_metric_eigen_A2": 11.601617911290154,
+          "fixed_periodic_linear_residual": 6.661338147750939e-16,
+          "active_uncovered": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "uncovered_cutoff_margin_A": [
+            -6.522722332975857,
+            -1.4849749587162608,
+            -1.4849749587076855,
+            -2.028045397060067
+          ],
+          "uncovered_clamp_margin_A": [
+            3.811677657024144,
+            2.577525031283739,
+            2.5775250312923146,
+            2.034454592939933
+          ]
+        },
+        "raw_solver_reported_f": 34.437389795292816,
+        "warnflag": 0,
+        "task": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+        "nit": 26,
+        "scipy_funcalls": 31,
+        "scipy_grad_calls": 31,
+        "actual_objective_calls": 31,
+        "probing_wall_s": 0.030191204976290464,
+        "FG_points": 31,
+        "FG_active_set_diff_from_initial": 0,
+        "initial_to_trial_cutoff_segments": 0,
+        "accepted_cutoff_crossings": 0,
+        "initial_gradient": [
+          1.5486895130994285,
+          1.5486895130994447,
+          1.5486895130994351,
+          -2.1070180155097464,
+          -2.0744069841043924,
+          -2.074406984104375,
+          -0.5683886192616542,
+          -2.2192255182367897,
+          -2.2192255182367773,
+          -2.2409662058403095,
+          -2.21922551823673,
+          -0.5466479316580859,
+          -2.2409662058403366,
+          -0.5466479316580883,
+          -2.2192255182367373
+        ],
+        "trajectory_sha256": "284d35c475b3f138ad95369af668f5fe85cdfac82c29dc67a9695452ac85d2ea",
+        "status_identity": "25402d062fa2e8ce8c2fc458b2d850edadf4b727b480b2ed31069a21465e2567"
+      },
+      {
+        "variant": "A1",
+        "solver_x": [
+          11.601617911290155,
+          11.601617911290177,
+          11.60161791129016,
+          0.45,
+          -0.24429090817855356,
+          -0.24429090819187593,
+          -0.3139435965726605,
+          -0.25277803967777585,
+          -0.2527780396954726,
+          0.45,
+          -0.25796310531688554,
+          0.20792972983085875,
+          0.45,
+          0.20792972982154168,
+          -0.25796310533214317
+        ],
+        "initial_native": {
+          "value": 40.88768434906673,
+          "analytical_gradient_norm": 7.1348154448818875,
+          "analytic_projected_gradient": 0.45,
+          "bond_length_rms_A": 0.35184163619792336,
+          "angle_inner_product_rms_A2": 1.2356222584015077,
+          "weighted_angle_inner_product_rms_A2": 0.44220789072328953,
+          "angle_rms_degrees": 36.96845502136472,
+          "minimum_periodic_A": 1.7030573912298252,
+          "inter_site_min_A": 1.7030573912298252,
+          "minimum_pair": [
+            1,
+            2
+          ],
+          "minimum_pair_species": [
+            "Pd",
+            "F"
+          ],
+          "volume_A3": 39.5164422680941,
+          "minimum_metric_eigen_A2": 11.601617911290154,
+          "fixed_periodic_linear_residual": 3.6082248300317597e-16,
+          "active_uncovered": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "uncovered_cutoff_margin_A": [
+            -7.384618070184233,
+            -1.654013139823038,
+            -1.6540131398230375,
+            -1.654013139823038
+          ],
+          "uncovered_clamp_margin_A": [
+            2.949781919815767,
+            2.408486850176962,
+            2.4084868501769625,
+            2.408486850176962
+          ]
+        },
+        "initial_solver_f": 40.887684349066724,
+        "final_native": {
+          "value": 34.43738979529284,
+          "analytical_gradient_norm": 10.493753416113606,
+          "analytic_projected_gradient": 7.57450231212986e-05,
+          "bond_length_rms_A": 0.30464725252709945,
+          "angle_inner_product_rms_A2": 1.5217873038918934,
+          "weighted_angle_inner_product_rms_A2": 0.5393922942934035,
+          "angle_rms_degrees": 26.177473530184663,
+          "minimum_periodic_A": 1.512001684572087,
+          "inter_site_min_A": 1.512001684572087,
+          "minimum_pair": [
+            1,
+            2
+          ],
+          "minimum_pair_species": [
+            "Pd",
+            "F"
+          ],
+          "volume_A3": 39.5164422680941,
+          "minimum_metric_eigen_A2": 11.601617911290154,
+          "fixed_periodic_linear_residual": 6.661338147750939e-16,
+          "active_uncovered": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "uncovered_cutoff_margin_A": [
+            -6.522722332975857,
+            -1.4849749587162608,
+            -1.4849749587076855,
+            -2.028045397060067
+          ],
+          "uncovered_clamp_margin_A": [
+            3.811677657024144,
+            2.577525031283739,
+            2.5775250312923146,
+            2.034454592939933
+          ]
+        },
+        "raw_solver_reported_f": 34.437389795292816,
+        "warnflag": 0,
+        "task": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+        "nit": 26,
+        "scipy_funcalls": 31,
+        "scipy_grad_calls": 31,
+        "actual_objective_calls": 31,
+        "probing_wall_s": 0.030494800303131342,
+        "FG_points": 31,
+        "FG_active_set_diff_from_initial": 0,
+        "initial_to_trial_cutoff_segments": 0,
+        "accepted_cutoff_crossings": 0,
+        "initial_gradient": [
+          1.5486895130994285,
+          1.5486895130994447,
+          1.5486895130994351,
+          -2.1070180155097464,
+          -2.0744069841043924,
+          -2.074406984104375,
+          -0.5683886192616542,
+          -2.2192255182367897,
+          -2.2192255182367773,
+          -2.2409662058403095,
+          -2.21922551823673,
+          -0.5466479316580859,
+          -2.2409662058403366,
+          -0.5466479316580883,
+          -2.2192255182367373
+        ],
+        "trajectory_sha256": "284d35c475b3f138ad95369af668f5fe85cdfac82c29dc67a9695452ac85d2ea",
+        "status_identity": "25402d062fa2e8ce8c2fc458b2d850edadf4b727b480b2ed31069a21465e2567"
+      },
+      {
+        "variant": "A1",
+        "solver_x": [
+          11.601617911290155,
+          11.601617911290177,
+          11.60161791129016,
+          0.45,
+          -0.24429090817855356,
+          -0.24429090819187593,
+          -0.3139435965726605,
+          -0.25277803967777585,
+          -0.2527780396954726,
+          0.45,
+          -0.25796310531688554,
+          0.20792972983085875,
+          0.45,
+          0.20792972982154168,
+          -0.25796310533214317
+        ],
+        "initial_native": {
+          "value": 40.88768434906673,
+          "analytical_gradient_norm": 7.1348154448818875,
+          "analytic_projected_gradient": 0.45,
+          "bond_length_rms_A": 0.35184163619792336,
+          "angle_inner_product_rms_A2": 1.2356222584015077,
+          "weighted_angle_inner_product_rms_A2": 0.44220789072328953,
+          "angle_rms_degrees": 36.96845502136472,
+          "minimum_periodic_A": 1.7030573912298252,
+          "inter_site_min_A": 1.7030573912298252,
+          "minimum_pair": [
+            1,
+            2
+          ],
+          "minimum_pair_species": [
+            "Pd",
+            "F"
+          ],
+          "volume_A3": 39.5164422680941,
+          "minimum_metric_eigen_A2": 11.601617911290154,
+          "fixed_periodic_linear_residual": 3.6082248300317597e-16,
+          "active_uncovered": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "uncovered_cutoff_margin_A": [
+            -7.384618070184233,
+            -1.654013139823038,
+            -1.6540131398230375,
+            -1.654013139823038
+          ],
+          "uncovered_clamp_margin_A": [
+            2.949781919815767,
+            2.408486850176962,
+            2.4084868501769625,
+            2.408486850176962
+          ]
+        },
+        "initial_solver_f": 40.887684349066724,
+        "final_native": {
+          "value": 34.43738979529284,
+          "analytical_gradient_norm": 10.493753416113606,
+          "analytic_projected_gradient": 7.57450231212986e-05,
+          "bond_length_rms_A": 0.30464725252709945,
+          "angle_inner_product_rms_A2": 1.5217873038918934,
+          "weighted_angle_inner_product_rms_A2": 0.5393922942934035,
+          "angle_rms_degrees": 26.177473530184663,
+          "minimum_periodic_A": 1.512001684572087,
+          "inter_site_min_A": 1.512001684572087,
+          "minimum_pair": [
+            1,
+            2
+          ],
+          "minimum_pair_species": [
+            "Pd",
+            "F"
+          ],
+          "volume_A3": 39.5164422680941,
+          "minimum_metric_eigen_A2": 11.601617911290154,
+          "fixed_periodic_linear_residual": 6.661338147750939e-16,
+          "active_uncovered": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "uncovered_cutoff_margin_A": [
+            -6.522722332975857,
+            -1.4849749587162608,
+            -1.4849749587076855,
+            -2.028045397060067
+          ],
+          "uncovered_clamp_margin_A": [
+            3.811677657024144,
+            2.577525031283739,
+            2.5775250312923146,
+            2.034454592939933
+          ]
+        },
+        "raw_solver_reported_f": 34.437389795292816,
+        "warnflag": 0,
+        "task": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+        "nit": 26,
+        "scipy_funcalls": 31,
+        "scipy_grad_calls": 31,
+        "actual_objective_calls": 31,
+        "probing_wall_s": 0.030314971692860126,
+        "FG_points": 31,
+        "FG_active_set_diff_from_initial": 0,
+        "initial_to_trial_cutoff_segments": 0,
+        "accepted_cutoff_crossings": 0,
+        "initial_gradient": [
+          1.5486895130994285,
+          1.5486895130994447,
+          1.5486895130994351,
+          -2.1070180155097464,
+          -2.0744069841043924,
+          -2.074406984104375,
+          -0.5683886192616542,
+          -2.2192255182367897,
+          -2.2192255182367773,
+          -2.2409662058403095,
+          -2.21922551823673,
+          -0.5466479316580859,
+          -2.2409662058403366,
+          -0.5466479316580883,
+          -2.2192255182367373
+        ],
+        "trajectory_sha256": "284d35c475b3f138ad95369af668f5fe85cdfac82c29dc67a9695452ac85d2ea",
+        "status_identity": "25402d062fa2e8ce8c2fc458b2d850edadf4b727b480b2ed31069a21465e2567"
+      },
+      {
+        "variant": "A1",
+        "solver_x": [
+          11.601617911290155,
+          11.601617911290177,
+          11.60161791129016,
+          0.45,
+          -0.24429090817855356,
+          -0.24429090819187593,
+          -0.3139435965726605,
+          -0.25277803967777585,
+          -0.2527780396954726,
+          0.45,
+          -0.25796310531688554,
+          0.20792972983085875,
+          0.45,
+          0.20792972982154168,
+          -0.25796310533214317
+        ],
+        "initial_native": {
+          "value": 40.88768434906673,
+          "analytical_gradient_norm": 7.1348154448818875,
+          "analytic_projected_gradient": 0.45,
+          "bond_length_rms_A": 0.35184163619792336,
+          "angle_inner_product_rms_A2": 1.2356222584015077,
+          "weighted_angle_inner_product_rms_A2": 0.44220789072328953,
+          "angle_rms_degrees": 36.96845502136472,
+          "minimum_periodic_A": 1.7030573912298252,
+          "inter_site_min_A": 1.7030573912298252,
+          "minimum_pair": [
+            1,
+            2
+          ],
+          "minimum_pair_species": [
+            "Pd",
+            "F"
+          ],
+          "volume_A3": 39.5164422680941,
+          "minimum_metric_eigen_A2": 11.601617911290154,
+          "fixed_periodic_linear_residual": 3.6082248300317597e-16,
+          "active_uncovered": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "uncovered_cutoff_margin_A": [
+            -7.384618070184233,
+            -1.654013139823038,
+            -1.6540131398230375,
+            -1.654013139823038
+          ],
+          "uncovered_clamp_margin_A": [
+            2.949781919815767,
+            2.408486850176962,
+            2.4084868501769625,
+            2.408486850176962
+          ]
+        },
+        "initial_solver_f": 40.887684349066724,
+        "final_native": {
+          "value": 34.43738979529284,
+          "analytical_gradient_norm": 10.493753416113606,
+          "analytic_projected_gradient": 7.57450231212986e-05,
+          "bond_length_rms_A": 0.30464725252709945,
+          "angle_inner_product_rms_A2": 1.5217873038918934,
+          "weighted_angle_inner_product_rms_A2": 0.5393922942934035,
+          "angle_rms_degrees": 26.177473530184663,
+          "minimum_periodic_A": 1.512001684572087,
+          "inter_site_min_A": 1.512001684572087,
+          "minimum_pair": [
+            1,
+            2
+          ],
+          "minimum_pair_species": [
+            "Pd",
+            "F"
+          ],
+          "volume_A3": 39.5164422680941,
+          "minimum_metric_eigen_A2": 11.601617911290154,
+          "fixed_periodic_linear_residual": 6.661338147750939e-16,
+          "active_uncovered": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "uncovered_cutoff_margin_A": [
+            -6.522722332975857,
+            -1.4849749587162608,
+            -1.4849749587076855,
+            -2.028045397060067
+          ],
+          "uncovered_clamp_margin_A": [
+            3.811677657024144,
+            2.577525031283739,
+            2.5775250312923146,
+            2.034454592939933
+          ]
+        },
+        "raw_solver_reported_f": 34.437389795292816,
+        "warnflag": 0,
+        "task": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+        "nit": 26,
+        "scipy_funcalls": 31,
+        "scipy_grad_calls": 31,
+        "actual_objective_calls": 31,
+        "probing_wall_s": 0.030563666950911283,
+        "FG_points": 31,
+        "FG_active_set_diff_from_initial": 0,
+        "initial_to_trial_cutoff_segments": 0,
+        "accepted_cutoff_crossings": 0,
+        "initial_gradient": [
+          1.5486895130994285,
+          1.5486895130994447,
+          1.5486895130994351,
+          -2.1070180155097464,
+          -2.0744069841043924,
+          -2.074406984104375,
+          -0.5683886192616542,
+          -2.2192255182367897,
+          -2.2192255182367773,
+          -2.2409662058403095,
+          -2.21922551823673,
+          -0.5466479316580859,
+          -2.2409662058403366,
+          -0.5466479316580883,
+          -2.2192255182367373
+        ],
+        "trajectory_sha256": "284d35c475b3f138ad95369af668f5fe85cdfac82c29dc67a9695452ac85d2ea",
+        "status_identity": "25402d062fa2e8ce8c2fc458b2d850edadf4b727b480b2ed31069a21465e2567"
+      }
+    ],
+    "A2": [
+      {
+        "variant": "A2",
+        "solver_x": [
+          11.601617911290155,
+          11.601617911290177,
+          11.60161791129016,
+          0.45,
+          -0.2442908715721064,
+          -0.24429094525623432,
+          -0.31394359650465675,
+          -0.2527779906137194,
+          -0.2527780886183657,
+          0.45,
+          -0.25796306290634624,
+          0.20792975574437697,
+          0.45,
+          0.20792970422835352,
+          -0.2579631474353096
+        ],
+        "initial_native": {
+          "value": 40.88768434906673,
+          "analytical_gradient_norm": 7.1348154448818875,
+          "analytic_projected_gradient": 0.45,
+          "bond_length_rms_A": 0.35184163619792336,
+          "angle_inner_product_rms_A2": 1.2356222584015077,
+          "weighted_angle_inner_product_rms_A2": 0.44220789072328953,
+          "angle_rms_degrees": 36.96845502136472,
+          "minimum_periodic_A": 1.7030573912298252,
+          "inter_site_min_A": 1.7030573912298252,
+          "minimum_pair": [
+            1,
+            2
+          ],
+          "minimum_pair_species": [
+            "Pd",
+            "F"
+          ],
+          "volume_A3": 39.5164422680941,
+          "minimum_metric_eigen_A2": 11.601617911290154,
+          "fixed_periodic_linear_residual": 3.6082248300317597e-16,
+          "active_uncovered": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "uncovered_cutoff_margin_A": [
+            -7.384618070184233,
+            -1.654013139823038,
+            -1.6540131398230375,
+            -1.654013139823038
+          ],
+          "uncovered_clamp_margin_A": [
+            2.949781919815767,
+            2.408486850176962,
+            2.4084868501769625,
+            2.408486850176962
+          ]
+        },
+        "initial_solver_f": 40.88768434906673,
+        "final_native": {
+          "value": 34.43738979529278,
+          "analytical_gradient_norm": 10.493753416067275,
+          "analytic_projected_gradient": 7.574299829427034e-05,
+          "bond_length_rms_A": 0.3046472525327375,
+          "angle_inner_product_rms_A2": 1.5217873038410588,
+          "weighted_angle_inner_product_rms_A2": 0.5393922942584903,
+          "angle_rms_degrees": 26.177473530498194,
+          "minimum_periodic_A": 1.5120016844831707,
+          "inter_site_min_A": 1.5120016844831707,
+          "minimum_pair": [
+            1,
+            2
+          ],
+          "minimum_pair_species": [
+            "Pd",
+            "F"
+          ],
+          "volume_A3": 39.5164422680941,
+          "minimum_metric_eigen_A2": 11.601617911290154,
+          "fixed_periodic_linear_residual": 4.440892098500626e-16,
+          "active_uncovered": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "uncovered_cutoff_margin_A": [
+            -6.5227223329767945,
+            -1.4849749825035325,
+            -1.4849749350414103,
+            -2.0280453970652674
+          ],
+          "uncovered_clamp_margin_A": [
+            3.8116776570232065,
+            2.5775250074964675,
+            2.5775250549585897,
+            2.0344545929347326
+          ]
+        },
+        "raw_solver_reported_f": 34.43738979529278,
+        "warnflag": 0,
+        "task": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+        "nit": 26,
+        "scipy_funcalls": 31,
+        "scipy_grad_calls": 31,
+        "actual_objective_calls": 961,
+        "probing_wall_s": 0.15642848564311862,
+        "FG_points": 31,
+        "FG_active_set_diff_from_initial": 0,
+        "initial_to_trial_cutoff_segments": 0,
+        "accepted_cutoff_crossings": 0,
+        "initial_gradient": [
+          1.5486895130657357,
+          1.5486895134740366,
+          1.5486895126574347,
+          -2.1070180148778186,
+          -2.074406983372986,
+          -2.0744069845572235,
+          -0.5683886191339601,
+          -2.219225518018675,
+          -2.219225518018675,
+          -2.2409662037148337,
+          -2.2192255203871505,
+          -0.5466479310693254,
+          -2.2409662025305956,
+          -0.5466479334378013,
+          -2.219225516834437
+        ],
+        "trajectory_sha256": "39497efa02548d49ac020c983740fee4374d84fdde79ff0227a7de98ab2dcb3e",
+        "status_identity": "7fb343ad40065483e9e627875cb2c9f2e502f249d5cdd470051e00e3fb58c29a"
+      },
+      {
+        "variant": "A2",
+        "solver_x": [
+          11.601617911290155,
+          11.601617911290177,
+          11.60161791129016,
+          0.45,
+          -0.2442908715721064,
+          -0.24429094525623432,
+          -0.31394359650465675,
+          -0.2527779906137194,
+          -0.2527780886183657,
+          0.45,
+          -0.25796306290634624,
+          0.20792975574437697,
+          0.45,
+          0.20792970422835352,
+          -0.2579631474353096
+        ],
+        "initial_native": {
+          "value": 40.88768434906673,
+          "analytical_gradient_norm": 7.1348154448818875,
+          "analytic_projected_gradient": 0.45,
+          "bond_length_rms_A": 0.35184163619792336,
+          "angle_inner_product_rms_A2": 1.2356222584015077,
+          "weighted_angle_inner_product_rms_A2": 0.44220789072328953,
+          "angle_rms_degrees": 36.96845502136472,
+          "minimum_periodic_A": 1.7030573912298252,
+          "inter_site_min_A": 1.7030573912298252,
+          "minimum_pair": [
+            1,
+            2
+          ],
+          "minimum_pair_species": [
+            "Pd",
+            "F"
+          ],
+          "volume_A3": 39.5164422680941,
+          "minimum_metric_eigen_A2": 11.601617911290154,
+          "fixed_periodic_linear_residual": 3.6082248300317597e-16,
+          "active_uncovered": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "uncovered_cutoff_margin_A": [
+            -7.384618070184233,
+            -1.654013139823038,
+            -1.6540131398230375,
+            -1.654013139823038
+          ],
+          "uncovered_clamp_margin_A": [
+            2.949781919815767,
+            2.408486850176962,
+            2.4084868501769625,
+            2.408486850176962
+          ]
+        },
+        "initial_solver_f": 40.88768434906673,
+        "final_native": {
+          "value": 34.43738979529278,
+          "analytical_gradient_norm": 10.493753416067275,
+          "analytic_projected_gradient": 7.574299829427034e-05,
+          "bond_length_rms_A": 0.3046472525327375,
+          "angle_inner_product_rms_A2": 1.5217873038410588,
+          "weighted_angle_inner_product_rms_A2": 0.5393922942584903,
+          "angle_rms_degrees": 26.177473530498194,
+          "minimum_periodic_A": 1.5120016844831707,
+          "inter_site_min_A": 1.5120016844831707,
+          "minimum_pair": [
+            1,
+            2
+          ],
+          "minimum_pair_species": [
+            "Pd",
+            "F"
+          ],
+          "volume_A3": 39.5164422680941,
+          "minimum_metric_eigen_A2": 11.601617911290154,
+          "fixed_periodic_linear_residual": 4.440892098500626e-16,
+          "active_uncovered": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "uncovered_cutoff_margin_A": [
+            -6.5227223329767945,
+            -1.4849749825035325,
+            -1.4849749350414103,
+            -2.0280453970652674
+          ],
+          "uncovered_clamp_margin_A": [
+            3.8116776570232065,
+            2.5775250074964675,
+            2.5775250549585897,
+            2.0344545929347326
+          ]
+        },
+        "raw_solver_reported_f": 34.43738979529278,
+        "warnflag": 0,
+        "task": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+        "nit": 26,
+        "scipy_funcalls": 31,
+        "scipy_grad_calls": 31,
+        "actual_objective_calls": 961,
+        "probing_wall_s": 0.15630273707211018,
+        "FG_points": 31,
+        "FG_active_set_diff_from_initial": 0,
+        "initial_to_trial_cutoff_segments": 0,
+        "accepted_cutoff_crossings": 0,
+        "initial_gradient": [
+          1.5486895130657357,
+          1.5486895134740366,
+          1.5486895126574347,
+          -2.1070180148778186,
+          -2.074406983372986,
+          -2.0744069845572235,
+          -0.5683886191339601,
+          -2.219225518018675,
+          -2.219225518018675,
+          -2.2409662037148337,
+          -2.2192255203871505,
+          -0.5466479310693254,
+          -2.2409662025305956,
+          -0.5466479334378013,
+          -2.219225516834437
+        ],
+        "trajectory_sha256": "39497efa02548d49ac020c983740fee4374d84fdde79ff0227a7de98ab2dcb3e",
+        "status_identity": "7fb343ad40065483e9e627875cb2c9f2e502f249d5cdd470051e00e3fb58c29a"
+      },
+      {
+        "variant": "A2",
+        "solver_x": [
+          11.601617911290155,
+          11.601617911290177,
+          11.60161791129016,
+          0.45,
+          -0.2442908715721064,
+          -0.24429094525623432,
+          -0.31394359650465675,
+          -0.2527779906137194,
+          -0.2527780886183657,
+          0.45,
+          -0.25796306290634624,
+          0.20792975574437697,
+          0.45,
+          0.20792970422835352,
+          -0.2579631474353096
+        ],
+        "initial_native": {
+          "value": 40.88768434906673,
+          "analytical_gradient_norm": 7.1348154448818875,
+          "analytic_projected_gradient": 0.45,
+          "bond_length_rms_A": 0.35184163619792336,
+          "angle_inner_product_rms_A2": 1.2356222584015077,
+          "weighted_angle_inner_product_rms_A2": 0.44220789072328953,
+          "angle_rms_degrees": 36.96845502136472,
+          "minimum_periodic_A": 1.7030573912298252,
+          "inter_site_min_A": 1.7030573912298252,
+          "minimum_pair": [
+            1,
+            2
+          ],
+          "minimum_pair_species": [
+            "Pd",
+            "F"
+          ],
+          "volume_A3": 39.5164422680941,
+          "minimum_metric_eigen_A2": 11.601617911290154,
+          "fixed_periodic_linear_residual": 3.6082248300317597e-16,
+          "active_uncovered": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "uncovered_cutoff_margin_A": [
+            -7.384618070184233,
+            -1.654013139823038,
+            -1.6540131398230375,
+            -1.654013139823038
+          ],
+          "uncovered_clamp_margin_A": [
+            2.949781919815767,
+            2.408486850176962,
+            2.4084868501769625,
+            2.408486850176962
+          ]
+        },
+        "initial_solver_f": 40.88768434906673,
+        "final_native": {
+          "value": 34.43738979529278,
+          "analytical_gradient_norm": 10.493753416067275,
+          "analytic_projected_gradient": 7.574299829427034e-05,
+          "bond_length_rms_A": 0.3046472525327375,
+          "angle_inner_product_rms_A2": 1.5217873038410588,
+          "weighted_angle_inner_product_rms_A2": 0.5393922942584903,
+          "angle_rms_degrees": 26.177473530498194,
+          "minimum_periodic_A": 1.5120016844831707,
+          "inter_site_min_A": 1.5120016844831707,
+          "minimum_pair": [
+            1,
+            2
+          ],
+          "minimum_pair_species": [
+            "Pd",
+            "F"
+          ],
+          "volume_A3": 39.5164422680941,
+          "minimum_metric_eigen_A2": 11.601617911290154,
+          "fixed_periodic_linear_residual": 4.440892098500626e-16,
+          "active_uncovered": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "uncovered_cutoff_margin_A": [
+            -6.5227223329767945,
+            -1.4849749825035325,
+            -1.4849749350414103,
+            -2.0280453970652674
+          ],
+          "uncovered_clamp_margin_A": [
+            3.8116776570232065,
+            2.5775250074964675,
+            2.5775250549585897,
+            2.0344545929347326
+          ]
+        },
+        "raw_solver_reported_f": 34.43738979529278,
+        "warnflag": 0,
+        "task": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+        "nit": 26,
+        "scipy_funcalls": 31,
+        "scipy_grad_calls": 31,
+        "actual_objective_calls": 961,
+        "probing_wall_s": 0.15583445597440004,
+        "FG_points": 31,
+        "FG_active_set_diff_from_initial": 0,
+        "initial_to_trial_cutoff_segments": 0,
+        "accepted_cutoff_crossings": 0,
+        "initial_gradient": [
+          1.5486895130657357,
+          1.5486895134740366,
+          1.5486895126574347,
+          -2.1070180148778186,
+          -2.074406983372986,
+          -2.0744069845572235,
+          -0.5683886191339601,
+          -2.219225518018675,
+          -2.219225518018675,
+          -2.2409662037148337,
+          -2.2192255203871505,
+          -0.5466479310693254,
+          -2.2409662025305956,
+          -0.5466479334378013,
+          -2.219225516834437
+        ],
+        "trajectory_sha256": "39497efa02548d49ac020c983740fee4374d84fdde79ff0227a7de98ab2dcb3e",
+        "status_identity": "7fb343ad40065483e9e627875cb2c9f2e502f249d5cdd470051e00e3fb58c29a"
+      },
+      {
+        "variant": "A2",
+        "solver_x": [
+          11.601617911290155,
+          11.601617911290177,
+          11.60161791129016,
+          0.45,
+          -0.2442908715721064,
+          -0.24429094525623432,
+          -0.31394359650465675,
+          -0.2527779906137194,
+          -0.2527780886183657,
+          0.45,
+          -0.25796306290634624,
+          0.20792975574437697,
+          0.45,
+          0.20792970422835352,
+          -0.2579631474353096
+        ],
+        "initial_native": {
+          "value": 40.88768434906673,
+          "analytical_gradient_norm": 7.1348154448818875,
+          "analytic_projected_gradient": 0.45,
+          "bond_length_rms_A": 0.35184163619792336,
+          "angle_inner_product_rms_A2": 1.2356222584015077,
+          "weighted_angle_inner_product_rms_A2": 0.44220789072328953,
+          "angle_rms_degrees": 36.96845502136472,
+          "minimum_periodic_A": 1.7030573912298252,
+          "inter_site_min_A": 1.7030573912298252,
+          "minimum_pair": [
+            1,
+            2
+          ],
+          "minimum_pair_species": [
+            "Pd",
+            "F"
+          ],
+          "volume_A3": 39.5164422680941,
+          "minimum_metric_eigen_A2": 11.601617911290154,
+          "fixed_periodic_linear_residual": 3.6082248300317597e-16,
+          "active_uncovered": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "uncovered_cutoff_margin_A": [
+            -7.384618070184233,
+            -1.654013139823038,
+            -1.6540131398230375,
+            -1.654013139823038
+          ],
+          "uncovered_clamp_margin_A": [
+            2.949781919815767,
+            2.408486850176962,
+            2.4084868501769625,
+            2.408486850176962
+          ]
+        },
+        "initial_solver_f": 40.88768434906673,
+        "final_native": {
+          "value": 34.43738979529278,
+          "analytical_gradient_norm": 10.493753416067275,
+          "analytic_projected_gradient": 7.574299829427034e-05,
+          "bond_length_rms_A": 0.3046472525327375,
+          "angle_inner_product_rms_A2": 1.5217873038410588,
+          "weighted_angle_inner_product_rms_A2": 0.5393922942584903,
+          "angle_rms_degrees": 26.177473530498194,
+          "minimum_periodic_A": 1.5120016844831707,
+          "inter_site_min_A": 1.5120016844831707,
+          "minimum_pair": [
+            1,
+            2
+          ],
+          "minimum_pair_species": [
+            "Pd",
+            "F"
+          ],
+          "volume_A3": 39.5164422680941,
+          "minimum_metric_eigen_A2": 11.601617911290154,
+          "fixed_periodic_linear_residual": 4.440892098500626e-16,
+          "active_uncovered": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "uncovered_cutoff_margin_A": [
+            -6.5227223329767945,
+            -1.4849749825035325,
+            -1.4849749350414103,
+            -2.0280453970652674
+          ],
+          "uncovered_clamp_margin_A": [
+            3.8116776570232065,
+            2.5775250074964675,
+            2.5775250549585897,
+            2.0344545929347326
+          ]
+        },
+        "raw_solver_reported_f": 34.43738979529278,
+        "warnflag": 0,
+        "task": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+        "nit": 26,
+        "scipy_funcalls": 31,
+        "scipy_grad_calls": 31,
+        "actual_objective_calls": 961,
+        "probing_wall_s": 0.155996052082628,
+        "FG_points": 31,
+        "FG_active_set_diff_from_initial": 0,
+        "initial_to_trial_cutoff_segments": 0,
+        "accepted_cutoff_crossings": 0,
+        "initial_gradient": [
+          1.5486895130657357,
+          1.5486895134740366,
+          1.5486895126574347,
+          -2.1070180148778186,
+          -2.074406983372986,
+          -2.0744069845572235,
+          -0.5683886191339601,
+          -2.219225518018675,
+          -2.219225518018675,
+          -2.2409662037148337,
+          -2.2192255203871505,
+          -0.5466479310693254,
+          -2.2409662025305956,
+          -0.5466479334378013,
+          -2.219225516834437
+        ],
+        "trajectory_sha256": "39497efa02548d49ac020c983740fee4374d84fdde79ff0227a7de98ab2dcb3e",
+        "status_identity": "7fb343ad40065483e9e627875cb2c9f2e502f249d5cdd470051e00e3fb58c29a"
+      },
+      {
+        "variant": "A2",
+        "solver_x": [
+          11.601617911290155,
+          11.601617911290177,
+          11.60161791129016,
+          0.45,
+          -0.2442908715721064,
+          -0.24429094525623432,
+          -0.31394359650465675,
+          -0.2527779906137194,
+          -0.2527780886183657,
+          0.45,
+          -0.25796306290634624,
+          0.20792975574437697,
+          0.45,
+          0.20792970422835352,
+          -0.2579631474353096
+        ],
+        "initial_native": {
+          "value": 40.88768434906673,
+          "analytical_gradient_norm": 7.1348154448818875,
+          "analytic_projected_gradient": 0.45,
+          "bond_length_rms_A": 0.35184163619792336,
+          "angle_inner_product_rms_A2": 1.2356222584015077,
+          "weighted_angle_inner_product_rms_A2": 0.44220789072328953,
+          "angle_rms_degrees": 36.96845502136472,
+          "minimum_periodic_A": 1.7030573912298252,
+          "inter_site_min_A": 1.7030573912298252,
+          "minimum_pair": [
+            1,
+            2
+          ],
+          "minimum_pair_species": [
+            "Pd",
+            "F"
+          ],
+          "volume_A3": 39.5164422680941,
+          "minimum_metric_eigen_A2": 11.601617911290154,
+          "fixed_periodic_linear_residual": 3.6082248300317597e-16,
+          "active_uncovered": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "uncovered_cutoff_margin_A": [
+            -7.384618070184233,
+            -1.654013139823038,
+            -1.6540131398230375,
+            -1.654013139823038
+          ],
+          "uncovered_clamp_margin_A": [
+            2.949781919815767,
+            2.408486850176962,
+            2.4084868501769625,
+            2.408486850176962
+          ]
+        },
+        "initial_solver_f": 40.88768434906673,
+        "final_native": {
+          "value": 34.43738979529278,
+          "analytical_gradient_norm": 10.493753416067275,
+          "analytic_projected_gradient": 7.574299829427034e-05,
+          "bond_length_rms_A": 0.3046472525327375,
+          "angle_inner_product_rms_A2": 1.5217873038410588,
+          "weighted_angle_inner_product_rms_A2": 0.5393922942584903,
+          "angle_rms_degrees": 26.177473530498194,
+          "minimum_periodic_A": 1.5120016844831707,
+          "inter_site_min_A": 1.5120016844831707,
+          "minimum_pair": [
+            1,
+            2
+          ],
+          "minimum_pair_species": [
+            "Pd",
+            "F"
+          ],
+          "volume_A3": 39.5164422680941,
+          "minimum_metric_eigen_A2": 11.601617911290154,
+          "fixed_periodic_linear_residual": 4.440892098500626e-16,
+          "active_uncovered": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "uncovered_cutoff_margin_A": [
+            -6.5227223329767945,
+            -1.4849749825035325,
+            -1.4849749350414103,
+            -2.0280453970652674
+          ],
+          "uncovered_clamp_margin_A": [
+            3.8116776570232065,
+            2.5775250074964675,
+            2.5775250549585897,
+            2.0344545929347326
+          ]
+        },
+        "raw_solver_reported_f": 34.43738979529278,
+        "warnflag": 0,
+        "task": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+        "nit": 26,
+        "scipy_funcalls": 31,
+        "scipy_grad_calls": 31,
+        "actual_objective_calls": 961,
+        "probing_wall_s": 0.15707304794341326,
+        "FG_points": 31,
+        "FG_active_set_diff_from_initial": 0,
+        "initial_to_trial_cutoff_segments": 0,
+        "accepted_cutoff_crossings": 0,
+        "initial_gradient": [
+          1.5486895130657357,
+          1.5486895134740366,
+          1.5486895126574347,
+          -2.1070180148778186,
+          -2.074406983372986,
+          -2.0744069845572235,
+          -0.5683886191339601,
+          -2.219225518018675,
+          -2.219225518018675,
+          -2.2409662037148337,
+          -2.2192255203871505,
+          -0.5466479310693254,
+          -2.2409662025305956,
+          -0.5466479334378013,
+          -2.219225516834437
+        ],
+        "trajectory_sha256": "39497efa02548d49ac020c983740fee4374d84fdde79ff0227a7de98ab2dcb3e",
+        "status_identity": "7fb343ad40065483e9e627875cb2c9f2e502f249d5cdd470051e00e3fb58c29a"
+      }
+    ]
+  },
+  "interventions": {
+    "vector_fd": {
+      "variant": "vector_fd",
+      "solver_x": [
+        11.601617911290155,
+        11.601617911290177,
+        11.60161791129016,
+        0.45,
+        -0.24423208388395407,
+        -0.24435968613218134,
+        -0.31394775183843787,
+        -0.25269366607937477,
+        -0.2528624648132963,
+        0.45,
+        -0.2578907935484312,
+        0.207978715657644,
+        0.45,
+        0.20788944321676783,
+        -0.2580363432003289
+      ],
+      "initial_native": {
+        "value": 40.88768434906673,
+        "analytical_gradient_norm": 7.1348154448818875,
+        "analytic_projected_gradient": 0.45,
+        "bond_length_rms_A": 0.35184163619792336,
+        "angle_inner_product_rms_A2": 1.2356222584015077,
+        "weighted_angle_inner_product_rms_A2": 0.44220789072328953,
+        "angle_rms_degrees": 36.96845502136472,
+        "minimum_periodic_A": 1.7030573912298252,
+        "inter_site_min_A": 1.7030573912298252,
+        "minimum_pair": [
+          1,
+          2
+        ],
+        "minimum_pair_species": [
+          "Pd",
+          "F"
+        ],
+        "volume_A3": 39.5164422680941,
+        "minimum_metric_eigen_A2": 11.601617911290154,
+        "fixed_periodic_linear_residual": 3.6082248300317597e-16,
+        "active_uncovered": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "uncovered_cutoff_margin_A": [
+          -7.384618070184233,
+          -1.654013139823038,
+          -1.6540131398230375,
+          -1.654013139823038
+        ],
+        "uncovered_clamp_margin_A": [
+          2.949781919815767,
+          2.408486850176962,
+          2.4084868501769625,
+          2.408486850176962
+        ]
+      },
+      "initial_solver_f": 40.887684349066724,
+      "final_native": {
+        "value": 34.43738968104799,
+        "analytical_gradient_norm": 10.493854464402913,
+        "analytic_projected_gradient": 0.0005394539132873577,
+        "bond_length_rms_A": 0.30464688527250167,
+        "angle_inner_product_rms_A2": 1.5217877204856016,
+        "weighted_angle_inner_product_rms_A2": 0.5393932785761595,
+        "angle_rms_degrees": 26.177470736818865,
+        "minimum_periodic_A": 1.5120060695267907,
+        "inter_site_min_A": 1.5120060695267907,
+        "minimum_pair": [
+          1,
+          2
+        ],
+        "minimum_pair_species": [
+          "Pd",
+          "F"
+        ],
+        "volume_A3": 39.5164422680941,
+        "minimum_metric_eigen_A2": 11.601617911290154,
+        "fixed_periodic_linear_residual": 4.440892098500626e-16,
+        "active_uncovered": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "uncovered_cutoff_margin_A": [
+          -6.522721589916683,
+          -1.485015350833638,
+          -1.4849334318418088,
+          -2.0280492586198884
+        ],
+        "uncovered_clamp_margin_A": [
+          3.8116784000833173,
+          2.577484639166362,
+          2.5775665581581912,
+          2.0344507313801117
+        ]
+      },
+      "raw_solver_reported_f": 34.437389681047975,
+      "warnflag": 0,
+      "task": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+      "nit": 26,
+      "scipy_funcalls": 496,
+      "scipy_grad_calls": 31,
+      "actual_objective_calls": 496,
+      "probing_wall_s": 0.049636180978268385,
+      "FG_points": 31,
+      "FG_active_set_diff_from_initial": 0,
+      "initial_to_trial_cutoff_segments": 0,
+      "accepted_cutoff_crossings": 0
+    },
+    "analytic_native_value": {
+      "variant": "analytic_native_value",
+      "solver_x": [
+        11.601617911290155,
+        11.601617911290177,
+        11.60161791129016,
+        0.45,
+        -0.24429090818032032,
+        -0.2442909081901122,
+        -0.31394359657266024,
+        -0.2527780396801165,
+        -0.25277803969313045,
+        0.45,
+        -0.2579631053189032,
+        0.20792972982962454,
+        0.45,
+        0.20792972982277744,
+        -0.25796310533012384
+      ],
+      "initial_native": {
+        "value": 40.88768434906673,
+        "analytical_gradient_norm": 7.1348154448818875,
+        "analytic_projected_gradient": 0.45,
+        "bond_length_rms_A": 0.35184163619792336,
+        "angle_inner_product_rms_A2": 1.2356222584015077,
+        "weighted_angle_inner_product_rms_A2": 0.44220789072328953,
+        "angle_rms_degrees": 36.96845502136472,
+        "minimum_periodic_A": 1.7030573912298252,
+        "inter_site_min_A": 1.7030573912298252,
+        "minimum_pair": [
+          1,
+          2
+        ],
+        "minimum_pair_species": [
+          "Pd",
+          "F"
+        ],
+        "volume_A3": 39.5164422680941,
+        "minimum_metric_eigen_A2": 11.601617911290154,
+        "fixed_periodic_linear_residual": 3.6082248300317597e-16,
+        "active_uncovered": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "uncovered_cutoff_margin_A": [
+          -7.384618070184233,
+          -1.654013139823038,
+          -1.6540131398230375,
+          -1.654013139823038
+        ],
+        "uncovered_clamp_margin_A": [
+          2.949781919815767,
+          2.408486850176962,
+          2.4084868501769625,
+          2.408486850176962
+        ]
+      },
+      "initial_solver_f": 40.88768434906673,
+      "final_native": {
+        "value": 34.43738979529282,
+        "analytical_gradient_norm": 10.493753416113602,
+        "analytic_projected_gradient": 7.574502309309894e-05,
+        "bond_length_rms_A": 0.3046472525270994,
+        "angle_inner_product_rms_A2": 1.5217873038918932,
+        "weighted_angle_inner_product_rms_A2": 0.5393922942934032,
+        "angle_rms_degrees": 26.177473530184663,
+        "minimum_periodic_A": 1.5120016845720863,
+        "inter_site_min_A": 1.5120016845720863,
+        "minimum_pair": [
+          1,
+          2
+        ],
+        "minimum_pair_species": [
+          "Pd",
+          "F"
+        ],
+        "volume_A3": 39.5164422680941,
+        "minimum_metric_eigen_A2": 11.601617911290154,
+        "fixed_periodic_linear_residual": 4.440892098500626e-16,
+        "active_uncovered": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "uncovered_cutoff_margin_A": [
+          -6.522722332975856,
+          -1.4849749587151257,
+          -1.484974958708821,
+          -2.028045397060067
+        ],
+        "uncovered_clamp_margin_A": [
+          3.811677657024145,
+          2.5775250312848743,
+          2.577525031291179,
+          2.034454592939933
+        ]
+      },
+      "raw_solver_reported_f": 34.43738979529282,
+      "warnflag": 0,
+      "task": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+      "nit": 26,
+      "scipy_funcalls": 31,
+      "scipy_grad_calls": 31,
+      "actual_objective_calls": 31,
+      "probing_wall_s": 0.03473271103575826,
+      "FG_points": 31,
+      "FG_active_set_diff_from_initial": 0,
+      "initial_to_trial_cutoff_segments": 0,
+      "accepted_cutoff_crossings": 0
+    },
+    "native_eps_1e-09": {
+      "variant": "A0",
+      "solver_x": [
+        11.601617911290155,
+        11.601617911290177,
+        11.60161791129016,
+        0.45,
+        0.45,
+        -0.45,
+        -0.4079194840995884,
+        0.45,
+        -0.45,
+        0.45,
+        0.45,
+        0.42429246263805304,
+        0.45,
+        -0.40796554204295193,
+        -0.45
+      ],
+      "initial_native": {
+        "value": 40.88768434906673,
+        "analytical_gradient_norm": 7.1348154448818875,
+        "analytic_projected_gradient": 0.45,
+        "bond_length_rms_A": 0.35184163619792336,
+        "angle_inner_product_rms_A2": 1.2356222584015077,
+        "weighted_angle_inner_product_rms_A2": 0.44220789072328953,
+        "angle_rms_degrees": 36.96845502136472,
+        "minimum_periodic_A": 1.7030573912298252,
+        "inter_site_min_A": 1.7030573912298252,
+        "minimum_pair": [
+          1,
+          2
+        ],
+        "minimum_pair_species": [
+          "Pd",
+          "F"
+        ],
+        "volume_A3": 39.5164422680941,
+        "minimum_metric_eigen_A2": 11.601617911290154,
+        "fixed_periodic_linear_residual": 3.6082248300317597e-16,
+        "active_uncovered": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "uncovered_cutoff_margin_A": [
+          -7.384618070184233,
+          -1.654013139823038,
+          -1.6540131398230375,
+          -1.654013139823038
+        ],
+        "uncovered_clamp_margin_A": [
+          2.949781919815767,
+          2.408486850176962,
+          2.4084868501769625,
+          2.408486850176962
+        ]
+      },
+      "initial_solver_f": 40.88768434906673,
+      "final_native": {
+        "value": 30.552496761049852,
+        "analytical_gradient_norm": 6.5350415787564575,
+        "analytic_projected_gradient": 1.9796566668062177e-05,
+        "bond_length_rms_A": 0.2724561997385461,
+        "angle_inner_product_rms_A2": 1.7004200657449695,
+        "weighted_angle_inner_product_rms_A2": 0.5202458569378795,
+        "angle_rms_degrees": 25.549992543306644,
+        "minimum_periodic_A": 1.7131459560966316,
+        "inter_site_min_A": 1.7131459560966316,
+        "minimum_pair": [
+          3,
+          4
+        ],
+        "minimum_pair_species": [
+          "F",
+          "F"
+        ],
+        "volume_A3": 39.5164422680941,
+        "minimum_metric_eigen_A2": 11.601617911290154,
+        "fixed_periodic_linear_residual": 6.661338147750939e-16,
+        "active_uncovered": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "uncovered_cutoff_margin_A": [
+          -6.837128543845125,
+          -1.561963256237251,
+          -0.9652320499280713,
+          -1.5619403559398948
+        ],
+        "uncovered_clamp_margin_A": [
+          3.497271446154875,
+          2.500536733762749,
+          3.0972679400719287,
+          2.5005596340601053
+        ]
+      },
+      "raw_solver_reported_f": 30.552496761049852,
+      "warnflag": 0,
+      "task": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+      "nit": 44,
+      "scipy_funcalls": 1024,
+      "scipy_grad_calls": 64,
+      "actual_objective_calls": 1024,
+      "probing_wall_s": 0.19886344904080033,
+      "FG_points": 64,
+      "FG_active_set_diff_from_initial": 0,
+      "initial_to_trial_cutoff_segments": 0,
+      "accepted_cutoff_crossings": 0
+    },
+    "native_eps_3e-09": {
+      "variant": "A0",
+      "solver_x": [
+        11.601617911290155,
+        11.601617911290177,
+        11.60161791129016,
+        0.45,
+        -0.45,
+        0.45,
+        -0.40791859494152055,
+        -0.45,
+        0.45,
+        0.45,
+        -0.45,
+        -0.40796500834443533,
+        0.45,
+        0.42429205801467357,
+        0.45
+      ],
+      "initial_native": {
+        "value": 40.88768434906673,
+        "analytical_gradient_norm": 7.1348154448818875,
+        "analytic_projected_gradient": 0.45,
+        "bond_length_rms_A": 0.35184163619792336,
+        "angle_inner_product_rms_A2": 1.2356222584015077,
+        "weighted_angle_inner_product_rms_A2": 0.44220789072328953,
+        "angle_rms_degrees": 36.96845502136472,
+        "minimum_periodic_A": 1.7030573912298252,
+        "inter_site_min_A": 1.7030573912298252,
+        "minimum_pair": [
+          1,
+          2
+        ],
+        "minimum_pair_species": [
+          "Pd",
+          "F"
+        ],
+        "volume_A3": 39.5164422680941,
+        "minimum_metric_eigen_A2": 11.601617911290154,
+        "fixed_periodic_linear_residual": 3.6082248300317597e-16,
+        "active_uncovered": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "uncovered_cutoff_margin_A": [
+          -7.384618070184233,
+          -1.654013139823038,
+          -1.6540131398230375,
+          -1.654013139823038
+        ],
+        "uncovered_clamp_margin_A": [
+          2.949781919815767,
+          2.408486850176962,
+          2.4084868501769625,
+          2.408486850176962
+        ]
+      },
+      "initial_solver_f": 40.88768434906673,
+      "final_native": {
+        "value": 30.552496761091078,
+        "analytical_gradient_norm": 6.535028473198283,
+        "analytic_projected_gradient": 6.139096763363439e-05,
+        "bond_length_rms_A": 0.2724562088572554,
+        "angle_inner_product_rms_A2": 1.7004206714412902,
+        "weighted_angle_inner_product_rms_A2": 0.5202460560184188,
+        "angle_rms_degrees": 25.54999266972186,
+        "minimum_periodic_A": 1.713146332948084,
+        "inter_site_min_A": 1.713146332948084,
+        "minimum_pair": [
+          3,
+          4
+        ],
+        "minimum_pair_species": [
+          "F",
+          "F"
+        ],
+        "volume_A3": 39.5164422680941,
+        "minimum_metric_eigen_A2": 11.601617911290154,
+        "fixed_periodic_linear_residual": 4.440892098500626e-16,
+        "active_uncovered": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "uncovered_cutoff_margin_A": [
+          -6.83712813780196,
+          -0.9652326210824484,
+          -1.5619635874811362,
+          -1.5619405104490847
+        ],
+        "uncovered_clamp_margin_A": [
+          3.4972718521980406,
+          3.0972673689175516,
+          2.500536402518864,
+          2.5005594795509154
+        ]
+      },
+      "raw_solver_reported_f": 30.552496761091078,
+      "warnflag": 0,
+      "task": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+      "nit": 44,
+      "scipy_funcalls": 960,
+      "scipy_grad_calls": 60,
+      "actual_objective_calls": 960,
+      "probing_wall_s": 0.189335941337049,
+      "FG_points": 60,
+      "FG_active_set_diff_from_initial": 0,
+      "initial_to_trial_cutoff_segments": 0,
+      "accepted_cutoff_crossings": 0
+    },
+    "native_eps_3e-08": {
+      "variant": "A0",
+      "solver_x": [
+        11.601617911290155,
+        11.601617911290177,
+        11.60161791129016,
+        0.45,
+        0.45,
+        -0.45,
+        -0.4079191265998684,
+        0.45,
+        -0.45,
+        0.45,
+        0.45,
+        0.424290397345592,
+        0.45,
+        -0.40796688936120895,
+        -0.45
+      ],
+      "initial_native": {
+        "value": 40.88768434906673,
+        "analytical_gradient_norm": 7.1348154448818875,
+        "analytic_projected_gradient": 0.45,
+        "bond_length_rms_A": 0.35184163619792336,
+        "angle_inner_product_rms_A2": 1.2356222584015077,
+        "weighted_angle_inner_product_rms_A2": 0.44220789072328953,
+        "angle_rms_degrees": 36.96845502136472,
+        "minimum_periodic_A": 1.7030573912298252,
+        "inter_site_min_A": 1.7030573912298252,
+        "minimum_pair": [
+          1,
+          2
+        ],
+        "minimum_pair_species": [
+          "Pd",
+          "F"
+        ],
+        "volume_A3": 39.5164422680941,
+        "minimum_metric_eigen_A2": 11.601617911290154,
+        "fixed_periodic_linear_residual": 3.6082248300317597e-16,
+        "active_uncovered": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "uncovered_cutoff_margin_A": [
+          -7.384618070184233,
+          -1.654013139823038,
+          -1.6540131398230375,
+          -1.654013139823038
+        ],
+        "uncovered_clamp_margin_A": [
+          2.949781919815767,
+          2.408486850176962,
+          2.4084868501769625,
+          2.408486850176962
+        ]
+      },
+      "initial_solver_f": 40.88768434906673,
+      "final_native": {
+        "value": 30.55249676114771,
+        "analytical_gradient_norm": 6.535024745497913,
+        "analytic_projected_gradient": 7.504505391808802e-05,
+        "bond_length_rms_A": 0.2724561959060808,
+        "angle_inner_product_rms_A2": 1.70042043262924,
+        "weighted_angle_inner_product_rms_A2": 0.5202460413584867,
+        "angle_rms_degrees": 25.549993438120758,
+        "minimum_periodic_A": 1.7131462390596897,
+        "inter_site_min_A": 1.7131462390596897,
+        "minimum_pair": [
+          3,
+          4
+        ],
+        "minimum_pair_species": [
+          "F",
+          "F"
+        ],
+        "volume_A3": 39.5164422680941,
+        "minimum_metric_eigen_A2": 11.601617911290154,
+        "fixed_periodic_linear_residual": 4.996003610813204e-16,
+        "active_uncovered": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "uncovered_cutoff_margin_A": [
+          -6.8371273890678435,
+          -1.5619628681814026,
+          -0.9652316525964206,
+          -1.5619391202425552
+        ],
+        "uncovered_clamp_margin_A": [
+          3.497272600932157,
+          2.5005371218185974,
+          3.0972683374035794,
+          2.500560869757445
+        ]
+      },
+      "raw_solver_reported_f": 30.55249676114771,
+      "warnflag": 0,
+      "task": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+      "nit": 39,
+      "scipy_funcalls": 848,
+      "scipy_grad_calls": 53,
+      "actual_objective_calls": 848,
+      "probing_wall_s": 0.16803327295929193,
+      "FG_points": 53,
+      "FG_active_set_diff_from_initial": 0,
+      "initial_to_trial_cutoff_segments": 0,
+      "accepted_cutoff_crossings": 0
+    },
+    "native_eps_1e-07": {
+      "variant": "A0",
+      "solver_x": [
+        11.601617911290155,
+        11.601617911290177,
+        11.60161791129016,
+        0.45,
+        -0.2442893938529891,
+        -0.24429247238140442,
+        -0.31394367336161055,
+        -0.25277605701834627,
+        -0.25278016379389956,
+        0.45,
+        -0.25796141251193616,
+        0.20793079082913388,
+        0.45,
+        0.20792863831498387,
+        -0.2579649517437329
+      ],
+      "initial_native": {
+        "value": 40.88768434906673,
+        "analytical_gradient_norm": 7.1348154448818875,
+        "analytic_projected_gradient": 0.45,
+        "bond_length_rms_A": 0.35184163619792336,
+        "angle_inner_product_rms_A2": 1.2356222584015077,
+        "weighted_angle_inner_product_rms_A2": 0.44220789072328953,
+        "angle_rms_degrees": 36.96845502136472,
+        "minimum_periodic_A": 1.7030573912298252,
+        "inter_site_min_A": 1.7030573912298252,
+        "minimum_pair": [
+          1,
+          2
+        ],
+        "minimum_pair_species": [
+          "Pd",
+          "F"
+        ],
+        "volume_A3": 39.5164422680941,
+        "minimum_metric_eigen_A2": 11.601617911290154,
+        "fixed_periodic_linear_residual": 3.6082248300317597e-16,
+        "active_uncovered": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "uncovered_cutoff_margin_A": [
+          -7.384618070184233,
+          -1.654013139823038,
+          -1.6540131398230375,
+          -1.654013139823038
+        ],
+        "uncovered_clamp_margin_A": [
+          2.949781919815767,
+          2.408486850176962,
+          2.4084868501769625,
+          2.408486850176962
+        ]
+      },
+      "initial_solver_f": 40.88768434906673,
+      "final_native": {
+        "value": 34.43738979523007,
+        "analytical_gradient_norm": 10.493754242831399,
+        "analytic_projected_gradient": 7.804597288552095e-05,
+        "bond_length_rms_A": 0.3046472408631293,
+        "angle_inner_product_rms_A2": 1.5217873899145087,
+        "weighted_angle_inner_product_rms_A2": 0.5393923608735134,
+        "angle_rms_degrees": 26.177473064135977,
+        "minimum_periodic_A": 1.5120018128743968,
+        "inter_site_min_A": 1.5120018128743968,
+        "minimum_pair": [
+          1,
+          2
+        ],
+        "minimum_pair_species": [
+          "Pd",
+          "F"
+        ],
+        "volume_A3": 39.5164422680941,
+        "minimum_metric_eigen_A2": 11.601617911290154,
+        "fixed_periodic_linear_residual": 5.273559366969494e-16,
+        "active_uncovered": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "uncovered_cutoff_margin_A": [
+          -6.522722236439176,
+          -1.4849759336172208,
+          -1.4849739467425533,
+          -2.0280454464722473
+        ],
+        "uncovered_clamp_margin_A": [
+          3.8116777535608253,
+          2.5775240563827793,
+          2.5775260432574467,
+          2.034454543527753
+        ]
+      },
+      "raw_solver_reported_f": 34.43738979523007,
+      "warnflag": 0,
+      "task": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+      "nit": 26,
+      "scipy_funcalls": 496,
+      "scipy_grad_calls": 31,
+      "actual_objective_calls": 496,
+      "probing_wall_s": 0.10127786500379443,
+      "FG_points": 31,
+      "FG_active_set_diff_from_initial": 0,
+      "initial_to_trial_cutoff_segments": 0,
+      "accepted_cutoff_crossings": 0
+    }
+  },
+  "initial_A1_vs_A0": {
+    "MAE": 6.181248700221076e-07,
+    "abs_max": 1.6024919315960062e-06,
+    "relative_l2": 4.1937424541704453e-07,
+    "cosine": 0.9999999999999135
+  },
+  "initial_A1_vs_A2": {
+    "MAE": 9.724526813433461e-10,
+    "abs_max": 3.3097409257720756e-09,
+    "relative_l2": 7.304955251152648e-10,
+    "cosine": 0.9999999999999997
+  },
+  "barrier": [
+    {
+      "w": 0.0,
+      "f": 30.552496761042686
+    },
+    {
+      "w": 0.01,
+      "f": 30.572008664135048
+    },
+    {
+      "w": 0.02,
+      "f": 30.594669570461377
+    },
+    {
+      "w": 0.03,
+      "f": 30.620346484072186
+    },
+    {
+      "w": 0.04,
+      "f": 30.648908411366907
+    },
+    {
+      "w": 0.05,
+      "f": 30.680226361092778
+    },
+    {
+      "w": 0.06,
+      "f": 30.71417334434338
+    },
+    {
+      "w": 0.07,
+      "f": 30.75062437455742
+    },
+    {
+      "w": 0.08,
+      "f": 30.789456467517372
+    },
+    {
+      "w": 0.09,
+      "f": 30.830548641348326
+    },
+    {
+      "w": 0.1,
+      "f": 30.8737819165165
+    },
+    {
+      "w": 0.11,
+      "f": 30.919039315828183
+    },
+    {
+      "w": 0.12,
+      "f": 30.966205864428396
+    },
+    {
+      "w": 0.13,
+      "f": 31.0151685897996
+    },
+    {
+      "w": 0.14,
+      "f": 31.065816521760553
+    },
+    {
+      "w": 0.15,
+      "f": 31.118040692465055
+    },
+    {
+      "w": 0.16,
+      "f": 31.17173413640084
+    },
+    {
+      "w": 0.17,
+      "f": 31.22679189038823
+    },
+    {
+      "w": 0.18,
+      "f": 31.283110993579157
+    },
+    {
+      "w": 0.19,
+      "f": 31.340590487455867
+    },
+    {
+      "w": 0.2,
+      "f": 31.399131415829984
+    },
+    {
+      "w": 0.21,
+      "f": 31.45863682484117
+    },
+    {
+      "w": 0.22,
+      "f": 31.519011762956286
+    },
+    {
+      "w": 0.23,
+      "f": 31.58016328096816
+    },
+    {
+      "w": 0.24,
+      "f": 31.64200043199462
+    },
+    {
+      "w": 0.25,
+      "f": 31.70443427147753
+    },
+    {
+      "w": 0.26,
+      "f": 31.76737785718164
+    },
+    {
+      "w": 0.27,
+      "f": 31.830746249193865
+    },
+    {
+      "w": 0.28,
+      "f": 31.89445650992202
+    },
+    {
+      "w": 0.29,
+      "f": 31.95842770409429
+    },
+    {
+      "w": 0.3,
+      "f": 32.022580898758
+    },
+    {
+      "w": 0.31,
+      "f": 32.086839163278945
+    },
+    {
+      "w": 0.32,
+      "f": 32.15112756934046
+    },
+    {
+      "w": 0.33,
+      "f": 32.215373190942685
+    },
+    {
+      "w": 0.34,
+      "f": 32.2795051044017
+    },
+    {
+      "w": 0.35000000000000003,
+      "f": 32.34345438834882
+    },
+    {
+      "w": 0.36,
+      "f": 32.40715412372984
+    },
+    {
+      "w": 0.37,
+      "f": 32.47053939380433
+    },
+    {
+      "w": 0.38,
+      "f": 32.53354728414498
+    },
+    {
+      "w": 0.39,
+      "f": 32.59611688263691
+    },
+    {
+      "w": 0.4,
+      "f": 32.6581892794771
+    },
+    {
+      "w": 0.41000000000000003,
+      "f": 32.71970756717377
+    },
+    {
+      "w": 0.42,
+      "f": 32.780616840545775
+    },
+    {
+      "w": 0.43,
+      "f": 32.84086419672216
+    },
+    {
+      "w": 0.44,
+      "f": 32.90039873514154
+    },
+    {
+      "w": 0.45,
+      "f": 32.95917155755173
+    },
+    {
+      "w": 0.46,
+      "f": 33.01713576800915
+    },
+    {
+      "w": 0.47000000000000003,
+      "f": 33.074246472878535
+    },
+    {
+      "w": 0.48,
+      "f": 33.13046078083246
+    },
+    {
+      "w": 0.49,
+      "f": 33.18573780285095
+    },
+    {
+      "w": 0.5,
+      "f": 33.24003865222118
+    },
+    {
+      "w": 0.51,
+      "f": 33.293326444537136
+    },
+    {
+      "w": 0.52,
+      "f": 33.34556629769924
+    },
+    {
+      "w": 0.53,
+      "f": 33.396725331914254
+    },
+    {
+      "w": 0.54,
+      "f": 33.44677266969483
+    },
+    {
+      "w": 0.55,
+      "f": 33.49567943585944
+    },
+    {
+      "w": 0.56,
+      "f": 33.543418757532095
+    },
+    {
+      "w": 0.5700000000000001,
+      "f": 33.58996576414224
+    },
+    {
+      "w": 0.58,
+      "f": 33.6352975874245
+    },
+    {
+      "w": 0.59,
+      "f": 33.67939336141868
+    },
+    {
+      "w": 0.6,
+      "f": 33.72223422246958
+    },
+    {
+      "w": 0.61,
+      "f": 33.763803309226915
+    },
+    {
+      "w": 0.62,
+      "f": 33.80408576264528
+    },
+    {
+      "w": 0.63,
+      "f": 33.843068725984104
+    },
+    {
+      "w": 0.64,
+      "f": 33.88074134480767
+    },
+    {
+      "w": 0.65,
+      "f": 33.917094766985
+    },
+    {
+      "w": 0.66,
+      "f": 33.952122142690065
+    },
+    {
+      "w": 0.67,
+      "f": 33.98581862440161
+    },
+    {
+      "w": 0.68,
+      "f": 34.0181813669034
+    },
+    {
+      "w": 0.6900000000000001,
+      "f": 34.049209527284205
+    },
+    {
+      "w": 0.7000000000000001,
+      "f": 34.078904264937876
+    },
+    {
+      "w": 0.71,
+      "f": 34.107268741563544
+    },
+    {
+      "w": 0.72,
+      "f": 34.13430812116562
+    },
+    {
+      "w": 0.73,
+      "f": 34.1600295700541
+    },
+    {
+      "w": 0.74,
+      "f": 34.18444225684461
+    },
+    {
+      "w": 0.75,
+      "f": 34.20755735245861
+    },
+    {
+      "w": 0.76,
+      "f": 34.229388030123495
+    },
+    {
+      "w": 0.77,
+      "f": 34.24994946537306
+    },
+    {
+      "w": 0.78,
+      "f": 34.26925883604736
+    },
+    {
+      "w": 0.79,
+      "f": 34.28733532229322
+    },
+    {
+      "w": 0.8,
+      "f": 34.3042001065643
+    },
+    {
+      "w": 0.81,
+      "f": 34.319876373621476
+    },
+    {
+      "w": 0.8200000000000001,
+      "f": 34.334389310532934
+    },
+    {
+      "w": 0.8300000000000001,
+      "f": 34.34776610667463
+    },
+    {
+      "w": 0.84,
+      "f": 34.36003595373036
+    },
+    {
+      "w": 0.85,
+      "f": 34.37123004569227
+    },
+    {
+      "w": 0.86,
+      "f": 34.38138157886099
+    },
+    {
+      "w": 0.87,
+      "f": 34.390525751845935
+    },
+    {
+      "w": 0.88,
+      "f": 34.398699765565745
+    },
+    {
+      "w": 0.89,
+      "f": 34.40594282324848
+    },
+    {
+      "w": 0.9,
+      "f": 34.41229613043195
+    },
+    {
+      "w": 0.91,
+      "f": 34.417802894964105
+    },
+    {
+      "w": 0.92,
+      "f": 34.42250832700336
+    },
+    {
+      "w": 0.93,
+      "f": 34.42645963901882
+    },
+    {
+      "w": 0.9400000000000001,
+      "f": 34.429706045790816
+    },
+    {
+      "w": 0.9500000000000001,
+      "f": 34.432298764411044
+    },
+    {
+      "w": 0.96,
+      "f": 34.434291014283076
+    },
+    {
+      "w": 0.97,
+      "f": 34.4357380171226
+    },
+    {
+      "w": 0.98,
+      "f": 34.4366969969578
+    },
+    {
+      "w": 0.99,
+      "f": 34.43722718012978
+    },
+    {
+      "w": 1.0,
+      "f": 34.43738979529284
+    }
+  ],
+  "go": true
+}

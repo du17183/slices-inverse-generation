@@ -1,0 +1,16 @@
+{
+  "passed": true,
+  "zero_q_fails": true,
+  "zero_p_rejects": true,
+  "zero_residual_no_draw": true,
+  "empty_mask_fails_before_softmax": true,
+  "stable_softmax_at_1e10": true,
+  "maximum_law_error": 1.1102230246251565e-16,
+  "cases": 36,
+  "target_shape": [
+    36,
+    183
+  ],
+  "single_step_draws_each": 200000,
+  "sequence_draws_each": 40000
+}

@@ -1,0 +1,15 @@
+{
+  "structures": ["Si","NaCl","BaS","Ag2S2"],
+  "gpu": {"hostname": "compute-1", "physical_index": 3, "uuid": "GPU-REDACTED"},
+  "precision": "FP32, TF32 off, resident calc, no autocast",
+  "nequip": {"relax_arch": "NequIP-OAM-S:0.1", "endpoint_energy_arch": "NequIP-OAM-L:0.1", "device": "cpu"},
+  "optimizer": {"name":"ASE FIRE", "fmax_eV_A":0.02, "max_abs_stress_GPa":0.5, "steps":150, "dt":0.1, "maxstep":0.1, "cell_filter":"FrechetCellFilter, exp_cell_factor=N, pressure=0"},
+  "guard": {"min_periodic_distance_A":0.8, "min_initial_distance_ratio":0.65, "volume_ratio_min":0.7, "volume_ratio_max":1.3, "max_cell_condition":30},
+  "matcher": {"ltol":0.2, "stol":0.3, "angle_tol":5.0, "scale":false, "primitive_cell":false, "attempt_supercell":false},
+  "large_dft_discrepancy": {"abs_relative_volume_pct":10.0, "fixed_identity_periodic_rmsd_A":0.25},
+  "symmetry":{"symprec_A":0.05,"angle_tolerance_deg":5},
+  "timing_repeats_warm":7,
+  "smoke_reload_tolerances":{"energy_eV":1e-5,"force_eV_A":1e-5,"stress_GPa":1e-3},
+  "thermochemical_reference":"none; compare within each model on common geometries only",
+  "scope":"four immutable inputs and three available PBE endpoints, no new DFT, no bulk run"
+}
