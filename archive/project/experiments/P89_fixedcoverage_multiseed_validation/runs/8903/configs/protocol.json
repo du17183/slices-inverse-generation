@@ -1,0 +1,78 @@
+{
+  "authorization": {
+    "host": "compute-2",
+    "cards": {
+      "0": "GPU-REDACTED",
+      "6": "GPU-REDACTED"
+    },
+    "max_gpu_seconds": 28800,
+    "shared": true,
+    "source": "@PROJECT_ROOT@/experiments/P89_fixedcoverage_multiseed_validation/manifests/user_protocol.md"
+  },
+  "seed": 8903,
+  "dev_n": 200,
+  "formal_n": 500,
+  "condition": -1.0,
+  "half_window": 0.35,
+  "temperature": 0.9,
+  "boot_reps": 4000,
+  "boot_seed": 890341,
+  "arms": [
+    "MLE",
+    "K2",
+    "AdaMTP",
+    "TypeMatchedRandom",
+    "FixedCoverage"
+  ],
+  "train_cards": {
+    "MLE": 0,
+    "K2": 0,
+    "AdaMTP": 6,
+    "TypeMatchedRandom": 0,
+    "FixedCoverage": 6
+  },
+  "updates": 2000,
+  "warmup": 50,
+  "joint_save_steps": [
+    0,
+    200,
+    250,
+    450,
+    500,
+    950,
+    1000,
+    1450,
+    1500
+  ],
+  "role_order": [
+    "HEADER",
+    "NODE",
+    "U",
+    "V",
+    "PERIOD",
+    "EOS",
+    "UNKNOWN_ROLE"
+  ],
+  "balanced_priority": [
+    "PERIOD",
+    "U",
+    "V",
+    "NODE",
+    "EOS"
+  ],
+  "score_weights": {
+    "axis": 1,
+    "isolated": 1,
+    "partial_edge": 1
+  },
+  "min_effect_pp": 3.0,
+  "quality_ni_margin_pp": -2.0,
+  "cost_caps_seconds": {
+    "calibration": 240,
+    "train_each_lease": 650,
+    "dev_each_card": 1800,
+    "test_each_card": 650
+  },
+  "target": -1.0,
+  "c0_n": 100
+}

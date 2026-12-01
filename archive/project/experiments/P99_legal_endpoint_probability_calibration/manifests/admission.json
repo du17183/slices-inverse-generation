@@ -1,0 +1,34 @@
+{
+  "status": "BLOCKED_INSUFFICIENT_HISTORICAL_LOGITS",
+  "contractual_level": "LEVEL C",
+  "entries": [
+    {
+      "seed": 9201,
+      "reference_groups": 128,
+      "endpoints": 10258,
+      "file_count": 3
+    },
+    {
+      "seed": 9301,
+      "reference_groups": 128,
+      "endpoints": 10398,
+      "file_count": 4
+    },
+    {
+      "seed": 9302,
+      "reference_groups": 128,
+      "endpoints": 10542,
+      "file_count": 4
+    },
+    {
+      "seed": 9303,
+      "reference_groups": 128,
+      "endpoints": 10636,
+      "file_count": 4
+    }
+  ],
+  "reason": "Full vocabulary logits/distribution and full fusion logits absent; named scalar fields and full pointer distribution verified",
+  "stage2_calibration_run": false,
+  "stage3_alpha_selection_run": false,
+  "synthetic_artifact_replacement": false
+}

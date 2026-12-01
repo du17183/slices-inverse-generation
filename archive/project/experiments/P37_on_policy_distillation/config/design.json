@@ -1,0 +1,11 @@
+{
+  "seed":42,"rng":371123042,"teacher":"/P17/M1/eform","updates":200,"batch":8,
+  "lr":0.00002,"weight_decay":0.1,"gradient_clip":1.0,"beta_teacher":0.5,"kd_T":1.0,
+  "sampling_temperature":0.9,"sampling_top_k":50,"sampling_top_p":0.9,
+  "eval_groups":32,"eval_repeat":4,"eval_batch":16,"workers":16,"bootstrap_draws":10000,
+  "min_mean_prefix":16,"min_total_tokens":24000,"hit_half_width":0.35,
+  "min_unique_gain":0.05,"min_violation_drop":0.05,"diversity_ratio":0.90,"mae_increase_limit":0.10,
+  "guard": {"node":"compute-1","index":3,"uuid":"GPU-REDACTED","seconds":2400},
+  "matched_clock_tolerance":0.08,"max_formal_tokens_per_arm":1000,
+  "formal_requests_target":500,"formal_requests_min":300,"formal_train_seeds":[42,43,44]
+}

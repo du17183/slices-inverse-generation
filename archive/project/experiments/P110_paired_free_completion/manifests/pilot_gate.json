@@ -1,0 +1,123 @@
+{
+  "formal_go": true,
+  "prespecified_plan": "8d3c1ea8d136d41516807a1bc63b66556f57490bae5b09bde81e73c5bfdfcdff",
+  "planned_requests": 3792,
+  "projected_gpu_s_with_50pct_margin": 370.50642990988854,
+  "projected_cpu_s_with_50pct_margin": 1044.9219245524291,
+  "valid_label_coverage_by_arm": [
+    {
+      "arm": [
+        "C0",
+        "11001",
+        "A"
+      ],
+      "requests": 96,
+      "valid": 93,
+      "coverage": {
+        "eform": 1.0,
+        "gap": 1.0
+      },
+      "pass_rate": true
+    },
+    {
+      "arm": [
+        "C0",
+        "11001",
+        "B"
+      ],
+      "requests": 96,
+      "valid": 91,
+      "coverage": {
+        "eform": 1.0,
+        "gap": 1.0
+      },
+      "pass_rate": true
+    },
+    {
+      "arm": [
+        "C0",
+        "None",
+        "A"
+      ],
+      "requests": 96,
+      "valid": 95,
+      "coverage": {
+        "eform": 1.0,
+        "gap": 1.0
+      },
+      "pass_rate": true
+    },
+    {
+      "arm": [
+        "C0",
+        "None",
+        "B"
+      ],
+      "requests": 96,
+      "valid": 95,
+      "coverage": {
+        "eform": 1.0,
+        "gap": 1.0
+      },
+      "pass_rate": true
+    },
+    {
+      "arm": [
+        "C2",
+        "11001",
+        "A"
+      ],
+      "requests": 96,
+      "valid": 96,
+      "coverage": {
+        "eform": 1.0,
+        "gap": 1.0
+      },
+      "pass_rate": true
+    },
+    {
+      "arm": [
+        "C2",
+        "11001",
+        "B"
+      ],
+      "requests": 96,
+      "valid": 96,
+      "coverage": {
+        "eform": 1.0,
+        "gap": 1.0
+      },
+      "pass_rate": true
+    },
+    {
+      "arm": [
+        "C2",
+        "None",
+        "A"
+      ],
+      "requests": 96,
+      "valid": 96,
+      "coverage": {
+        "eform": 1.0,
+        "gap": 1.0
+      },
+      "pass_rate": true
+    },
+    {
+      "arm": [
+        "C2",
+        "None",
+        "B"
+      ],
+      "requests": 96,
+      "valid": 96,
+      "coverage": {
+        "eform": 1.0,
+        "gap": 1.0
+      },
+      "pass_rate": true
+    }
+  ],
+  "exact_initial_contract": true,
+  "reason": "frozen engineering, finite predictions and resource contract only; no direction used"
+}

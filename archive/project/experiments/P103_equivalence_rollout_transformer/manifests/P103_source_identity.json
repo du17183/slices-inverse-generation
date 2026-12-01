@@ -1,0 +1,25 @@
+{
+  "SLICES": {
+    "path": "repositories/SLICES-v4.0.2",
+    "observed_git_HEAD": "94ef8e079b69c37138159805e3c701b8df87a5d7",
+    "version": "4.0.2"
+  },
+  "MatterGPT_repository": {
+    "path": "repositories/MatterGPT",
+    "observed_git_HEAD": "be8eadeb0aad99aab587d87bdc53402f5ad7b68e",
+    "scope": "checkout identity only, not used to recompute checkpoint outputs"
+  },
+  "frozen_eform_P17_M1": {
+    "path": "experiments/P17_cross_attention/runs/eform/42/M1/model.pt",
+    "expected_sha256": "ec952a4de9e207b4686e3ae16f195243f64dc3b0f88ebe1108aa63aaa8f5230e",
+    "condition_scope": "formation energy"
+  },
+  "frozen_condition_and_backend": {
+    "P93": "eform -1.00 ± 0.35 eV/atom and the original per-request conditions",
+    "P101": "historical per-request conditions from the frozen run",
+    "tokenizer": "experiments/P100_node_identity_reference_query/manifests/vocabulary.json",
+    "C2": "experiments/P30_constrained_curriculum/src",
+    "graph_witness": "experiments/P53_periodic_graph_relation_prediction/src/graph53.py",
+    "P96": "historical reconstruction status labels, no new reconstruction"
+  }
+}

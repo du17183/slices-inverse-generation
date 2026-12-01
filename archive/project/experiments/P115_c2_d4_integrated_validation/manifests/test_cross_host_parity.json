@@ -1,0 +1,33 @@
+{
+  "status": "PASS",
+  "rows": [
+    {
+      "seed": 9301,
+      "first_prefixes": 208,
+      "first_logits_bitwise": 107,
+      "same_prefixes": 19688,
+      "first_maxabs": 3.337860107421875e-06,
+      "all_same_prefix_maxabs": 5.7220458984375e-06,
+      "first_top1_equal": true
+    },
+    {
+      "seed": 9302,
+      "first_prefixes": 208,
+      "first_logits_bitwise": 135,
+      "same_prefixes": 19746,
+      "first_maxabs": 3.0994415283203125e-06,
+      "all_same_prefix_maxabs": 4.76837158203125e-06,
+      "first_top1_equal": true
+    },
+    {
+      "seed": 9303,
+      "first_prefixes": 208,
+      "first_logits_bitwise": 145,
+      "same_prefixes": 21533,
+      "first_maxabs": 2.6226043701171875e-06,
+      "all_same_prefix_maxabs": 5.7220458984375e-06,
+      "first_top1_equal": true
+    }
+  ],
+  "tolerance": 0.0001
+}

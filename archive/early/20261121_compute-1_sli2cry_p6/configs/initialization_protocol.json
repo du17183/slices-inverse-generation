@@ -1,0 +1,11 @@
+{
+  "scope": "Independent initialization diagnostics on the same predefined 48 structures, separate from identical-start primary B0–B5 comparisons.",
+  "backbone": "B2 with original budgets and original physical bounds; cost includes changed initialization preparation. Compare each arm to B2 with original initialization.",
+  "arms": {
+    "native": "Official GFN-rescaled barycentric start; refer to paired B2.",
+    "midpoint": "Start metric diagonal at its original box midpoint; retain initial cocycle.",
+    "historical_scale": "Fit scalar squared-length ratio by 4 atom-size bins on AMFR frozen train SLI2Cry outputs, excluding all P6 prototype IDs. Retain initial cocycle. Reference CIF not used.",
+    "fixed_cocycle_exact_scale": "Solve one bounded least-squares scale along the metric diagonal ray with fixed cocycle. Formula applies when native covered repulsion coefficient is zero."
+  },
+  "quality": "Report comparable converged, ref match, native match, objective ceiling, geometry and cost. Exploratory."
+}

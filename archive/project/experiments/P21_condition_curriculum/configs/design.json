@@ -1,0 +1,10 @@
+{
+ "scope":"P21 CPU development-only, two independent tests",
+ "seeds":[42,43,44],
+ "contrast_bootstrap_seed":211122602,
+ "bootstrap_n":10000,
+ "condition":{"near":0.175,"medium":0.35,"far_minimum":0.70,"support_radius":0.35,"minimum_support":8,"tail_quantile":0.01,"practical_nll":0.005,"minimum_ranking":0.55},
+ "interval":{"widths":[0.25,0.5,1.0],"anchor_shifts":[0.25,0.5,0.75],"min_support":8,"minimum_coverage":0.8},
+ "graph":{"ridge_alpha":[0.1,1,10,100],"logistic_c":[0.01,0.1,1,10],"folds":5,"length_knots":5,"practical_partial_r2":0.02,"practical_history_auc":0.02,"historical_steps":[20,40,60],"primary_history_step":40,"history_min_fraction":0.6},
+ "cpu":{"workers":9,"threads":3,"max_batch":12}
+}

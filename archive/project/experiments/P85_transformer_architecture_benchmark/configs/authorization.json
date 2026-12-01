@@ -1,0 +1,9 @@
+{
+  "host": "compute-2",
+  "cards": {"0": "GPU-REDACTED", "6": "GPU-REDACTED"},
+  "max_gpu_seconds": 14400,
+  "shared": true,
+  "train_seed": 8501,
+  "training_cards": {"MLE":0,"K2":0,"ResFormer":0,"Canon":6,"DenseFormer":6,"GatedAttention":6},
+  "source": "manifests/user_protocol.md"
+}

@@ -1,0 +1,12 @@
+{
+  "inference_primary": "ALIGNN reasonable, E3-unique, strict-library-out, proxy-window hit per request",
+  "ci_for_gate": "point-centered paired requested-batch bootstrap, P78 convention; also report raw percentile",
+  "same_data_performance_gain_pp": 3,
+  "data_noninferiority_margin_pp": 2,
+  "strict_library_out_point_loss_guard_pp": 5,
+  "p0_definite_opposite": "95% upper bound below 0",
+  "competitive_strong_frozen": "no 95% evidence of more than a 2 pp loss vs either F0 or F1",
+  "resource_signal": "less trainable state plus lower measured reserved VRAM and lower measured CUDA event time or inference snapshot bytes, alongside similar point performance; absence of a noninferiority interval is a conditional finding",
+  "reused_historical_timing": "P76-X same training definition; historical extra diagnostics and shared-card load can differ. No inference of calendar throughput equivalence from a matched CUDA event duration",
+  "analysis_across_training_seeds": false
+}

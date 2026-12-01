@@ -1,0 +1,177 @@
+{
+  "status": "PASS",
+  "train": {
+    "A2-821": {
+      "gpu_event_s": 108.89141277694706,
+      "step_wall_s": 115.42326694820076,
+      "tokens": 9266242,
+      "auxiliary_tokens": 0,
+      "exposures": 64000,
+      "padded_slots": 21377920,
+      "batch_select_s": 0.04488820722326636
+    },
+    "A3-821": {
+      "gpu_event_s": 109.17274354934673,
+      "step_wall_s": 115.57072734413669,
+      "tokens": 9199116,
+      "auxiliary_tokens": 0,
+      "exposures": 64000,
+      "padded_slots": 21478528,
+      "batch_select_s": 0.07735375966876745
+    },
+    "A4-821": {
+      "gpu_event_s": 116.68544467163099,
+      "step_wall_s": 123.11877731233835,
+      "tokens": 9199116,
+      "auxiliary_tokens": 9135116,
+      "exposures": 64000,
+      "padded_slots": 21478528,
+      "batch_select_s": 0.07735742488875985
+    },
+    "A2-822": {
+      "gpu_event_s": 109.2908714256286,
+      "step_wall_s": 115.8735167128034,
+      "tokens": 9266418,
+      "auxiliary_tokens": 0,
+      "exposures": 64000,
+      "padded_slots": 21488896,
+      "batch_select_s": 0.04723872430622578
+    },
+    "A3-822": {
+      "gpu_event_s": 108.94357622528065,
+      "step_wall_s": 115.3182902270928,
+      "tokens": 9200197,
+      "auxiliary_tokens": 0,
+      "exposures": 64000,
+      "padded_slots": 21520864,
+      "batch_select_s": 0.08017467055469751
+    },
+    "A4-822": {
+      "gpu_event_s": 116.39002444076543,
+      "step_wall_s": 122.83274853881449,
+      "tokens": 9200197,
+      "auxiliary_tokens": 9136197,
+      "exposures": 64000,
+      "padded_slots": 21520864,
+      "batch_select_s": 0.09100559959188104
+    },
+    "A2-823": {
+      "gpu_event_s": 109.32063774490365,
+      "step_wall_s": 115.91329729929566,
+      "tokens": 9268564,
+      "auxiliary_tokens": 0,
+      "exposures": 64000,
+      "padded_slots": 21438304,
+      "batch_select_s": 0.044817440677434206
+    },
+    "A3-823": {
+      "gpu_event_s": 109.88996210098263,
+      "step_wall_s": 116.282458468806,
+      "tokens": 9207909,
+      "auxiliary_tokens": 0,
+      "exposures": 64000,
+      "padded_slots": 21542592,
+      "batch_select_s": 0.09355247672647238
+    },
+    "A4-823": {
+      "gpu_event_s": 117.4375973510742,
+      "step_wall_s": 123.8790425430052,
+      "tokens": 9207909,
+      "auxiliary_tokens": 9143909,
+      "exposures": 64000,
+      "padded_slots": 21542592,
+      "batch_select_s": 0.08496890496462584
+    }
+  },
+  "panels": {
+    "dev": {
+      "n_per_case": 100,
+      "physical_cases": 37,
+      "counts": {
+        "reasonable": 3309,
+        "count": 3700,
+        "FULL_ENDPOINT": 3317,
+        "RECONSTRUCTION_FAIL": 215,
+        "NATIVE_GRAPH_REJECTED": 72,
+        "SYNTAX_FAIL": 96
+      }
+    },
+    "test": {
+      "n_per_case": 500,
+      "physical_cases": 9,
+      "counts": {
+        "reasonable": 4088,
+        "count": 4500,
+        "FULL_ENDPOINT": 4098,
+        "RECONSTRUCTION_FAIL": 283,
+        "NO_REFINED_ENDPOINT": 4,
+        "SYNTAX_FAIL": 51,
+        "NATIVE_GRAPH_REJECTED": 64
+      }
+    },
+    "matched": {
+      "n_per_case": 100,
+      "physical_cases": 18,
+      "counts": {
+        "reasonable": 1575,
+        "count": 1800,
+        "FULL_ENDPOINT": 1578,
+        "RECONSTRUCTION_FAIL": 127,
+        "NATIVE_GRAPH_REJECTED": 36,
+        "SYNTAX_FAIL": 54,
+        "NO_REFINED_ENDPOINT": 4,
+        "WATCHDOG_TIMEOUT": 1
+      }
+    },
+    "energy0": {
+      "n_per_case": 160,
+      "physical_cases": 9,
+      "counts": {
+        "reasonable": 1311,
+        "count": 1440,
+        "FULL_ENDPOINT": 1318,
+        "RECONSTRUCTION_FAIL": 75,
+        "NATIVE_GRAPH_REJECTED": 33,
+        "NO_REFINED_ENDPOINT": 4,
+        "SYNTAX_FAIL": 10
+      }
+    },
+    "energy1": {
+      "n_per_case": 160,
+      "physical_cases": 9,
+      "counts": {
+        "reasonable": 1312,
+        "count": 1440,
+        "FULL_ENDPOINT": 1316,
+        "NATIVE_GRAPH_REJECTED": 35,
+        "RECONSTRUCTION_FAIL": 77,
+        "NO_REFINED_ENDPOINT": 2,
+        "SYNTAX_FAIL": 10
+      }
+    },
+    "energy2": {
+      "n_per_case": 160,
+      "physical_cases": 9,
+      "counts": {
+        "reasonable": 1254,
+        "count": 1440,
+        "FULL_ENDPOINT": 1254,
+        "RECONSTRUCTION_FAIL": 136,
+        "SYNTAX_FAIL": 26,
+        "NATIVE_GRAPH_REJECTED": 22,
+        "NO_REFINED_ENDPOINT": 2
+      }
+    }
+  },
+  "gpu_h": 0.9803470144669215,
+  "cards": [
+    0,
+    6
+  ],
+  "new_seeds": [
+    821,
+    822,
+    823
+  ],
+  "only_final_P82_outputs": true
+}

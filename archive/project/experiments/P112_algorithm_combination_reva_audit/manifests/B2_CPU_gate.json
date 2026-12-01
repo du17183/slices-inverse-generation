@@ -1,0 +1,29 @@
+{
+  "status": "PASS",
+  "checks": [
+    {
+      "arm": "MLE",
+      "parity": {
+        "points": 20,
+        "max_abs": 5.7220458984375e-06
+      },
+      "raw_requests": 22
+    },
+    {
+      "arm": "K2",
+      "parity": {
+        "points": 20,
+        "max_abs": 4.76837158203125e-06
+      },
+      "raw_requests": 22
+    },
+    {
+      "arm": "PRA",
+      "parity": {
+        "points": 20,
+        "max_abs": 3.814697265625e-06
+      },
+      "raw_requests": 22
+    }
+  ]
+}

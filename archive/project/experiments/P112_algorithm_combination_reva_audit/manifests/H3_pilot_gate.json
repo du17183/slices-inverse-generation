@@ -1,0 +1,247 @@
+{
+  "status": "PASS",
+  "stage": "pilot",
+  "seed": 11200,
+  "arms": [
+    {
+      "arm": "A0",
+      "seed": 11200,
+      "steps": 4,
+      "source_sha": "ec952a4de9e207b4686e3ae16f195243f64dc3b0f88ebe1108aa63aaa8f5230e",
+      "init_head_sha": "bd7cbcab3d10192fca2e1ecb8fa14471dd87afd5f3dbb8adb0d8d5c7c5a3a534",
+      "best": {
+        "step": 4,
+        "canonical_nll": 1.1437517133089576
+      },
+      "ckpt": "@PROJECT_ROOT@/experiments/P112_algorithm_combination_reva_audit/data/models/11200/A0/step_4.pt",
+      "checkpoint_sha": "7fd73b1359ccc78df5356b546a7b0313e9f0db15625f7b664b64ee3c73fe9583",
+      "validation": [
+        {
+          "step": 0,
+          "canonical_nll": 1.1554087270604503
+        },
+        {
+          "step": 4,
+          "canonical_nll": 1.1437517133089576
+        }
+      ],
+      "wall_s": 6.086894078180194,
+      "training": {
+        "tokens": 19176,
+        "views": 0,
+        "event_s": 1.1915201416015626,
+        "elapsed_s": 1.2061367677524686
+      },
+      "memory_allocated": 5166378496,
+      "optimizer": {
+        "total_gpu_s": 14400,
+        "train_seed": 45042,
+        "batch": 32,
+        "lr": 0.0001,
+        "betas": [
+          0.9,
+          0.95
+        ],
+        "weight_decay": 0.1,
+        "clip": 1,
+        "rank": 8,
+        "alpha": 16,
+        "adapter_dropout": 0.05,
+        "conditions_trainable": false,
+        "time_relative_tolerance": 0.05,
+        "held_baseline_job_max_s": 960,
+        "primary_target": -1.0,
+        "half_width": 0.35,
+        "dev_n": 100,
+        "test_n_preferred": 500,
+        "comparability_n": 100,
+        "strict_guard_pp": 5.0,
+        "tie_pp": 1.0,
+        "positive_pp": 3.0,
+        "noninferiority_pp": 2.0,
+        "boot_reps": 4000,
+        "boot_seed": 790141
+      }
+    },
+    {
+      "arm": "A1",
+      "seed": 11200,
+      "steps": 4,
+      "source_sha": "ec952a4de9e207b4686e3ae16f195243f64dc3b0f88ebe1108aa63aaa8f5230e",
+      "init_head_sha": "bd7cbcab3d10192fca2e1ecb8fa14471dd87afd5f3dbb8adb0d8d5c7c5a3a534",
+      "best": {
+        "step": 0,
+        "canonical_nll": 1.1554087270604503
+      },
+      "ckpt": "@PROJECT_ROOT@/experiments/P112_algorithm_combination_reva_audit/data/models/11200/A1/step_0.pt",
+      "checkpoint_sha": "666928ca5ab2b5cbbd9c5d9fd86fdbe206ec0672d362f96351a69e171e772312",
+      "validation": [
+        {
+          "step": 0,
+          "canonical_nll": 1.1554087270604503
+        },
+        {
+          "step": 4,
+          "canonical_nll": 1.1934909560892841
+        }
+      ],
+      "wall_s": 2.177966050338,
+      "training": {
+        "tokens": 19176,
+        "views": 33,
+        "event_s": 0.23390380477905276,
+        "elapsed_s": 0.24728535767644644
+      },
+      "memory_allocated": 5379721216,
+      "optimizer": {
+        "total_gpu_s": 14400,
+        "train_seed": 45042,
+        "batch": 32,
+        "lr": 0.0001,
+        "betas": [
+          0.9,
+          0.95
+        ],
+        "weight_decay": 0.1,
+        "clip": 1,
+        "rank": 8,
+        "alpha": 16,
+        "adapter_dropout": 0.05,
+        "conditions_trainable": false,
+        "time_relative_tolerance": 0.05,
+        "held_baseline_job_max_s": 960,
+        "primary_target": -1.0,
+        "half_width": 0.35,
+        "dev_n": 100,
+        "test_n_preferred": 500,
+        "comparability_n": 100,
+        "strict_guard_pp": 5.0,
+        "tie_pp": 1.0,
+        "positive_pp": 3.0,
+        "noninferiority_pp": 2.0,
+        "boot_reps": 4000,
+        "boot_seed": 790141
+      }
+    },
+    {
+      "arm": "A2",
+      "seed": 11200,
+      "steps": 4,
+      "source_sha": "ec952a4de9e207b4686e3ae16f195243f64dc3b0f88ebe1108aa63aaa8f5230e",
+      "init_head_sha": "bd7cbcab3d10192fca2e1ecb8fa14471dd87afd5f3dbb8adb0d8d5c7c5a3a534",
+      "best": {
+        "step": 0,
+        "canonical_nll": 1.1554087270604503
+      },
+      "ckpt": "@PROJECT_ROOT@/experiments/P112_algorithm_combination_reva_audit/data/models/11200/A2/step_0.pt",
+      "checkpoint_sha": "3a020c4c20bd5dc0f6d31e565a7609db7565bf47eeb72b06dd906968889a49ce",
+      "validation": [
+        {
+          "step": 0,
+          "canonical_nll": 1.1554087270604503
+        },
+        {
+          "step": 4,
+          "canonical_nll": 1.1865188603353973
+        }
+      ],
+      "wall_s": 2.112919327337295,
+      "training": {
+        "tokens": 19176,
+        "views": 40,
+        "event_s": 0.2299591369628906,
+        "elapsed_s": 0.24368175026029348
+      },
+      "memory_allocated": 5379786752,
+      "optimizer": {
+        "total_gpu_s": 14400,
+        "train_seed": 45042,
+        "batch": 32,
+        "lr": 0.0001,
+        "betas": [
+          0.9,
+          0.95
+        ],
+        "weight_decay": 0.1,
+        "clip": 1,
+        "rank": 8,
+        "alpha": 16,
+        "adapter_dropout": 0.05,
+        "conditions_trainable": false,
+        "time_relative_tolerance": 0.05,
+        "held_baseline_job_max_s": 960,
+        "primary_target": -1.0,
+        "half_width": 0.35,
+        "dev_n": 100,
+        "test_n_preferred": 500,
+        "comparability_n": 100,
+        "strict_guard_pp": 5.0,
+        "tie_pp": 1.0,
+        "positive_pp": 3.0,
+        "noninferiority_pp": 2.0,
+        "boot_reps": 4000,
+        "boot_seed": 790141
+      }
+    },
+    {
+      "arm": "A3",
+      "seed": 11200,
+      "steps": 4,
+      "source_sha": "ec952a4de9e207b4686e3ae16f195243f64dc3b0f88ebe1108aa63aaa8f5230e",
+      "init_head_sha": "bd7cbcab3d10192fca2e1ecb8fa14471dd87afd5f3dbb8adb0d8d5c7c5a3a534",
+      "best": {
+        "step": 0,
+        "canonical_nll": 1.1554087270604503
+      },
+      "ckpt": "@PROJECT_ROOT@/experiments/P112_algorithm_combination_reva_audit/data/models/11200/A3/step_0.pt",
+      "checkpoint_sha": "7104a0bb952987e87a7bb1da4eea72cefc4da6e539443313eb958aee9f47ac26",
+      "validation": [
+        {
+          "step": 0,
+          "canonical_nll": 1.1554087270604503
+        },
+        {
+          "step": 4,
+          "canonical_nll": 1.1850603647751383
+        }
+      ],
+      "wall_s": 2.429566709790379,
+      "training": {
+        "tokens": 19176,
+        "views": 31,
+        "event_s": 0.2292378616333008,
+        "elapsed_s": 0.2424594908952713
+      },
+      "memory_allocated": 5379937792,
+      "optimizer": {
+        "total_gpu_s": 14400,
+        "train_seed": 45042,
+        "batch": 32,
+        "lr": 0.0001,
+        "betas": [
+          0.9,
+          0.95
+        ],
+        "weight_decay": 0.1,
+        "clip": 1,
+        "rank": 8,
+        "alpha": 16,
+        "adapter_dropout": 0.05,
+        "conditions_trainable": false,
+        "time_relative_tolerance": 0.05,
+        "held_baseline_job_max_s": 960,
+        "primary_target": -1.0,
+        "half_width": 0.35,
+        "dev_n": 100,
+        "test_n_preferred": 500,
+        "comparability_n": 100,
+        "strict_guard_pp": 5.0,
+        "tie_pp": 1.0,
+        "positive_pp": 3.0,
+        "noninferiority_pp": 2.0,
+        "boot_reps": 4000,
+        "boot_seed": 790141
+      }
+    }
+  ]
+}

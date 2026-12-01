@@ -1,0 +1,575 @@
+{
+  "tokens": {
+    "MLE": {
+      "phase": "budget",
+      "key": "MLE-tokens",
+      "checkpoint": {
+        "method": "MLE",
+        "path": "@PROJECT_ROOT@/experiments/P91_moe_attention_architecture_research/training/MLE/tokens.pt",
+        "sha256": "ef71c04a34922135e6ae8fb2e3f46c45494cdfa31c637270fa185753817fc063",
+        "step": 435,
+        "n": 20000,
+        "training_seed": 9101,
+        "temperature": 0.9,
+        "card": 0,
+        "tokens": 2000000,
+        "auxiliary_tokens": 0,
+        "gpu_event_s": 23.85608794403078,
+        "held_s": 97.37291550636292,
+        "exposures": 13920,
+        "validation": null,
+        "origin": "tokens"
+      }
+    },
+    "K2": {
+      "phase": "budget",
+      "key": "K2-tokens",
+      "checkpoint": {
+        "method": "K2",
+        "path": "@PROJECT_ROOT@/experiments/P91_moe_attention_architecture_research/training/K2/tokens.pt",
+        "sha256": "0896357e241f090644c6b8e0fe30be82e22235e5d2eaef7f297b4e17852bf219",
+        "step": 435,
+        "n": 20000,
+        "training_seed": 9101,
+        "temperature": 0.9,
+        "card": 6,
+        "tokens": 2000000,
+        "auxiliary_tokens": 1986080,
+        "gpu_event_s": 25.523848838806174,
+        "held_s": 98.53252243995667,
+        "exposures": 13920,
+        "validation": null,
+        "origin": "tokens"
+      }
+    },
+    "DenseExperts": {
+      "phase": "budget",
+      "key": "DenseExperts-tokens",
+      "checkpoint": {
+        "method": "DenseExperts",
+        "path": "@PROJECT_ROOT@/experiments/P91_moe_attention_architecture_research/training/DenseExperts/tokens.pt",
+        "sha256": "5a1ee09527f81157c086388f9af5e4a00b4664535ddde17a10592cca94e8d4ba",
+        "step": 435,
+        "n": 20000,
+        "training_seed": 9101,
+        "temperature": 0.9,
+        "card": 0,
+        "tokens": 2000000,
+        "auxiliary_tokens": 0,
+        "gpu_event_s": 28.20930215072632,
+        "held_s": 49.68326163291931,
+        "exposures": 13920,
+        "validation": null,
+        "origin": "tokens"
+      }
+    },
+    "DenseWide": {
+      "phase": "budget",
+      "key": "DenseWide-tokens",
+      "checkpoint": {
+        "method": "DenseWide",
+        "path": "@PROJECT_ROOT@/experiments/P91_moe_attention_architecture_research/training/DenseWide/tokens.pt",
+        "sha256": "d15ae8197da65bc9e707c0abfeeb1c00d224950d05bd6317c69d3a99f52a6207",
+        "step": 435,
+        "n": 20000,
+        "training_seed": 9101,
+        "temperature": 0.9,
+        "card": 6,
+        "tokens": 2000000,
+        "auxiliary_tokens": 0,
+        "gpu_event_s": 26.83245271301272,
+        "held_s": 47.11552906036377,
+        "exposures": 13920,
+        "validation": null,
+        "origin": "tokens"
+      }
+    },
+    "SwitchMass": {
+      "phase": "budget",
+      "key": "SwitchMass-tokens",
+      "checkpoint": {
+        "method": "SwitchMass",
+        "path": "@PROJECT_ROOT@/experiments/P91_moe_attention_architecture_research/training/SwitchMass/tokens.pt",
+        "sha256": "752416603855aafd8860819ef2380f6cfbc34cc5bf01a59dfc79328f53975d4a",
+        "step": 435,
+        "n": 20000,
+        "training_seed": 9101,
+        "temperature": 0.9,
+        "card": 0,
+        "tokens": 2000000,
+        "auxiliary_tokens": 0,
+        "gpu_event_s": 27.339947731018075,
+        "held_s": 49.467658281326294,
+        "exposures": 13920,
+        "validation": null,
+        "origin": "tokens"
+      }
+    },
+    "SharedResidual": {
+      "phase": "budget",
+      "key": "SharedResidual-tokens",
+      "checkpoint": {
+        "method": "SharedResidual",
+        "path": "@PROJECT_ROOT@/experiments/P91_moe_attention_architecture_research/training/SharedResidual/tokens.pt",
+        "sha256": "471ed2931b6d57751e0dc9b39cb3ca9270b699d18f96c0daaa638b5711dfa59f",
+        "step": 435,
+        "n": 20000,
+        "training_seed": 9101,
+        "temperature": 0.9,
+        "card": 6,
+        "tokens": 2000000,
+        "auxiliary_tokens": 0,
+        "gpu_event_s": 27.565047882080076,
+        "held_s": 48.82311749458313,
+        "exposures": 13920,
+        "validation": null,
+        "origin": "tokens"
+      }
+    },
+    "CausalSoft": {
+      "phase": "budget",
+      "key": "CausalSoft-tokens",
+      "checkpoint": {
+        "method": "CausalSoft",
+        "path": "@PROJECT_ROOT@/experiments/P91_moe_attention_architecture_research/training/CausalSoft/tokens.pt",
+        "sha256": "d49ed16aad4e589acd2b16700b896727ab39c59ef12b2eaf0fa088a9ff95944a",
+        "step": 435,
+        "n": 20000,
+        "training_seed": 9101,
+        "temperature": 0.9,
+        "card": 0,
+        "tokens": 2000000,
+        "auxiliary_tokens": 0,
+        "gpu_event_s": 31.258341991424523,
+        "held_s": 51.23675537109375,
+        "exposures": 13920,
+        "validation": null,
+        "origin": "tokens"
+      }
+    },
+    "QKNormLate": {
+      "phase": "budget",
+      "key": "QKNormLate-tokens",
+      "checkpoint": {
+        "method": "QKNormLate",
+        "path": "@PROJECT_ROOT@/experiments/P91_moe_attention_architecture_research/training/QKNormLate/tokens.pt",
+        "sha256": "0ad170d15d4f8f91f3fa9c06faa20de3759297eac62a6eb500600f970666fab5",
+        "step": 435,
+        "n": 20000,
+        "training_seed": 9101,
+        "temperature": 0.9,
+        "card": 6,
+        "tokens": 2000000,
+        "auxiliary_tokens": 0,
+        "gpu_event_s": 26.126335590362537,
+        "held_s": 45.88127660751343,
+        "exposures": 13920,
+        "validation": null,
+        "origin": "tokens"
+      }
+    },
+    "TalkPostLate": {
+      "phase": "budget",
+      "key": "TalkPostLate-tokens",
+      "checkpoint": {
+        "method": "TalkPostLate",
+        "path": "@PROJECT_ROOT@/experiments/P91_moe_attention_architecture_research/training/TalkPostLate/tokens.pt",
+        "sha256": "e563984517b5e20ca145083fac6d9f540df7d10429d2ea4700fb3afa39e84fcc",
+        "step": 435,
+        "n": 20000,
+        "training_seed": 9101,
+        "temperature": 0.9,
+        "card": 0,
+        "tokens": 2000000,
+        "auxiliary_tokens": 0,
+        "gpu_event_s": 29.600893688201886,
+        "held_s": 49.81649470329285,
+        "exposures": 13920,
+        "validation": null,
+        "origin": "tokens"
+      }
+    }
+  },
+  "clock60": {
+    "MLE": {
+      "phase": "budget",
+      "key": "MLE-clock60",
+      "checkpoint": {
+        "method": "MLE",
+        "path": "@PROJECT_ROOT@/experiments/P91_moe_attention_architecture_research/training/MLE/clock60.pt",
+        "sha256": "6a047c451b862e7290257c9fe6215104b7bd49721347120d83795606b438a802",
+        "step": 1093,
+        "n": 20000,
+        "training_seed": 9101,
+        "temperature": 0.9,
+        "card": 6,
+        "tokens": 5031513,
+        "auxiliary_tokens": 0,
+        "gpu_event_s": 60.0005819892883,
+        "held_s": 147.7880096435547,
+        "exposures": 34976,
+        "validation": null,
+        "origin": "clock60"
+      }
+    },
+    "K2": {
+      "phase": "budget",
+      "key": "K2-clock60",
+      "checkpoint": {
+        "method": "K2",
+        "path": "@PROJECT_ROOT@/experiments/P91_moe_attention_architecture_research/training/K2/clock60.pt",
+        "sha256": "371a7cb025e19ff27f29262a6bad761b2795b9a21d48e2035b6771c890148150",
+        "step": 1023,
+        "n": 20000,
+        "training_seed": 9101,
+        "temperature": 0.9,
+        "card": 0,
+        "tokens": 4706331,
+        "auxiliary_tokens": 4673595,
+        "gpu_event_s": 60.05897133255007,
+        "held_s": 146.14441919326782,
+        "exposures": 32736,
+        "validation": null,
+        "origin": "clock60"
+      }
+    },
+    "DenseExperts": {
+      "phase": "budget",
+      "key": "DenseExperts-clock60",
+      "checkpoint": {
+        "method": "DenseExperts",
+        "path": "@PROJECT_ROOT@/experiments/P91_moe_attention_architecture_research/training/DenseExperts/clock60.pt",
+        "sha256": "ce66f51139cfd6b1d57c9fa4197c4f604c837595a5457e2ecb6ef210bf265b50",
+        "step": 925,
+        "n": 20000,
+        "training_seed": 9101,
+        "temperature": 0.9,
+        "card": 6,
+        "tokens": 4255853,
+        "auxiliary_tokens": 0,
+        "gpu_event_s": 60.02957051849367,
+        "held_s": 91.66962361335754,
+        "exposures": 29600,
+        "validation": null,
+        "origin": "clock60"
+      }
+    },
+    "DenseWide": {
+      "phase": "budget",
+      "key": "DenseWide-clock60",
+      "checkpoint": {
+        "method": "DenseWide",
+        "path": "@PROJECT_ROOT@/experiments/P91_moe_attention_architecture_research/training/DenseWide/clock60.pt",
+        "sha256": "698aa32854d20b07ac52eaee88580f4f7ff7125525e99df3b89cbbf73778fffd",
+        "step": 972,
+        "n": 20000,
+        "training_seed": 9101,
+        "temperature": 0.9,
+        "card": 0,
+        "tokens": 4472444,
+        "auxiliary_tokens": 0,
+        "gpu_event_s": 60.03881264495855,
+        "held_s": 91.00623893737793,
+        "exposures": 31104,
+        "validation": null,
+        "origin": "clock60"
+      }
+    },
+    "SwitchMass": {
+      "phase": "budget",
+      "key": "SwitchMass-clock60",
+      "checkpoint": {
+        "method": "SwitchMass",
+        "path": "@PROJECT_ROOT@/experiments/P91_moe_attention_architecture_research/training/SwitchMass/clock60.pt",
+        "sha256": "4499bedacb85a04a9e5c37b6b732c6bbd203759a8f42f9b19d84d1ac94520afc",
+        "step": 962,
+        "n": 20000,
+        "training_seed": 9101,
+        "temperature": 0.9,
+        "card": 6,
+        "tokens": 4426612,
+        "auxiliary_tokens": 0,
+        "gpu_event_s": 60.05395115280153,
+        "held_s": 92.85222482681274,
+        "exposures": 30784,
+        "validation": null,
+        "origin": "clock60"
+      }
+    },
+    "SharedResidual": {
+      "phase": "budget",
+      "key": "SharedResidual-clock60",
+      "checkpoint": {
+        "method": "SharedResidual",
+        "path": "@PROJECT_ROOT@/experiments/P91_moe_attention_architecture_research/training/SharedResidual/clock60.pt",
+        "sha256": "911e181dbe3955be031bf03ca6f1c38104653a6fd791b2550b4ebbb4a4d9cf9e",
+        "step": 957,
+        "n": 20000,
+        "training_seed": 9101,
+        "temperature": 0.9,
+        "card": 0,
+        "tokens": 4402047,
+        "auxiliary_tokens": 0,
+        "gpu_event_s": 60.03900756835936,
+        "held_s": 92.35390090942383,
+        "exposures": 30624,
+        "validation": null,
+        "origin": "clock60"
+      }
+    },
+    "CausalSoft": {
+      "phase": "budget",
+      "key": "CausalSoft-clock60",
+      "checkpoint": {
+        "method": "CausalSoft",
+        "path": "@PROJECT_ROOT@/experiments/P91_moe_attention_architecture_research/training/CausalSoft/clock60.pt",
+        "sha256": "308f962d6e166b179b32e15cb5885155b2fb3d6754dbb9785906cce026c3a67e",
+        "step": 834,
+        "n": 20000,
+        "training_seed": 9101,
+        "temperature": 0.9,
+        "card": 6,
+        "tokens": 3831037,
+        "auxiliary_tokens": 0,
+        "gpu_event_s": 60.023893043517965,
+        "held_s": 88.30051875114441,
+        "exposures": 26688,
+        "validation": null,
+        "origin": "clock60"
+      }
+    },
+    "QKNormLate": {
+      "phase": "budget",
+      "key": "QKNormLate-clock60",
+      "checkpoint": {
+        "method": "QKNormLate",
+        "path": "@PROJECT_ROOT@/experiments/P91_moe_attention_architecture_research/training/QKNormLate/clock60.pt",
+        "sha256": "59104ecbaf64b1e407d44e92001dd58c9b8fc672f4585f91c11490ef876d28b8",
+        "step": 999,
+        "n": 20000,
+        "training_seed": 9101,
+        "temperature": 0.9,
+        "card": 0,
+        "tokens": 4596787,
+        "auxiliary_tokens": 0,
+        "gpu_event_s": 60.00200936508176,
+        "held_s": 90.54050350189209,
+        "exposures": 31968,
+        "validation": null,
+        "origin": "clock60"
+      }
+    },
+    "TalkPostLate": {
+      "phase": "budget",
+      "key": "TalkPostLate-clock60",
+      "checkpoint": {
+        "method": "TalkPostLate",
+        "path": "@PROJECT_ROOT@/experiments/P91_moe_attention_architecture_research/training/TalkPostLate/clock60.pt",
+        "sha256": "af08fe9a978d17d99007fe9ff00a4b17b29ca6dcfcc25571ebc4a3d3bc88951a",
+        "step": 887,
+        "n": 20000,
+        "training_seed": 9101,
+        "temperature": 0.9,
+        "card": 6,
+        "tokens": 4077724,
+        "auxiliary_tokens": 0,
+        "gpu_event_s": 60.03762727355959,
+        "held_s": 89.4412932395935,
+        "exposures": 28384,
+        "validation": null,
+        "origin": "clock60"
+      }
+    }
+  },
+  "full120": {
+    "MLE": {
+      "phase": "budget",
+      "key": "MLE-full120",
+      "checkpoint": {
+        "method": "MLE",
+        "path": "@PROJECT_ROOT@/experiments/P91_moe_attention_architecture_research/training/MLE/full120.pt",
+        "sha256": "e9741aed72ed14a4d8d0c84ef6c4be8cc28c7eaf1c0dfbb48786a755c1c00c38",
+        "step": 685,
+        "n": 20000,
+        "training_seed": 9101,
+        "temperature": 0.9,
+        "card": 0,
+        "tokens": 3149044,
+        "auxiliary_tokens": 0,
+        "gpu_event_s": 37.70758021545414,
+        "held_s": 117.02946519851685,
+        "exposures": 21920,
+        "validation": null,
+        "origin": "full120"
+      }
+    },
+    "K2": {
+      "phase": "budget",
+      "key": "K2-full120",
+      "checkpoint": {
+        "method": "K2",
+        "path": "@PROJECT_ROOT@/experiments/P91_moe_attention_architecture_research/training/K2/full120.pt",
+        "sha256": "9b874d8b7dd8ad035cee38c7d6736afa4edde6be4fd41895f5228285101a4715",
+        "step": 656,
+        "n": 20000,
+        "training_seed": 9101,
+        "temperature": 0.9,
+        "card": 6,
+        "tokens": 3018207,
+        "auxiliary_tokens": 2997215,
+        "gpu_event_s": 38.58514338302615,
+        "held_s": 117.06358075141907,
+        "exposures": 20992,
+        "validation": null,
+        "origin": "full120"
+      }
+    },
+    "DenseExperts": {
+      "phase": "budget",
+      "key": "DenseExperts-full120",
+      "checkpoint": {
+        "method": "DenseExperts",
+        "path": "@PROJECT_ROOT@/experiments/P91_moe_attention_architecture_research/training/DenseExperts/full120.pt",
+        "sha256": "22f9ac3733dbc72158254cd33249696b8e245b79d8d3ab8e0d4d0aebd9938fcd",
+        "step": 1210,
+        "n": 20000,
+        "training_seed": 9101,
+        "temperature": 0.9,
+        "card": 0,
+        "tokens": 5571726,
+        "auxiliary_tokens": 0,
+        "gpu_event_s": 78.61747513198854,
+        "held_s": 117.02316451072693,
+        "exposures": 38720,
+        "validation": null,
+        "origin": "full120"
+      }
+    },
+    "DenseWide": {
+      "phase": "budget",
+      "key": "DenseWide-full120",
+      "checkpoint": {
+        "method": "DenseWide",
+        "path": "@PROJECT_ROOT@/experiments/P91_moe_attention_architecture_research/training/DenseWide/full120.pt",
+        "sha256": "8aeb6e8742767d872a6eec3906c3722dc92eb14e0656759c6d853cd63106c7ab",
+        "step": 1268,
+        "n": 20000,
+        "training_seed": 9101,
+        "temperature": 0.9,
+        "card": 6,
+        "tokens": 5834450,
+        "auxiliary_tokens": 0,
+        "gpu_event_s": 78.38573373794561,
+        "held_s": 117.0338864326477,
+        "exposures": 40576,
+        "validation": null,
+        "origin": "full120"
+      }
+    },
+    "SwitchMass": {
+      "phase": "budget",
+      "key": "SwitchMass-full120",
+      "checkpoint": {
+        "method": "SwitchMass",
+        "path": "@PROJECT_ROOT@/experiments/P91_moe_attention_architecture_research/training/SwitchMass/full120.pt",
+        "sha256": "8fb937d290a19030ec9d24caa76967f7a277dd7d38c605e23294b8474e47bc5a",
+        "step": 1243,
+        "n": 20000,
+        "training_seed": 9101,
+        "temperature": 0.9,
+        "card": 0,
+        "tokens": 5720053,
+        "auxiliary_tokens": 0,
+        "gpu_event_s": 77.59225107574456,
+        "held_s": 117.0650794506073,
+        "exposures": 39776,
+        "validation": null,
+        "origin": "full120"
+      }
+    },
+    "SharedResidual": {
+      "phase": "budget",
+      "key": "SharedResidual-full120",
+      "checkpoint": {
+        "method": "SharedResidual",
+        "path": "@PROJECT_ROOT@/experiments/P91_moe_attention_architecture_research/training/SharedResidual/full120.pt",
+        "sha256": "1df60b9dff345b7ce9b0477c2ba6048f2cfa6a45e702db07f0b3ba08dfb33701",
+        "step": 1244,
+        "n": 20000,
+        "training_seed": 9101,
+        "temperature": 0.9,
+        "card": 6,
+        "tokens": 5725283,
+        "auxiliary_tokens": 0,
+        "gpu_event_s": 77.95703485107421,
+        "held_s": 117.07376289367676,
+        "exposures": 39808,
+        "validation": null,
+        "origin": "full120"
+      }
+    },
+    "CausalSoft": {
+      "phase": "budget",
+      "key": "CausalSoft-full120",
+      "checkpoint": {
+        "method": "CausalSoft",
+        "path": "@PROJECT_ROOT@/experiments/P91_moe_attention_architecture_research/training/CausalSoft/full120.pt",
+        "sha256": "7d283ef915b73f1d20728b0aa0942fa85eb37f82b4ad7ff9e9acce6a4b307610",
+        "step": 1136,
+        "n": 20000,
+        "training_seed": 9101,
+        "temperature": 0.9,
+        "card": 0,
+        "tokens": 5232816,
+        "auxiliary_tokens": 0,
+        "gpu_event_s": 81.798226787567,
+        "held_s": 117.06645488739014,
+        "exposures": 36352,
+        "validation": null,
+        "origin": "full120"
+      }
+    },
+    "QKNormLate": {
+      "phase": "budget",
+      "key": "QKNormLate-full120",
+      "checkpoint": {
+        "method": "QKNormLate",
+        "path": "@PROJECT_ROOT@/experiments/P91_moe_attention_architecture_research/training/QKNormLate/full120.pt",
+        "sha256": "87d853497a39f8386e529748da9a6cf779432c27c78b98cb5ced608e170415ea",
+        "step": 1319,
+        "n": 20000,
+        "training_seed": 9101,
+        "temperature": 0.9,
+        "card": 6,
+        "tokens": 6071058,
+        "auxiliary_tokens": 0,
+        "gpu_event_s": 79.22584486389168,
+        "held_s": 117.01590704917908,
+        "exposures": 42208,
+        "validation": null,
+        "origin": "full120"
+      }
+    },
+    "TalkPostLate": {
+      "phase": "budget",
+      "key": "TalkPostLate-full120",
+      "checkpoint": {
+        "method": "TalkPostLate",
+        "path": "@PROJECT_ROOT@/experiments/P91_moe_attention_architecture_research/training/TalkPostLate/full120.pt",
+        "sha256": "1ec7ba22fa4540ea8baac57a84ded70be3aab581324b565bd57b5b7275c330e2",
+        "step": 1190,
+        "n": 20000,
+        "training_seed": 9101,
+        "temperature": 0.9,
+        "card": 0,
+        "tokens": 5481885,
+        "auxiliary_tokens": 0,
+        "gpu_event_s": 80.62164412689205,
+        "held_s": 117.01345014572144,
+        "exposures": 38080,
+        "validation": null,
+        "origin": "full120"
+      }
+    }
+  }
+}

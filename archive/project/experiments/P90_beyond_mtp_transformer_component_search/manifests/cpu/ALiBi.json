@@ -1,0 +1,102 @@
+{
+  "status": "PASS",
+  "method": "ALiBi",
+  "init_logit_max_abs": 0.0,
+  "init_nll": 0.7164329290390015,
+  "reference_nll": 0.7164329290390015,
+  "causal_max_abs": 0.0,
+  "pad_max_abs": 3.814697265625e-06,
+  "full_415_cache_points": [
+    [
+      0,
+      2.86102294921875e-06
+    ],
+    [
+      16,
+      3.814697265625e-06
+    ],
+    [
+      100,
+      2.86102294921875e-06
+    ],
+    [
+      200,
+      2.384185791015625e-06
+    ],
+    [
+      300,
+      2.86102294921875e-06
+    ],
+    [
+      414,
+      2.384185791015625e-06
+    ]
+  ],
+  "new_gradients": [
+    [
+      "base.adapters.0.0.rel_gain",
+      0.059417929500341415
+    ],
+    [
+      "base.adapters.0.1.rel_gain",
+      0.01348884403705597
+    ],
+    [
+      "base.adapters.0.2.rel_gain",
+      0.013862356543540955
+    ],
+    [
+      "base.adapters.0.3.rel_gain",
+      0.006937801837921143
+    ],
+    [
+      "base.adapters.0.4.rel_gain",
+      0.018193116411566734
+    ],
+    [
+      "base.adapters.0.5.rel_gain",
+      0.012475444935262203
+    ],
+    [
+      "base.adapters.0.6.rel_gain",
+      0.009827368892729282
+    ],
+    [
+      "base.adapters.0.7.rel_gain",
+      0.0034673349000513554
+    ],
+    [
+      "base.adapters.1.0.rel_gain",
+      0.027548449113965034
+    ],
+    [
+      "base.adapters.1.1.rel_gain",
+      0.03006633184850216
+    ],
+    [
+      "base.adapters.1.2.rel_gain",
+      0.015808040276169777
+    ],
+    [
+      "base.adapters.1.3.rel_gain",
+      0.007130719721317291
+    ],
+    [
+      "base.adapters.1.4.rel_gain",
+      0.006840268615633249
+    ],
+    [
+      "base.adapters.1.5.rel_gain",
+      0.020443426445126534
+    ],
+    [
+      "base.adapters.1.6.rel_gain",
+      0.03496068716049194
+    ],
+    [
+      "base.adapters.1.7.rel_gain",
+      0.016570452600717545
+    ]
+  ],
+  "checkpoint_restore_max_abs": 0.0
+}

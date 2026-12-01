@@ -1,0 +1,12 @@
+diff --git a/constrained_diffusion/eval/dllm/models/llada/model.py b/constrained_diffusion/eval/dllm/models/llada/model.py
+index 3269ab6..ca924ca 100644
+--- a/constrained_diffusion/eval/dllm/models/llada/model.py
++++ b/constrained_diffusion/eval/dllm/models/llada/model.py
+@@ -17,7 +17,6 @@ from constrained_diffusion.eval.dllm.datasets.generic import Instance
+ from constrained_diffusion.eval.dllm.models.generic import Model
+ from constrained_diffusion.eval.dllm.models.llada.generate_constrained import (
+     generate as generate_constrained,
+-    generate_ours,
+ )
+ from constrained_diffusion.eval.dllm.models.llada.generate_our import generate as generate_ours
+ from rustformlang.cfg import CFG

@@ -1,0 +1,914 @@
+{
+  "MLE": {
+    "timing_mean_ms": 6.5766801834106445,
+    "sequence": 96,
+    "batch": 8,
+    "rows": {
+      "P91/complete_forward": {
+        "calls": 1,
+        "cpu_total_us": 0,
+        "self_cpu_us": 0,
+        "gpu_total_us": 9842.896,
+        "self_gpu_us": 9842.896,
+        "nominal_supported_flops": 0
+      },
+      "aten::index_select": {
+        "calls": 4,
+        "cpu_total_us": 2862.932,
+        "self_cpu_us": 1240.0560000000014,
+        "gpu_total_us": 14.8799999999992,
+        "self_gpu_us": 7.007999999999811,
+        "nominal_supported_flops": 0
+      },
+      "aten::gather": {
+        "calls": 2,
+        "cpu_total_us": 1471.2450000000003,
+        "self_cpu_us": 101.57700000000023,
+        "gpu_total_us": 7.871999999999389,
+        "self_gpu_us": 4.863999999999578,
+        "nominal_supported_flops": 0
+      },
+      "aten::addmm": {
+        "calls": 99,
+        "cpu_total_us": 2318.4139999999898,
+        "self_cpu_us": 1803.581999999983,
+        "gpu_total_us": 5390.279000000015,
+        "self_gpu_us": 5390.279000000015,
+        "nominal_supported_flops": 78928478208
+      },
+      "aten::mm": {
+        "calls": 1,
+        "cpu_total_us": 33.728000000000975,
+        "self_cpu_us": 23.902000000001863,
+        "gpu_total_us": 13.312000000001717,
+        "self_gpu_us": 13.312000000001717,
+        "nominal_supported_flops": 145416192
+      }
+    },
+    "step": 1500,
+    "precision": "FP32 causal forward with TF32 disabled, no sampling or updates"
+  },
+  "DenseExperts": {
+    "timing_mean_ms": 8.014856338500977,
+    "sequence": 96,
+    "batch": 8,
+    "rows": {
+      "P91/complete_forward": {
+        "calls": 1,
+        "cpu_total_us": 0,
+        "self_cpu_us": 0,
+        "gpu_total_us": 10239.934000000001,
+        "self_gpu_us": 10239.934000000001,
+        "nominal_supported_flops": 0
+      },
+      "aten::index_select": {
+        "calls": 4,
+        "cpu_total_us": 422.87900000000013,
+        "self_cpu_us": 51.22500000000025,
+        "gpu_total_us": 13.439000000000306,
+        "self_gpu_us": 7.103000000000179,
+        "nominal_supported_flops": 0
+      },
+      "aten::gather": {
+        "calls": 2,
+        "cpu_total_us": 317.26099999999997,
+        "self_cpu_us": 45.1509999999999,
+        "gpu_total_us": 6.336000000000126,
+        "self_gpu_us": 4.224000000000046,
+        "nominal_supported_flops": 0
+      },
+      "aten::addmm": {
+        "calls": 111,
+        "cpu_total_us": 2376.0909999999963,
+        "self_cpu_us": 1795.081999999998,
+        "gpu_total_us": 6648.635000000002,
+        "self_gpu_us": 6648.635000000002,
+        "nominal_supported_flops": 98457157632
+      },
+      "P91/0/7/all": {
+        "calls": 1,
+        "cpu_total_us": 0,
+        "self_cpu_us": 0,
+        "gpu_total_us": 980.3519999999999,
+        "self_gpu_us": 980.3519999999999,
+        "nominal_supported_flops": 0
+      },
+      "P91/0/7/route": {
+        "calls": 1,
+        "cpu_total_us": 0,
+        "self_cpu_us": 0,
+        "gpu_total_us": 10.239999999999782,
+        "self_gpu_us": 10.239999999999782,
+        "nominal_supported_flops": 0
+      },
+      "aten::mm": {
+        "calls": 3,
+        "cpu_total_us": 103.4419999999991,
+        "self_cpu_us": 67.57599999999911,
+        "gpu_total_us": 28.929000000000087,
+        "self_gpu_us": 28.929000000000087,
+        "nominal_supported_flops": 151773184
+      },
+      "aten::softmax": {
+        "calls": 2,
+        "cpu_total_us": 32.430999999999585,
+        "self_cpu_us": 4.407999999999447,
+        "gpu_total_us": 2.4320000000006985,
+        "self_gpu_us": 0.0,
+        "nominal_supported_flops": 0
+      },
+      "aten::_softmax": {
+        "calls": 2,
+        "cpu_total_us": 28.02300000000014,
+        "self_cpu_us": 15.564000000001215,
+        "gpu_total_us": 2.4320000000006985,
+        "self_gpu_us": 2.4320000000006985,
+        "nominal_supported_flops": 0
+      },
+      "P91/0/7/expert0": {
+        "calls": 1,
+        "cpu_total_us": 0,
+        "self_cpu_us": 0,
+        "gpu_total_us": 224.0640000000003,
+        "self_gpu_us": 224.0640000000003,
+        "nominal_supported_flops": 0
+      },
+      "P91/0/7/expert1": {
+        "calls": 1,
+        "cpu_total_us": 0,
+        "self_cpu_us": 0,
+        "gpu_total_us": 216.2560000000003,
+        "self_gpu_us": 216.2560000000003,
+        "nominal_supported_flops": 0
+      },
+      "P91/0/7/expert2": {
+        "calls": 1,
+        "cpu_total_us": 0,
+        "self_cpu_us": 0,
+        "gpu_total_us": 216.0,
+        "self_gpu_us": 216.0,
+        "nominal_supported_flops": 0
+      },
+      "P91/0/7/expert3": {
+        "calls": 1,
+        "cpu_total_us": 0,
+        "self_cpu_us": 0,
+        "gpu_total_us": 223.23199999999997,
+        "self_gpu_us": 223.23199999999997,
+        "nominal_supported_flops": 0
+      },
+      "P91/1/7/all": {
+        "calls": 1,
+        "cpu_total_us": 0,
+        "self_cpu_us": 0,
+        "gpu_total_us": 953.7279999999992,
+        "self_gpu_us": 953.7279999999992,
+        "nominal_supported_flops": 0
+      },
+      "P91/1/7/route": {
+        "calls": 1,
+        "cpu_total_us": 0,
+        "self_cpu_us": 0,
+        "gpu_total_us": 9.183999999999287,
+        "self_gpu_us": 9.183999999999287,
+        "nominal_supported_flops": 0
+      },
+      "P91/1/7/expert0": {
+        "calls": 1,
+        "cpu_total_us": 0,
+        "self_cpu_us": 0,
+        "gpu_total_us": 216.9920000000002,
+        "self_gpu_us": 216.9920000000002,
+        "nominal_supported_flops": 0
+      },
+      "P91/1/7/expert1": {
+        "calls": 1,
+        "cpu_total_us": 0,
+        "self_cpu_us": 0,
+        "gpu_total_us": 216.09599999999955,
+        "self_gpu_us": 216.09599999999955,
+        "nominal_supported_flops": 0
+      },
+      "P91/1/7/expert2": {
+        "calls": 1,
+        "cpu_total_us": 0,
+        "self_cpu_us": 0,
+        "gpu_total_us": 215.8080000000009,
+        "self_gpu_us": 215.8080000000009,
+        "nominal_supported_flops": 0
+      },
+      "P91/1/7/expert3": {
+        "calls": 1,
+        "cpu_total_us": 0,
+        "self_cpu_us": 0,
+        "gpu_total_us": 215.8719999999994,
+        "self_gpu_us": 215.8719999999994,
+        "nominal_supported_flops": 0
+      }
+    },
+    "step": 1500,
+    "precision": "FP32 causal forward with TF32 disabled, no sampling or updates"
+  },
+  "DenseWide": {
+    "timing_mean_ms": 7.487192153930664,
+    "sequence": 96,
+    "batch": 8,
+    "rows": {
+      "P91/complete_forward": {
+        "calls": 1,
+        "cpu_total_us": 0,
+        "self_cpu_us": 0,
+        "gpu_total_us": 8799.579000000002,
+        "self_gpu_us": 8799.579000000002,
+        "nominal_supported_flops": 0
+      },
+      "aten::index_select": {
+        "calls": 4,
+        "cpu_total_us": 455.1170000000001,
+        "self_cpu_us": 52.03299999999996,
+        "gpu_total_us": 13.120000000000005,
+        "self_gpu_us": 7.039999999999964,
+        "nominal_supported_flops": 0
+      },
+      "aten::gather": {
+        "calls": 2,
+        "cpu_total_us": 349.125,
+        "self_cpu_us": 42.884999999999934,
+        "gpu_total_us": 6.080000000000041,
+        "self_gpu_us": 4.0,
+        "nominal_supported_flops": 0
+      },
+      "aten::addmm": {
+        "calls": 99,
+        "cpu_total_us": 2171.3309999999997,
+        "self_cpu_us": 1606.7099999999975,
+        "gpu_total_us": 6261.468000000001,
+        "self_gpu_us": 6261.468000000001,
+        "nominal_supported_flops": 98457157632
+      },
+      "aten::mm": {
+        "calls": 1,
+        "cpu_total_us": 27.844999999999345,
+        "self_cpu_us": 19.148999999999432,
+        "gpu_total_us": 12.960000000000946,
+        "self_gpu_us": 12.960000000000946,
+        "nominal_supported_flops": 145416192
+      }
+    },
+    "step": 2000,
+    "precision": "FP32 causal forward with TF32 disabled, no sampling or updates"
+  },
+  "SwitchMass": {
+    "timing_mean_ms": 9.444820404052734,
+    "sequence": 96,
+    "batch": 8,
+    "rows": {
+      "P91/complete_forward": {
+        "calls": 1,
+        "cpu_total_us": 0,
+        "self_cpu_us": 0,
+        "gpu_total_us": 14073.66,
+        "self_gpu_us": 14073.66,
+        "nominal_supported_flops": 0
+      },
+      "aten::index_select": {
+        "calls": 20,
+        "cpu_total_us": 2258.2029999999995,
+        "self_cpu_us": 196.36100000000124,
+        "gpu_total_us": 41.21700000000146,
+        "self_gpu_us": 7.072000000000116,
+        "nominal_supported_flops": 0
+      },
+      "aten::gather": {
+        "calls": 22,
+        "cpu_total_us": 1944.3020000000006,
+        "self_cpu_us": 223.97999999999956,
+        "gpu_total_us": 49.76100000000042,
+        "self_gpu_us": 47.64900000000034,
+        "nominal_supported_flops": 0
+      },
+      "aten::addmm": {
+        "calls": 111,
+        "cpu_total_us": 2578.0590000000093,
+        "self_cpu_us": 1951.3990000000117,
+        "gpu_total_us": 5633.797000000001,
+        "self_gpu_us": 5633.797000000001,
+        "nominal_supported_flops": 78928478208
+      },
+      "P91/0/7/all": {
+        "calls": 1,
+        "cpu_total_us": 0,
+        "self_cpu_us": 0,
+        "gpu_total_us": 3350.597999999999,
+        "self_gpu_us": 3350.597999999999,
+        "nominal_supported_flops": 0
+      },
+      "P91/0/7/route": {
+        "calls": 1,
+        "cpu_total_us": 0,
+        "self_cpu_us": 0,
+        "gpu_total_us": 10.144000000000233,
+        "self_gpu_us": 10.144000000000233,
+        "nominal_supported_flops": 0
+      },
+      "aten::mm": {
+        "calls": 5,
+        "cpu_total_us": 169.25600000000122,
+        "self_cpu_us": 112.28200000000106,
+        "gpu_total_us": 44.0,
+        "self_gpu_us": 44.0,
+        "nominal_supported_flops": 158130176
+      },
+      "aten::softmax": {
+        "calls": 4,
+        "cpu_total_us": 54.45399999999972,
+        "self_cpu_us": 7.2039999999997235,
+        "gpu_total_us": 4.831999999998516,
+        "self_gpu_us": 0.0,
+        "nominal_supported_flops": 0
+      },
+      "aten::_softmax": {
+        "calls": 4,
+        "cpu_total_us": 47.25,
+        "self_cpu_us": 24.788000000000466,
+        "gpu_total_us": 4.831999999998516,
+        "self_gpu_us": 4.831999999998516,
+        "nominal_supported_flops": 0
+      },
+      "aten::nonzero": {
+        "calls": 8,
+        "cpu_total_us": 584.5429999999988,
+        "self_cpu_us": 205.69299999999657,
+        "gpu_total_us": 51.073999999997795,
+        "self_gpu_us": 51.073999999997795,
+        "nominal_supported_flops": 0
+      },
+      "P91/0/7/expert0": {
+        "calls": 1,
+        "cpu_total_us": 0,
+        "self_cpu_us": 0,
+        "gpu_total_us": 119.10400000000027,
+        "self_gpu_us": 119.10400000000027,
+        "nominal_supported_flops": 0
+      },
+      "aten::index_add": {
+        "calls": 8,
+        "cpu_total_us": 227.2900000000027,
+        "self_cpu_us": 69.91600000000562,
+        "gpu_total_us": 30.9109999999946,
+        "self_gpu_us": 19.902999999999338,
+        "nominal_supported_flops": 0
+      },
+      "P91/0/7/expert1": {
+        "calls": 1,
+        "cpu_total_us": 0,
+        "self_cpu_us": 0,
+        "gpu_total_us": 110.97600000000057,
+        "self_gpu_us": 110.97600000000057,
+        "nominal_supported_flops": 0
+      },
+      "P91/0/7/expert2": {
+        "calls": 1,
+        "cpu_total_us": 0,
+        "self_cpu_us": 0,
+        "gpu_total_us": 100.16100000000006,
+        "self_gpu_us": 100.16100000000006,
+        "nominal_supported_flops": 0
+      },
+      "P91/0/7/expert3": {
+        "calls": 1,
+        "cpu_total_us": 0,
+        "self_cpu_us": 0,
+        "gpu_total_us": 122.20800000000054,
+        "self_gpu_us": 122.20800000000054,
+        "nominal_supported_flops": 0
+      },
+      "P91/1/7/all": {
+        "calls": 1,
+        "cpu_total_us": 0,
+        "self_cpu_us": 0,
+        "gpu_total_us": 2167.076000000001,
+        "self_gpu_us": 2167.076000000001,
+        "nominal_supported_flops": 0
+      },
+      "P91/1/7/route": {
+        "calls": 1,
+        "cpu_total_us": 0,
+        "self_cpu_us": 0,
+        "gpu_total_us": 9.727999999999156,
+        "self_gpu_us": 9.727999999999156,
+        "nominal_supported_flops": 0
+      },
+      "P91/1/7/expert0": {
+        "calls": 1,
+        "cpu_total_us": 0,
+        "self_cpu_us": 0,
+        "gpu_total_us": 108.22399999999834,
+        "self_gpu_us": 108.22399999999834,
+        "nominal_supported_flops": 0
+      },
+      "P91/1/7/expert1": {
+        "calls": 1,
+        "cpu_total_us": 0,
+        "self_cpu_us": 0,
+        "gpu_total_us": 101.66400000000067,
+        "self_gpu_us": 101.66400000000067,
+        "nominal_supported_flops": 0
+      },
+      "P91/1/7/expert2": {
+        "calls": 1,
+        "cpu_total_us": 0,
+        "self_cpu_us": 0,
+        "gpu_total_us": 126.27300000000105,
+        "self_gpu_us": 126.27300000000105,
+        "nominal_supported_flops": 0
+      },
+      "P91/1/7/expert3": {
+        "calls": 1,
+        "cpu_total_us": 0,
+        "self_cpu_us": 0,
+        "gpu_total_us": 134.78499999999985,
+        "self_gpu_us": 134.78499999999985,
+        "nominal_supported_flops": 0
+      }
+    },
+    "step": 2000,
+    "precision": "FP32 causal forward with TF32 disabled, no sampling or updates"
+  },
+  "SharedResidual": {
+    "timing_mean_ms": 9.603167533874512,
+    "sequence": 96,
+    "batch": 8,
+    "rows": {
+      "P91/complete_forward": {
+        "calls": 1,
+        "cpu_total_us": 0,
+        "self_cpu_us": 0,
+        "gpu_total_us": 13413.128,
+        "self_gpu_us": 13413.128,
+        "nominal_supported_flops": 0
+      },
+      "aten::index_select": {
+        "calls": 20,
+        "cpu_total_us": 1217.0060000000003,
+        "self_cpu_us": 211.94800000000282,
+        "gpu_total_us": 41.59899999999993,
+        "self_gpu_us": 7.039999999999964,
+        "nominal_supported_flops": 0
+      },
+      "aten::gather": {
+        "calls": 22,
+        "cpu_total_us": 875.614,
+        "self_cpu_us": 207.35099999999545,
+        "gpu_total_us": 50.527000000000726,
+        "self_gpu_us": 48.38300000000072,
+        "nominal_supported_flops": 0
+      },
+      "aten::addmm": {
+        "calls": 107,
+        "cpu_total_us": 2434.8519999999903,
+        "self_cpu_us": 1871.753999999987,
+        "gpu_total_us": 5371.454999999991,
+        "self_gpu_us": 5371.454999999991,
+        "nominal_supported_flops": 77301088256
+      },
+      "P91/0/7/all": {
+        "calls": 1,
+        "cpu_total_us": 0,
+        "self_cpu_us": 0,
+        "gpu_total_us": 2311.3939999999993,
+        "self_gpu_us": 2311.3939999999993,
+        "nominal_supported_flops": 0
+      },
+      "P91/0/7/route": {
+        "calls": 1,
+        "cpu_total_us": 0,
+        "self_cpu_us": 0,
+        "gpu_total_us": 9.087000000000444,
+        "self_gpu_us": 9.087000000000444,
+        "nominal_supported_flops": 0
+      },
+      "aten::mm": {
+        "calls": 13,
+        "cpu_total_us": 381.0289999999977,
+        "self_cpu_us": 242.01100000000315,
+        "gpu_total_us": 189.5340000000033,
+        "self_gpu_us": 189.5340000000033,
+        "nominal_supported_flops": 1785520128
+      },
+      "aten::softmax": {
+        "calls": 4,
+        "cpu_total_us": 52.320999999999,
+        "self_cpu_us": 7.280000000001564,
+        "gpu_total_us": 4.895999999997002,
+        "self_gpu_us": 0.0,
+        "nominal_supported_flops": 0
+      },
+      "aten::_softmax": {
+        "calls": 4,
+        "cpu_total_us": 45.04099999999744,
+        "self_cpu_us": 24.292999999996027,
+        "gpu_total_us": 4.895999999997002,
+        "self_gpu_us": 4.895999999997002,
+        "nominal_supported_flops": 0
+      },
+      "P91/0/7/shared": {
+        "calls": 1,
+        "cpu_total_us": 0,
+        "self_cpu_us": 0,
+        "gpu_total_us": 110.33599999999933,
+        "self_gpu_us": 110.33599999999933,
+        "nominal_supported_flops": 0
+      },
+      "aten::nonzero": {
+        "calls": 8,
+        "cpu_total_us": 553.8649999999998,
+        "self_cpu_us": 219.03099999999813,
+        "gpu_total_us": 53.919000000007145,
+        "self_gpu_us": 53.919000000007145,
+        "nominal_supported_flops": 0
+      },
+      "P91/0/7/expert0": {
+        "calls": 1,
+        "cpu_total_us": 0,
+        "self_cpu_us": 0,
+        "gpu_total_us": 97.28000000000065,
+        "self_gpu_us": 97.28000000000065,
+        "nominal_supported_flops": 0
+      },
+      "aten::index_add": {
+        "calls": 8,
+        "cpu_total_us": 224.0630000000001,
+        "self_cpu_us": 70.69800000000214,
+        "gpu_total_us": 31.263999999999214,
+        "self_gpu_us": 19.935999999999694,
+        "nominal_supported_flops": 0
+      },
+      "P91/0/7/expert1": {
+        "calls": 1,
+        "cpu_total_us": 0,
+        "self_cpu_us": 0,
+        "gpu_total_us": 69.47199999999975,
+        "self_gpu_us": 69.47199999999975,
+        "nominal_supported_flops": 0
+      },
+      "P91/0/7/expert2": {
+        "calls": 1,
+        "cpu_total_us": 0,
+        "self_cpu_us": 0,
+        "gpu_total_us": 64.70399999999972,
+        "self_gpu_us": 64.70399999999972,
+        "nominal_supported_flops": 0
+      },
+      "P91/0/7/expert3": {
+        "calls": 1,
+        "cpu_total_us": 0,
+        "self_cpu_us": 0,
+        "gpu_total_us": 78.4960000000001,
+        "self_gpu_us": 78.4960000000001,
+        "nominal_supported_flops": 0
+      },
+      "P91/1/7/all": {
+        "calls": 1,
+        "cpu_total_us": 0,
+        "self_cpu_us": 0,
+        "gpu_total_us": 2317.857,
+        "self_gpu_us": 2317.857,
+        "nominal_supported_flops": 0
+      },
+      "P91/1/7/route": {
+        "calls": 1,
+        "cpu_total_us": 0,
+        "self_cpu_us": 0,
+        "gpu_total_us": 9.056000000000495,
+        "self_gpu_us": 9.056000000000495,
+        "nominal_supported_flops": 0
+      },
+      "P91/1/7/shared": {
+        "calls": 1,
+        "cpu_total_us": 0,
+        "self_cpu_us": 0,
+        "gpu_total_us": 110.4320000000007,
+        "self_gpu_us": 110.4320000000007,
+        "nominal_supported_flops": 0
+      },
+      "P91/1/7/expert0": {
+        "calls": 1,
+        "cpu_total_us": 0,
+        "self_cpu_us": 0,
+        "gpu_total_us": 71.00799999999981,
+        "self_gpu_us": 71.00799999999981,
+        "nominal_supported_flops": 0
+      },
+      "P91/1/7/expert1": {
+        "calls": 1,
+        "cpu_total_us": 0,
+        "self_cpu_us": 0,
+        "gpu_total_us": 67.23099999999977,
+        "self_gpu_us": 67.23099999999977,
+        "nominal_supported_flops": 0
+      },
+      "P91/1/7/expert2": {
+        "calls": 1,
+        "cpu_total_us": 0,
+        "self_cpu_us": 0,
+        "gpu_total_us": 85.02400000000125,
+        "self_gpu_us": 85.02400000000125,
+        "nominal_supported_flops": 0
+      },
+      "P91/1/7/expert3": {
+        "calls": 1,
+        "cpu_total_us": 0,
+        "self_cpu_us": 0,
+        "gpu_total_us": 66.55999999999949,
+        "self_gpu_us": 66.55999999999949,
+        "nominal_supported_flops": 0
+      }
+    },
+    "step": 2000,
+    "precision": "FP32 causal forward with TF32 disabled, no sampling or updates"
+  },
+  "CausalSoft": {
+    "timing_mean_ms": 7.63889217376709,
+    "sequence": 96,
+    "batch": 8,
+    "rows": {
+      "P91/complete_forward": {
+        "calls": 1,
+        "cpu_total_us": 0,
+        "self_cpu_us": 0,
+        "gpu_total_us": 11280.364,
+        "self_gpu_us": 11280.364,
+        "nominal_supported_flops": 0
+      },
+      "aten::index_select": {
+        "calls": 4,
+        "cpu_total_us": 707.5870000000003,
+        "self_cpu_us": 60.723999999999705,
+        "gpu_total_us": 13.183999999999969,
+        "self_gpu_us": 7.104000000000042,
+        "nominal_supported_flops": 0
+      },
+      "aten::gather": {
+        "calls": 2,
+        "cpu_total_us": 573.3190000000001,
+        "self_cpu_us": 42.549999999999955,
+        "gpu_total_us": 6.079999999999927,
+        "self_gpu_us": 3.967999999999961,
+        "nominal_supported_flops": 0
+      },
+      "aten::addmm": {
+        "calls": 107,
+        "cpu_total_us": 2297.137999999988,
+        "self_cpu_us": 1744.8349999999875,
+        "gpu_total_us": 5649.863999999998,
+        "self_gpu_us": 5649.863999999998,
+        "nominal_supported_flops": 82183258112
+      },
+      "P91/0/7/all": {
+        "calls": 1,
+        "cpu_total_us": 0,
+        "self_cpu_us": 0,
+        "gpu_total_us": 1394.1460000000006,
+        "self_gpu_us": 1394.1460000000006,
+        "nominal_supported_flops": 0
+      },
+      "P91/0/7/route": {
+        "calls": 1,
+        "cpu_total_us": 0,
+        "self_cpu_us": 0,
+        "gpu_total_us": 10.11199999999917,
+        "self_gpu_us": 10.11199999999917,
+        "nominal_supported_flops": 0
+      },
+      "aten::mm": {
+        "calls": 11,
+        "cpu_total_us": 338.51600000000144,
+        "self_cpu_us": 221.9820000000027,
+        "gpu_total_us": 227.7769999999964,
+        "self_gpu_us": 227.7769999999964,
+        "nominal_supported_flops": 3406553088
+      },
+      "aten::softmax": {
+        "calls": 2,
+        "cpu_total_us": 27.230000000000473,
+        "self_cpu_us": 4.431000000001404,
+        "gpu_total_us": 3.0720000000001164,
+        "self_gpu_us": 0.0,
+        "nominal_supported_flops": 0
+      },
+      "aten::_softmax": {
+        "calls": 2,
+        "cpu_total_us": 22.79899999999907,
+        "self_cpu_us": 12.481999999999061,
+        "gpu_total_us": 3.0720000000001164,
+        "self_gpu_us": 3.0720000000001164,
+        "nominal_supported_flops": 0
+      },
+      "P91/0/7/expert0": {
+        "calls": 1,
+        "cpu_total_us": 0,
+        "self_cpu_us": 0,
+        "gpu_total_us": 111.96900000000005,
+        "self_gpu_us": 111.96900000000005,
+        "nominal_supported_flops": 0
+      },
+      "P91/0/7/expert1": {
+        "calls": 1,
+        "cpu_total_us": 0,
+        "self_cpu_us": 0,
+        "gpu_total_us": 99.42399999999998,
+        "self_gpu_us": 99.42399999999998,
+        "nominal_supported_flops": 0
+      },
+      "P91/0/7/expert2": {
+        "calls": 1,
+        "cpu_total_us": 0,
+        "self_cpu_us": 0,
+        "gpu_total_us": 97.11999999999989,
+        "self_gpu_us": 97.11999999999989,
+        "nominal_supported_flops": 0
+      },
+      "P91/0/7/expert3": {
+        "calls": 1,
+        "cpu_total_us": 0,
+        "self_cpu_us": 0,
+        "gpu_total_us": 93.56800000000021,
+        "self_gpu_us": 93.56800000000021,
+        "nominal_supported_flops": 0
+      },
+      "P91/1/7/all": {
+        "calls": 1,
+        "cpu_total_us": 0,
+        "self_cpu_us": 0,
+        "gpu_total_us": 1304.0969999999998,
+        "self_gpu_us": 1304.0969999999998,
+        "nominal_supported_flops": 0
+      },
+      "P91/1/7/route": {
+        "calls": 1,
+        "cpu_total_us": 0,
+        "self_cpu_us": 0,
+        "gpu_total_us": 10.303999999998268,
+        "self_gpu_us": 10.303999999998268,
+        "nominal_supported_flops": 0
+      },
+      "P91/1/7/expert0": {
+        "calls": 1,
+        "cpu_total_us": 0,
+        "self_cpu_us": 0,
+        "gpu_total_us": 109.15300000000025,
+        "self_gpu_us": 109.15300000000025,
+        "nominal_supported_flops": 0
+      },
+      "P91/1/7/expert1": {
+        "calls": 1,
+        "cpu_total_us": 0,
+        "self_cpu_us": 0,
+        "gpu_total_us": 96.15899999999965,
+        "self_gpu_us": 96.15899999999965,
+        "nominal_supported_flops": 0
+      },
+      "P91/1/7/expert2": {
+        "calls": 1,
+        "cpu_total_us": 0,
+        "self_cpu_us": 0,
+        "gpu_total_us": 93.95200000000114,
+        "self_gpu_us": 93.95200000000114,
+        "nominal_supported_flops": 0
+      },
+      "P91/1/7/expert3": {
+        "calls": 1,
+        "cpu_total_us": 0,
+        "self_cpu_us": 0,
+        "gpu_total_us": 99.00799999999981,
+        "self_gpu_us": 99.00799999999981,
+        "nominal_supported_flops": 0
+      }
+    },
+    "step": 1500,
+    "precision": "FP32 causal forward with TF32 disabled, no sampling or updates"
+  },
+  "QKNormLate": {
+    "timing_mean_ms": 6.794928073883057,
+    "sequence": 96,
+    "batch": 8,
+    "rows": {
+      "P91/complete_forward": {
+        "calls": 1,
+        "cpu_total_us": 0,
+        "self_cpu_us": 0,
+        "gpu_total_us": 9552.103000000001,
+        "self_gpu_us": 9552.103000000001,
+        "nominal_supported_flops": 0
+      },
+      "aten::index_select": {
+        "calls": 4,
+        "cpu_total_us": 643.6249999999995,
+        "self_cpu_us": 48.704999999999814,
+        "gpu_total_us": 13.248000000000275,
+        "self_gpu_us": 7.072000000000116,
+        "nominal_supported_flops": 0
+      },
+      "aten::gather": {
+        "calls": 2,
+        "cpu_total_us": 538.405,
+        "self_cpu_us": 40.45299999999975,
+        "gpu_total_us": 6.176000000000158,
+        "self_gpu_us": 4.032000000000153,
+        "nominal_supported_flops": 0
+      },
+      "aten::addmm": {
+        "calls": 99,
+        "cpu_total_us": 2130.095999999998,
+        "self_cpu_us": 1623.875999999996,
+        "gpu_total_us": 5399.430000000002,
+        "self_gpu_us": 5399.430000000002,
+        "nominal_supported_flops": 78928478208
+      },
+      "aten::mm": {
+        "calls": 1,
+        "cpu_total_us": 28.49499999999898,
+        "self_cpu_us": 19.427999999999884,
+        "gpu_total_us": 13.121000000001004,
+        "self_gpu_us": 13.121000000001004,
+        "nominal_supported_flops": 145416192
+      }
+    },
+    "step": 1500,
+    "precision": "FP32 causal forward with TF32 disabled, no sampling or updates"
+  },
+  "TalkPostLate": {
+    "timing_mean_ms": 6.798235893249512,
+    "sequence": 96,
+    "batch": 8,
+    "rows": {
+      "P91/complete_forward": {
+        "calls": 1,
+        "cpu_total_us": 0,
+        "self_cpu_us": 0,
+        "gpu_total_us": 10209.390000000001,
+        "self_gpu_us": 10209.390000000001,
+        "nominal_supported_flops": 0
+      },
+      "aten::index_select": {
+        "calls": 4,
+        "cpu_total_us": 643.255,
+        "self_cpu_us": 48.72400000000039,
+        "gpu_total_us": 13.215999999999894,
+        "self_gpu_us": 7.1039999999998145,
+        "nominal_supported_flops": 0
+      },
+      "aten::gather": {
+        "calls": 2,
+        "cpu_total_us": 543.233,
+        "self_cpu_us": 43.83599999999984,
+        "gpu_total_us": 6.11200000000008,
+        "self_gpu_us": 4.096000000000004,
+        "nominal_supported_flops": 0
+      },
+      "aten::addmm": {
+        "calls": 99,
+        "cpu_total_us": 2162.9430000000084,
+        "self_cpu_us": 1628.362000000008,
+        "gpu_total_us": 5435.565000000002,
+        "self_gpu_us": 5435.565000000002,
+        "nominal_supported_flops": 78928478208
+      },
+      "aten::bmm": {
+        "calls": 12,
+        "cpu_total_us": 266.08999999999924,
+        "self_cpu_us": 205.31499999999596,
+        "gpu_total_us": 110.46699999999964,
+        "self_gpu_us": 110.46699999999964,
+        "nominal_supported_flops": 655167488
+      },
+      "aten::softmax": {
+        "calls": 4,
+        "cpu_total_us": 52.4419999999991,
+        "self_cpu_us": 8.206999999999425,
+        "gpu_total_us": 21.601000000000568,
+        "self_gpu_us": 0.0,
+        "nominal_supported_flops": 0
+      },
+      "aten::_softmax": {
+        "calls": 4,
+        "cpu_total_us": 44.23499999999967,
+        "self_cpu_us": 24.206999999998516,
+        "gpu_total_us": 21.601000000000568,
+        "self_gpu_us": 21.601000000000568,
+        "nominal_supported_flops": 0
+      },
+      "aten::mm": {
+        "calls": 1,
+        "cpu_total_us": 26.704999999999927,
+        "self_cpu_us": 16.79399999999987,
+        "gpu_total_us": 12.992000000002008,
+        "self_gpu_us": 12.992000000002008,
+        "nominal_supported_flops": 145416192
+      }
+    },
+    "step": 2000,
+    "precision": "FP32 causal forward with TF32 disabled, no sampling or updates"
+  }
+}

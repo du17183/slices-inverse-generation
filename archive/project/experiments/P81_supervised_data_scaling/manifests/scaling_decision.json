@@ -1,0 +1,34 @@
+{
+  "rules_sha256": "c7ed283de16013fef74dccb79ed2ceca7086af082f50f2498c180cbe671af794",
+  "gates": {
+    "MLE": {
+      "contrast": "D1-A1",
+      "checks": {
+        "joint_effect": true,
+        "novel_guard": true,
+        "P0_guard": true,
+        "matched_support": true
+      },
+      "matched": {
+        "equal_tokens": false,
+        "equal_cuda": true
+      },
+      "passes": true
+    },
+    "K2": {
+      "contrast": "D2-A2",
+      "checks": {
+        "joint_effect": true,
+        "novel_guard": false,
+        "P0_guard": true,
+        "matched_support": true
+      },
+      "matched": {
+        "equal_tokens": false,
+        "equal_cuda": true
+      },
+      "passes": false
+    }
+  },
+  "gpu_h": 0.8752537597550286
+}

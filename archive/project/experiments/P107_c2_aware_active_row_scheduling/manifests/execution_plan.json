@@ -1,0 +1,70 @@
+{
+  "width": 20,
+  "resident": {
+    "B1": 20,
+    "B2": 20,
+    "B2-resident": 32,
+    "B3": 32,
+    "B3-noC2": 32
+  },
+  "gpu_max_s": 5400,
+  "smoke_max_s": 360,
+  "warmups": 1,
+  "repetitions": 3,
+  "arm_orders": [
+    [
+      "B1",
+      "B2-resident",
+      "B0",
+      "B3-noC2",
+      "B3",
+      "B2"
+    ],
+    [
+      "B2-resident",
+      "B2",
+      "B1",
+      "B3",
+      "B0",
+      "B3-noC2"
+    ],
+    [
+      "B2-resident",
+      "B2",
+      "B3",
+      "B0",
+      "B1",
+      "B3-noC2"
+    ]
+  ],
+  "new_rng": "PCG64DXSM per RequestID and epoch, stable per request Token index",
+  "model": {
+    "step": 625,
+    "dev_nll": 0.8952175506413974,
+    "totals": {
+      "tokens": 2876001,
+      "exposures": 20000,
+      "views": 0,
+      "event_s": 49.337399143218924,
+      "update_wall_s": 53.502447851002216
+    },
+    "path": "@PROJECT_ROOT@/experiments/P104_equivalence_aware_transformer_pilot/checkpoints/10401/MLE/step_625.pt",
+    "sha256": "6c63a6ca5ca79043bb4ef16e9a5c6be8849dd4d18016fbe3450fb3cb2057bfa6"
+  },
+  "primary_arms": [
+    "B0",
+    "B1",
+    "B2",
+    "B3"
+  ],
+  "extra_diagnostics": [
+    "B2-resident",
+    "B3-noC2"
+  ],
+  "choices": {
+    "max_age": 3,
+    "closure_weight": 0.5,
+    "eos_bonus": 4,
+    "prefix_bucket": 16
+  }
+}

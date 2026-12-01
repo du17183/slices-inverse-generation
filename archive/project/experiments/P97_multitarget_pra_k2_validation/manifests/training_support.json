@@ -1,0 +1,99 @@
+{
+  "n": 20000,
+  "min": -5.153569277999999,
+  "max": 0.0798248545000007,
+  "mean": -1.191163543539635,
+  "sample_std": 1.0311300044648493,
+  "quantiles": {
+    "p01": -3.8072795844200003,
+    "p05": -3.188153765246081,
+    "p25": -1.9642340889513739,
+    "p50": -0.7706037140624993,
+    "p75": -0.38779795847222137,
+    "p95": -0.042845156291668164,
+    "p99": 0.03987278289999994
+  },
+  "labels_sha256": "2b3f4e34ce7f34bc6933977f315b5ae48426a34990452b41106cba2044888bc2",
+  "targets": [
+    {
+      "target_id": "T1",
+      "target": -2.0,
+      "half_width": 0.35,
+      "training_structures": 2395,
+      "training_compositions": 2090,
+      "all_train_compositions": 18318,
+      "singletons": 1909,
+      "max_single_composition_count": 14,
+      "system_counts": {
+        "hexagonal": 55,
+        "monoclinic": 569,
+        "trigonal": 347,
+        "orthorhombic": 439,
+        "tetragonal": 343,
+        "triclinic": 264,
+        "cubic": 378
+      },
+      "status": "SUPPORTED"
+    },
+    {
+      "target_id": "T2",
+      "target": -1.5,
+      "half_width": 0.35,
+      "training_structures": 2260,
+      "training_compositions": 2084,
+      "all_train_compositions": 18318,
+      "singletons": 1941,
+      "max_single_composition_count": 5,
+      "system_counts": {
+        "monoclinic": 443,
+        "trigonal": 359,
+        "cubic": 430,
+        "triclinic": 162,
+        "tetragonal": 260,
+        "orthorhombic": 493,
+        "hexagonal": 113
+      },
+      "status": "SUPPORTED"
+    },
+    {
+      "target_id": "T3",
+      "target": -1.0,
+      "half_width": 0.35,
+      "training_structures": 4246,
+      "training_compositions": 4004,
+      "all_train_compositions": 18318,
+      "singletons": 3814,
+      "max_single_composition_count": 9,
+      "system_counts": {
+        "monoclinic": 566,
+        "hexagonal": 564,
+        "cubic": 874,
+        "tetragonal": 738,
+        "trigonal": 440,
+        "orthorhombic": 975,
+        "triclinic": 89
+      },
+      "status": "SUPPORTED"
+    },
+    {
+      "target_id": "T4",
+      "target": -0.5,
+      "half_width": 0.35,
+      "training_structures": 8850,
+      "training_compositions": 8509,
+      "all_train_compositions": 18318,
+      "singletons": 8211,
+      "max_single_composition_count": 8,
+      "system_counts": {
+        "tetragonal": 1705,
+        "cubic": 2640,
+        "orthorhombic": 1846,
+        "monoclinic": 675,
+        "triclinic": 90,
+        "hexagonal": 1267,
+        "trigonal": 627
+      },
+      "status": "SUPPORTED"
+    }
+  ]
+}

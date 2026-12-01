@@ -1,0 +1,90 @@
+{
+  "D25": {
+    "n": 462,
+    "compositions": 460,
+    "systems": {
+      "orthorhombic": 96,
+      "trigonal": 46,
+      "cubic": 116,
+      "tetragonal": 72,
+      "monoclinic": 66,
+      "hexagonal": 45,
+      "triclinic": 21
+    },
+    "labels": 462,
+    "slices": 462,
+    "length": [
+      36.0,
+      103.0,
+      129.0,
+      182.0,
+      399.0
+    ],
+    "energy": [
+      -4.303609819880953,
+      -1.9908125636458331,
+      -0.7730529161805559,
+      -0.3852641132552086,
+      0.0674616275000001
+    ],
+    "nodes": [
+      1.0,
+      6.0,
+      10.0,
+      14.0,
+      20.0
+    ]
+  },
+  "D100": {
+    "n": 1847,
+    "compositions": 1819,
+    "systems": {
+      "monoclinic": 263,
+      "tetragonal": 290,
+      "cubic": 461,
+      "orthorhombic": 380,
+      "hexagonal": 182,
+      "triclinic": 86,
+      "trigonal": 185
+    },
+    "labels": 1847,
+    "slices": 1847,
+    "length": [
+      24.0,
+      105.0,
+      128.0,
+      181.0,
+      416.0
+    ],
+    "energy": [
+      -4.303609819880953,
+      -2.0338062570416664,
+      -0.7663104499218747,
+      -0.3811663193055552,
+      0.0753139281249994
+    ],
+    "nodes": [
+      1.0,
+      5.0,
+      10.0,
+      14.0,
+      20.0
+    ]
+  },
+  "n_val": 238,
+  "strata": 152,
+  "energy_cutoffs": [
+    -2.0338062570416664,
+    -0.7663104499218747,
+    -0.3811663193055552
+  ],
+  "length_cutoffs": [
+    105.0,
+    158.0
+  ],
+  "seed": 79042751,
+  "training_shuffle_seed": 79042752,
+  "historical_tape_sha256": "4edbc82c09e1132ce11ef6f06e231d85768cdf52b530e0100fe66b75a0fdf217",
+  "source_sha256": "ec952a4de9e207b4686e3ae16f195243f64dc3b0f88ebe1108aa63aaa8f5230e",
+  "vocab": 183
+}

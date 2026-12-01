@@ -1,0 +1,18 @@
+{
+  "version": "AMFR-P0-v1",
+  "sampler": "Deterministic SHA-256 round robin by atom count, element count, crystal system, mean and maximum quotient degree, components and exact rank. 100 train development plus 400 disjoint validation inputs. Match by both property labels and cross-check composition.",
+  "gpu": 4,
+  "cpu_workers": 6,
+  "smoke": 12,
+  "arms": {"B0": "official full, OAM-L, BFGS, fmax .2 steps 100 for <=20 atoms", "B1": "same backend and criteria, 12 BFGS steps", "B2": "full budget identical by construction to B0; independent smoke repeats", "B3": "same pipeline; use short only with initial gate, fall back to full if short fails endpoint gate, include both costs"},
+  "max_short_initial_force": 0.8,
+  "max_short_initial_stress_eV_A3": 0.10,
+  "min_short_covalent_ratio": 0.70,
+  "min_volume_per_atom": 4.0,
+  "max_lattice_condition": 8.0,
+  "short_steps": 12,
+  "max_short_endpoint_force": 0.20,
+  "max_short_force_stress_eV_A3": 0.05,
+  "go": {"min_wall_saving": 0.10, "max_match_loss": 0.03, "max_qualified_loss": 0.03, "max_endpoint_energy_increase_eV_atom": 0.02, "require_positive_saving_ci": true},
+  "stats": {"replicates": 10000, "seed": 702468, "unit": "paired material ID", "confirmation": "validation split only"}
+}

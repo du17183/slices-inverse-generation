@@ -1,0 +1,166 @@
+{
+  "gpu_hours": 0.3504827258911812,
+  "leases": [
+    {
+      "card": 0,
+      "uuid": "GPU-REDACTED",
+      "host": "compute-2",
+      "start_epoch": 1795925690.826906,
+      "reserved_s": 5400.0,
+      "before": {
+        "gpu": "GPU-REDACTED, NVIDIA H20, 96958, Default",
+        "compute_apps": "GPU-REDACTED, 2045021, 322\nGPU-5105bf39-ad89-9b5a-8db7-9de2d4383f19, 2514654, 322"
+      },
+      "status": 1,
+      "wall_s": 66.7320094332099,
+      "pid": 22000,
+      "after": {
+        "gpu": "GPU-REDACTED, NVIDIA H20, 96958, Default",
+        "compute_apps": "GPU-REDACTED, 2045021, 322\nGPU-5105bf39-ad89-9b5a-8db7-9de2d4383f19, 2514654, 322"
+      }
+    },
+    {
+      "card": 0,
+      "uuid": "GPU-REDACTED",
+      "host": "compute-2",
+      "start_epoch": 1795925875.7161715,
+      "reserved_s": 5333.26799056679,
+      "before": {
+        "gpu": "GPU-REDACTED, NVIDIA H20, 96958, Default",
+        "compute_apps": "GPU-REDACTED, 2045021, 322\nGPU-5105bf39-ad89-9b5a-8db7-9de2d4383f19, 2514654, 322"
+      },
+      "status": 0,
+      "wall_s": 564.10412653815,
+      "pid": 37325,
+      "after": {
+        "gpu": "GPU-REDACTED, NVIDIA H20, 96958, Default",
+        "compute_apps": "GPU-REDACTED, 2045021, 322\nGPU-5105bf39-ad89-9b5a-8db7-9de2d4383f19, 2514654, 322"
+      }
+    },
+    {
+      "card": 6,
+      "uuid": "GPU-REDACTED",
+      "host": "compute-2",
+      "start_epoch": 1795925690.8282857,
+      "reserved_s": 5400.0,
+      "before": {
+        "gpu": "GPU-REDACTED, NVIDIA H20, 97619, Default",
+        "compute_apps": ""
+      },
+      "status": 1,
+      "wall_s": 66.76741152303293,
+      "pid": 21999,
+      "after": {
+        "gpu": "GPU-REDACTED, NVIDIA H20, 97619, Default",
+        "compute_apps": ""
+      }
+    },
+    {
+      "card": 6,
+      "uuid": "GPU-REDACTED",
+      "host": "compute-2",
+      "start_epoch": 1795925875.7162833,
+      "reserved_s": 5333.232588476967,
+      "before": {
+        "gpu": "GPU-REDACTED, NVIDIA H20, 97619, Default",
+        "compute_apps": ""
+      },
+      "status": 0,
+      "wall_s": 564.1342657138593,
+      "pid": 37331,
+      "after": {
+        "gpu": "GPU-REDACTED, NVIDIA H20, 97619, Default",
+        "compute_apps": ""
+      }
+    }
+  ],
+  "reconstruction": {
+    "status": "PASS",
+    "n": 9600,
+    "wall_s": 1361.3996512759477,
+    "workers": 24,
+    "counts": {
+      "INVALID_STRUCTURE": 258,
+      "UNIQUE_CIF": 8974,
+      "PARAMETERIZED_FAMILY": 248,
+      "NUMERIC_FAILURE": 91,
+      "GEOMETRY_REJECTED": 25,
+      "TIMEOUT": 3,
+      "CELL_COLLAPSE": 1
+    }
+  },
+  "reconstruction_tail": {
+    "status": "PASS",
+    "seed": 9303,
+    "processed": 3200,
+    "published": 3200,
+    "workers": 22,
+    "wall_s": 942.3768134438433,
+    "counts": {
+      "INVALID_STRUCTURE": 110,
+      "PARAMETERIZED_FAMILY": 77,
+      "UNIQUE_CIF": 2991,
+      "CELL_COLLAPSE": 1,
+      "NUMERIC_FAILURE": 18,
+      "GEOMETRY_REJECTED": 3
+    }
+  },
+  "ALIGNN": {
+    "status": "PASS",
+    "kind": "ALIGNN",
+    "workers": 6,
+    "wall_s": 1473.0378307960927,
+    "n": 9600,
+    "counts": {
+      "INELIGIBLE": 626,
+      "PASS": 8974
+    }
+  },
+  "P0": {
+    "status": "PASS",
+    "kind": "P0",
+    "workers": 8,
+    "wall_s": 1469.2897974643856,
+    "n": 9600,
+    "counts": {
+      "INELIGIBLE": 626,
+      "PASS": 8974
+    }
+  },
+  "reconstruction_tail_9302": {
+    "status": "PASS",
+    "seed": 9302,
+    "processed": 1600,
+    "published": 1467,
+    "workers": 16,
+    "wall_s": 778.4607139918953,
+    "counts": {
+      "UNIQUE_CIF": 1509,
+      "INVALID_STRUCTURE": 44,
+      "PARAMETERIZED_FAMILY": 22,
+      "NUMERIC_FAILURE": 15,
+      "GEOMETRY_REJECTED": 10
+    }
+  },
+  "matching": {
+    "status": "PASS",
+    "count": 48,
+    "wall_s": 1253.6022425382398
+  },
+  "condition_swap": {
+    "status": "PASS",
+    "n_cases": 12,
+    "CPU_pool_workers": 6,
+    "roles": [
+      "HEADER",
+      "NODE",
+      "U",
+      "V",
+      "PERIOD",
+      "EOS"
+    ],
+    "total_worker_s": 2495.409579772968
+  },
+  "training_runs": 0,
+  "DFT_runs": 0
+}

@@ -1,0 +1,52 @@
+{
+  "checkpoint": "experiments/baseline_eform_seed42/baseline.pt",
+  "checkpoint_sha256": "9ad96e171646421ddf61bed23ec85a90f61217054cc565aa5773df33901858ab",
+  "checkpoint_device": "meta",
+  "tensor_shapes": {
+    "tok_emb.weight": [
+      183,
+      512
+    ],
+    "type_emb.weight": [
+      3,
+      512
+    ],
+    "pos_emb": [
+      1,
+      415,
+      512
+    ],
+    "prop_nn.weight": [
+      512,
+      1
+    ],
+    "sym_nn.weight": [
+      512,
+      7
+    ],
+    "linear.weight": [
+      512,
+      1024
+    ],
+    "head.weight": [
+      183,
+      512
+    ]
+  },
+  "tensor_dtypes": [
+    "torch.float32"
+  ],
+  "parameters": 51370496,
+  "blocks_per_stream": {
+    "blocks_1": 8,
+    "blocks_2": 8
+  },
+  "tokenizer_size": 183,
+  "packing_rows": 5705,
+  "max_eval_input": 412,
+  "max_boundary_pass": 415,
+  "targets": 120690,
+  "new_token_ids": 0,
+  "forward_calls": 0,
+  "future_answer_mutation_checks": 5705
+}

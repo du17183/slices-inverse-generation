@@ -1,0 +1,322 @@
+[
+  {
+    "key": "QKNorm",
+    "evidence": [
+      {
+        "upstream_path": "README.md",
+        "pinned_url": "https://raw.githubusercontent.com/CyndxAI/QKNorm/c628cb5d21f1475ba95db779a175748ff9efe940/README.md",
+        "commit": "c628cb5d21f1475ba95db779a175748ff9efe940",
+        "named_matches": [
+          1,
+          4,
+          6,
+          10
+        ],
+        "local": "sources/QKNorm_module_1.md",
+        "sha256": "df6a33594f9d6ae98b8092311df5a701f70c2942ae8319efb6b541dc5ec7bba1"
+      }
+    ],
+    "filename_candidates": 1,
+    "errors": []
+  },
+  {
+    "key": "Sigmoid",
+    "evidence": [
+      {
+        "upstream_path": "README.md",
+        "pinned_url": "https://raw.githubusercontent.com/apple/ml-sigmoid-attention/76a8d3ad9ac8c074de92cbe3791768924e7ebd86/README.md",
+        "commit": "76a8d3ad9ac8c074de92cbe3791768924e7ebd86",
+        "named_matches": [
+          1,
+          4,
+          10,
+          13,
+          21,
+          22,
+          23,
+          25,
+          33,
+          36,
+          38,
+          46
+        ],
+        "local": "sources/Sigmoid_module_1.md",
+        "sha256": "f711476291554e272d460ac277f65f8a33d39b0ce3abe9a7e621e1dd44ae2e5c"
+      }
+    ],
+    "filename_candidates": 1,
+    "errors": []
+  },
+  {
+    "key": "GQA",
+    "evidence": [
+      {
+        "upstream_path": "flaxformer/components/attention/dense_attention.py",
+        "pinned_url": "https://raw.githubusercontent.com/google/flaxformer/399ea3a85e9807ada653fd0de1a9de627eb0acde/flaxformer/components/attention/dense_attention.py",
+        "commit": "399ea3a85e9807ada653fd0de1a9de627eb0acde",
+        "named_matches": [
+          44,
+          83,
+          88,
+          96,
+          100,
+          102,
+          107,
+          116,
+          129,
+          130,
+          131,
+          132,
+          150,
+          154,
+          212,
+          218,
+          226,
+          230,
+          232,
+          237,
+          248,
+          261,
+          263,
+          266,
+          268
+        ],
+        "local": "sources/GQA_module_1.py",
+        "sha256": "b995759288adc63b1747d097593a1ff5698d96924a53d43a22abf5415a9a0d64"
+      }
+    ],
+    "filename_candidates": 1,
+    "errors": []
+  },
+  {
+    "key": "GLU",
+    "evidence": [],
+    "filename_candidates": 1,
+    "errors": []
+  },
+  {
+    "key": "Switch",
+    "evidence": [
+      {
+        "upstream_path": "flaxformer/t5x/configs/moe/models/switch_base.gin",
+        "pinned_url": "https://raw.githubusercontent.com/google/flaxformer/399ea3a85e9807ada653fd0de1a9de627eb0acde/flaxformer/t5x/configs/moe/models/switch_base.gin",
+        "commit": "399ea3a85e9807ada653fd0de1a9de627eb0acde",
+        "named_matches": [
+          21,
+          31,
+          32
+        ],
+        "local": "sources/Switch_module_1.gin",
+        "sha256": "3f093a7ea45f913614123d129648da18e82ed470cfe57dfc3c77404cb7d945e5"
+      }
+    ],
+    "filename_candidates": 1,
+    "errors": []
+  },
+  {
+    "key": "DeepSeekMoE",
+    "evidence": [],
+    "filename_candidates": 1,
+    "errors": []
+  },
+  {
+    "key": "NormFormer",
+    "evidence": [
+      {
+        "upstream_path": "fairseq/modules/transformer_layer.py",
+        "pinned_url": "https://raw.githubusercontent.com/facebookresearch/fairseq/3d262bb25690e4eb2e7d3c1309b1e9c406ca4b99/fairseq/modules/transformer_layer.py",
+        "commit": "3d262bb25690e4eb2e7d3c1309b1e9c406ca4b99",
+        "named_matches": [
+          279,
+          284,
+          287,
+          312
+        ],
+        "local": "sources/NormFormer_module_1.py",
+        "sha256": "3bc2d9b22997d4961349d80a517f242235d1128e78ac30c45f07aabf0f64058d"
+      }
+    ],
+    "filename_candidates": 1,
+    "errors": []
+  },
+  {
+    "key": "CogView",
+    "evidence": [
+      {
+        "upstream_path": "readme.md",
+        "pinned_url": "https://raw.githubusercontent.com/THUDM/CogView/189a12bbe87227d3d127fa74abe968dd795cad39/readme.md",
+        "commit": "189a12bbe87227d3d127fa74abe968dd795cad39",
+        "named_matches": [
+          24
+        ],
+        "local": "sources/CogView_module_1.md",
+        "sha256": "6c0bf1509135edd54402a10a95eb8c13a1b4bdc0dfdfb187e32fe0ace0c9a63a"
+      }
+    ],
+    "filename_candidates": 1,
+    "errors": []
+  },
+  {
+    "key": "FIRE",
+    "evidence": [],
+    "filename_candidates": 1,
+    "errors": []
+  },
+  {
+    "key": "ALiBi",
+    "evidence": [
+      {
+        "upstream_path": "README.md",
+        "pinned_url": "https://raw.githubusercontent.com/ofirpress/attention_with_linear_biases/4b92f28a005ead2567abe2359f633e73e08f3833/README.md",
+        "commit": "4b92f28a005ead2567abe2359f633e73e08f3833",
+        "named_matches": [
+          1,
+          3,
+          14,
+          15,
+          16,
+          20,
+          23,
+          25,
+          38,
+          41,
+          43,
+          45,
+          51,
+          52,
+          60,
+          102,
+          117,
+          118,
+          119,
+          120,
+          121,
+          122,
+          123,
+          124
+        ],
+        "local": "sources/ALiBi_module_1.md",
+        "sha256": "982219168b454a84d43547c77f2616f65c39513045c3e8b8530e7af44cc14bd8"
+      }
+    ],
+    "filename_candidates": 1,
+    "errors": []
+  },
+  {
+    "key": "RoPE",
+    "evidence": [
+      {
+        "upstream_path": "README.md",
+        "pinned_url": "https://raw.githubusercontent.com/ZhuiyiTechnology/roformer/dfc678ad506fc527ba17ead8db23cbe4d947a9b4/README.md",
+        "commit": "dfc678ad506fc527ba17ead8db23cbe4d947a9b4",
+        "named_matches": [
+          3,
+          5,
+          7,
+          18,
+          22,
+          23,
+          62
+        ],
+        "local": "sources/RoPE_module_1.md",
+        "sha256": "60db852bc4032879791090c20f6bca31759fc6f60b434beb543d3242804f7133"
+      }
+    ],
+    "filename_candidates": 1,
+    "errors": []
+  },
+  {
+    "key": "LayerScale",
+    "evidence": [
+      {
+        "upstream_path": "cait_models.py",
+        "pinned_url": "https://raw.githubusercontent.com/facebookresearch/deit/7e160fe43f0252d17191b71cbb5826254114ea5b/cait_models.py",
+        "commit": "7e160fe43f0252d17191b71cbb5826254114ea5b",
+        "named_matches": [
+          70,
+          71,
+          79,
+          81,
+          143,
+          144,
+          147,
+          148
+        ],
+        "local": "sources/LayerScale_module_1.py",
+        "sha256": "95b854e9845915e016f436113ca761ae335d935a48d349bf51f3e8d794593a69"
+      }
+    ],
+    "filename_candidates": 1,
+    "errors": []
+  },
+  {
+    "key": "ALBERT",
+    "evidence": [
+      {
+        "upstream_path": "modeling.py",
+        "pinned_url": "https://raw.githubusercontent.com/google-research/albert/b772393d3dae115b493258ce8e37c17b2cc62100/modeling.py",
+        "commit": "b772393d3dae115b493258ce8e37c17b2cc62100",
+        "named_matches": [
+          44,
+          62,
+          88,
+          202,
+          279,
+          288,
+          482,
+          492,
+          499,
+          511,
+          524,
+          543,
+          1086
+        ],
+        "local": "sources/ALBERT_module_1.py",
+        "sha256": "816c6f709b197f70f7f49f741bc682224ee611f981e0b2cae62143c1155db5c7"
+      }
+    ],
+    "filename_candidates": 1,
+    "errors": []
+  },
+  {
+    "key": "Universal",
+    "evidence": [
+      {
+        "upstream_path": "tensor2tensor/models/research/universal_transformer.py",
+        "pinned_url": "https://raw.githubusercontent.com/tensorflow/tensor2tensor/bafdc1b67730430d38d6ab802cbd51f9d053ba2e/tensor2tensor/models/research/universal_transformer.py",
+        "commit": "bafdc1b67730430d38d6ab802cbd51f9d053ba2e",
+        "named_matches": [
+          20,
+          22,
+          43,
+          209,
+          212,
+          213,
+          216,
+          219,
+          220,
+          222,
+          223,
+          224,
+          347,
+          349,
+          351,
+          353,
+          376,
+          377,
+          381,
+          426,
+          434,
+          436,
+          437,
+          438,
+          439
+        ],
+        "local": "sources/Universal_module_1.py",
+        "sha256": "1c8aafe989187827d7339d28de644ad960b95f6824043e9d81bf1865e2eecd55"
+      }
+    ],
+    "filename_candidates": 1,
+    "errors": []
+  }
+]

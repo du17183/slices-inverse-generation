@@ -1,0 +1,30 @@
+{
+  "C2": {
+    "status": "GO",
+    "scope": "task-specific structural-validity contribution"
+  },
+  "K2": {
+    "status": "STOP",
+    "scope": "independent innovation admission; stored baseline retained"
+  },
+  "PRA_MLE": {
+    "status": "STOP",
+    "scope": "independent innovation admission; structural adaptation retained",
+    "reason": "stable independent endpoint-prediction improvement was not established"
+  },
+  "D4": {
+    "PRA": "GO",
+    "K2": "CONDITIONAL GO"
+  },
+  "REVA": {
+    "A2": "CONDITIONAL GO",
+    "A3": "CONDITIONAL GO"
+  },
+  "H5": {
+    "status": "BLOCKED",
+    "reason": "neither REVA treatment meets the independent generation NI contract",
+    "PRA_label_check": "PASS",
+    "K2_label_check": "PASS",
+    "new_training_runs": 0
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "status": "PASS",
+  "hardware": {
+    "hostname": "compute-2",
+    "training_card": 0,
+    "evaluation_cards": {
+      "0": "GPU-REDACTED",
+      "6": "GPU-REDACTED"
+    }
+  },
+  "endpoints": [
+    {
+      "phase": "dev",
+      "n_per_case": 100,
+      "cases": 46,
+      "audited_requests": 4600,
+      "alignn_sha256": "8cac6193945de611ad9dbfb71b9ebb28a3bdadfd06b9cc409fb34a9c2801e3a6",
+      "max_merge_delta": 4.649162292480469e-06
+    },
+    {
+      "phase": "test",
+      "n_per_case": 500,
+      "cases": 11,
+      "audited_requests": 5500,
+      "alignn_sha256": "8cac6193945de611ad9dbfb71b9ebb28a3bdadfd06b9cc409fb34a9c2801e3a6",
+      "max_merge_delta": 4.649162292480469e-06
+    },
+    {
+      "phase": "equal",
+      "n_per_case": 100,
+      "cases": 18,
+      "audited_requests": 1800,
+      "alignn_sha256": "8cac6193945de611ad9dbfb71b9ebb28a3bdadfd06b9cc409fb34a9c2801e3a6",
+      "max_merge_delta": 4.410743713378906e-06
+    }
+  ],
+  "spent_gpu_s": 3421.3023059368134,
+  "resume_payloads": {
+    "11": {
+      "step": 2000,
+      "tensor_count": 301,
+      "optimizer_count": 284,
+      "cuda_rng_n": 16
+    },
+    "12": {
+      "step": 2000,
+      "tensor_count": 208,
+      "optimizer_count": 208,
+      "cuda_rng_n": 16
+    },
+    "13": {
+      "step": 2000,
+      "tensor_count": 301,
+      "optimizer_count": 284,
+      "cuda_rng_n": 16
+    },
+    "21": {
+      "step": 2000,
+      "tensor_count": 301,
+      "optimizer_count": 284,
+      "cuda_rng_n": 16
+    },
+    "22": {
+      "step": 2000,
+      "tensor_count": 208,
+      "optimizer_count": 208,
+      "cuda_rng_n": 16
+    },
+    "23": {
+      "step": 2000,
+      "tensor_count": 301,
+      "optimizer_count": 284,
+      "cuda_rng_n": 16
+    },
+    "31": {
+      "step": 2000,
+      "tensor_count": 301,
+      "optimizer_count": 284,
+      "cuda_rng_n": 16
+    },
+    "32": {
+      "step": 2000,
+      "tensor_count": 208,
+      "optimizer_count": 208,
+      "cuda_rng_n": 16
+    },
+    "33": {
+      "step": 2000,
+      "tensor_count": 301,
+      "optimizer_count": 284,
+      "cuda_rng_n": 16
+    }
+  },
+  "verified_historical_files": 11
+}

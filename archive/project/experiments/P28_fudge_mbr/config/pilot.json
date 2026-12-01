@@ -1,0 +1,18 @@
+{
+  "seed": 281122,
+  "window_center": -1.0,
+  "window_half": 0.35,
+  "proxy_gate": {"min_near_pairs": 24, "require_proxy_delta_mae_upper_ci_below_zero_on_full": true, "require_near_mae_at_most": 0.175, "require_near_80pct_coverage_at_least": 0.65},
+  "prefix_fractions": [0.25,0.5,0.75,0.9],
+  "prefix_calibration_group_fraction": 0.2,
+  "prefix_gate": {"min_mae_gain": 0.025, "min_brier_gain": 0.005, "require_cluster_ci_upper_below_zero": true, "calibration_coverage_min": 0.7, "calibration_coverage_max": 0.9, "require_late_and_mid_pass": true},
+  "fudge_alpha": [0.0,0.5,1.0,2.0],
+  "mbr_pool_k": 64,
+  "mbr_output_sizes": [1,5,10],
+  "mbr_structural_min_valid": 16,
+  "mbr_structure_diversity_penalty": 0.3,
+  "mbr_quality_similarity_weight": 0.5,
+  "mbr_uncertainty_weight": 0.15,
+  "mbr_property_temperature_ev": 0.35,
+  "mbr_probability_temperature": 1.0
+}

@@ -1,0 +1,32 @@
+{
+  "status": "PASS",
+  "panels": {
+    "dev": {
+      "physical_cases": 33,
+      "n_per_case": 100,
+      "audited_requests": 3300,
+      "max_adapter_merge_difference": 4.5299530029296875e-06,
+      "frozen_evaluator_sha256": "8cac6193945de611ad9dbfb71b9ebb28a3bdadfd06b9cc409fb34a9c2801e3a6"
+    },
+    "test": {
+      "physical_cases": 10,
+      "n_per_case": 500,
+      "audited_requests": 5000,
+      "max_adapter_merge_difference": 4.291534423828125e-06,
+      "frozen_evaluator_sha256": "8cac6193945de611ad9dbfb71b9ebb28a3bdadfd06b9cc409fb34a9c2801e3a6"
+    },
+    "comparability": {
+      "physical_cases": 14,
+      "n_per_case": 100,
+      "audited_requests": 1400,
+      "max_adapter_merge_difference": 5.0067901611328125e-06,
+      "frozen_evaluator_sha256": "8cac6193945de611ad9dbfb71b9ebb28a3bdadfd06b9cc409fb34a9c2801e3a6"
+    }
+  },
+  "data_group_count": [
+    462,
+    1847
+  ],
+  "test_n": 500,
+  "actual_gpu_hours": 1.0754934402306875
+}

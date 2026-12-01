@@ -1,0 +1,551 @@
+[
+  {
+    "family": "hierarchy",
+    "key": "Hourglass",
+    "arxiv": "2110.13711",
+    "repo": "google/trax",
+    "paper_override": "",
+    "pdf_failures": [
+      [
+        "https://arxiv.org/pdf/2110.13711",
+        "TimeoutError('The read operation timed out')"
+      ],
+      [
+        "https://arxiv.org/pdf/2110.13711v1",
+        "TimeoutError('The read operation timed out')"
+      ]
+    ],
+    "commit": "31022d6cd7dd525ed11a04d84cd3936228499173",
+    "source": {
+      "README.md": {
+        "url": "https://raw.githubusercontent.com/google/trax/31022d6cd7dd525ed11a04d84cd3936228499173/README.md",
+        "sha256": "b97e2d47ed0f47d9eae06b040f83feac273fddca1a2e2c6a853dd68cd7a96399"
+      }
+    }
+  },
+  {
+    "family": "hierarchy",
+    "key": "MegaByte",
+    "arxiv": "2305.07185",
+    "repo": "",
+    "paper_override": "",
+    "pdf_failures": [],
+    "pdf_url": "https://arxiv.org/pdf/2305.07185",
+    "pdf_sha256": "94e38949305f642ea0f008850869c8902138bb44d44b3abf8da1c5113fb329c0"
+  },
+  {
+    "family": "hierarchy",
+    "key": "BLT",
+    "arxiv": "2412.09871",
+    "repo": "facebookresearch/blt",
+    "paper_override": "",
+    "pdf_failures": [
+      [
+        "https://arxiv.org/pdf/2412.09871",
+        "TimeoutError('The read operation timed out')"
+      ],
+      [
+        "https://arxiv.org/pdf/2412.09871v1",
+        "TimeoutError('The read operation timed out')"
+      ]
+    ],
+    "commit": "9774ed4fcc78313f9f218295f3d7e4decdadf2ae",
+    "source": {
+      "bytelatent/model/blt.py": {
+        "url": "https://raw.githubusercontent.com/facebookresearch/blt/9774ed4fcc78313f9f218295f3d7e4decdadf2ae/bytelatent/model/blt.py",
+        "sha256": "1604981b9218e81f3b4f04d02d3d7d8431184d1af94d28baa41867a76c0ecf27"
+      },
+      "README.md": {
+        "url": "https://raw.githubusercontent.com/facebookresearch/blt/9774ed4fcc78313f9f218295f3d7e4decdadf2ae/README.md",
+        "sha256": "c9bc4017ff5c067fd6765b16517a68c8f2f876b43437307dcdaba1220549a1b1"
+      }
+    }
+  },
+  {
+    "family": "hierarchy",
+    "key": "HNet",
+    "arxiv": "2507.07955",
+    "repo": "goombalab/hnet",
+    "paper_override": "",
+    "pdf_failures": [],
+    "pdf_url": "https://arxiv.org/pdf/2507.07955",
+    "pdf_sha256": "04a2b32e6e82853cfc23c5db132750874a86cde99219ec6f664128f4aa83122f",
+    "commit": "3673fe1217ebeb0d1438c7c71d58d32bdd190ec2",
+    "source": {
+      "hnet/models/hnet.py": {
+        "url": "https://raw.githubusercontent.com/goombalab/hnet/3673fe1217ebeb0d1438c7c71d58d32bdd190ec2/hnet/models/hnet.py",
+        "sha256": "237b0295cf8270e1902aba5761f6ffe7ba137a5770f2d63a9f04209816f10433"
+      },
+      "README.md": {
+        "url": "https://raw.githubusercontent.com/goombalab/hnet/3673fe1217ebeb0d1438c7c71d58d32bdd190ec2/README.md",
+        "sha256": "dc2d3802a343cd1ae1f91b7440c29c1931e54a17d9d6eb29206f2096a5e1cd1e"
+      }
+    }
+  },
+  {
+    "family": "hierarchy",
+    "key": "SpaceByte",
+    "arxiv": "2404.14408",
+    "repo": "kjslag/spacebyte",
+    "paper_override": "",
+    "pdf_failures": [],
+    "pdf_url": "https://arxiv.org/pdf/2404.14408",
+    "pdf_sha256": "19914f0da857986df3c3c0e7e23bd8a0e4c268425a9645b444e9febd4589605c",
+    "commit": "321111315c92bce0bc2f9f1630cb0bc82b897c57",
+    "source": {
+      "README.md": {
+        "url": "https://raw.githubusercontent.com/kjslag/spacebyte/321111315c92bce0bc2f9f1630cb0bc82b897c57/README.md",
+        "sha256": "0b521b5885f6cab70a24f2ed62a372a4d5ea8d69dc84edcf45f90d5386e917d0"
+      }
+    }
+  },
+  {
+    "family": "hierarchy",
+    "key": "PerceiverAR",
+    "arxiv": "2202.07765",
+    "repo": "google-research/perceiver-ar",
+    "paper_override": "",
+    "pdf_failures": [
+      [
+        "https://arxiv.org/pdf/2202.07765",
+        "TimeoutError('The read operation timed out')"
+      ],
+      [
+        "https://arxiv.org/pdf/2202.07765v1",
+        "TimeoutError('The read operation timed out')"
+      ]
+    ],
+    "commit": "cc756f5e43f3863733d58e41f701716558184d62",
+    "source": {
+      "perceiver_ar/perceiver_ar_model.py": {
+        "url": "https://raw.githubusercontent.com/google-research/perceiver-ar/cc756f5e43f3863733d58e41f701716558184d62/perceiver_ar/perceiver_ar_model.py",
+        "sha256": "66c0e0510e1c4f8b443ea81cd8b332add4823b0b4bcf95baf48b3b2adbec220c"
+      },
+      "README.md": {
+        "url": "https://raw.githubusercontent.com/google-research/perceiver-ar/cc756f5e43f3863733d58e41f701716558184d62/README.md",
+        "sha256": "d1b605faaeb467ceaa76de5fb54cbe429bc3ed6d098f65b55b2b404e060ee440"
+      }
+    }
+  },
+  {
+    "family": "hierarchy",
+    "key": "Funnel",
+    "arxiv": "2006.03236",
+    "repo": "laiguokun/Funnel-Transformer",
+    "paper_override": "",
+    "pdf_failures": [
+      [
+        "https://arxiv.org/pdf/2006.03236",
+        "TimeoutError('The read operation timed out')"
+      ]
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2006.03236v1",
+    "pdf_sha256": "da12e62cf705c8b9f975e983acd5aa2c261f050975e477f15abac7825d5cc9ab",
+    "commit": "1085523bc768e499d8c55edf6af0d70cb1cd27d2",
+    "source": {
+      "README.md": {
+        "url": "https://raw.githubusercontent.com/laiguokun/Funnel-Transformer/1085523bc768e499d8c55edf6af0d70cb1cd27d2/README.md",
+        "sha256": "908f55ae7ad25c1dbbfb11b332b9ca7cba2918b6d3df382fed52b131252bbb92"
+      }
+    }
+  },
+  {
+    "family": "hierarchy",
+    "key": "TransformerXL",
+    "arxiv": "1901.02860",
+    "repo": "kimiyoung/transformer-xl",
+    "paper_override": "",
+    "pdf_failures": [
+      [
+        "https://arxiv.org/pdf/1901.02860",
+        "TimeoutError('The read operation timed out')"
+      ]
+    ],
+    "pdf_url": "https://arxiv.org/pdf/1901.02860v1",
+    "pdf_sha256": "6c772b056577040ba34522ebb44f104f66c82accf160972cc23c9792db275373",
+    "commit": "44781ed21dbaec88b280f74d9ae2877f52b492a5",
+    "source": {
+      "pytorch/mem_transformer.py": {
+        "url": "https://raw.githubusercontent.com/kimiyoung/transformer-xl/44781ed21dbaec88b280f74d9ae2877f52b492a5/pytorch/mem_transformer.py",
+        "sha256": "38cbc93a8f7b06b85976e88e161349b34f2ac226b8a7796bd6d82c30dc592827"
+      },
+      "README.md": {
+        "url": "https://raw.githubusercontent.com/kimiyoung/transformer-xl/44781ed21dbaec88b280f74d9ae2877f52b492a5/README.md",
+        "sha256": "e858ccf15c8a39c6bbf36febb78c409b8891deac63c095cb2a9f9f01a30cb9a3"
+      }
+    }
+  },
+  {
+    "family": "pointer",
+    "key": "PointerNet",
+    "arxiv": "1506.03134",
+    "repo": "",
+    "paper_override": "",
+    "pdf_failures": [],
+    "pdf_url": "https://arxiv.org/pdf/1506.03134",
+    "pdf_sha256": "640bb2150dbc2d711538daf127003e960a3432b0330e22a0131d472891f76353"
+  },
+  {
+    "family": "pointer",
+    "key": "CopyNet",
+    "arxiv": "1603.06393",
+    "repo": "",
+    "paper_override": "",
+    "pdf_failures": [],
+    "pdf_url": "https://arxiv.org/pdf/1603.06393",
+    "pdf_sha256": "37e1c0466dacf3fd2ec5f50c1c28daa1c7e989d9d1e1c0b6131541577d9ffab4"
+  },
+  {
+    "family": "pointer",
+    "key": "PointerGenerator",
+    "arxiv": "1704.04368",
+    "repo": "abisee/pointer-generator",
+    "paper_override": "",
+    "pdf_failures": [],
+    "pdf_url": "https://arxiv.org/pdf/1704.04368",
+    "pdf_sha256": "c3c0b947598c27e21181e8f26510ea493f12acb67d6ff43e616bd96497fc2d9f",
+    "commit": "b29e986f24fdd01a6b6d6008187c5c887f0be282",
+    "source": {
+      "model.py": {
+        "url": "https://raw.githubusercontent.com/abisee/pointer-generator/b29e986f24fdd01a6b6d6008187c5c887f0be282/model.py",
+        "sha256": "143ab9ce50ac9f5436cd493a3025f254cb5e7040c109fc5692934c057edde305"
+      },
+      "README.md": {
+        "url": "https://raw.githubusercontent.com/abisee/pointer-generator/b29e986f24fdd01a6b6d6008187c5c887f0be282/README.md",
+        "sha256": "e327b43a6891abde1f101ab42dcef2f2eea48776f22ec7b357f7365ed2e5ed13"
+      }
+    }
+  },
+  {
+    "family": "pointer",
+    "key": "PointerSentinel",
+    "arxiv": "1609.07843",
+    "repo": "salesforce/awd-lstm-lm",
+    "paper_override": "",
+    "pdf_failures": [],
+    "pdf_url": "https://arxiv.org/pdf/1609.07843",
+    "pdf_sha256": "12e43c9ed8fa25ef9ad16bb818270c24fa32ca4d74fd46277b5932a3b82043c8",
+    "commit": "1d466ec5875675ca6b6f0caacbb741240a29da9e",
+    "source": {
+      "README.md": {
+        "url": "https://raw.githubusercontent.com/salesforce/awd-lstm-lm/1d466ec5875675ca6b6f0caacbb741240a29da9e/README.md",
+        "sha256": "2bcd551d1e2685df0a469b3fbd4e7ac57080757458caaa0452622e873a1348aa"
+      }
+    }
+  },
+  {
+    "family": "pointer",
+    "key": "Copycat",
+    "arxiv": "",
+    "repo": "",
+    "paper_override": "https://aclanthology.org/D19-1318.pdf",
+    "pdf_failures": [],
+    "pdf_url": "https://aclanthology.org/D19-1318.pdf",
+    "pdf_sha256": "75796b4dce54235ac7c40b456ea1c2153428dc1746a6bca0a6848210eaeee9c4"
+  },
+  {
+    "family": "pointer",
+    "key": "CopyReference",
+    "arxiv": "2508.02631",
+    "repo": "",
+    "paper_override": "",
+    "pdf_failures": [],
+    "pdf_url": "https://arxiv.org/pdf/2508.02631",
+    "pdf_sha256": "8653cbd81229fd925a5ecd95e68be5cd2d8dcbdb728c9bdeeb411c6754aa23a8"
+  },
+  {
+    "family": "structured",
+    "key": "GraphRNN",
+    "arxiv": "1802.08773",
+    "repo": "JiaxuanYou/graph-generation",
+    "paper_override": "",
+    "pdf_failures": [
+      [
+        "https://arxiv.org/pdf/1802.08773",
+        "TimeoutError('The read operation timed out')"
+      ],
+      [
+        "https://arxiv.org/pdf/1802.08773v1",
+        "TimeoutError('The read operation timed out')"
+      ]
+    ],
+    "commit": "3444b8ad2fd7ecb6ade45086b4c75f8e2e9f29d1",
+    "source": {
+      "model.py": {
+        "url": "https://raw.githubusercontent.com/JiaxuanYou/graph-generation/3444b8ad2fd7ecb6ade45086b4c75f8e2e9f29d1/model.py",
+        "sha256": "4367b992e91fde28a86095dc35f121ebc1b3f08326c0233e197b9286db731d9d"
+      },
+      "README.md": {
+        "url": "https://raw.githubusercontent.com/JiaxuanYou/graph-generation/3444b8ad2fd7ecb6ade45086b4c75f8e2e9f29d1/README.md",
+        "sha256": "aee52e442013db2c080846ad2a58b9ab2b1aff8b8ab43c27bbf693bd6a24e5e2"
+      }
+    }
+  },
+  {
+    "family": "structured",
+    "key": "GRAN",
+    "arxiv": "1910.00760",
+    "repo": "lrjconan/GRAN",
+    "paper_override": "",
+    "pdf_failures": [
+      [
+        "https://arxiv.org/pdf/1910.00760",
+        "TimeoutError('The read operation timed out')"
+      ],
+      [
+        "https://arxiv.org/pdf/1910.00760v1",
+        "TimeoutError('The read operation timed out')"
+      ]
+    ],
+    "commit": "fc9c04a3f002c55acf892f864c03c6040947bc6b",
+    "source": {
+      "model/gran_mixture_bernoulli.py": {
+        "url": "https://raw.githubusercontent.com/lrjconan/GRAN/fc9c04a3f002c55acf892f864c03c6040947bc6b/model/gran_mixture_bernoulli.py",
+        "sha256": "c13bfafc0d2d1513e9030935bce5b2eb7ac52ffc9ea371a116a53aa75c0eae91"
+      },
+      "README.md": {
+        "url": "https://raw.githubusercontent.com/lrjconan/GRAN/fc9c04a3f002c55acf892f864c03c6040947bc6b/README.md",
+        "sha256": "36dcf459d0c09c795db460d082ea7b1805074f5b7ec919bfb8e26efe8a2b018a"
+      }
+    }
+  },
+  {
+    "family": "structured",
+    "key": "DeepGMG",
+    "arxiv": "1803.03324",
+    "repo": "",
+    "paper_override": "",
+    "pdf_failures": [],
+    "pdf_url": "https://arxiv.org/pdf/1803.03324",
+    "pdf_sha256": "068ae0a53aa029fa80044497e73265d81d9c27027c2d2597632eaac55c18cfaf"
+  },
+  {
+    "family": "structured",
+    "key": "GraphGen",
+    "arxiv": "2001.08184",
+    "repo": "",
+    "paper_override": null,
+    "pdf_failures": [],
+    "pdf_url": "https://arxiv.org/pdf/2001.08184",
+    "pdf_sha256": "09175b526d8be893079cb6282157b6ccb19dbe296e8a095635d7e0f7426e33cb"
+  },
+  {
+    "family": "structured",
+    "key": "AdaptiveSoftmax",
+    "arxiv": "1609.04309",
+    "repo": "facebookresearch/adaptive-softmax",
+    "paper_override": "",
+    "pdf_failures": [],
+    "pdf_url": "https://arxiv.org/pdf/1609.04309",
+    "pdf_sha256": "20fb0556e11f9417edd4eb85f565d6bfb9995e216fa4e622e24f225a1a525f58",
+    "commit": "2794322710643eabfa6ac9456c4928c771a1c08f",
+    "source": {
+      "README.md": {
+        "url": "https://raw.githubusercontent.com/facebookresearch/adaptive-softmax/2794322710643eabfa6ac9456c4928c771a1c08f/README.md",
+        "sha256": "8faf5fae4b98f76c148fd733c68b782664d1b5529ecec88d7b9fecc74c330ceb"
+      }
+    }
+  },
+  {
+    "family": "structured",
+    "key": "SyntaxNet",
+    "arxiv": "1603.06042",
+    "repo": "tensorflow/models",
+    "paper_override": "",
+    "pdf_failures": [],
+    "pdf_url": "https://arxiv.org/pdf/1603.06042",
+    "pdf_sha256": "b46622915f50a6c69bc6174d6525d3c3a9a723321fce22ef4002ebe1e30e3e60",
+    "commit": "8f3b2e48fff92a7fa8d504908b51a6eb51e868a0",
+    "source": {
+      "README.md": {
+        "url": "https://raw.githubusercontent.com/tensorflow/models/8f3b2e48fff92a7fa8d504908b51a6eb51e868a0/README.md",
+        "sha256": "b8c9966310fe398787032bf0d1497bdd4e925db6aa1fcc230398ca8c9d2d01cb"
+      }
+    }
+  },
+  {
+    "family": "parser",
+    "key": "RNNG",
+    "arxiv": "1602.07776",
+    "repo": "clab/rnng",
+    "paper_override": "",
+    "pdf_failures": [
+      [
+        "https://arxiv.org/pdf/1602.07776",
+        "TimeoutError('The read operation timed out')"
+      ]
+    ],
+    "pdf_url": "https://arxiv.org/pdf/1602.07776v1",
+    "pdf_sha256": "9510d4ace282e78d662de87b6a58b8eb78446ec7c0845354aa22aa09595e59a6",
+    "commit": "439950aa30ce1190f948c74ae4ef2fd17ae7a8d3",
+    "source": {
+      "README.md": {
+        "url": "https://raw.githubusercontent.com/clab/rnng/439950aa30ce1190f948c74ae4ef2fd17ae7a8d3/README.md",
+        "sha256": "6566fefd636904202af5fa9fe91cdb8a8177595070f71f18df635ef193ace368"
+      }
+    }
+  },
+  {
+    "family": "parser",
+    "key": "TransformerGrammars",
+    "arxiv": "2211.01405",
+    "repo": "google-deepmind/transformer_grammars",
+    "paper_override": "",
+    "pdf_failures": [],
+    "pdf_url": "https://arxiv.org/pdf/2211.01405",
+    "pdf_sha256": "ec97945b66f3365755a3cad5cd91eae8b34d2b7468b559db65d3f08835dfb99d",
+    "commit": "0f546f025121b77fc3514c49d36c0a30944ca078",
+    "source": {
+      "README.md": {
+        "url": "https://raw.githubusercontent.com/google-deepmind/transformer_grammars/0f546f025121b77fc3514c49d36c0a30944ca078/README.md",
+        "sha256": "9c69ae9cc99a72372f48879cfc78a976a4d0763ff8a3564a95df9ab4491a4707"
+      }
+    }
+  },
+  {
+    "family": "parser",
+    "key": "StructuralGuidance",
+    "arxiv": "",
+    "repo": "",
+    "paper_override": "https://aclanthology.org/2021.acl-long.289.pdf",
+    "pdf_failures": [],
+    "pdf_url": "https://aclanthology.org/2021.acl-long.289.pdf",
+    "pdf_sha256": "e17ceb9b103e792ae9a2bb3a44a4d184a2bd023bd2ec975c583bd70f56c80a3e"
+  },
+  {
+    "family": "parser",
+    "key": "PICARD",
+    "arxiv": "2109.05093",
+    "repo": "ServiceNow/picard",
+    "paper_override": "",
+    "pdf_failures": [],
+    "pdf_url": "https://arxiv.org/pdf/2109.05093",
+    "pdf_sha256": "3621f5c372562ce2dc264578ee9fb4bc1b75671d266bfd9ef1e79fa548b0ffd4",
+    "commit": "6a252386bed6d4233f0f13f4562d8ae8608e7445",
+    "source": {
+      "picard/src/Language/SQL/SpiderSQL/Parse.hs": {
+        "url": "https://raw.githubusercontent.com/ServiceNow/picard/6a252386bed6d4233f0f13f4562d8ae8608e7445/picard/src/Language/SQL/SpiderSQL/Parse.hs",
+        "sha256": "de8b8e456b25c039bd0c22b5f8de2b200fb790b1a97b97fac081766af7cfa485"
+      },
+      "README.md": {
+        "url": "https://raw.githubusercontent.com/ServiceNow/picard/6a252386bed6d4233f0f13f4562d8ae8608e7445/README.md",
+        "sha256": "b9ce9f6b8b91bf6a98553366938b7e7e4416d7d664fd365010a07b482877593e"
+      }
+    }
+  },
+  {
+    "family": "parser",
+    "key": "GCD",
+    "arxiv": "",
+    "repo": "",
+    "paper_override": "https://aclanthology.org/2023.emnlp-main.674.pdf",
+    "pdf_failures": [],
+    "pdf_url": "https://aclanthology.org/2023.emnlp-main.674.pdf",
+    "pdf_sha256": "38372e463f8b7142390bd15bcf57dbbac65fc330c693b125d250153e585a1b61"
+  },
+  {
+    "family": "related",
+    "key": "MatterGPT",
+    "arxiv": "2408.07608",
+    "repo": "xiaohang007/SLICES",
+    "paper_override": "",
+    "pdf_failures": [
+      [
+        "https://arxiv.org/pdf/2408.07608",
+        "TimeoutError('The read operation timed out')"
+      ]
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2408.07608v1",
+    "pdf_sha256": "393ecffc9b1af637811a872a107411412b306eddad637b4451ad9367a34a8c2f",
+    "commit": "94ef8e079b69c37138159805e3c701b8df87a5d7",
+    "source": {
+      "MatterGPT/1_train_generate/model.py": {
+        "url": "https://raw.githubusercontent.com/xiaohang007/SLICES/94ef8e079b69c37138159805e3c701b8df87a5d7/MatterGPT/1_train_generate/model.py",
+        "sha256": "706e9651c0bf704d001d508593deec5cb0b85416605f2553738e3bf7745464cc"
+      },
+      "README.md": {
+        "url": "https://raw.githubusercontent.com/xiaohang007/SLICES/94ef8e079b69c37138159805e3c701b8df87a5d7/README.md",
+        "sha256": "db7948d864b6b602875542b551c0e20eb72e7d221d86c90820f3d78197d877f5"
+      }
+    }
+  },
+  {
+    "family": "related",
+    "key": "InCoder",
+    "arxiv": "2204.05999",
+    "repo": "dpfried/incoder",
+    "paper_override": "",
+    "pdf_failures": [
+      [
+        "https://arxiv.org/pdf/2204.05999",
+        "TimeoutError('The read operation timed out')"
+      ],
+      [
+        "https://arxiv.org/pdf/2204.05999v1",
+        "TimeoutError('The read operation timed out')"
+      ]
+    ],
+    "commit": "428012b761516bc9e8d9b5db9021914aab1f07b0",
+    "source": {
+      "README.md": {
+        "url": "https://raw.githubusercontent.com/dpfried/incoder/428012b761516bc9e8d9b5db9021914aab1f07b0/README.md",
+        "sha256": "331bb6e712108f81012c57c54e621c625a60258d56741ad6954574128f9df98c"
+      }
+    }
+  },
+  {
+    "family": "related",
+    "key": "StructCoder",
+    "arxiv": "2206.05239",
+    "repo": "reddy-lab-code-research/StructCoder",
+    "paper_override": "",
+    "pdf_failures": [],
+    "pdf_url": "https://arxiv.org/pdf/2206.05239",
+    "pdf_sha256": "cb78a635a70849518f653fa9aa60c8c95b8dc54d8cef64ede7342fe085c8e246",
+    "commit": "b3e5325cf9ae5a94b669a35f5b065ae1b2fa09c5",
+    "source": {
+      "README.md": {
+        "url": "https://raw.githubusercontent.com/reddy-lab-code-research/StructCoder/b3e5325cf9ae5a94b669a35f5b065ae1b2fa09c5/README.md",
+        "sha256": "11af02d78f8fc0cf51c42f3159fe8b1d307de2012fb792190659095e7e0a5355"
+      }
+    }
+  },
+  {
+    "family": "related",
+    "key": "Transformer",
+    "arxiv": "1706.03762",
+    "repo": "tensorflow/tensor2tensor",
+    "paper_override": "",
+    "pdf_failures": [],
+    "pdf_url": "https://arxiv.org/pdf/1706.03762",
+    "pdf_sha256": "bdfaa68d8984f0dc02beaca527b76f207d99b666d31d1da728ee0728182df697",
+    "commit": "bafdc1b67730430d38d6ab802cbd51f9d053ba2e",
+    "source": {
+      "README.md": {
+        "url": "https://raw.githubusercontent.com/tensorflow/tensor2tensor/bafdc1b67730430d38d6ab802cbd51f9d053ba2e/README.md",
+        "sha256": "f5c84772c4f81e941cea69c0f493cbad6eb86024d16573f550ad457bf87898ec"
+      }
+    }
+  },
+  {
+    "family": "related",
+    "key": "Graphormer",
+    "arxiv": "2106.05234",
+    "repo": "microsoft/Graphormer",
+    "paper_override": "",
+    "pdf_failures": [],
+    "pdf_url": "https://arxiv.org/pdf/2106.05234",
+    "pdf_sha256": "b7834da323d61c175546b5309fa132879a43aa162012e76e7d3d81d6ee86e17e",
+    "commit": "c55f56923c2d7cd654161a6c84b28a2db65b5f3d",
+    "source": {
+      "graphormer/modules/graphormer_graph_encoder_layer.py": {
+        "url": "https://raw.githubusercontent.com/microsoft/Graphormer/c55f56923c2d7cd654161a6c84b28a2db65b5f3d/graphormer/modules/graphormer_graph_encoder_layer.py",
+        "sha256": "5eac6eb09f2fba7ea8008306f560476cd05beeab85c9a1940874bd3d307afa2e"
+      },
+      "README.md": {
+        "url": "https://raw.githubusercontent.com/microsoft/Graphormer/c55f56923c2d7cd654161a6c84b28a2db65b5f3d/README.md",
+        "sha256": "3c6ab4a63630343099dd8b440985656df8f477cb08169d9981c16f5f3bac0593"
+      }
+    }
+  }
+]

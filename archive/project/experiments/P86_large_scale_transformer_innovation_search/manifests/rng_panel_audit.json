@@ -1,0 +1,15 @@
+{
+  "batch_rng_counts": {
+    "dev": 10,
+    "test": 10,
+    "benchmark": 1
+  },
+  "overlap": 0,
+  "prompt_templates_per_panel": {
+    "dev": 40,
+    "test": 40,
+    "benchmark": 4
+  },
+  "dev_and_test_shared_condition_templates": 12,
+  "scope": "Independent sample RNG and request IDs; condition template groups may repeat under the common fixed target."
+}

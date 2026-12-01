@@ -1,0 +1,64 @@
+{
+  "protocol": {
+    "reports/P111_Experiment_Protocol.md": "821923c3929419bc2819da95240bcfb12031659744607e222e5830bb690669e2",
+    "reports/P111_Metric_Protocol.md": "ac3a0f0f4319c54681a62d6a4ddea33b74267686e638a3853e06c9e9884efd7f"
+  },
+  "model": "@PROJECT_ROOT@/experiments/P104_equivalence_aware_transformer_pilot/checkpoints/10401/MLE/step_625.pt",
+  "config": {
+    "files": {
+      "checkpoint": "../P104_equivalence_aware_transformer_pilot/checkpoints/10401/MLE/step_625.pt",
+      "vocabulary": "../P100_node_identity_reference_query/manifests/vocabulary.json",
+      "c2": "../P30_constrained_curriculum/src/mask30.py",
+      "training": "../P104_equivalence_aware_transformer_pilot/manifests/training_contract.json"
+    },
+    "service": {
+      "scheduler": "B2",
+      "checkpoint_sha256": "6c63a6ca5ca79043bb4ef16e9a5c6be8849dd4d18016fbe3450fb3cb2057bfa6",
+      "vocabulary_sha256": "55027afe9651cf41aa0736e58649a942cd8147cde0ebe054c00b05650a281001",
+      "c2_source_sha256": "a5427f8aa303644e694ae98060387914dbd983a3689d2e793252608cd82b3e2f",
+      "precision": "float32"
+    },
+    "training_contract_sha256": "28b2d2c63da138ab51f3d6f09c506c244dcd017aa0526cc7583e0a0e16f1ed7c",
+    "frozen_policy": {
+      "width": 20,
+      "window": 415,
+      "temperature": 0.9,
+      "top_k": 50,
+      "top_p": 0.9
+    }
+  },
+  "rosters": {
+    "test": {
+      "count": 237,
+      "sha256": "16f5317e2a675423e5e159b60f0ad23cae545dfcf4f087b939201eabe9825a86"
+    },
+    "validation": {
+      "count": 64,
+      "sha256": "572f4971d2910d749ea243a4c29d18e052474f69783f733356fc70b4d33cdbe8"
+    },
+    "pilot": {
+      "count": 64,
+      "sha256": "80c6a6b2747b5e4ed75edb43a75efb5d324ab177c0d0a0cd953a20472b897e43"
+    }
+  },
+  "source": {
+    "p26": "@PROJECT_ROOT@/experiments/P26_dataset_reconstruction/reports/P26_dataset_A_manifest.csv",
+    "p26_sha256": "ffb111417b5dd034a306cfd8f1fabab44cb0e9dbecb0b66e43266450b35ff5d2",
+    "p81": "8f06bea67c37bd8ddc9c7feca02188eb8fd2eeae3a336c5eede08b4cf9b606fb",
+    "raw_train_files": {
+      "repositories/SLICES/data/mp20/train.csv": "133bab58dba02d316f9f91174839f17802dce648be4e8659d1a42b32b97fa01d"
+    },
+    "p104": "563219ff201ed6def2dee958651ee1d19cffc34989a1dd873b65c0d355b2ea78",
+    "P110_verification": "e04f8cf0cc34c73aa23fb468818939a0ae4970933fec00c4392353d1c6c9ce65",
+    "P109_B2": "450355e6cb0a41ba997e54fd43294797ed50e01ee3196063942c89553167f4ec"
+  },
+  "exclusions": {
+    "unavailable_exact_prompt": 36
+  },
+  "per_split_available": {
+    "train": 18308,
+    "val": 237,
+    "test": 237
+  },
+  "total_cap_gpu_s": 2340
+}

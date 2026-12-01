@@ -1,0 +1,805 @@
+{
+  "arms": {
+    "DepthAttention": {
+      "status": "REPLICATION CANDIDATE",
+      "reason": "\u8bad\u7ec3\u540e\u70b9\u901a\u8fc7\u9884\u8bbe\u5b9e\u9a8c\u95e8\u3002",
+      "paths": [
+        "clock",
+        "clock120"
+      ],
+      "selected_step": 2000,
+      "clean": {
+        "selected": {
+          "guard": true,
+          "clear": false,
+          "marginal": false
+        },
+        "tokens": {
+          "guard": false,
+          "clear": false,
+          "marginal": false
+        },
+        "clock": {
+          "guard": true,
+          "clear": true,
+          "marginal": false
+        },
+        "clock120": {
+          "guard": true,
+          "clear": true,
+          "marginal": false
+        }
+      },
+      "primary": 46.0,
+      "novel": 79.5,
+      "second": 27.0
+    },
+    "M3Former": {
+      "status": "REPLICATION CANDIDATE",
+      "reason": "\u8bad\u7ec3\u540e\u70b9\u901a\u8fc7\u9884\u8bbe\u5b9e\u9a8c\u95e8\u3002",
+      "paths": [
+        "clock120"
+      ],
+      "selected_step": 2000,
+      "clean": {
+        "selected": {
+          "guard": true,
+          "clear": false,
+          "marginal": false
+        },
+        "tokens": {
+          "guard": false,
+          "clear": false,
+          "marginal": false
+        },
+        "clock": {
+          "guard": true,
+          "clear": false,
+          "marginal": false
+        },
+        "clock120": {
+          "guard": true,
+          "clear": true,
+          "marginal": false
+        }
+      },
+      "primary": 50.0,
+      "novel": 81.5,
+      "second": 29.0
+    },
+    "DCA": {
+      "status": "STOP",
+      "reason": "\u672a\u540c\u65f6\u6ee1\u8db3\u8054\u5408\u4ea7\u51fa\u3001\u7ed3\u6784\u548c P0 \u62a4\u680f\u3002",
+      "paths": [],
+      "selected_step": 2000,
+      "clean": {
+        "selected": {
+          "guard": true,
+          "clear": false,
+          "marginal": false
+        },
+        "tokens": {
+          "guard": false,
+          "clear": false,
+          "marginal": false
+        },
+        "clock": {
+          "guard": true,
+          "clear": false,
+          "marginal": false
+        },
+        "clock120": {
+          "guard": false,
+          "clear": false,
+          "marginal": false
+        }
+      },
+      "primary": 47.0,
+      "novel": 79.0,
+      "second": 26.5
+    },
+    "mHC": {
+      "status": "STOP",
+      "reason": "\u72ec\u7acb\u5f00\u53d1\u9009\u62e9 Step0\u3002\u7b49\u9884\u7b97\u8bad\u7ec3\u70b9\u5355\u72ec\u6838\u7b97\u3002",
+      "paths": [],
+      "selected_step": 0,
+      "clean": {
+        "tokens": {
+          "guard": true,
+          "clear": false,
+          "marginal": false
+        },
+        "clock": {
+          "guard": true,
+          "clear": false,
+          "marginal": false
+        },
+        "clock120": {
+          "guard": false,
+          "clear": false,
+          "marginal": false
+        }
+      },
+      "primary": 37.5,
+      "novel": 87.5,
+      "second": 22.5
+    },
+    "HiRes": {
+      "status": "REPLICATION CANDIDATE",
+      "reason": "\u8bad\u7ec3\u540e\u70b9\u901a\u8fc7\u9884\u8bbe\u5b9e\u9a8c\u95e8\u3002",
+      "paths": [
+        "clock120"
+      ],
+      "selected_step": 0,
+      "clean": {
+        "tokens": {
+          "guard": true,
+          "clear": false,
+          "marginal": false
+        },
+        "clock": {
+          "guard": true,
+          "clear": false,
+          "marginal": false
+        },
+        "clock120": {
+          "guard": true,
+          "clear": true,
+          "marginal": false
+        }
+      },
+      "primary": 37.5,
+      "novel": 87.5,
+      "second": 22.5
+    },
+    "VWN": {
+      "status": "STOP",
+      "reason": "\u672a\u540c\u65f6\u6ee1\u8db3\u8054\u5408\u4ea7\u51fa\u3001\u7ed3\u6784\u548c P0 \u62a4\u680f\u3002",
+      "paths": [],
+      "selected_step": 2000,
+      "clean": {
+        "selected": {
+          "guard": true,
+          "clear": false,
+          "marginal": false
+        },
+        "tokens": {
+          "guard": true,
+          "clear": false,
+          "marginal": false
+        },
+        "clock": {
+          "guard": true,
+          "clear": false,
+          "marginal": false
+        },
+        "clock120": {
+          "guard": false,
+          "clear": false,
+          "marginal": false
+        }
+      },
+      "primary": 51.0,
+      "novel": 81.0,
+      "second": 27.5
+    },
+    "AttnRes": {
+      "status": "STOP",
+      "reason": "\u72ec\u7acb\u5f00\u53d1\u9009\u62e9 Step0\u3002\u7b49\u9884\u7b97\u8bad\u7ec3\u70b9\u5355\u72ec\u6838\u7b97\u3002",
+      "paths": [],
+      "selected_step": 0,
+      "clean": {
+        "tokens": {
+          "guard": false,
+          "clear": false,
+          "marginal": false
+        },
+        "clock": {
+          "guard": true,
+          "clear": false,
+          "marginal": false
+        },
+        "clock120": {
+          "guard": true,
+          "clear": false,
+          "marginal": false
+        }
+      },
+      "primary": 37.5,
+      "novel": 87.5,
+      "second": 22.5
+    },
+    "SATFormer": {
+      "status": "REPLICATION CANDIDATE",
+      "reason": "\u8bad\u7ec3\u540e\u70b9\u901a\u8fc7\u9884\u8bbe\u5b9e\u9a8c\u95e8\u3002",
+      "paths": [
+        "selected",
+        "clock120"
+      ],
+      "selected_step": 2000,
+      "clean": {
+        "selected": {
+          "guard": true,
+          "clear": true,
+          "marginal": false
+        },
+        "tokens": {
+          "guard": false,
+          "clear": false,
+          "marginal": false
+        },
+        "clock": {
+          "guard": true,
+          "clear": false,
+          "marginal": false
+        },
+        "clock120": {
+          "guard": true,
+          "clear": true,
+          "marginal": false
+        }
+      },
+      "primary": 53.5,
+      "novel": 80.0,
+      "second": 29.0,
+      "basis": "selected"
+    },
+    "Differential": {
+      "status": "STOP",
+      "reason": "\u672a\u540c\u65f6\u6ee1\u8db3\u8054\u5408\u4ea7\u51fa\u3001\u7ed3\u6784\u548c P0 \u62a4\u680f\u3002",
+      "paths": [],
+      "selected_step": 2000,
+      "clean": {
+        "selected": {
+          "guard": true,
+          "clear": false,
+          "marginal": false
+        },
+        "tokens": {
+          "guard": false,
+          "clear": false,
+          "marginal": false
+        },
+        "clock": {
+          "guard": true,
+          "clear": false,
+          "marginal": false
+        },
+        "clock120": {
+          "guard": false,
+          "clear": false,
+          "marginal": false
+        }
+      },
+      "primary": 50.5,
+      "novel": 84.0,
+      "second": 26.5
+    },
+    "AdaMTP": {
+      "status": "REPLICATION CANDIDATE",
+      "reason": "\u8bad\u7ec3\u540e\u70b9\u901a\u8fc7\u9884\u8bbe\u5b9e\u9a8c\u95e8\u3002",
+      "paths": [
+        "selected",
+        "clock120"
+      ],
+      "selected_step": 1950,
+      "clean": {
+        "selected": {
+          "guard": true,
+          "clear": true,
+          "marginal": false
+        },
+        "tokens": {
+          "guard": true,
+          "clear": false,
+          "marginal": true
+        },
+        "clock": {
+          "guard": true,
+          "clear": false,
+          "marginal": true
+        },
+        "clock120": {
+          "guard": true,
+          "clear": true,
+          "marginal": false
+        }
+      },
+      "primary": 58.5,
+      "novel": 88.5,
+      "second": 41.0
+    },
+    "MTPCurriculumForward": {
+      "status": "CONDITIONAL GO",
+      "reason": "\u72ec\u7acb\u5f00\u53d1\u9009\u62e9 Step0\u3002\u7b49\u9884\u7b97\u8bad\u7ec3\u70b9\u5355\u72ec\u6838\u7b97\u3002",
+      "paths": [],
+      "selected_step": 0,
+      "clean": {
+        "tokens": {
+          "guard": true,
+          "clear": false,
+          "marginal": false
+        },
+        "clock": {
+          "guard": true,
+          "clear": false,
+          "marginal": true
+        },
+        "clock120": {
+          "guard": true,
+          "clear": false,
+          "marginal": false
+        }
+      },
+      "primary": 37.5,
+      "novel": 87.5,
+      "second": 22.5
+    },
+    "MTPCurriculumReverse": {
+      "status": "REPLICATION CANDIDATE",
+      "reason": "\u8bad\u7ec3\u540e\u70b9\u901a\u8fc7\u9884\u8bbe\u5b9e\u9a8c\u95e8\u3002",
+      "paths": [
+        "selected",
+        "tokens",
+        "clock",
+        "clock120"
+      ],
+      "selected_step": 2000,
+      "clean": {
+        "selected": {
+          "guard": true,
+          "clear": true,
+          "marginal": false
+        },
+        "tokens": {
+          "guard": true,
+          "clear": true,
+          "marginal": false
+        },
+        "clock": {
+          "guard": true,
+          "clear": true,
+          "marginal": false
+        },
+        "clock120": {
+          "guard": true,
+          "clear": true,
+          "marginal": false
+        }
+      },
+      "primary": 52.0,
+      "novel": 85.5,
+      "second": 31.0
+    },
+    "FSP": {
+      "status": "CONDITIONAL GO",
+      "reason": "\u72ec\u7acb\u5f00\u53d1\u9009\u62e9 Step0\u3002\u7b49\u9884\u7b97\u8bad\u7ec3\u70b9\u5355\u72ec\u6838\u7b97\u3002",
+      "paths": [],
+      "selected_step": 0,
+      "clean": {
+        "tokens": {
+          "guard": true,
+          "clear": false,
+          "marginal": false
+        },
+        "clock": {
+          "guard": true,
+          "clear": false,
+          "marginal": true
+        },
+        "clock120": {
+          "guard": true,
+          "clear": false,
+          "marginal": false
+        }
+      },
+      "primary": 37.5,
+      "novel": 87.5,
+      "second": 22.5
+    },
+    "MBF": {
+      "status": "REPLICATION CANDIDATE",
+      "reason": "\u8bad\u7ec3\u540e\u70b9\u901a\u8fc7\u9884\u8bbe\u5b9e\u9a8c\u95e8\u3002",
+      "paths": [
+        "clock120"
+      ],
+      "selected_step": 2000,
+      "clean": {
+        "selected": {
+          "guard": true,
+          "clear": false,
+          "marginal": false
+        },
+        "tokens": {
+          "guard": false,
+          "clear": false,
+          "marginal": false
+        },
+        "clock": {
+          "guard": true,
+          "clear": false,
+          "marginal": false
+        },
+        "clock120": {
+          "guard": true,
+          "clear": true,
+          "marginal": false
+        }
+      },
+      "primary": 49.0,
+      "novel": 81.0,
+      "second": 27.5
+    },
+    "DyT": {
+      "status": "REPLICATION CANDIDATE",
+      "reason": "\u8bad\u7ec3\u540e\u70b9\u901a\u8fc7\u9884\u8bbe\u5b9e\u9a8c\u95e8\u3002",
+      "paths": [
+        "clock"
+      ],
+      "selected_step": 0,
+      "clean": {
+        "tokens": {
+          "guard": false,
+          "clear": false,
+          "marginal": false
+        },
+        "clock": {
+          "guard": true,
+          "clear": true,
+          "marginal": false
+        },
+        "clock120": {
+          "guard": false,
+          "clear": false,
+          "marginal": false
+        }
+      },
+      "primary": 37.5,
+      "novel": 87.5,
+      "second": 22.5
+    },
+    "xIELU": {
+      "status": "STOP",
+      "reason": "\u72ec\u7acb\u5f00\u53d1\u9009\u62e9 Step0\u3002\u7b49\u9884\u7b97\u8bad\u7ec3\u70b9\u5355\u72ec\u6838\u7b97\u3002",
+      "paths": [],
+      "selected_step": 0,
+      "clean": {
+        "tokens": {
+          "guard": false,
+          "clear": false,
+          "marginal": false
+        },
+        "clock": {
+          "guard": false,
+          "clear": false,
+          "marginal": false
+        },
+        "clock120": {
+          "guard": false,
+          "clear": false,
+          "marginal": false
+        }
+      },
+      "primary": 37.5,
+      "novel": 87.5,
+      "second": 22.5
+    },
+    "Engram": {
+      "status": "REPLICATION CANDIDATE",
+      "reason": "\u8bad\u7ec3\u540e\u70b9\u901a\u8fc7\u9884\u8bbe\u5b9e\u9a8c\u95e8\u3002",
+      "paths": [
+        "clock"
+      ],
+      "selected_step": 2000,
+      "clean": {
+        "selected": {
+          "guard": true,
+          "clear": false,
+          "marginal": false
+        },
+        "tokens": {
+          "guard": true,
+          "clear": false,
+          "marginal": false
+        },
+        "clock": {
+          "guard": true,
+          "clear": true,
+          "marginal": false
+        },
+        "clock120": {
+          "guard": false,
+          "clear": false,
+          "marginal": false
+        }
+      },
+      "primary": 50.5,
+      "novel": 83.0,
+      "second": 27.0
+    },
+    "HyperConnections": {
+      "status": "STOP",
+      "reason": "\u72ec\u7acb\u5f00\u53d1\u9009\u62e9 Step0\u3002\u7b49\u9884\u7b97\u8bad\u7ec3\u70b9\u5355\u72ec\u6838\u7b97\u3002",
+      "paths": [],
+      "selected_step": 0,
+      "clean": {
+        "tokens": {
+          "guard": true,
+          "clear": false,
+          "marginal": false
+        },
+        "clock": {
+          "guard": true,
+          "clear": false,
+          "marginal": false
+        },
+        "clock120": {
+          "guard": false,
+          "clear": false,
+          "marginal": false
+        }
+      },
+      "primary": 37.5,
+      "novel": 87.5,
+      "second": 22.5
+    },
+    "MegaEMA": {
+      "status": "REPLICATION CANDIDATE",
+      "reason": "\u8bad\u7ec3\u540e\u70b9\u901a\u8fc7\u9884\u8bbe\u5b9e\u9a8c\u95e8\u3002",
+      "paths": [
+        "selected",
+        "clock120"
+      ],
+      "selected_step": 2000,
+      "clean": {
+        "selected": {
+          "guard": true,
+          "clear": true,
+          "marginal": false
+        },
+        "tokens": {
+          "guard": false,
+          "clear": false,
+          "marginal": false
+        },
+        "clock": {
+          "guard": true,
+          "clear": false,
+          "marginal": false
+        },
+        "clock120": {
+          "guard": true,
+          "clear": true,
+          "marginal": false
+        }
+      },
+      "primary": 51.5,
+      "novel": 80.0,
+      "second": 27.0
+    },
+    "SquaredReLU": {
+      "status": "REPLICATION CANDIDATE",
+      "reason": "\u8bad\u7ec3\u540e\u70b9\u901a\u8fc7\u9884\u8bbe\u5b9e\u9a8c\u95e8\u3002",
+      "paths": [
+        "clock120"
+      ],
+      "selected_step": 2000,
+      "clean": {
+        "selected": {
+          "guard": false,
+          "clear": false,
+          "marginal": false
+        },
+        "tokens": {
+          "guard": false,
+          "clear": false,
+          "marginal": false
+        },
+        "clock": {
+          "guard": true,
+          "clear": false,
+          "marginal": false
+        },
+        "clock120": {
+          "guard": true,
+          "clear": true,
+          "marginal": false
+        }
+      },
+      "primary": 47.0,
+      "novel": 77.0,
+      "second": 26.0
+    }
+  },
+  "ranking": [
+    "AdaMTP",
+    "SATFormer",
+    "MTPCurriculumReverse",
+    "MegaEMA",
+    "VWN",
+    "Differential",
+    "Engram",
+    "M3Former",
+    "MBF",
+    "DCA",
+    "SquaredReLU",
+    "DepthAttention",
+    "HyperConnections",
+    "DyT",
+    "MTPCurriculumForward",
+    "FSP",
+    "AttnRes",
+    "xIELU",
+    "HiRes",
+    "mHC"
+  ],
+  "shortlist": [
+    "AdaMTP",
+    "SATFormer",
+    "MegaEMA"
+  ],
+  "diagnostic_focus": "SATFormer",
+  "status": "GO FOR INDEPENDENT REPLICATION",
+  "gpu_seconds": 15457.591284275055,
+  "seed": 8600,
+  "physical_counts": {
+    "dev": 17800,
+    "test": 16400,
+    "c0": 1500,
+    "diag": 100
+  },
+  "diagnostics": {
+    "status": "AUTHORIZED",
+    "method": "SATFormer",
+    "basis": "selected",
+    "test_case": "SATFormer-s2000",
+    "checkpoint_sha256": "5ca69e066cefe9635f8d3c074e1cb5bd15fd642c67de243230f50c17b602ca11",
+    "n": 100,
+    "comparison": {
+      "ALIGNN": {
+        "joint": {
+          "A": 55.0,
+          "B": 46.0,
+          "delta_pp": 9.0,
+          "relative_pct": 19.565217391304348,
+          "raw95": [
+            3.0,
+            9.0
+          ],
+          "ci95": [
+            5.97025,
+            11.97025
+          ]
+        },
+        "novel": {
+          "A": 78.0,
+          "B": 81.0,
+          "delta_pp": -3.0,
+          "relative_pct": -3.7037037037037037,
+          "raw95": [
+            -4.0,
+            0.0
+          ],
+          "ci95": [
+            -4.9905,
+            -0.9904999999999999
+          ]
+        },
+        "unique": {
+          "A": 89.0,
+          "B": 92.0,
+          "delta_pp": -3.0,
+          "relative_pct": -3.260869565217391,
+          "raw95": [
+            -3.0,
+            0.0
+          ],
+          "ci95": [
+            -3.996,
+            -0.996
+          ]
+        },
+        "reasonable": {
+          "A": 89.0,
+          "B": 93.0,
+          "delta_pp": -4.0,
+          "relative_pct": -4.301075268817204,
+          "raw95": [
+            -7.0,
+            -1.0
+          ],
+          "ci95": [
+            -7.000500000000001,
+            -1.0005000000000002
+          ]
+        },
+        "hits": {
+          "A": 65.0,
+          "B": 56.0,
+          "delta_pp": 9.0,
+          "relative_pct": 16.071428571428573,
+          "raw95": [
+            1.0,
+            15.0
+          ],
+          "ci95": [
+            1.0199999999999996,
+            15.02
+          ]
+        }
+      },
+      "P0": {
+        "joint": {
+          "A": 32.0,
+          "B": 32.0,
+          "delta_pp": 0.0,
+          "relative_pct": 0.0,
+          "raw95": [
+            -3.0,
+            3.0
+          ],
+          "ci95": [
+            -2.988,
+            3.012
+          ]
+        },
+        "novel": {
+          "A": 78.0,
+          "B": 81.0,
+          "delta_pp": -3.0,
+          "relative_pct": -3.7037037037037037,
+          "raw95": [
+            -4.0,
+            0.0
+          ],
+          "ci95": [
+            -4.9905,
+            -0.9904999999999999
+          ]
+        },
+        "unique": {
+          "A": 89.0,
+          "B": 92.0,
+          "delta_pp": -3.0,
+          "relative_pct": -3.260869565217391,
+          "raw95": [
+            -3.0,
+            0.0
+          ],
+          "ci95": [
+            -3.996,
+            -0.996
+          ]
+        },
+        "reasonable": {
+          "A": 89.0,
+          "B": 93.0,
+          "delta_pp": -4.0,
+          "relative_pct": -4.301075268817204,
+          "raw95": [
+            -7.0,
+            -1.0
+          ],
+          "ci95": [
+            -7.000500000000001,
+            -1.0005000000000002
+          ]
+        },
+        "hits": {
+          "A": 42.0,
+          "B": 41.0,
+          "delta_pp": 1.0,
+          "relative_pct": 2.4390243902439024,
+          "raw95": [
+            -8.0,
+            9.0
+          ],
+          "ci95": [
+            -7.9825,
+            9.0175
+          ]
+        }
+      }
+    }
+  }
+}

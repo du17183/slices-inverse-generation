@@ -1,0 +1,36 @@
+--- source_audit/run66_training_entry_revision.py	2026-11-26 16:49:57.808889052 +0800
++++ src/run66.py	2026-11-26 16:49:57.850803229 +0800
+@@ -121,7 +121,7 @@
+             weights[f'{sd}:{a}']=dict(**v,decoders=['C2'],t=1.08 if a=='T12' else .90)
+     n=plan['n']
+     rec=dict(n=n,weights=weights,requests={str(s):sha(H/f'manifests/requests_{s}_{n}.json') for s in SEEDS},
+-        total=n*sum(len(x['decoders']) for x in weights),cpu_workers=36,task_timeout_s=90)
++        total=n*sum(len(x['decoders']) for x in weights.values()),cpu_workers=36,task_timeout_s=90)
+     write('manifests/formal_execution.json',rec)
+ 
+ def main():
+@@ -131,10 +131,20 @@
+     receipt=H/'metrics/gpu_driver_status.json'
+     budget=Budget()
+     try:
+-        parallel(budget,{'0':[(201,None)],'5':[(202,None)]},'benchmark')
+-        plan=predict(budget)
+-        print('P66 capacity and selected evaluation volume:',plan,flush=True)
+-        parallel(budget,map_queues(),'train')
++        if sys.argv[1:]==['resume-generation']:
++            plan=read('manifests/benchmark_budget_decision.json')
++            assert plan['prereg_sha']==sha(H/'reports/P66_preregistered_analysis.md')
++            assert len(list((H/'metrics').glob('train_*.json')))==12
++            assert not (H/'manifests/formal_execution.json').exists()
++            assert not any((H/'generation').rglob('block_*.json'))
++            print('P66 generation-only continuation from twelve closed training receipts',flush=True)
++        elif not sys.argv[1:]:
++            parallel(budget,{'0':[(201,None)],'5':[(202,None)]},'benchmark')
++            plan=predict(budget)
++            print('P66 capacity and selected evaluation volume:',plan,flush=True)
++            parallel(budget,map_queues(),'train')
++        else:
++            raise ValueError('Unknown P66 driver arguments')
+         formal(plan)
+         print('P66 training complete, generation manifest sealed',flush=True)
+         parallel(budget,map_queues(plan['external']),'generate')

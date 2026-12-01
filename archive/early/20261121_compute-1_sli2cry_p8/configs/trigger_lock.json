@@ -1,0 +1,76 @@
+{
+  "chosen": "analytic_terminal",
+  "evidence": {
+    "cal:periodic_every_10": {
+      "eligible_points": 29,
+      "evaluated": 29,
+      "positive_directions": 3,
+      "unverifiable": 0,
+      "HVP": 517,
+      "wall_s": 0.2669752277433872
+    },
+    "cal:small_PG": {
+      "eligible_points": 3,
+      "evaluated": 3,
+      "positive_directions": 0,
+      "unverifiable": 0,
+      "HVP": 42,
+      "wall_s": 0.019214793108403683
+    },
+    "cal:three_small_decreases": {
+      "eligible_points": 10,
+      "evaluated": 10,
+      "positive_directions": 0,
+      "unverifiable": 0,
+      "HVP": 175,
+      "wall_s": 0.08964300667867064
+    },
+    "cal:analytic_terminal": {
+      "eligible_points": 12,
+      "evaluated": 12,
+      "positive_directions": 0,
+      "unverifiable": 0,
+      "HVP": 203,
+      "wall_s": 0.10208379197865725
+    },
+    "val:periodic_every_10": {
+      "eligible_points": 30,
+      "evaluated": 30,
+      "positive_directions": 4,
+      "unverifiable": 0,
+      "HVP": 540,
+      "wall_s": 0.28674232587218285
+    },
+    "val:small_PG": {
+      "eligible_points": 2,
+      "evaluated": 2,
+      "positive_directions": 0,
+      "unverifiable": 0,
+      "HVP": 15,
+      "wall_s": 0.006775354500859976
+    },
+    "val:three_small_decreases": {
+      "eligible_points": 9,
+      "evaluated": 9,
+      "positive_directions": 0,
+      "unverifiable": 0,
+      "HVP": 162,
+      "wall_s": 0.08372493367642164
+    },
+    "val:analytic_terminal": {
+      "eligible_points": 12,
+      "evaluated": 12,
+      "positive_directions": 0,
+      "unverifiable": 0,
+      "HVP": 181,
+      "wall_s": 0.0923374118283391
+    }
+  },
+  "calibration_source": "P7 fixed splits, 12+12 hash-subsample",
+  "why": "pre-specified terminal-only default. Periodic local curvature cannot certify later terminal failure. No historical regression or new hard endpoint consulted to set thresholds.",
+  "stationary_quantities": {
+    "PG_diagonal": "50*pgtol for diagnostic only",
+    "stall": "3 normalized decreases <=50*factr*eps for diagnostic only"
+  },
+  "no_reference_terminal_or_test_labels": true
+}

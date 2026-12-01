@@ -1,0 +1,38 @@
+{
+  "checkpoint": {
+    "path": "experiments/P17_cross_attention/runs/eform/42/M1/model.pt",
+    "sha256": "ec952a4de9e207b4686e3ae16f195243f64dc3b0f88ebe1108aa63aaa8f5230e"
+  },
+  "source_files": {
+    "experiments/P45_advanced_sequence_architecture/src/data45.py": "4892a87cfd355f534f80e9986ec69841fc98fe61e104b53d6574c39af0de9245",
+    "experiments/P76X_bsp_exploratory_pilot/src/genx.py": "3859488ad22814cdc47a8aca5f097f274effa8d06c56ec95ff0664d607bd61f3",
+    "experiments/P76X_bsp_exploratory_pilot/src/reconx.py": "7aae1d209a8f1a1bcd2b52833a76f8ba42a1b54b81e5e1dd6c2e8632e7bc99e9",
+    "experiments/P77_finetuning_capability_retention/src/score77.py": "8ffb586ee3feb1e9cb1112912fefa4b7b1462f7fd8ce87cea8b23cced896aa7c",
+    "experiments/P79_lora_low_resource_conditional_generation/src/train79.py": "5e8b25a96a6c8d9aee30c2fbeab9a1cff1d2c39b64d97ce9182be710066b59c8",
+    "experiments/P45_advanced_sequence_architecture/src/mtp45.py": "b673b0e380f032e615f124ff42103af63212f53a05b821eefa39c8cd1cda2b9e",
+    "p15_20261122/src/constraints.py": "693fdfac638fea279b60f8d90c558d20a54cf6fd817f2458e080cee3f42e301f",
+    "experiments/P62_serialization_marginal_likelihood/src/reconstruct62.py": "a6005d75370711e0e43510c3c7df4f7ca54ad3c117565769b69257ce8d7ace9e",
+    "experiments/P17_cross_attention/src/structure_eval.py": "c235a5ceedfa7c397f9c9078a0cb582acbd4c4b9580e5a35393a143fbb951a16",
+    "experiments/P79_lora_low_resource_conditional_generation/src/stats79.py": "dee5adacfa9ea66b3350b8877524f4607b8ec7415d96a9ab6203a20f3cd70331",
+    "experiments/P79_lora_low_resource_conditional_generation/src/match79.py": "b183e4776fdd88e41d91a1cb39c6d2bcc2640475d528c5c0861d2b226c670bad",
+    "experiments/P65_evaluation_reliability_audit/src/graph65.py": "650da9af048d1353beed51772bd81f65dfda8dc3414d156744b42a9a77cc0b24",
+    "experiments/P76R_bsp_evaluation_and_training/src/predict76r.py": "222da5e32ea9b2db7f45a930cff611b3dc91a41ae9e83db8a38bf486bf4a6344",
+    "experiments/P79_lora_low_resource_conditional_generation/configs/execution_lock.json": "ec3ec730b3eab1abb40fae37f62ca9cba3f4747e60f81d611564c9064cac8dbf",
+    "experiments/P26_dataset_reconstruction/data/admission_contract.json": "f6ea2f8b609434f90c2be39b8b7609250577babcb63a1269dc5e07c708587f22",
+    "experiments/P65_evaluation_reliability_audit/reference_library/reference_manifest.csv": "3f922408b005f62f82488c72082d12f7fe5657838be171a0afe5fc3e66341760",
+    "experiments/P76R_bsp_evaluation_and_training/provenance/evaluation_structures.jsonl": "01951880b9efc960640e469235c85b14d6ecf2892837ce4c5457db08e2d656bf",
+    "experiments/P80_lora_k2_low_resource_replication/reports/P80_final_decision.md": "a9964be4ab545dbabd6e2e56bbc8937d643f33ac5c5c2a6f15d33d3f76653968",
+    "data/splits/split_manifest_v2.json": "2e330bf90597b4a4057d9b4bd24164ee10655574d674deb9b99089264716fe5a",
+    "experiments/P27_pretrain_transfer/data_manifest/A_train.csv": "aac01c61f3da4fe0421f2811df29b57dcfcda0232c387c9a08b213b8de14852d"
+  },
+  "training_packages": {
+    "numpy": "2.2.6",
+    "pymatgen": "2025.6.14",
+    "torch": "2.9.0+cu128",
+    "scikit-learn": "1.7.2",
+    "scipy": "1.15.3",
+    "networkx": "3.4.2"
+  },
+  "vocab_size": 183,
+  "p80_stop_sha_verified": true
+}

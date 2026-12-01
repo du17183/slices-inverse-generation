@@ -1,0 +1,441 @@
+{
+  "status": "PASS",
+  "logical_batches": 30000,
+  "seeds": {
+    "8901": {
+      "tape_sha": "8bcf8d3b90135f8b66711bfdee789c8978237a4e08c67fbadf401d200febe45f",
+      "arms": {
+        "AdaMTP": {
+          "physical_steps": 2000,
+          "warm": 50,
+          "main_tokens": 8975813,
+          "full_span_totals": [
+            6163060,
+            3602730
+          ],
+          "exact_plan_sha": null,
+          "step1500_joint_receipt": {
+            "step": 1500,
+            "physical_updates": 1550,
+            "totals": {
+              "tokens": 6907042,
+              "auxiliary_tokens": 7620998,
+              "exposures": 48000,
+              "gpu_event_s": 86.24197287368779,
+              "step_wall_s": 91.2659719674848
+            },
+            "validation": {
+              "nll": 0.8466373424838315,
+              "wrong_nll": 0.9139992094453199,
+              "condition_delta": 0.06736186696148834,
+              "valid_tokens": 34152
+            },
+            "lease_elapsed_s": 147.5759983062744
+          }
+        },
+        "TypeMatchedRandom": {
+          "physical_steps": 2000,
+          "warm": 50,
+          "main_tokens": 8975813,
+          "full_span_totals": [
+            6163060,
+            3602730
+          ],
+          "exact_plan_sha": "11f3d8aa615ad27461de313024276ce4c16ba8f5c54c783594f7654d6255b4f6",
+          "step1500_joint_receipt": {
+            "step": 1500,
+            "physical_updates": 1550,
+            "totals": {
+              "tokens": 6907042,
+              "auxiliary_tokens": 7620998,
+              "exposures": 48000,
+              "gpu_event_s": 85.86689533424382,
+              "step_wall_s": 90.89947885274887
+            },
+            "validation": {
+              "nll": 0.8502527211471418,
+              "wrong_nll": 0.9161111273623708,
+              "condition_delta": 0.06585840621522898,
+              "valid_tokens": 34152
+            },
+            "lease_elapsed_s": 149.79327154159546
+          }
+        },
+        "FixedCoverage": {
+          "physical_steps": 2000,
+          "warm": 50,
+          "main_tokens": 8975813,
+          "full_span_totals": [
+            6163060,
+            3602730
+          ],
+          "exact_plan_sha": "fbb1aec789a816a4b421d69fc145356bb7f9258e87aa8fec47176b10459157b6",
+          "step1500_joint_receipt": {
+            "step": 1500,
+            "physical_updates": 1550,
+            "totals": {
+              "tokens": 6907042,
+              "auxiliary_tokens": 7620998,
+              "exposures": 48000,
+              "gpu_event_s": 85.71540564727799,
+              "step_wall_s": 90.7825360763818
+            },
+            "validation": {
+              "nll": 0.8603883279964387,
+              "wrong_nll": 0.9248980488423079,
+              "condition_delta": 0.0645097208458692,
+              "valid_tokens": 34152
+            },
+            "lease_elapsed_s": 148.7406313419342
+          }
+        },
+        "MLE": {
+          "physical_steps": 2000,
+          "warm": 0,
+          "main_tokens": 9204490,
+          "full_span_totals": [
+            0,
+            0
+          ],
+          "exact_plan_sha": null,
+          "step1500_joint_receipt": {
+            "step": 1500,
+            "physical_updates": 1500,
+            "totals": {
+              "tokens": 6907042,
+              "auxiliary_tokens": 0,
+              "exposures": 48000,
+              "gpu_event_s": 82.68289844894414,
+              "step_wall_s": 87.49018888128921
+            },
+            "validation": {
+              "nll": 0.8199402234347092,
+              "wrong_nll": 0.882055268742268,
+              "condition_delta": 0.062115045307558854,
+              "valid_tokens": 34152
+            },
+            "lease_elapsed_s": 143.0417561531067
+          }
+        },
+        "K2": {
+          "physical_steps": 2000,
+          "warm": 0,
+          "main_tokens": 9204490,
+          "full_span_totals": [
+            9140490,
+            0
+          ],
+          "exact_plan_sha": null,
+          "step1500_joint_receipt": {
+            "step": 1500,
+            "physical_updates": 1500,
+            "totals": {
+              "tokens": 6907042,
+              "auxiliary_tokens": 6859042,
+              "exposures": 48000,
+              "gpu_event_s": 87.98426334762564,
+              "step_wall_s": 92.91363699454814
+            },
+            "validation": {
+              "nll": 0.8488165399011222,
+              "wrong_nll": 0.9191214551856407,
+              "condition_delta": 0.07030491528451847,
+              "valid_tokens": 34152
+            },
+            "lease_elapsed_s": 138.60458421707153
+          }
+        }
+      }
+    },
+    "8902": {
+      "tape_sha": "35f665ed91f474b06fd7066ab51a4bf0a2884766ef97fd732895b6dfe1c9396e",
+      "arms": {
+        "AdaMTP": {
+          "physical_steps": 2000,
+          "warm": 50,
+          "main_tokens": 8968654,
+          "full_span_totals": [
+            6161786,
+            3603668
+          ],
+          "exact_plan_sha": null,
+          "step1500_joint_receipt": {
+            "step": 1500,
+            "physical_updates": 1550,
+            "totals": {
+              "tokens": 6901519,
+              "auxiliary_tokens": 7622257,
+              "exposures": 48000,
+              "gpu_event_s": 85.77085555934902,
+              "step_wall_s": 90.76027492526919
+            },
+            "validation": {
+              "nll": 0.8451030245986692,
+              "wrong_nll": 0.9120728847265076,
+              "condition_delta": 0.06696986012783841,
+              "valid_tokens": 34152
+            },
+            "lease_elapsed_s": 136.92148518562317
+          }
+        },
+        "TypeMatchedRandom": {
+          "physical_steps": 2000,
+          "warm": 50,
+          "main_tokens": 8968654,
+          "full_span_totals": [
+            6161786,
+            3603668
+          ],
+          "exact_plan_sha": "36ca84db55e0fc299224bf15cac990e7db5319d878ee375fc448ee3efa4662f7",
+          "step1500_joint_receipt": {
+            "step": 1500,
+            "physical_updates": 1550,
+            "totals": {
+              "tokens": 6901519,
+              "auxiliary_tokens": 7622257,
+              "exposures": 48000,
+              "gpu_event_s": 85.6724051351549,
+              "step_wall_s": 90.707537652459
+            },
+            "validation": {
+              "nll": 0.8543172136183002,
+              "wrong_nll": 0.9178308668782209,
+              "condition_delta": 0.06351365325992073,
+              "valid_tokens": 34152
+            },
+            "lease_elapsed_s": 132.2501425743103
+          }
+        },
+        "FixedCoverage": {
+          "physical_steps": 2000,
+          "warm": 50,
+          "main_tokens": 8968654,
+          "full_span_totals": [
+            6161786,
+            3603668
+          ],
+          "exact_plan_sha": "257dd127697b0135c8c56e377744f5744313a87202f9c48d9e280d6d11d5bd10",
+          "step1500_joint_receipt": {
+            "step": 1500,
+            "physical_updates": 1550,
+            "totals": {
+              "tokens": 6901519,
+              "auxiliary_tokens": 7622257,
+              "exposures": 48000,
+              "gpu_event_s": 85.69698518371591,
+              "step_wall_s": 90.74656303692609
+            },
+            "validation": {
+              "nll": 0.8533086144524845,
+              "wrong_nll": 0.9198529906282941,
+              "condition_delta": 0.06654437617580962,
+              "valid_tokens": 34152
+            },
+            "lease_elapsed_s": 132.59881496429443
+          }
+        },
+        "MLE": {
+          "physical_steps": 2000,
+          "warm": 0,
+          "main_tokens": 9199912,
+          "full_span_totals": [
+            0,
+            0
+          ],
+          "exact_plan_sha": null,
+          "step1500_joint_receipt": {
+            "step": 1500,
+            "physical_updates": 1500,
+            "totals": {
+              "tokens": 6901519,
+              "auxiliary_tokens": 0,
+              "exposures": 48000,
+              "gpu_event_s": 82.33446169281018,
+              "step_wall_s": 87.14569731149822
+            },
+            "validation": {
+              "nll": 0.8203279911201211,
+              "wrong_nll": 0.8836332291232029,
+              "condition_delta": 0.06330523800308181,
+              "valid_tokens": 34152
+            },
+            "lease_elapsed_s": 128.06381726264954
+          }
+        },
+        "K2": {
+          "physical_steps": 2000,
+          "warm": 0,
+          "main_tokens": 9199912,
+          "full_span_totals": [
+            9135912,
+            0
+          ],
+          "exact_plan_sha": null,
+          "step1500_joint_receipt": {
+            "step": 1500,
+            "physical_updates": 1500,
+            "totals": {
+              "tokens": 6901519,
+              "auxiliary_tokens": 6853519,
+              "exposures": 48000,
+              "gpu_event_s": 88.23946773529063,
+              "step_wall_s": 93.16491803340614
+            },
+            "validation": {
+              "nll": 0.8541717993958993,
+              "wrong_nll": 0.9255709367771288,
+              "condition_delta": 0.07139913738122951,
+              "valid_tokens": 34152
+            },
+            "lease_elapsed_s": 136.24822759628296
+          }
+        }
+      }
+    },
+    "8903": {
+      "tape_sha": "eb3ecc4e8780e487b9ba4b07de8cc12eae50b469f6d857d374bbfa7cee67bf1c",
+      "arms": {
+        "AdaMTP": {
+          "physical_steps": 2000,
+          "warm": 50,
+          "main_tokens": 8976035,
+          "full_span_totals": [
+            6163734,
+            3603612
+          ],
+          "exact_plan_sha": null,
+          "step1500_joint_receipt": {
+            "step": 1500,
+            "physical_updates": 1550,
+            "totals": {
+              "tokens": 6901545,
+              "auxiliary_tokens": 7610863,
+              "exposures": 48000,
+              "gpu_event_s": 85.83070467758189,
+              "step_wall_s": 90.82543573947623
+            },
+            "validation": {
+              "nll": 0.8445045004742127,
+              "wrong_nll": 0.9182361773457173,
+              "condition_delta": 0.0737316768715046,
+              "valid_tokens": 34152
+            },
+            "lease_elapsed_s": 133.9640679359436
+          }
+        },
+        "TypeMatchedRandom": {
+          "physical_steps": 2000,
+          "warm": 50,
+          "main_tokens": 8976035,
+          "full_span_totals": [
+            6163734,
+            3603612
+          ],
+          "exact_plan_sha": "3e405acfcdc376e63808711203a3543bf6374f57f8275b0eb7ebc7b6a58727ae",
+          "step1500_joint_receipt": {
+            "step": 1500,
+            "physical_updates": 1550,
+            "totals": {
+              "tokens": 6901545,
+              "auxiliary_tokens": 7610863,
+              "exposures": 48000,
+              "gpu_event_s": 86.30943580055234,
+              "step_wall_s": 91.52689861040562
+            },
+            "validation": {
+              "nll": 0.8476803337949644,
+              "wrong_nll": 0.919155661466111,
+              "condition_delta": 0.07147532767114664,
+              "valid_tokens": 34152
+            },
+            "lease_elapsed_s": 135.0269525051117
+          }
+        },
+        "FixedCoverage": {
+          "physical_steps": 2000,
+          "warm": 50,
+          "main_tokens": 8976035,
+          "full_span_totals": [
+            6163734,
+            3603612
+          ],
+          "exact_plan_sha": "8215d9a8f9a7f5e574f4cad9c89a8f84953aa03eac59b9f06ec3dab48aa9ac63",
+          "step1500_joint_receipt": {
+            "step": 1500,
+            "physical_updates": 1550,
+            "totals": {
+              "tokens": 6901545,
+              "auxiliary_tokens": 7610863,
+              "exposures": 48000,
+              "gpu_event_s": 85.7423522291184,
+              "step_wall_s": 90.7857779962942
+            },
+            "validation": {
+              "nll": 0.8545417097587166,
+              "wrong_nll": 0.9252944485201269,
+              "condition_delta": 0.07075273876141039,
+              "valid_tokens": 34152
+            },
+            "lease_elapsed_s": 134.5284080505371
+          }
+        },
+        "MLE": {
+          "physical_steps": 2000,
+          "warm": 0,
+          "main_tokens": 9203533,
+          "full_span_totals": [
+            0,
+            0
+          ],
+          "exact_plan_sha": null,
+          "step1500_joint_receipt": {
+            "step": 1500,
+            "physical_updates": 1500,
+            "totals": {
+              "tokens": 6901545,
+              "auxiliary_tokens": 0,
+              "exposures": 48000,
+              "gpu_event_s": 82.15810360717771,
+              "step_wall_s": 86.98652677796781
+            },
+            "validation": {
+              "nll": 0.8157826412698652,
+              "wrong_nll": 0.8830674744009777,
+              "condition_delta": 0.06728483313111237,
+              "valid_tokens": 34152
+            },
+            "lease_elapsed_s": 126.98639488220215
+          }
+        },
+        "K2": {
+          "physical_steps": 2000,
+          "warm": 0,
+          "main_tokens": 9203533,
+          "full_span_totals": [
+            9139533,
+            0
+          ],
+          "exact_plan_sha": null,
+          "step1500_joint_receipt": {
+            "step": 1500,
+            "physical_updates": 1500,
+            "totals": {
+              "tokens": 6901545,
+              "auxiliary_tokens": 6853545,
+              "exposures": 48000,
+              "gpu_event_s": 88.02336433410655,
+              "step_wall_s": 92.94605816248804
+            },
+            "validation": {
+              "nll": 0.8543671540729222,
+              "wrong_nll": 0.9321805623801315,
+              "condition_delta": 0.07781340830720931,
+              "valid_tokens": 34152
+            },
+            "lease_elapsed_s": 134.68979167938232
+          }
+        }
+      }
+    }
+  }
+}

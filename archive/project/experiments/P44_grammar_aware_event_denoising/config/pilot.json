@@ -1,0 +1,14 @@
+{
+  "train_seed":42, "arms":["M0","M1","M2"], "pretrain_epochs":3, "finetune_epochs":3,
+  "batch":32, "learning_rate":0.00033, "weight_decay":0.1, "betas":[0.9,0.95], "gradient_clip":1.0,
+  "pretraining_source":{"M0":"MLE with matched effective labels","M1":"frozen P43 D2","M2":"frozen P43 D3"},
+  "primary_budget":"equal effective target tokens, groups, non-pad input, updates",
+  "gpu_compute_match_relative_tolerance":0.15, "held_seconds_cap":4680,
+  "benchmark_updates":32, "benchmark_projection_reserve_seconds":1200,
+  "target":-1.0,"proxy_hit_half_width":0.35,"validation_groups":32,"requests_per_group":4,"sampling_batch":16,
+  "sampler":{"temperature":0.9,"top_k":50,"top_p":0.9,"horizon":415,"decode":["C0","C2"]},
+  "bootstrap_seed":44042,"bootstrap_draws":10000,"cpu_workers":24,
+  "long_token_length":240,"diversity_min_ratio":0.9,"c2_throughput_min_relative_gain":0.1,
+  "reasonable_noninferiority_pp":-5,"conditional_nll_noninferiority_nat":0.02,"max_proxy_mae_increase_ev":0.05,
+  "max_extended_requests_per_arm_decode":256,"test_used_for_training":false
+}

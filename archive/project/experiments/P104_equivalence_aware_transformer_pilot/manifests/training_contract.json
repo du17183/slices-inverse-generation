@@ -1,0 +1,69 @@
+{
+  "seeds": [
+    10401,
+    10402,
+    10403
+  ],
+  "batch_size": 32,
+  "schedules": {
+    "10401": {
+      "tape_sha256": "94a59eb3fe79a0906188715f1b53a7502f68a19c53b3a64cea3447c993d34b1c",
+      "main_tokens": 2876001,
+      "structure_exposures": 20000,
+      "reva_alternative_exposures": 909,
+      "updates": 625,
+      "each_group_once": true
+    },
+    "10402": {
+      "tape_sha256": "daf45b99dc17fcdb8345a09e3de5126c43e0b28129987dceccd599b967907f7d",
+      "main_tokens": 2876001,
+      "structure_exposures": 20000,
+      "reva_alternative_exposures": 928,
+      "updates": 625,
+      "each_group_once": true
+    },
+    "10403": {
+      "tape_sha256": "86a57a6ec730aa329c01413735c28d97182bdc136b51d96af34da06ab1d16ff7",
+      "main_tokens": 2876001,
+      "structure_exposures": 20000,
+      "reva_alternative_exposures": 947,
+      "updates": 625,
+      "each_group_once": true
+    }
+  },
+  "planned_max_updates_per_arm": 625,
+  "early_saves": [
+    0,
+    250,
+    500,
+    625
+  ],
+  "source": {
+    "path": "@PROJECT_ROOT@/experiments/P17_cross_attention/runs/eform/42/M1/model.pt",
+    "sha": "ec952a4de9e207b4686e3ae16f195243f64dc3b0f88ebe1108aa63aaa8f5230e"
+  },
+  "arms": [
+    "MLE",
+    "REVA"
+  ],
+  "validation_checkpoint_rule": "minimum canonical validation nll, ties earliest",
+  "dataset_asset_sha256": "2b3f4e34ce7f34bc6933977f315b5ae48426a34990452b41106cba2044888bc2",
+  "treatment_views": 1869,
+  "matching": "same row order each seed, identical per-row token count, with replacement across epochs only",
+  "normalization": "physically valid token mean with ignore_index=-100, same as P82/P93",
+  "GPU_authorization": {
+    "host": "compute-2",
+    "allowed_physical_cards": [
+      0,
+      6
+    ],
+    "shared": true,
+    "total_GPU_seconds": 7200,
+    "budgets_GPU_seconds": {
+      "smoke": 360,
+      "training": 4680,
+      "sampling": 1440,
+      "reserve": 720
+    }
+  }
+}

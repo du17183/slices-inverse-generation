@@ -1,0 +1,100 @@
+{
+  "models": [
+    {
+      "training_seed": 9301,
+      "method": "MLE",
+      "path": "@PROJECT_ROOT@/experiments/P93_pra_k2_synergy_validation/runs/9301/training/MLE/step_2000.pt",
+      "sha256": "f3714a035ae043cdc678cd1d0579df5e3428f235eb08acc64dcdc170bb14d191",
+      "step": 2000
+    },
+    {
+      "training_seed": 9301,
+      "method": "K2",
+      "path": "@PROJECT_ROOT@/experiments/P93_pra_k2_synergy_validation/runs/9301/training/K2/step_2000.pt",
+      "sha256": "93525ac4bc3f22f909c1a7ed14b3e93499d82c7268896c64c194ccdc177b5bfe",
+      "step": 2000
+    },
+    {
+      "training_seed": 9301,
+      "method": "PRA",
+      "path": "@PROJECT_ROOT@/experiments/P93_pra_k2_synergy_validation/runs/9301/training/PRA/step_2000.pt",
+      "sha256": "644721cd2f6084b2e53aed3474131804c552965b371cae4e23008a2b50f8fe08",
+      "step": 2000
+    },
+    {
+      "training_seed": 9302,
+      "method": "MLE",
+      "path": "@PROJECT_ROOT@/experiments/P93_pra_k2_synergy_validation/runs/9302/training/MLE/step_2000.pt",
+      "sha256": "1b95d126190f9a5f8b417def2bcb6c4367aaffbaaef0caf708b0fee2bd4ab5aa",
+      "step": 2000
+    },
+    {
+      "training_seed": 9302,
+      "method": "K2",
+      "path": "@PROJECT_ROOT@/experiments/P93_pra_k2_synergy_validation/runs/9302/training/K2/step_2000.pt",
+      "sha256": "017a68ee57d6dc4cd2d72c123015a2b1d73c0310b2e9a4ad15388084c714f586",
+      "step": 2000
+    },
+    {
+      "training_seed": 9302,
+      "method": "PRA",
+      "path": "@PROJECT_ROOT@/experiments/P93_pra_k2_synergy_validation/runs/9302/training/PRA/step_2000.pt",
+      "sha256": "e3d98973039385f4266b2753bb0092b9fe2fc6b85441323f58105488bbbab204",
+      "step": 2000
+    },
+    {
+      "training_seed": 9303,
+      "method": "MLE",
+      "path": "@PROJECT_ROOT@/experiments/P93_pra_k2_synergy_validation/runs/9303/training/MLE/step_2000.pt",
+      "sha256": "3cadb0e96d8c769139e777bc3e955784bce8b60dfb31bcf50eaa6ccbe33d877c",
+      "step": 2000
+    },
+    {
+      "training_seed": 9303,
+      "method": "K2",
+      "path": "@PROJECT_ROOT@/experiments/P93_pra_k2_synergy_validation/runs/9303/training/K2/step_2000.pt",
+      "sha256": "3d552157e29cdc3c3c069524de86df9fabf7da7bb71aece7a8735db23dbc8df5",
+      "step": 2000
+    },
+    {
+      "training_seed": 9303,
+      "method": "PRA",
+      "path": "@PROJECT_ROOT@/experiments/P93_pra_k2_synergy_validation/runs/9303/training/PRA/step_2000.pt",
+      "sha256": "776147ef8274ec4ff9652ef1e48fca888326cda339026739f1b5322866100389",
+      "step": 2000
+    }
+  ],
+  "config": {
+    "files": {
+      "checkpoint": "../P104_equivalence_aware_transformer_pilot/checkpoints/10401/MLE/step_625.pt",
+      "vocabulary": "../P100_node_identity_reference_query/manifests/vocabulary.json",
+      "c2": "../P30_constrained_curriculum/src/mask30.py",
+      "training": "../P104_equivalence_aware_transformer_pilot/manifests/training_contract.json"
+    },
+    "service": {
+      "scheduler": "B2",
+      "checkpoint_sha256": "6c63a6ca5ca79043bb4ef16e9a5c6be8849dd4d18016fbe3450fb3cb2057bfa6",
+      "vocabulary_sha256": "55027afe9651cf41aa0736e58649a942cd8147cde0ebe054c00b05650a281001",
+      "c2_source_sha256": "a5427f8aa303644e694ae98060387914dbd983a3689d2e793252608cd82b3e2f",
+      "precision": "float32"
+    },
+    "training_contract_sha256": "28b2d2c63da138ab51f3d6f09c506c244dcd017aa0526cc7583e0a0e16f1ed7c",
+    "frozen_policy": {
+      "width": 20,
+      "window": 415,
+      "temperature": 0.9,
+      "top_k": 50,
+      "top_p": 0.9
+    }
+  },
+  "historical_generator_source": "11b0c24e6f2d5b8a6ce9900c03fde0d96af9715e480b3621c7b7cecbf34c4556",
+  "rosters": {
+    "pilot": "b060e52f23cbb08fac7ae41ecb129fe60bb443a52f9de0d1c204678559350913",
+    "test": "5a059109ed6cb3544830df53d6427fec473df4350259b87899effa806c08115f"
+  },
+  "protocol": "217629556f991b2bc5fb8038b5793d07a2a5a509fd47f4ad5088fee52390db6f",
+  "gpu_seconds": 3600,
+  "randomness": "common seed within underlying training seed x target x draw, frozen public schedule",
+  "K": 8,
+  "R": 3
+}

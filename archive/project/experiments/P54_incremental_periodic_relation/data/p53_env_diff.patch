@@ -1,0 +1,10 @@
+--- P53_periodic_graph_relation_prediction/src/env.sh	2026-11-25 13:25:10.712051497 +0800
++++ P54_incremental_periodic_relation/p53_copy/src/env.sh	2026-11-25 14:28:12.336794306 +0800
+@@ -1,6 +1,6 @@
+ #!/bin/bash
+ P53="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd -P)"
+-ROOT="$(cd "$P53/../.." && pwd -P)"
++ROOT="$(cd "$P53/../../.." && pwd -P)"
+ export P53 ROOT P53_PY="$ROOT/environment/.venv/bin/python"
+ export CUDA_VISIBLE_DEVICES="" SLICES_DEVICE=cpu HF_HUB_OFFLINE=1 PYTHONDONTWRITEBYTECODE=1 PYTHONNOUSERSITE=1 PYTHONHASHSEED=0
+ export OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 NUMEXPR_NUM_THREADS=1

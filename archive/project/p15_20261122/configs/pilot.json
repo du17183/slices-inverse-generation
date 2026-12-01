@@ -1,0 +1,24 @@
+{
+  "scope": "P14 frozen v4.0.2, fixed checkpoint inference only",
+  "horizon": 415,
+  "batch": 20,
+  "blocks": [
+    {"run":"baseline_eform_seed42","gpu":3,"rng":251122100},
+    {"run":"baseline_bandgap_seed43","gpu":4,"rng":251122200},
+    {"run":"baseline_joint_seed44","gpu":4,"rng":251122300}
+  ],
+  "replay": {"baseline_eform_seed42":100,"baseline_bandgap_seed43":20,"baseline_joint_seed44":20},
+  "arms": {
+    "E0": {"t":0.9,"k":50,"p":0.9},
+    "E1": {"t":0.9,"k":50,"p":0.9,"greedy":true},
+    "E2": {"t":0.7,"k":50,"p":0.9},
+    "E3": {"t":0.9,"k":20,"p":0.9},
+    "E4": {"t":0.9,"k":50,"p":0.8},
+    "C1": {"t":0.9,"k":50,"p":0.9,"constraint":1},
+    "C2": {"t":0.9,"k":50,"p":0.9,"constraint":2},
+    "C3": {"t":0.9,"k":50,"p":0.9,"constraint":3}
+  },
+  "aliases":{"C0":"E0","E5":"C3"},
+  "confidence":{"method":"Wilson proportions and paired bootstrap over request indices within each fixed checkpoint block","repetitions":10000,"seed":251122900},
+  "expansion_rule":"Plan expanded independent 300–500 per arm only if a constraint improves paired reasonable structure rate (95% lower bound above 0) and observed unique and proxy hit yields per request do not fall. Report per-task counts and uncertainty. No automatic expansion from this discovery pilot."
+}

@@ -1,0 +1,12 @@
+{
+  "case_id": "P93:9301:test:PRA-K2-u2000:0393",
+  "observed_worker_log": "@PROJECT_ROOT@/experiments/P96_component_aware_backend_repair/data/panel_cpu/5b0ed374b4b798a6a88d/worker_logs/0393.log",
+  "worker_log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "worker_log_open_mtime": "2026-11-29T10:55:49.850510+08:00",
+  "interruption_observed_at": "2026-11-29T10:59:57.611825+08:00",
+  "observed_elapsed_s_lower_bound": 247.761315,
+  "frozen_limit_s": 90,
+  "action": "Interrupted own process group after a native call failed to return through the frozen in-process timer; retain TIMEOUT, no second geometry attempt",
+  "process_exit_code": 130,
+  "other_completed_cpu_geometry_receipts": 57
+}

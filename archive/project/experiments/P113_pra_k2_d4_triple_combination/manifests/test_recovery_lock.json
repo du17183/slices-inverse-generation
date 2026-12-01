@@ -1,0 +1,155 @@
+{
+  "reason": "TimeoutExpired(['nvidia-smi', '--query-compute-apps=gpu_uuid,pid,used_memory', '--format=csv,noheader,nounits'], 5)",
+  "original_test_lease_sha256": "1f0913769293aa64b4494fef85c695dce120ad0365e0dd4ea6bc42d8bcc7eb1c",
+  "original_log_sha256": "6c288d43f56c818bb8160cbcd89ce5a6cabbc4f89b3015c8284a34109b9eb6e1",
+  "gpu": {
+    "index": 1,
+    "uuid": "GPU-REDACTED",
+    "name": "NVIDIA H20",
+    "used_mib": 4,
+    "free_mib": 97619,
+    "utilization": 0
+  },
+  "original_complete": 2288,
+  "blocks": {
+    "9301_MLE_0000": {
+      "n": 208,
+      "parity": {
+        "points": 50,
+        "max_abs": 3.814697265625e-06
+      },
+      "sampling_seconds": 22.37,
+      "files": {
+        "9301_MLE_0000.json": "6fb96570fca2dbc771afa27adede41c8b2a17881c85d0e989fa66c0894b8ec91",
+        "9301_MLE_0000_iterations.csv": "9adc860cb673528f0fd642d9230674bf0fb325269921190d14b111154c9afa12",
+        "9301_MLE_0000.npz": "0295cb82cc45794802fa968a4c24bb9e91194121528c1db76a5fde4edba12514"
+      },
+      "recovery": "original completed block; active sampling clock rounded to .01s"
+    },
+    "9301_MLE_0208": {
+      "n": 208,
+      "parity": null,
+      "sampling_seconds": 23.62,
+      "files": {
+        "9301_MLE_0208.json": "50a543391f2f702d2c8507ccf0ab53134071c8ae5eab28f6972581e0c0b88758",
+        "9301_MLE_0208_iterations.csv": "233fa77c045c3ad3c17d9546420b38e0bd688224884305f137102ace7a9ca858"
+      },
+      "recovery": "original completed block; active sampling clock rounded to .01s"
+    },
+    "9301_MLE_0416": {
+      "n": 208,
+      "parity": null,
+      "sampling_seconds": 23.21,
+      "files": {
+        "9301_MLE_0416.json": "963c597803864ae8623dfd4714bf8f1bedaf08b49aec58a78e39c6668ef579a4",
+        "9301_MLE_0416_iterations.csv": "78b181d473d37b4a79f71c0fe0bde819f64269a3588d184fe4e750a7b47482d1"
+      },
+      "recovery": "original completed block; active sampling clock rounded to .01s"
+    },
+    "9301_MLE_0624": {
+      "n": 208,
+      "parity": null,
+      "sampling_seconds": 20.39,
+      "files": {
+        "9301_MLE_0624.json": "e63926881c40a58b67bede5876b3b739490c9d58e36ea623675256f75a0edd20",
+        "9301_MLE_0624_iterations.csv": "85747aeee679b9f5e2b799cf1a05e3ad9f3ded85a1762413fd09c6a37df0eae9"
+      },
+      "recovery": "original completed block; active sampling clock rounded to .01s"
+    },
+    "9301_K2_0000": {
+      "n": 208,
+      "parity": {
+        "points": 50,
+        "max_abs": 4.76837158203125e-06
+      },
+      "sampling_seconds": 22.48,
+      "files": {
+        "9301_K2_0000.json": "fa53d6aa170473e4d86daad608f0c6e8688479558bcbd1cba8d4d96f2b91b999",
+        "9301_K2_0000_iterations.csv": "fe0d1b08eb5c35afa70404277ea24edd910e179b6558cda0964f4f15c03500a9",
+        "9301_K2_0000.npz": "cdcfe95c2e149e9a9e6281fcdc560fed65af7f5542db46cfe81b99b4f9fed7dc"
+      },
+      "recovery": "original completed block; active sampling clock rounded to .01s"
+    },
+    "9301_K2_0208": {
+      "n": 208,
+      "parity": null,
+      "sampling_seconds": 23.35,
+      "files": {
+        "9301_K2_0208.json": "bc63a2a78946f694ace43841aeb8b4db647075fd53cdba3d07c1d4f9b8c70af3",
+        "9301_K2_0208_iterations.csv": "28140c98d9d62f4595ae539c7fea1eb4601ff4d3265eb2f8c7d2306b60165b40"
+      },
+      "recovery": "original completed block; active sampling clock rounded to .01s"
+    },
+    "9301_K2_0416": {
+      "n": 208,
+      "parity": null,
+      "sampling_seconds": 25.9,
+      "files": {
+        "9301_K2_0416.json": "492db26f06ab80c7e0458e888c0ad44d15effc47ec53f735d63cf40b2fcec117",
+        "9301_K2_0416_iterations.csv": "716a9e47786aa7d8fb3b33956e66d123352ecad6a9da183bef77195e3efcbb4d"
+      },
+      "recovery": "original completed block; active sampling clock rounded to .01s"
+    },
+    "9301_K2_0624": {
+      "n": 208,
+      "parity": null,
+      "sampling_seconds": 20.15,
+      "files": {
+        "9301_K2_0624.json": "67fc6fe39d4526ec24781517f9ea3bb893cb94d81ebfeac70dedf50651b1603b",
+        "9301_K2_0624_iterations.csv": "e44fc97d3fd5f9659e0060fcd242aa92d40dde8825e42bf305380b73252d104d"
+      },
+      "recovery": "original completed block; active sampling clock rounded to .01s"
+    },
+    "9301_PRA_0000": {
+      "n": 208,
+      "parity": {
+        "points": 50,
+        "max_abs": 3.814697265625e-06
+      },
+      "sampling_seconds": 26.36,
+      "files": {
+        "9301_PRA_0000.json": "78fa20d27abba3c499130e1b58a03f13efb6143a2678322e95412bd2240db1e5",
+        "9301_PRA_0000_iterations.csv": "7cbd1cdb0559c48a027e418e2908785c355e9de166f4c3ffb6601e02e2a17408",
+        "9301_PRA_0000.npz": "85afe875685670c140dbdbc47e1da3581623f993c4654b87651010e85d934a9f"
+      },
+      "recovery": "original completed block; active sampling clock rounded to .01s"
+    },
+    "9301_PRA_0208": {
+      "n": 208,
+      "parity": null,
+      "sampling_seconds": 28.85,
+      "files": {
+        "9301_PRA_0208.json": "a10dcb2e11ada87746c61cec4b63788c5de6ff21769628a060f9ac952dff15fe",
+        "9301_PRA_0208_iterations.csv": "7c9b09b0433e0182a34bb45d30feb67e686c2a8d4702ab22815818f7a72039b8"
+      },
+      "recovery": "original completed block; active sampling clock rounded to .01s"
+    },
+    "9301_PRA_0416": {
+      "n": 208,
+      "parity": null,
+      "sampling_seconds": 28.28,
+      "files": {
+        "9301_PRA_0416.json": "7d496e72043e96d312ef84526f12374390f751b4980da36894cfd29ff436cedd",
+        "9301_PRA_0416_iterations.csv": "389ec4f1f325274e4637118d5f0ae2cafa095d4821b9abd2d0ec189af98a1d6a"
+      },
+      "recovery": "original completed block; active sampling clock rounded to .01s"
+    }
+  },
+  "probes": {
+    "9301_MLE_teacher": {
+      "n": 104,
+      "sha256": "1bcda24fba53be5709271d51664378fc4ec4c4c2b437fd39d438da0faaede13d",
+      "json_sha256": "3b394431901f287c557a785bf8760d348bd17f40e4efd732a5798702843e5cf5",
+      "seconds": null
+    },
+    "9301_K2_teacher": {
+      "n": 104,
+      "sha256": "1e8f7a955c00b29e56e2654e5a80fafe4ee1e227efeb5b1d878532cfc0b795be",
+      "json_sha256": "ed35d526eec256f9048bf1559e2a8fa1a6adc9d719518d2d21588dc2e2d0098b",
+      "seconds": null
+    }
+  },
+  "keep_existing_complete_blocks": true,
+  "training_or_policy_changed": false,
+  "evaluation_before_resume": false
+}

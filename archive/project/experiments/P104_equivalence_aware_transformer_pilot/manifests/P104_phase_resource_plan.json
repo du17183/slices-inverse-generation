@@ -1,0 +1,20 @@
+{
+  "decision": "PASS",
+  "updates_per_arm": 625,
+  "smoke_seconds": 22.31129469629377,
+  "conservative_train_gpu_seconds": 1484.9779052194208,
+  "conservative_max_card_train_s": 989.9852701462805,
+  "conservative_sampling_gpu_seconds": 435.7398918557167,
+  "update_wall_s": 0.18399607203900814,
+  "update_cuda_s": 0.17595842647552487,
+  "seed_card_map": {
+    "10401": 0,
+    "10402": 6,
+    "10403": 0
+  },
+  "stage_limits_wall_each_worker_s": {
+    "training": 2325,
+    "sampling": 705
+  },
+  "historical_reference_max_card_s": 518.5024944529869
+}

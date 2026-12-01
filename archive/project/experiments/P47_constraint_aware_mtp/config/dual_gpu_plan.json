@@ -1,0 +1,9 @@
+{
+  "host": "compute-1", "gpu3_index": 3, "gpu3_uuid": "GPU-REDACTED",
+  "gpu3_max_s": 1200, "gpu0_max_s": 9600, "combined_max_s": 10800,
+  "gpu3_arms": ["A0", "A1", "A2", "A3"], "smoke_requests_per_decoder": 32,
+  "gpu3_admission": "exclusive and idle", "gpu0_peer_authorization": "unchanged",
+  "route": "GPU3 handles only H1 sampling for already finished checkpoints after exact 64-request pilot parity",
+  "scientific_settings": "C0/C2, sampling seeds, weights, conditions, sample count, order within every arm, analysis, thresholds and training stay frozen",
+  "failure": "Retain staging and completed evidence. GPU0 evaluates only arms not published by GPU3."
+}

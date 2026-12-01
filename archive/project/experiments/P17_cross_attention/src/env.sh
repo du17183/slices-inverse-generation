@@ -1,0 +1,13 @@
+#!/bin/bash
+P17="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd -P)"
+ROOT="$(cd "$P17/../.." && pwd -P)"
+PY="$ROOT/environment/.venv/bin/python"
+P16="$ROOT/experiments/P16_constraint_validation"
+export PYTHONPATH="$ROOT/p15_20261122/src:$ROOT/repositories/SLICES-v4.0.2/src:$P16/src"
+export PYTHONNOUSERSITE=1 PYTHONDONTWRITEBYTECODE=1 MPLBACKEND=Agg CUDA_DEVICE_ORDER=PCI_BUS_ID HF_HUB_OFFLINE=1
+export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 NUMEXPR_NUM_THREADS=1
+export TMPDIR="$P17/runtime/tmp" XDG_CACHE_HOME="$P17/runtime/cache"
+export CUDA_CACHE_PATH="$XDG_CACHE_HOME/cuda" MPLCONFIGDIR="$XDG_CACHE_HOME/mpl"
+export SLICES_MODEL_CACHE="$XDG_CACHE_HOME/slices_nequip" NEQUIP_CACHE_DIR="$XDG_CACHE_HOME/nequip"
+export DGLDEFAULTDIR="$XDG_CACHE_HOME/dgl" DGLBACKEND=pytorch
+mkdir -p "$TMPDIR" "$CUDA_CACHE_PATH" "$MPLCONFIGDIR" "$SLICES_MODEL_CACHE" "$DGLDEFAULTDIR"

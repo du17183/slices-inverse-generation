@@ -1,0 +1,65 @@
+{
+  "protocol": "d7f9c5c192c52a6c46adf56a5e07f54a093fcc1ea63aacc5e58e3038430a84c8",
+  "known_groups": 5201,
+  "rejected": {
+    "NO_CANONICAL_AT_THIS_STATE": 3,
+    "FORCED_SINGLETON": 1,
+    "NO_EXACT_POSITION_PHASE_NEGATIVE": 1
+  },
+  "eligible_by_split": {
+    "train": {
+      "groups": 4661,
+      "structures": 1843
+    },
+    "val": {
+      "groups": 259,
+      "structures": 238
+    },
+    "test": {
+      "groups": 276,
+      "structures": 237
+    }
+  },
+  "planned": {
+    "pilot": {
+      "path": "manifests/pilot_pairs.json",
+      "sha256": "ad948f21e456f56e829fdddfe66d81cd565953a449547c0b49abdf633284f487",
+      "count": 256
+    },
+    "test": {
+      "path": "manifests/test_pairs.json",
+      "sha256": "d6d90c769667e753514b1b30f3e01ecfc3d12dac3afb37366d153e8c1efe2116",
+      "count": 237
+    }
+  },
+  "manifest_inputs": [
+    {
+      "path": "@PROJECT_ROOT@/experiments/P104_equivalence_aware_transformer_pilot/manifests/P104_structure_identity_manifest.csv",
+      "sha256": "563219ff201ed6def2dee958651ee1d19cffc34989a1dd873b65c0d355b2ea78"
+    },
+    {
+      "path": "@PROJECT_ROOT@/experiments/P104_equivalence_aware_transformer_pilot/manifests/P104_equivalence_admission.csv",
+      "sha256": "d911a8da19e0da82b5dc5861ff57fc65e52051798879ea119b0e8d78cbbac01d"
+    },
+    {
+      "path": "@PROJECT_ROOT@/experiments/P108_b2_grouped_prefix_drift/manifests/P108_prefix_group_manifest.csv",
+      "sha256": "033c98ad629c3df3313bf7c825856d0bd4cb90c70566b2726ceab537180113d2"
+    },
+    {
+      "path": "@PROJECT_ROOT@/experiments/P108_b2_grouped_prefix_drift/inference/scheduler_config.json",
+      "sha256": "223d8623e0f03168ac4d80652db88f0407184e48a6f8b786af535f593079c893"
+    },
+    {
+      "path": "@PROJECT_ROOT@/experiments/P100_node_identity_reference_query/manifests/vocabulary.json",
+      "sha256": "55027afe9651cf41aa0736e58649a942cd8147cde0ebe054c00b05650a281001"
+    }
+  ],
+  "checkpoint": {
+    "scheduler": "B2",
+    "checkpoint_sha256": "6c63a6ca5ca79043bb4ef16e9a5c6be8849dd4d18016fbe3450fb3cb2057bfa6",
+    "vocabulary_sha256": "55027afe9651cf41aa0736e58649a942cd8147cde0ebe054c00b05650a281001",
+    "c2_source_sha256": "a5427f8aa303644e694ae98060387914dbd983a3689d2e793252608cd82b3e2f",
+    "precision": "float32"
+  },
+  "grouping": "same full certified edge multiset, same observed state, literal differences in edge triple order"
+}

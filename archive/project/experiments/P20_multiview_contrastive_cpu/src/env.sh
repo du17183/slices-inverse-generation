@@ -1,0 +1,11 @@
+#!/bin/bash
+P20="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd -P)"
+BASE="$(cd "$P20/../.." && pwd -P)"
+P20_PY="$BASE/environment/.venv/bin/python"
+export CUDA_VISIBLE_DEVICES='' SLICES_DEVICE=cpu PYTHONDONTWRITEBYTECODE=1 PYTHONHASHSEED=0 PYTHONNOUSERSITE=1 HF_HUB_OFFLINE=1
+export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 NUMEXPR_NUM_THREADS=1
+export PYTHONPATH="$BASE/repositories/SLICES-v4.0.2/src:$BASE/repositories/SLICES-v4.0.2/MatterGPT/1_train_generate"
+export XDG_CACHE_HOME="$P20/runtime/cache" TMPDIR="$P20/runtime/tmp"
+export TORCH_HOME="$XDG_CACHE_HOME/torch" MPLBACKEND=Agg MPLCONFIGDIR="$XDG_CACHE_HOME/mpl"
+export SLICES_MODEL_CACHE="$XDG_CACHE_HOME/nequip" NEQUIP_CACHE_DIR="$XDG_CACHE_HOME/artifacts"
+mkdir -p "$MPLCONFIGDIR" "$SLICES_MODEL_CACHE"

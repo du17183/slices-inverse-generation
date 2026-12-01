@@ -1,0 +1,93 @@
+--- a/src/slices/tobascco_net.py
++++ b/src/slices/tobascco_net.py
+@@ -540,6 +540,19 @@
+         self.lattice_basis = np.array(lattice)
+         return 1
+ 
++    def require_lattice_basis(self):
++        """Reject an unsuccessful native basis before the geometry path."""
++        status = self.get_lattice_basis()
++        if status != 1 or self.lattice_basis is None:
++            raise ValueError(f"lattice_basis failed: return={status!r}")
++        basis = np.asarray(self.lattice_basis)
++        if basis.shape != (self.ndim, self.voltage.shape[0]) or not np.isfinite(basis).all():
++            raise ValueError("lattice_basis has invalid shape or nonfinite values")
++        if not np.allclose(basis, np.rint(basis), rtol=0, atol=1e-8):
++            raise ValueError("lattice_basis is not integral")
++        if not np.allclose(basis @ self.voltage, np.eye(self.ndim), rtol=0, atol=1e-8):
++            raise ValueError("lattice_basis does not generate the unit lattice")
++
+     def check_linear_dependency(self, vect, vset):
+         if not np.any(vset):
+             return True
+--- a/MatterGPT/1_train_generate/tobascco_net.py
++++ b/MatterGPT/1_train_generate/tobascco_net.py
+@@ -540,6 +540,19 @@
+         self.lattice_basis = np.array(lattice)
+         return 1
+ 
++    def require_lattice_basis(self):
++        """Reject an unsuccessful native basis before the geometry path."""
++        status = self.get_lattice_basis()
++        if status != 1 or self.lattice_basis is None:
++            raise ValueError(f"lattice_basis failed: return={status!r}")
++        basis = np.asarray(self.lattice_basis)
++        if basis.shape != (self.ndim, self.voltage.shape[0]) or not np.isfinite(basis).all():
++            raise ValueError("lattice_basis has invalid shape or nonfinite values")
++        if not np.allclose(basis, np.rint(basis), rtol=0, atol=1e-8):
++            raise ValueError("lattice_basis is not integral")
++        if not np.allclose(basis @ self.voltage, np.eye(self.ndim), rtol=0, atol=1e-8):
++            raise ValueError("lattice_basis does not generate the unit lattice")
++
+     def check_linear_dependency(self, vect, vset):
+         if not np.any(vset):
+             return True
+--- a/src/slices/core.py
++++ b/src/slices/core.py
+@@ -552,7 +552,7 @@
+             net.voltage = net_voltage
+             # check the graph first (super fast)
+             net.simple_cycle_basis()
+-            net.get_lattice_basis()
++            net.require_lattice_basis()
+             net.get_cocycle_basis()
+         except:
+             return False
+@@ -1704,7 +1704,7 @@
+             
+             # Step 3: Analyze graph topology
+             net.simple_cycle_basis()
+-            net.get_lattice_basis()
++            net.require_lattice_basis()
+             net.get_cocycle_basis()
+             
+             # Step 4: Generate inner product target
+@@ -1807,7 +1807,7 @@
+             fig.savefig("graph.png")
+         # check the graph first (super fast)
+         net.simple_cycle_basis()
+-        net.get_lattice_basis()
++        net.require_lattice_basis()
+         net.get_cocycle_basis()
+         # then calculate inner_p_target (slower)
+         if self.check_results:
+--- a/MatterGPT/1_train_generate/slices.py
++++ b/MatterGPT/1_train_generate/slices.py
+@@ -213,7 +213,7 @@
+         net.voltage = net_voltage
+         # check the graph first (super fast)
+         net.simple_cycle_basis()
+-        net.get_lattice_basis()
++        net.require_lattice_basis()
+         net.get_cocycle_basis()
+     except Exception as e:
+         #print(e)
+@@ -392,7 +392,7 @@
+         
+         # Step 3: Analyze graph topology
+         net.simple_cycle_basis()
+-        net.get_lattice_basis()
++        net.require_lattice_basis()
+         net.get_cocycle_basis()
+         
+         # Step 4: Generate inner product target

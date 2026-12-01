@@ -1,0 +1,34 @@
+{
+  "Canon-B": {
+    "paper": "https://arxiv.org/abs/2512.17351v2",
+    "commit": "211b28f2e9d453114ca5a1cbbb2d5a632ac60fcf",
+    "source": "https://github.com/zhuzeyuan/PhysicsLM4.git",
+    "checked_files": {
+      "sources/canon/huggingface/modeling_llama_canon.py": "30c229ed8fee2ddc49c1e70a54fbef8ee14503a90950b1fbfec857ed0d3e20bf",
+      "sources/canon/huggingface/configuration_llama_canon.py": "d0f835e162e8fe53e09a67b6eb6b628a0bb8524f19f14250ec1523dc237f8aa2",
+      "sources/canon/huggingface/canon_helper.py": "fea1542394d3bdec2b80b0f44c025382ba21268b4f5d1c6844f96f20b53c3b3a"
+    }
+  },
+  "DenseFormer": {
+    "paper": "https://arxiv.org/abs/2402.02622v2",
+    "commit": "c99a623bdb5f6611bf0d37e964c67ecbf15c3c19",
+    "source": "https://github.com/epfml/DenseFormer.git",
+    "checked_files": {
+      "sources/dense/denseformer/denseformer.py": "0a2d6adeef70598f8bada9c68e17375c29a27180d960aea254a106a2449010f0"
+    }
+  },
+  "GatedAttention": {
+    "paper": "https://arxiv.org/abs/2505.06708",
+    "commit": "f4c2a5f6ffd6ec709e0c60072c95ed4f5ce5b5d2",
+    "source": "https://github.com/qiuzh20/gated_attention.git",
+    "checked_files": {
+      "sources/gated/modeling_qwen3.py": "fd1eff3afaeff708f8506d6952655ee834af3c97054ca124633ff3536548ff0d"
+    }
+  },
+  "ResFormer": {
+    "paper": "https://aclanthology.org/2025.acl-long.1375/",
+    "arxiv": "https://arxiv.org/abs/2410.17897v5",
+    "author_checkout": null,
+    "scope": "Section 3.2 two learnable scalars before SDPA, independently implemented"
+  }
+}

@@ -1,0 +1,120 @@
+{
+  "leases": [
+    {
+      "stage": "capture",
+      "card": 0,
+      "uuid": "GPU-REDACTED",
+      "wall_s": 46.813522164244205,
+      "gpu_h": 0.013003756156734502,
+      "returncode": 0,
+      "log": "logs/capture_1795937046994462342_card0.log",
+      "preflight": "GPU-REDACTED, 96958, NVIDIA H20",
+      "pid": 959315,
+      "hard_timeout_s": 1435
+    },
+    {
+      "stage": "capture",
+      "card": 6,
+      "uuid": "GPU-REDACTED",
+      "wall_s": 42.547151701990515,
+      "gpu_h": 0.01181865325055292,
+      "returncode": 0,
+      "log": "logs/capture_1795937046994462342_card6.log",
+      "preflight": "GPU-REDACTED, 97619, NVIDIA H20",
+      "pid": 959317,
+      "hard_timeout_s": 1435
+    },
+    {
+      "stage": "test",
+      "card": 0,
+      "uuid": "GPU-REDACTED",
+      "wall_s": 8.284219047054648,
+      "gpu_h": 0.0023011719575151803,
+      "returncode": 0,
+      "log": "logs/test_1795937381100660779_card0.log",
+      "preflight": "GPU-REDACTED, 96958, NVIDIA H20",
+      "pid": 986329,
+      "hard_timeout_s": 535
+    },
+    {
+      "stage": "test",
+      "card": 6,
+      "uuid": "GPU-REDACTED",
+      "wall_s": 7.008691120892763,
+      "gpu_h": 0.0019468586446924343,
+      "returncode": 0,
+      "log": "logs/test_1795937381100660779_card6.log",
+      "preflight": "GPU-REDACTED, 97619, NVIDIA H20",
+      "pid": 986331,
+      "hard_timeout_s": 535
+    },
+    {
+      "stage": "train",
+      "card": 0,
+      "uuid": "GPU-REDACTED",
+      "wall_s": 11.26502671232447,
+      "gpu_h": 0.0031291740867567973,
+      "returncode": 1,
+      "log": "logs/train_1795937223001067711_card0.log",
+      "preflight": "GPU-REDACTED, 96958, NVIDIA H20",
+      "pid": 973831,
+      "hard_timeout_s": 2155
+    },
+    {
+      "stage": "train",
+      "card": 6,
+      "uuid": "GPU-REDACTED",
+      "wall_s": 11.278586394153535,
+      "gpu_h": 0.003132940665042649,
+      "returncode": 1,
+      "log": "logs/train_1795937223001067711_card6.log",
+      "preflight": "GPU-REDACTED, 97619, NVIDIA H20",
+      "pid": 973837,
+      "hard_timeout_s": 2155
+    },
+    {
+      "stage": "train",
+      "card": 0,
+      "uuid": "GPU-REDACTED",
+      "wall_s": 37.86105211218819,
+      "gpu_h": 0.010516958920052276,
+      "returncode": 0,
+      "log": "logs/train_1795937322037967970_card0.log",
+      "preflight": "GPU-REDACTED, 96958, NVIDIA H20",
+      "pid": 981384,
+      "hard_timeout_s": 2143
+    },
+    {
+      "stage": "train",
+      "card": 6,
+      "uuid": "GPU-REDACTED",
+      "wall_s": 29.7833457631059,
+      "gpu_h": 0.00827315160086275,
+      "returncode": 0,
+      "log": "logs/train_1795937322037967970_card6.log",
+      "preflight": "GPU-REDACTED, 97619, NVIDIA H20",
+      "pid": 981386,
+      "hard_timeout_s": 2143
+    }
+  ],
+  "total_gpu_h": 0.054122665282209506,
+  "phase_gpu_h": {
+    "capture": 0.024822409407287423,
+    "train": 0.025052225272714473,
+    "combine": 0,
+    "test": 0.004248030602207614
+  },
+  "cap_gpu_h": 2.5,
+  "cpu_wall_s": {
+    "prep": 6.495935404207557,
+    "mechanism_gate": 2.886351412627846,
+    "analysis": 11.140702591277659
+  },
+  "full_generation": 0,
+  "reconstruction": 0,
+  "ALIGNN": 0,
+  "P0": 0,
+  "DFT": 0,
+  "backbone_update": 0,
+  "capture_forward_calls": 570
+}

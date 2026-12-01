@@ -1,0 +1,52 @@
+{
+  "stage": "test",
+  "status": "STOP",
+  "returncode": -15,
+  "reason": "TimeoutExpired(['nvidia-smi', '--query-compute-apps=gpu_uuid,pid,used_memory', '--format=csv,noheader,nounits'], 5)",
+  "seconds": 303.6006525219418,
+  "gpu_h": 0.08433351458942828,
+  "card": {
+    "index": 1,
+    "uuid": "GPU-REDACTED",
+    "name": "NVIDIA H20",
+    "used_mib": 4,
+    "free_mib": 97619,
+    "utilization": 0
+  },
+  "device_released": true,
+  "pre": [
+    {
+      "uuid": "GPU-REDACTED",
+      "pid": 2045021,
+      "mib": 322
+    },
+    {
+      "uuid": "GPU-REDACTED",
+      "pid": 2514654,
+      "mib": 322
+    }
+  ],
+  "after": [
+    {
+      "uuid": "GPU-REDACTED",
+      "pid": 2045021,
+      "mib": 322
+    },
+    {
+      "uuid": "GPU-REDACTED",
+      "pid": 2514654,
+      "mib": 322
+    },
+    {
+      "uuid": "GPU-REDACTED",
+      "pid": 3676573,
+      "mib": 3590
+    }
+  ],
+  "begin": "2026-11-30T14:02:34.742974+00:00",
+  "end": "2026-11-30T14:07:38.343651+00:00",
+  "cmd": [
+    "src/generate113.py",
+    "test"
+  ]
+}

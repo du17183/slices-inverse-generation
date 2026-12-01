@@ -1,0 +1,42 @@
+{
+  "utc": "2026-11-30T04:30:13.975402+00:00",
+  "shared": true,
+  "candidates": [
+    {
+      "index": 0,
+      "uuid": "GPU-REDACTED",
+      "name": "NVIDIA H20",
+      "total_mib": 97871,
+      "used_mib": 12231,
+      "free_mib": 85391,
+      "utilization": 12,
+      "temperature": 31,
+      "utc": "2026-11-30T04:30:13.975254+00:00"
+    },
+    {
+      "index": 6,
+      "uuid": "GPU-REDACTED",
+      "name": "NVIDIA H20",
+      "total_mib": 97871,
+      "used_mib": 5,
+      "free_mib": 97618,
+      "utilization": 0,
+      "temperature": 39,
+      "utc": "2026-11-30T04:30:13.975337+00:00"
+    }
+  ],
+  "selected": {
+    "index": 6,
+    "uuid": "GPU-REDACTED",
+    "name": "NVIDIA H20",
+    "total_mib": 97871,
+    "used_mib": 5,
+    "free_mib": 97618,
+    "utilization": 0,
+    "temperature": 39,
+    "utc": "2026-11-30T04:30:13.975337+00:00"
+  },
+  "all_external_apps": "GPU-REDACTED, 2045021, @LOCAL_PATH@/WM/Xiaomi-Robotics-1/.venv/bin/python, 322 MiB\nGPU-5105bf39-ad89-9b5a-8db7-9de2d4383f19, 2514654, @LOCAL_PATH@/WM/Xiaomi-Robotics-1/.venv/bin/python, 322 MiB\nGPU-35e2ff69-5707-657d-37c6-7ed9a4f3a721, 752700, VLLM::Worker, 92444 MiB\nGPU-da4d1856-739f-6de7-593b-85454e468fdd, 752701, VLLM::Worker, 90550 MiB\nGPU-655e9346-4bf8-67f9-3e9c-fe67ceba63f5, 752311, VLLM::Worker, 90914 MiB\nGPU-213a166b-8652-5551-7b66-19063fa03dd6, 752261, VLLM::Worker, 91196 MiB\nGPU-8db329e9-4397-6353-140e-8c049592605c, 3389923, VLLM::EngineCore, 85704 MiB\nGPU-befa100b-c4a9-5fd9-11f1-3eff2bb9adc1, 3389931, VLLM::EngineCore, 84788 MiB",
+  "hard_cap_gpu_sec": 5400,
+  "expected_fairness": "all candidates same device"
+}

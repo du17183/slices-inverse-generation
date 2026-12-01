@@ -1,0 +1,37 @@
+{
+  "seed": 3211222026,
+  "seed_train": 42,
+  "mrt": {
+    "condition_pools": 256,
+    "validation_pools": 32,
+    "candidates_per_condition": 8,
+    "cpu_workers": 24,
+    "stable_backend_stop_s": 1800,
+    "alpha": 0.02,
+    "risk_weight": 1,
+    "updates": 200,
+    "lr": 0.00003,
+    "max_holdout_nll_increase": 0.10,
+    "nll_stop_consecutive": 2,
+    "min_train_mixed_pools": 64,
+    "min_val_mixed_pools": 8,
+    "latest_risk_body": "Same first-EOS readout as P28. All admitted variants share the native criterion. Holdout CIF matches are excluded, missing CIF requires exact-composition disjointness; ambiguous outside risk.",
+    "heldout_duplicate_guard": "Prefer validation when exact/reduced formula is shared across candidate splits; conservatively exclude shared formulas from training.",
+    "risk_inputs": "100 generation requests per arm and decoder at target -1.0 eV/atom, 7 frozen systems; report complete 4x2 results",
+    "min_primary_unique_gain": 5,
+    "min_geometry_retention": 0.90,
+    "max_formation_hit_loss_pp": 5
+  },
+  "graph": {
+    "primary_tokens": 64,
+    "absolute_tokens": [32,64,96,128,192],
+    "relative_sections": [0.25,0.5,0.75],
+    "abs_signal_min": 0.08,
+    "min_pools": 12,
+    "confound_control": "absolute step, model/chemistry condition pool, exact prefix token Levenshtein, declared node count sums/difference, min/mean element diversity, prefix composition total variation; fit residual nuisance poly terms separately on the other training seeds",
+    "bootstrap_reps": 4000,
+    "independent_score": "species-blind 12D rotation-invariant Steinhardt fingerprint distance from P31",
+    "heldout_confirm": "P30 fingerprint direction consistent in primary absolute prefix",
+    "gpu": { "beam_size": 8, "groups": 4, "lambda_token": 0.5, "lambda_graph": 0.5, "n_cohorts": 18, "pilot_checkpoint_seeds": [42,43,44] }
+  }
+}

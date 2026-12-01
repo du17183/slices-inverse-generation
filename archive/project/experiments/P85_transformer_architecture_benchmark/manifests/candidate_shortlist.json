@@ -1,0 +1,103 @@
+{
+  "arms": {
+    "ResFormer": {
+      "status": "STOP",
+      "basis": "tokens",
+      "paths": [],
+      "effect": 0.5999999999999943,
+      "step": 438,
+      "competitive": false,
+      "novelty_guard_passed": true,
+      "main_evidence": {
+        "A": 41.0,
+        "B": 42.4,
+        "delta_pp": -1.3999999999999986,
+        "relative_pct": -3.301886792452827,
+        "raw95": [
+          -1.8000000000000007,
+          0.0
+        ],
+        "ci95": [
+          -2.2512499999999993,
+          -0.4512499999999986
+        ]
+      }
+    },
+    "Canon": {
+      "status": "STOP",
+      "basis": "tokens",
+      "paths": [],
+      "effect": -0.20000000000000284,
+      "step": 438,
+      "competitive": false,
+      "novelty_guard_passed": true,
+      "main_evidence": {
+        "A": 40.2,
+        "B": 42.4,
+        "delta_pp": -2.1999999999999957,
+        "relative_pct": -5.188679245283009,
+        "raw95": [
+          -2.8000000000000007,
+          0.0
+        ],
+        "ci95": [
+          -3.5710499999999965,
+          -0.7710499999999958
+        ]
+      }
+    },
+    "DenseFormer": {
+      "status": "STOP",
+      "basis": "clock",
+      "paths": [],
+      "effect": 0.0,
+      "step": 916,
+      "competitive": false,
+      "novelty_guard_passed": true,
+      "main_evidence": {
+        "A": 42.6,
+        "B": 42.4,
+        "delta_pp": 0.20000000000000284,
+        "relative_pct": 0.4716981132075539,
+        "raw95": [
+          -3.0,
+          3.1999999999999993
+        ],
+        "ci95": [
+          -2.8378499999999973,
+          3.362150000000002
+        ]
+      }
+    },
+    "GatedAttention": {
+      "status": "STOP",
+      "basis": "selected",
+      "paths": [],
+      "effect": 2.0,
+      "step": 2000,
+      "competitive": false,
+      "novelty_guard_passed": false,
+      "main_evidence": {
+        "A": 44.4,
+        "B": 42.4,
+        "delta_pp": 2.0,
+        "relative_pct": 4.716981132075472,
+        "raw95": [
+          -1.6000000000000014,
+          4.199999999999999
+        ],
+        "ci95": [
+          -0.8450500000000014,
+          4.954949999999999
+        ]
+      }
+    }
+  },
+  "ranking": [
+    "GatedAttention",
+    "ResFormer",
+    "DenseFormer",
+    "Canon"
+  ],
+  "diagnostic_focus": null
+}

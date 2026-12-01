@@ -1,0 +1,25 @@
+{
+  "status": "PASS",
+  "device": "cuda",
+  "original_weights_exact": true,
+  "disabled_logits_exact": true,
+  "full_parameters": 51398616,
+  "new_parameters": 28120,
+  "step0_max_prob_diff": 0.0,
+  "initial_kv_max_abs": 4.76837158203125e-06,
+  "nonzero_kv_max_abs": 3.337860107421875e-06,
+  "compact_415_kv_max_abs": 1.1622905731201172e-06,
+  "causal_max_abs": 0.0,
+  "trimmed_prefix_difference": 2.86102294921875e-06,
+  "mixed_precision_backward": true,
+  "gradients": {
+    "phase.weight": 6.977769953664392e-05,
+    "stem.weight": 0.0011030408786609769,
+    "role_gate.weight": 0.06445658206939697,
+    "value.weight": 0.294445276260376
+  },
+  "eos_padding_inputs": true,
+  "strict_roundtrip_sha256": "f806ec67ee2d625acb67204c3c85f19d56d7e95f5a4ed7461ddf8891ad1eb31a",
+  "parser_positions": 619,
+  "c2_positions": 613
+}

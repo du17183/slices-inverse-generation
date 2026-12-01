@@ -1,0 +1,26 @@
+{
+  "arms": [
+    "MLE",
+    "K2",
+    "AdaMTP",
+    "RandomMatched",
+    "TypeMatchedRandom",
+    "FixedCoverage",
+    "StructureAware"
+  ],
+  "max_updates": 2000,
+  "warm": 50,
+  "optimization_seed": 8801,
+  "batch": 32,
+  "train_cards": {
+    "AdaMTP": 6,
+    "MLE": 0,
+    "K2": 0,
+    "RandomMatched": 6,
+    "TypeMatchedRandom": 0,
+    "FixedCoverage": 0,
+    "StructureAware": 6
+  },
+  "tape_sha256": "e3332846db4280c9b2e243be1b0c94d0e6e2c82f3c6f4dfeac1512bc6a9f9de4",
+  "protocol_sha256": "a450ab117609e6babd3c3be270e3fa3d45b17a62fd32c8a7ed74390fdd436939"
+}

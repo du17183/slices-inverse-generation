@@ -1,0 +1,12 @@
+{
+  "seeds":[42,43,44],
+  "bootstrap_seed":221122301,
+  "bootstrap_reps":10000,
+  "widths":{"near":0.175,"medium":0.35,"support_radius":0.35,"support_min_n":8},
+  "adapter":{"basis":8,"steps":100,"batch":8,"lr":0.001,"weight_decay":0.01,"clip":1.0,
+    "seed_base":221122100,"min_local_nll_margin_gain":0.001,"min_win_gain_pp":2.0,"true_nll_guard":0.01,
+    "minimum_eval_groups":80,"basis_min_width_sd_fraction":0.1},
+  "eos":{"cv_folds":5,"alphas":[0.1,1,10,100],"partial_r2_floor":0.02,"cross_seed_spearman":0.5,"top20_overlap_floor":0.5,
+    "node_bins":[[1,6],[7,10],[11,14],[15,20]],"minimum_groups_in_stratum":12},
+  "workers":{"arms":9,"threads":3,"batch":12}
+}

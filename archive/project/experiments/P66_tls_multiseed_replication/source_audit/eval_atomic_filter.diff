@@ -1,0 +1,11 @@
+--- source_audit/eval66_first_revision.py	2026-11-26 16:52:56.095387798 +0800
++++ src/eval66.py	2026-11-26 16:52:56.139161993 +0800
+@@ -39,7 +39,7 @@
+         while done<plan['total']:
+             gate()
+             if len(pool.queue)<180:
+-                all_blocks=[p for folder in cases for p in folder.glob('block_*.json') if p not in seen]
++                all_blocks=[p for folder in cases for p in folder.glob('block_*.json') if p not in seen and len(p.stem)==9 and p.stem[6:].isdigit()]
+                 for b in sorted(all_blocks,key=lambda x:(x.stat().st_mtime_ns,str(x))):
+                     c=cases[b.parent]
+                     seen.add(b)

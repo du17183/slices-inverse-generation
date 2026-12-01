@@ -1,0 +1,169 @@
+{
+  "seed": 41032,
+  "columns": {
+    "P0": [],
+    "P1": [
+      "e"
+    ],
+    "P2": [
+      "comp"
+    ],
+    "P3": [
+      "s"
+    ],
+    "P4": [
+      "comp",
+      "s"
+    ],
+    "P5": [
+      "comp",
+      "s",
+      "e"
+    ],
+    "P6": [
+      "comp",
+      "s",
+      "length"
+    ],
+    "P7": [
+      "comp",
+      "s",
+      "length",
+      "e"
+    ],
+    "P8": [
+      "s",
+      "e"
+    ]
+  },
+  "element_order": [
+    "Ac",
+    "Ag",
+    "Al",
+    "As",
+    "Au",
+    "B",
+    "Ba",
+    "Be",
+    "Bi",
+    "Br",
+    "C",
+    "Ca",
+    "Cd",
+    "Ce",
+    "Cl",
+    "Co",
+    "Cr",
+    "Cs",
+    "Cu",
+    "Dy",
+    "Er",
+    "Eu",
+    "F",
+    "Fe",
+    "Ga",
+    "Gd",
+    "Ge",
+    "H",
+    "He",
+    "Hf",
+    "Hg",
+    "Ho",
+    "I",
+    "In",
+    "Ir",
+    "K",
+    "Kr",
+    "La",
+    "Li",
+    "Lu",
+    "Mg",
+    "Mn",
+    "Mo",
+    "N",
+    "Na",
+    "Nb",
+    "Nd",
+    "Ni",
+    "Np",
+    "O",
+    "Os",
+    "P",
+    "Pa",
+    "Pb",
+    "Pd",
+    "Pm",
+    "Pr",
+    "Pt",
+    "Pu",
+    "Rb",
+    "Re",
+    "Rh",
+    "Ru",
+    "S",
+    "Sb",
+    "Sc",
+    "Se",
+    "Si",
+    "Sm",
+    "Sn",
+    "Sr",
+    "Ta",
+    "Tb",
+    "Tc",
+    "Te",
+    "Th",
+    "Ti",
+    "Tl",
+    "Tm",
+    "U",
+    "V",
+    "W",
+    "Y",
+    "Yb",
+    "Zn",
+    "Zr"
+  ],
+  "systems": [
+    "triclinic",
+    "monoclinic",
+    "orthorhombic",
+    "tetragonal",
+    "trigonal",
+    "hexagonal",
+    "cubic"
+  ],
+  "node_cutoffs": [
+    6,
+    11,
+    16
+  ],
+  "density_cutoffs": [
+    3,
+    4,
+    5
+  ],
+  "train_centers": [
+    [
+      4.0,
+      9.0,
+      14.0,
+      20.0
+    ],
+    [
+      2.2857142857142856,
+      3.6,
+      4.666666666666667,
+      6.038461538461538
+    ]
+  ],
+  "condition_energy_quartiles": [
+    -2.0338062570416664,
+    -0.7663104499218747,
+    -0.3811663193055552
+  ],
+  "train_n": 1847,
+  "validation_n": 238,
+  "test_use": "none",
+  "L_formula": "H+N+3*E_raw"
+}

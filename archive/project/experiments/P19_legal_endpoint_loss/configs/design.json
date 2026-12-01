@@ -1,0 +1,18 @@
+{
+  "scope": "Frozen-Backbone CPU Objective Pilot on MatterGPT v4.0.2",
+  "checkpoint_task": "joint", "checkpoint_seed": 42, "checkpoint_arm": "M1",
+  "panel_train_n": 256, "validation_tune_n": 80, "panel_seed": 1919147,
+  "weights": [0.25, 0.5, 1.0, 2.0], "steps": 120, "batch": 8,
+  "train_seed_base": 1919300, "lr": 0.0001, "betas": [0.9, 0.95], "decay": 0.1,
+  "cpu_cache_workers": 6, "cpu_cache_threads": 3, "cpu_training_threads": 10,
+  "cache_shards_per_partition": 4,
+  "bootstrap_seed": 1919818, "bootstrap_repetitions": 10000,
+  "gates": {
+    "min_legal_ce_improvement_nats": 0.005,
+    "min_top1_gain_pp_vs_L1": 0.25,
+    "max_full_ce_increase_nats": 0.01,
+    "max_legal_mass_drop_pp": 1.0,
+    "max_role_or_size_top1_drop_pp": 1.0,
+    "max_role_or_size_legal_ce_increase": 0.02
+  }
+}

@@ -1,0 +1,1686 @@
+{
+  "precision": "CPU FP32",
+  "corpus_sha256": "37f6fc9a6b65e4815153ca18740b46dfebe58ef0af180524b199b51a2895be13",
+  "results": [
+    {
+      "method": "Frozen",
+      "physical_case": "F0",
+      "update": 0,
+      "role": "ALL",
+      "n": 34152,
+      "correct": 22196,
+      "accuracy": 0.64991801358632,
+      "nll": 1.1331211983199687
+    },
+    {
+      "method": "Frozen",
+      "physical_case": "F0",
+      "update": 0,
+      "role": "HEADER",
+      "n": 2258,
+      "correct": 2021,
+      "accuracy": 0.8950398582816652,
+      "nll": 0.24413686220056513
+    },
+    {
+      "method": "Frozen",
+      "physical_case": "F0",
+      "update": 0,
+      "role": "NODE",
+      "n": 2577,
+      "correct": 1745,
+      "accuracy": 0.6771439658517656,
+      "nll": 1.407794258334701
+    },
+    {
+      "method": "Frozen",
+      "physical_case": "F0",
+      "update": 0,
+      "role": "U",
+      "n": 9693,
+      "correct": 8884,
+      "accuracy": 0.9165377076240586,
+      "nll": 0.2462625896473785
+    },
+    {
+      "method": "Frozen",
+      "physical_case": "F0",
+      "update": 0,
+      "role": "V",
+      "n": 9693,
+      "correct": 4173,
+      "accuracy": 0.43051686784277315,
+      "nll": 1.6936939541091587
+    },
+    {
+      "method": "Frozen",
+      "physical_case": "F0",
+      "update": 0,
+      "role": "PERIOD",
+      "n": 9693,
+      "correct": 5197,
+      "accuracy": 0.5361601155473021,
+      "nll": 1.6002825625612442
+    },
+    {
+      "method": "Frozen",
+      "physical_case": "F0",
+      "update": 0,
+      "role": "EOS",
+      "n": 238,
+      "correct": 176,
+      "accuracy": 0.7394957983193278,
+      "nll": 0.8557591130584955
+    },
+    {
+      "method": "FrozenT1.08",
+      "physical_case": "FT",
+      "update": 0,
+      "role": "ALL",
+      "n": 34152,
+      "correct": 22196,
+      "accuracy": 0.64991801358632,
+      "nll": 1.1331211983199687
+    },
+    {
+      "method": "FrozenT1.08",
+      "physical_case": "FT",
+      "update": 0,
+      "role": "HEADER",
+      "n": 2258,
+      "correct": 2021,
+      "accuracy": 0.8950398582816652,
+      "nll": 0.24413686220056513
+    },
+    {
+      "method": "FrozenT1.08",
+      "physical_case": "FT",
+      "update": 0,
+      "role": "NODE",
+      "n": 2577,
+      "correct": 1745,
+      "accuracy": 0.6771439658517656,
+      "nll": 1.407794258334701
+    },
+    {
+      "method": "FrozenT1.08",
+      "physical_case": "FT",
+      "update": 0,
+      "role": "U",
+      "n": 9693,
+      "correct": 8884,
+      "accuracy": 0.9165377076240586,
+      "nll": 0.2462625896473785
+    },
+    {
+      "method": "FrozenT1.08",
+      "physical_case": "FT",
+      "update": 0,
+      "role": "V",
+      "n": 9693,
+      "correct": 4173,
+      "accuracy": 0.43051686784277315,
+      "nll": 1.6936939541091587
+    },
+    {
+      "method": "FrozenT1.08",
+      "physical_case": "FT",
+      "update": 0,
+      "role": "PERIOD",
+      "n": 9693,
+      "correct": 5197,
+      "accuracy": 0.5361601155473021,
+      "nll": 1.6002825625612442
+    },
+    {
+      "method": "FrozenT1.08",
+      "physical_case": "FT",
+      "update": 0,
+      "role": "EOS",
+      "n": 238,
+      "correct": 176,
+      "accuracy": 0.7394957983193278,
+      "nll": 0.8557591130584955
+    },
+    {
+      "method": "MLE",
+      "physical_case": "MLE-s2000",
+      "update": 2000,
+      "role": "ALL",
+      "n": 34152,
+      "correct": 24929,
+      "accuracy": 0.729942609510424,
+      "nll": 0.7870859736380955
+    },
+    {
+      "method": "MLE",
+      "physical_case": "MLE-s2000",
+      "update": 2000,
+      "role": "HEADER",
+      "n": 2258,
+      "correct": 2023,
+      "accuracy": 0.895925597874225,
+      "nll": 0.22971738251997348
+    },
+    {
+      "method": "MLE",
+      "physical_case": "MLE-s2000",
+      "update": 2000,
+      "role": "NODE",
+      "n": 2577,
+      "correct": 1920,
+      "accuracy": 0.7450523864959255,
+      "nll": 1.0422686017171559
+    },
+    {
+      "method": "MLE",
+      "physical_case": "MLE-s2000",
+      "update": 2000,
+      "role": "U",
+      "n": 9693,
+      "correct": 9120,
+      "accuracy": 0.9408851748684618,
+      "nll": 0.15237208677042122
+    },
+    {
+      "method": "MLE",
+      "physical_case": "MLE-s2000",
+      "update": 2000,
+      "role": "V",
+      "n": 9693,
+      "correct": 5130,
+      "accuracy": 0.5292479108635098,
+      "nll": 1.290302319594628
+    },
+    {
+      "method": "MLE",
+      "physical_case": "MLE-s2000",
+      "update": 2000,
+      "role": "PERIOD",
+      "n": 9693,
+      "correct": 6522,
+      "accuracy": 0.6728567007118539,
+      "nll": 0.9927053361424848
+    },
+    {
+      "method": "MLE",
+      "physical_case": "MLE-s2000",
+      "update": 2000,
+      "role": "EOS",
+      "n": 238,
+      "correct": 214,
+      "accuracy": 0.8991596638655462,
+      "nll": 0.2932617277626049
+    },
+    {
+      "method": "K2",
+      "physical_case": "K2-s2000",
+      "update": 2000,
+      "role": "ALL",
+      "n": 34152,
+      "correct": 24655,
+      "accuracy": 0.7219196533145936,
+      "nll": 0.8173923540952276
+    },
+    {
+      "method": "K2",
+      "physical_case": "K2-s2000",
+      "update": 2000,
+      "role": "HEADER",
+      "n": 2258,
+      "correct": 2013,
+      "accuracy": 0.891496899911426,
+      "nll": 0.2347380842339397
+    },
+    {
+      "method": "K2",
+      "physical_case": "K2-s2000",
+      "update": 2000,
+      "role": "NODE",
+      "n": 2577,
+      "correct": 1911,
+      "accuracy": 0.7415599534342259,
+      "nll": 1.072400813408282
+    },
+    {
+      "method": "K2",
+      "physical_case": "K2-s2000",
+      "update": 2000,
+      "role": "U",
+      "n": 9693,
+      "correct": 9063,
+      "accuracy": 0.9350046425255338,
+      "nll": 0.171092087293603
+    },
+    {
+      "method": "K2",
+      "physical_case": "K2-s2000",
+      "update": 2000,
+      "role": "V",
+      "n": 9693,
+      "correct": 5003,
+      "accuracy": 0.5161456721345301,
+      "nll": 1.3307589035505298
+    },
+    {
+      "method": "K2",
+      "physical_case": "K2-s2000",
+      "update": 2000,
+      "role": "PERIOD",
+      "n": 9693,
+      "correct": 6459,
+      "accuracy": 0.6663571649644073,
+      "nll": 1.02958202462432
+    },
+    {
+      "method": "K2",
+      "physical_case": "K2-s2000",
+      "update": 2000,
+      "role": "EOS",
+      "n": 238,
+      "correct": 206,
+      "accuracy": 0.865546218487395,
+      "nll": 0.3562519654248771
+    },
+    {
+      "method": "DepthAttention",
+      "physical_case": "DepthAttention-s2000",
+      "update": 2000,
+      "role": "ALL",
+      "n": 34152,
+      "correct": 24941,
+      "accuracy": 0.730293979854767,
+      "nll": 0.7872099427517865
+    },
+    {
+      "method": "DepthAttention",
+      "physical_case": "DepthAttention-s2000",
+      "update": 2000,
+      "role": "HEADER",
+      "n": 2258,
+      "correct": 2022,
+      "accuracy": 0.895482728077945,
+      "nll": 0.22975447259583504
+    },
+    {
+      "method": "DepthAttention",
+      "physical_case": "DepthAttention-s2000",
+      "update": 2000,
+      "role": "NODE",
+      "n": 2577,
+      "correct": 1918,
+      "accuracy": 0.7442762902599922,
+      "nll": 1.0425310326329773
+    },
+    {
+      "method": "DepthAttention",
+      "physical_case": "DepthAttention-s2000",
+      "update": 2000,
+      "role": "U",
+      "n": 9693,
+      "correct": 9120,
+      "accuracy": 0.9408851748684618,
+      "nll": 0.15240218871272807
+    },
+    {
+      "method": "DepthAttention",
+      "physical_case": "DepthAttention-s2000",
+      "update": 2000,
+      "role": "V",
+      "n": 9693,
+      "correct": 5144,
+      "accuracy": 0.5306922521407201,
+      "nll": 1.2904258169594116
+    },
+    {
+      "method": "DepthAttention",
+      "physical_case": "DepthAttention-s2000",
+      "update": 2000,
+      "role": "PERIOD",
+      "n": 9693,
+      "correct": 6523,
+      "accuracy": 0.6729598679459403,
+      "nll": 0.992859648541459
+    },
+    {
+      "method": "DepthAttention",
+      "physical_case": "DepthAttention-s2000",
+      "update": 2000,
+      "role": "EOS",
+      "n": 238,
+      "correct": 214,
+      "accuracy": 0.8991596638655462,
+      "nll": 0.29531706869756585
+    },
+    {
+      "method": "M3Former",
+      "physical_case": "M3Former-s2000",
+      "update": 2000,
+      "role": "ALL",
+      "n": 34152,
+      "correct": 25076,
+      "accuracy": 0.7342468962286249,
+      "nll": 0.779876152639024
+    },
+    {
+      "method": "M3Former",
+      "physical_case": "M3Former-s2000",
+      "update": 2000,
+      "role": "HEADER",
+      "n": 2258,
+      "correct": 2021,
+      "accuracy": 0.8950398582816652,
+      "nll": 0.23071712476661074
+    },
+    {
+      "method": "M3Former",
+      "physical_case": "M3Former-s2000",
+      "update": 2000,
+      "role": "NODE",
+      "n": 2577,
+      "correct": 1915,
+      "accuracy": 0.7431121459060923,
+      "nll": 1.0389623901200966
+    },
+    {
+      "method": "M3Former",
+      "physical_case": "M3Former-s2000",
+      "update": 2000,
+      "role": "U",
+      "n": 9693,
+      "correct": 9118,
+      "accuracy": 0.9406788404002888,
+      "nll": 0.15127573386467838
+    },
+    {
+      "method": "M3Former",
+      "physical_case": "M3Former-s2000",
+      "update": 2000,
+      "role": "V",
+      "n": 9693,
+      "correct": 5206,
+      "accuracy": 0.5370886206540803,
+      "nll": 1.2783783772260338
+    },
+    {
+      "method": "M3Former",
+      "physical_case": "M3Former-s2000",
+      "update": 2000,
+      "role": "PERIOD",
+      "n": 9693,
+      "correct": 6604,
+      "accuracy": 0.6813164139069432,
+      "nll": 0.9806653347212634
+    },
+    {
+      "method": "M3Former",
+      "physical_case": "M3Former-s2000",
+      "update": 2000,
+      "role": "EOS",
+      "n": 238,
+      "correct": 212,
+      "accuracy": 0.8907563025210085,
+      "nll": 0.305624494159562
+    },
+    {
+      "method": "DCA",
+      "physical_case": "DCA-s2000",
+      "update": 2000,
+      "role": "ALL",
+      "n": 34152,
+      "correct": 24998,
+      "accuracy": 0.7319629889903959,
+      "nll": 0.7833621412112066
+    },
+    {
+      "method": "DCA",
+      "physical_case": "DCA-s2000",
+      "update": 2000,
+      "role": "HEADER",
+      "n": 2258,
+      "correct": 2025,
+      "accuracy": 0.8968113374667848,
+      "nll": 0.2293936170965001
+    },
+    {
+      "method": "DCA",
+      "physical_case": "DCA-s2000",
+      "update": 2000,
+      "role": "NODE",
+      "n": 2577,
+      "correct": 1914,
+      "accuracy": 0.7427240977881258,
+      "nll": 1.0416785455464876
+    },
+    {
+      "method": "DCA",
+      "physical_case": "DCA-s2000",
+      "update": 2000,
+      "role": "U",
+      "n": 9693,
+      "correct": 9130,
+      "accuracy": 0.9419168472093263,
+      "nll": 0.15142798099833685
+    },
+    {
+      "method": "DCA",
+      "physical_case": "DCA-s2000",
+      "update": 2000,
+      "role": "V",
+      "n": 9693,
+      "correct": 5156,
+      "accuracy": 0.5319302589497575,
+      "nll": 1.2837873423771595
+    },
+    {
+      "method": "DCA",
+      "physical_case": "DCA-s2000",
+      "update": 2000,
+      "role": "PERIOD",
+      "n": 9693,
+      "correct": 6560,
+      "accuracy": 0.6767770556071392,
+      "nll": 0.9872388844276172
+    },
+    {
+      "method": "DCA",
+      "physical_case": "DCA-s2000",
+      "update": 2000,
+      "role": "EOS",
+      "n": 238,
+      "correct": 213,
+      "accuracy": 0.8949579831932774,
+      "nll": 0.2947849207241478
+    },
+    {
+      "method": "mHC",
+      "physical_case": "F0",
+      "update": 0,
+      "role": "ALL",
+      "n": 34152,
+      "correct": 22196,
+      "accuracy": 0.64991801358632,
+      "nll": 1.1331211983199687
+    },
+    {
+      "method": "mHC",
+      "physical_case": "F0",
+      "update": 0,
+      "role": "HEADER",
+      "n": 2258,
+      "correct": 2021,
+      "accuracy": 0.8950398582816652,
+      "nll": 0.24413686220056513
+    },
+    {
+      "method": "mHC",
+      "physical_case": "F0",
+      "update": 0,
+      "role": "NODE",
+      "n": 2577,
+      "correct": 1745,
+      "accuracy": 0.6771439658517656,
+      "nll": 1.407794258334701
+    },
+    {
+      "method": "mHC",
+      "physical_case": "F0",
+      "update": 0,
+      "role": "U",
+      "n": 9693,
+      "correct": 8884,
+      "accuracy": 0.9165377076240586,
+      "nll": 0.2462625896473785
+    },
+    {
+      "method": "mHC",
+      "physical_case": "F0",
+      "update": 0,
+      "role": "V",
+      "n": 9693,
+      "correct": 4173,
+      "accuracy": 0.43051686784277315,
+      "nll": 1.6936939541091587
+    },
+    {
+      "method": "mHC",
+      "physical_case": "F0",
+      "update": 0,
+      "role": "PERIOD",
+      "n": 9693,
+      "correct": 5197,
+      "accuracy": 0.5361601155473021,
+      "nll": 1.6002825625612442
+    },
+    {
+      "method": "mHC",
+      "physical_case": "F0",
+      "update": 0,
+      "role": "EOS",
+      "n": 238,
+      "correct": 176,
+      "accuracy": 0.7394957983193278,
+      "nll": 0.8557591130584955
+    },
+    {
+      "method": "HiRes",
+      "physical_case": "F0",
+      "update": 0,
+      "role": "ALL",
+      "n": 34152,
+      "correct": 22196,
+      "accuracy": 0.64991801358632,
+      "nll": 1.1331211983199687
+    },
+    {
+      "method": "HiRes",
+      "physical_case": "F0",
+      "update": 0,
+      "role": "HEADER",
+      "n": 2258,
+      "correct": 2021,
+      "accuracy": 0.8950398582816652,
+      "nll": 0.24413686220056513
+    },
+    {
+      "method": "HiRes",
+      "physical_case": "F0",
+      "update": 0,
+      "role": "NODE",
+      "n": 2577,
+      "correct": 1745,
+      "accuracy": 0.6771439658517656,
+      "nll": 1.407794258334701
+    },
+    {
+      "method": "HiRes",
+      "physical_case": "F0",
+      "update": 0,
+      "role": "U",
+      "n": 9693,
+      "correct": 8884,
+      "accuracy": 0.9165377076240586,
+      "nll": 0.2462625896473785
+    },
+    {
+      "method": "HiRes",
+      "physical_case": "F0",
+      "update": 0,
+      "role": "V",
+      "n": 9693,
+      "correct": 4173,
+      "accuracy": 0.43051686784277315,
+      "nll": 1.6936939541091587
+    },
+    {
+      "method": "HiRes",
+      "physical_case": "F0",
+      "update": 0,
+      "role": "PERIOD",
+      "n": 9693,
+      "correct": 5197,
+      "accuracy": 0.5361601155473021,
+      "nll": 1.6002825625612442
+    },
+    {
+      "method": "HiRes",
+      "physical_case": "F0",
+      "update": 0,
+      "role": "EOS",
+      "n": 238,
+      "correct": 176,
+      "accuracy": 0.7394957983193278,
+      "nll": 0.8557591130584955
+    },
+    {
+      "method": "VWN",
+      "physical_case": "VWN-s2000",
+      "update": 2000,
+      "role": "ALL",
+      "n": 34152,
+      "correct": 24964,
+      "accuracy": 0.7309674396814242,
+      "nll": 0.7852253994493832
+    },
+    {
+      "method": "VWN",
+      "physical_case": "VWN-s2000",
+      "update": 2000,
+      "role": "HEADER",
+      "n": 2258,
+      "correct": 2023,
+      "accuracy": 0.895925597874225,
+      "nll": 0.2292153881530468
+    },
+    {
+      "method": "VWN",
+      "physical_case": "VWN-s2000",
+      "update": 2000,
+      "role": "NODE",
+      "n": 2577,
+      "correct": 1916,
+      "accuracy": 0.743500194024059,
+      "nll": 1.0386718419260474
+    },
+    {
+      "method": "VWN",
+      "physical_case": "VWN-s2000",
+      "update": 2000,
+      "role": "U",
+      "n": 9693,
+      "correct": 9110,
+      "accuracy": 0.9398535025275973,
+      "nll": 0.15400392893839773
+    },
+    {
+      "method": "VWN",
+      "physical_case": "VWN-s2000",
+      "update": 2000,
+      "role": "V",
+      "n": 9693,
+      "correct": 5148,
+      "accuracy": 0.531104921077066,
+      "nll": 1.2880575431158552
+    },
+    {
+      "method": "VWN",
+      "physical_case": "VWN-s2000",
+      "update": 2000,
+      "role": "PERIOD",
+      "n": 9693,
+      "correct": 6553,
+      "accuracy": 0.6760548849685339,
+      "nll": 0.9880426646913562
+    },
+    {
+      "method": "VWN",
+      "physical_case": "VWN-s2000",
+      "update": 2000,
+      "role": "EOS",
+      "n": 238,
+      "correct": 214,
+      "accuracy": 0.8991596638655462,
+      "nll": 0.2848435354081561
+    },
+    {
+      "method": "AttnRes",
+      "physical_case": "F0",
+      "update": 0,
+      "role": "ALL",
+      "n": 34152,
+      "correct": 22196,
+      "accuracy": 0.64991801358632,
+      "nll": 1.1331211983199687
+    },
+    {
+      "method": "AttnRes",
+      "physical_case": "F0",
+      "update": 0,
+      "role": "HEADER",
+      "n": 2258,
+      "correct": 2021,
+      "accuracy": 0.8950398582816652,
+      "nll": 0.24413686220056513
+    },
+    {
+      "method": "AttnRes",
+      "physical_case": "F0",
+      "update": 0,
+      "role": "NODE",
+      "n": 2577,
+      "correct": 1745,
+      "accuracy": 0.6771439658517656,
+      "nll": 1.407794258334701
+    },
+    {
+      "method": "AttnRes",
+      "physical_case": "F0",
+      "update": 0,
+      "role": "U",
+      "n": 9693,
+      "correct": 8884,
+      "accuracy": 0.9165377076240586,
+      "nll": 0.2462625896473785
+    },
+    {
+      "method": "AttnRes",
+      "physical_case": "F0",
+      "update": 0,
+      "role": "V",
+      "n": 9693,
+      "correct": 4173,
+      "accuracy": 0.43051686784277315,
+      "nll": 1.6936939541091587
+    },
+    {
+      "method": "AttnRes",
+      "physical_case": "F0",
+      "update": 0,
+      "role": "PERIOD",
+      "n": 9693,
+      "correct": 5197,
+      "accuracy": 0.5361601155473021,
+      "nll": 1.6002825625612442
+    },
+    {
+      "method": "AttnRes",
+      "physical_case": "F0",
+      "update": 0,
+      "role": "EOS",
+      "n": 238,
+      "correct": 176,
+      "accuracy": 0.7394957983193278,
+      "nll": 0.8557591130584955
+    },
+    {
+      "method": "SATFormer",
+      "physical_case": "SATFormer-s2000",
+      "update": 2000,
+      "role": "ALL",
+      "n": 34152,
+      "correct": 25057,
+      "accuracy": 0.733690559850082,
+      "nll": 0.7782185172954649
+    },
+    {
+      "method": "SATFormer",
+      "physical_case": "SATFormer-s2000",
+      "update": 2000,
+      "role": "HEADER",
+      "n": 2258,
+      "correct": 2023,
+      "accuracy": 0.895925597874225,
+      "nll": 0.2305626599130582
+    },
+    {
+      "method": "SATFormer",
+      "physical_case": "SATFormer-s2000",
+      "update": 2000,
+      "role": "NODE",
+      "n": 2577,
+      "correct": 1919,
+      "accuracy": 0.7446643383779589,
+      "nll": 1.0441660003183455
+    },
+    {
+      "method": "SATFormer",
+      "physical_case": "SATFormer-s2000",
+      "update": 2000,
+      "role": "U",
+      "n": 9693,
+      "correct": 9128,
+      "accuracy": 0.9417105127411534,
+      "nll": 0.14901731470322
+    },
+    {
+      "method": "SATFormer",
+      "physical_case": "SATFormer-s2000",
+      "update": 2000,
+      "role": "V",
+      "n": 9693,
+      "correct": 5155,
+      "accuracy": 0.5318270917156711,
+      "nll": 1.284688701932952
+    },
+    {
+      "method": "SATFormer",
+      "physical_case": "SATFormer-s2000",
+      "update": 2000,
+      "role": "PERIOD",
+      "n": 9693,
+      "correct": 6618,
+      "accuracy": 0.6827607551841535,
+      "nll": 0.9695638715502418
+    },
+    {
+      "method": "SATFormer",
+      "physical_case": "SATFormer-s2000",
+      "update": 2000,
+      "role": "EOS",
+      "n": 238,
+      "correct": 214,
+      "accuracy": 0.8991596638655462,
+      "nll": 0.2999895276459999
+    },
+    {
+      "method": "Differential",
+      "physical_case": "Differential-s2000",
+      "update": 2000,
+      "role": "ALL",
+      "n": 34152,
+      "correct": 25036,
+      "accuracy": 0.7330756617474818,
+      "nll": 0.780845401576889
+    },
+    {
+      "method": "Differential",
+      "physical_case": "Differential-s2000",
+      "update": 2000,
+      "role": "HEADER",
+      "n": 2258,
+      "correct": 2021,
+      "accuracy": 0.8950398582816652,
+      "nll": 0.232694576463485
+    },
+    {
+      "method": "Differential",
+      "physical_case": "Differential-s2000",
+      "update": 2000,
+      "role": "NODE",
+      "n": 2577,
+      "correct": 1905,
+      "accuracy": 0.7392316647264261,
+      "nll": 1.0439833957112699
+    },
+    {
+      "method": "Differential",
+      "physical_case": "Differential-s2000",
+      "update": 2000,
+      "role": "U",
+      "n": 9693,
+      "correct": 9156,
+      "accuracy": 0.9445991952955741,
+      "nll": 0.14230747516898437
+    },
+    {
+      "method": "Differential",
+      "physical_case": "Differential-s2000",
+      "update": 2000,
+      "role": "V",
+      "n": 9693,
+      "correct": 5143,
+      "accuracy": 0.5305890849066337,
+      "nll": 1.2861725280479397
+    },
+    {
+      "method": "Differential",
+      "physical_case": "Differential-s2000",
+      "update": 2000,
+      "role": "PERIOD",
+      "n": 9693,
+      "correct": 6597,
+      "accuracy": 0.680594243268338,
+      "nll": 0.9836296939501913
+    },
+    {
+      "method": "Differential",
+      "physical_case": "Differential-s2000",
+      "update": 2000,
+      "role": "EOS",
+      "n": 238,
+      "correct": 214,
+      "accuracy": 0.8991596638655462,
+      "nll": 0.29866930928810764
+    },
+    {
+      "method": "AdaMTP",
+      "physical_case": "AdaMTP-s1950",
+      "update": 1950,
+      "role": "ALL",
+      "n": 34152,
+      "correct": 24763,
+      "accuracy": 0.72508198641368,
+      "nll": 0.818708345004423
+    },
+    {
+      "method": "AdaMTP",
+      "physical_case": "AdaMTP-s1950",
+      "update": 1950,
+      "role": "HEADER",
+      "n": 2258,
+      "correct": 2022,
+      "accuracy": 0.895482728077945,
+      "nll": 0.2315163978169466
+    },
+    {
+      "method": "AdaMTP",
+      "physical_case": "AdaMTP-s1950",
+      "update": 1950,
+      "role": "NODE",
+      "n": 2577,
+      "correct": 1876,
+      "accuracy": 0.7279782693053939,
+      "nll": 1.0996468809855235
+    },
+    {
+      "method": "AdaMTP",
+      "physical_case": "AdaMTP-s1950",
+      "update": 1950,
+      "role": "U",
+      "n": 9693,
+      "correct": 9060,
+      "accuracy": 0.9346951408232745,
+      "nll": 0.17349425892206513
+    },
+    {
+      "method": "AdaMTP",
+      "physical_case": "AdaMTP-s1950",
+      "update": 1950,
+      "role": "V",
+      "n": 9693,
+      "correct": 5068,
+      "accuracy": 0.5228515423501496,
+      "nll": 1.344929129551047
+    },
+    {
+      "method": "AdaMTP",
+      "physical_case": "AdaMTP-s1950",
+      "update": 1950,
+      "role": "PERIOD",
+      "n": 9693,
+      "correct": 6537,
+      "accuracy": 0.6744042092231507,
+      "nll": 1.008022103542368
+    },
+    {
+      "method": "AdaMTP",
+      "physical_case": "AdaMTP-s1950",
+      "update": 1950,
+      "role": "EOS",
+      "n": 238,
+      "correct": 200,
+      "accuracy": 0.8403361344537815,
+      "nll": 0.4837697727506061
+    },
+    {
+      "method": "MTPCurriculumForward",
+      "physical_case": "F0",
+      "update": 0,
+      "role": "ALL",
+      "n": 34152,
+      "correct": 22196,
+      "accuracy": 0.64991801358632,
+      "nll": 1.1331211983199687
+    },
+    {
+      "method": "MTPCurriculumForward",
+      "physical_case": "F0",
+      "update": 0,
+      "role": "HEADER",
+      "n": 2258,
+      "correct": 2021,
+      "accuracy": 0.8950398582816652,
+      "nll": 0.24413686220056513
+    },
+    {
+      "method": "MTPCurriculumForward",
+      "physical_case": "F0",
+      "update": 0,
+      "role": "NODE",
+      "n": 2577,
+      "correct": 1745,
+      "accuracy": 0.6771439658517656,
+      "nll": 1.407794258334701
+    },
+    {
+      "method": "MTPCurriculumForward",
+      "physical_case": "F0",
+      "update": 0,
+      "role": "U",
+      "n": 9693,
+      "correct": 8884,
+      "accuracy": 0.9165377076240586,
+      "nll": 0.2462625896473785
+    },
+    {
+      "method": "MTPCurriculumForward",
+      "physical_case": "F0",
+      "update": 0,
+      "role": "V",
+      "n": 9693,
+      "correct": 4173,
+      "accuracy": 0.43051686784277315,
+      "nll": 1.6936939541091587
+    },
+    {
+      "method": "MTPCurriculumForward",
+      "physical_case": "F0",
+      "update": 0,
+      "role": "PERIOD",
+      "n": 9693,
+      "correct": 5197,
+      "accuracy": 0.5361601155473021,
+      "nll": 1.6002825625612442
+    },
+    {
+      "method": "MTPCurriculumForward",
+      "physical_case": "F0",
+      "update": 0,
+      "role": "EOS",
+      "n": 238,
+      "correct": 176,
+      "accuracy": 0.7394957983193278,
+      "nll": 0.8557591130584955
+    },
+    {
+      "method": "MTPCurriculumReverse",
+      "physical_case": "MTPCurriculumReverse-s2000",
+      "update": 2000,
+      "role": "ALL",
+      "n": 34152,
+      "correct": 24754,
+      "accuracy": 0.7248184586554228,
+      "nll": 0.8076374245343526
+    },
+    {
+      "method": "MTPCurriculumReverse",
+      "physical_case": "MTPCurriculumReverse-s2000",
+      "update": 2000,
+      "role": "HEADER",
+      "n": 2258,
+      "correct": 2018,
+      "accuracy": 0.8937112488928255,
+      "nll": 0.23109000320338507
+    },
+    {
+      "method": "MTPCurriculumReverse",
+      "physical_case": "MTPCurriculumReverse-s2000",
+      "update": 2000,
+      "role": "NODE",
+      "n": 2577,
+      "correct": 1924,
+      "accuracy": 0.746604578967792,
+      "nll": 1.0383029359428289
+    },
+    {
+      "method": "MTPCurriculumReverse",
+      "physical_case": "MTPCurriculumReverse-s2000",
+      "update": 2000,
+      "role": "U",
+      "n": 9693,
+      "correct": 9103,
+      "accuracy": 0.939131331888992,
+      "nll": 0.15806407389859617
+    },
+    {
+      "method": "MTPCurriculumReverse",
+      "physical_case": "MTPCurriculumReverse-s2000",
+      "update": 2000,
+      "role": "V",
+      "n": 9693,
+      "correct": 5056,
+      "accuracy": 0.5216135355411121,
+      "nll": 1.3213732807675327
+    },
+    {
+      "method": "MTPCurriculumReverse",
+      "physical_case": "MTPCurriculumReverse-s2000",
+      "update": 2000,
+      "role": "PERIOD",
+      "n": 9693,
+      "correct": 6448,
+      "accuracy": 0.6652223253894564,
+      "nll": 1.0270294043971566
+    },
+    {
+      "method": "MTPCurriculumReverse",
+      "physical_case": "MTPCurriculumReverse-s2000",
+      "update": 2000,
+      "role": "EOS",
+      "n": 238,
+      "correct": 205,
+      "accuracy": 0.8613445378151261,
+      "nll": 0.3770719913398031
+    },
+    {
+      "method": "FSP",
+      "physical_case": "F0",
+      "update": 0,
+      "role": "ALL",
+      "n": 34152,
+      "correct": 22196,
+      "accuracy": 0.64991801358632,
+      "nll": 1.1331211983199687
+    },
+    {
+      "method": "FSP",
+      "physical_case": "F0",
+      "update": 0,
+      "role": "HEADER",
+      "n": 2258,
+      "correct": 2021,
+      "accuracy": 0.8950398582816652,
+      "nll": 0.24413686220056513
+    },
+    {
+      "method": "FSP",
+      "physical_case": "F0",
+      "update": 0,
+      "role": "NODE",
+      "n": 2577,
+      "correct": 1745,
+      "accuracy": 0.6771439658517656,
+      "nll": 1.407794258334701
+    },
+    {
+      "method": "FSP",
+      "physical_case": "F0",
+      "update": 0,
+      "role": "U",
+      "n": 9693,
+      "correct": 8884,
+      "accuracy": 0.9165377076240586,
+      "nll": 0.2462625896473785
+    },
+    {
+      "method": "FSP",
+      "physical_case": "F0",
+      "update": 0,
+      "role": "V",
+      "n": 9693,
+      "correct": 4173,
+      "accuracy": 0.43051686784277315,
+      "nll": 1.6936939541091587
+    },
+    {
+      "method": "FSP",
+      "physical_case": "F0",
+      "update": 0,
+      "role": "PERIOD",
+      "n": 9693,
+      "correct": 5197,
+      "accuracy": 0.5361601155473021,
+      "nll": 1.6002825625612442
+    },
+    {
+      "method": "FSP",
+      "physical_case": "F0",
+      "update": 0,
+      "role": "EOS",
+      "n": 238,
+      "correct": 176,
+      "accuracy": 0.7394957983193278,
+      "nll": 0.8557591130584955
+    },
+    {
+      "method": "MBF",
+      "physical_case": "MBF-s2000",
+      "update": 2000,
+      "role": "ALL",
+      "n": 34152,
+      "correct": 24937,
+      "accuracy": 0.7301768564066526,
+      "nll": 0.7870724397469347
+    },
+    {
+      "method": "MBF",
+      "physical_case": "MBF-s2000",
+      "update": 2000,
+      "role": "HEADER",
+      "n": 2258,
+      "correct": 2022,
+      "accuracy": 0.895482728077945,
+      "nll": 0.2296394838758834
+    },
+    {
+      "method": "MBF",
+      "physical_case": "MBF-s2000",
+      "update": 2000,
+      "role": "NODE",
+      "n": 2577,
+      "correct": 1919,
+      "accuracy": 0.7446643383779589,
+      "nll": 1.042958604610742
+    },
+    {
+      "method": "MBF",
+      "physical_case": "MBF-s2000",
+      "update": 2000,
+      "role": "U",
+      "n": 9693,
+      "correct": 9124,
+      "accuracy": 0.9412978438048076,
+      "nll": 0.15251302718498363
+    },
+    {
+      "method": "MBF",
+      "physical_case": "MBF-s2000",
+      "update": 2000,
+      "role": "V",
+      "n": 9693,
+      "correct": 5134,
+      "accuracy": 0.5296605797998556,
+      "nll": 1.2900489187326445
+    },
+    {
+      "method": "MBF",
+      "physical_case": "MBF-s2000",
+      "update": 2000,
+      "role": "PERIOD",
+      "n": 9693,
+      "correct": 6524,
+      "accuracy": 0.6730630351800269,
+      "nll": 0.9926628037953796
+    },
+    {
+      "method": "MBF",
+      "physical_case": "MBF-s2000",
+      "update": 2000,
+      "role": "EOS",
+      "n": 238,
+      "correct": 214,
+      "accuracy": 0.8991596638655462,
+      "nll": 0.290899935275232
+    },
+    {
+      "method": "DyT",
+      "physical_case": "F0",
+      "update": 0,
+      "role": "ALL",
+      "n": 34152,
+      "correct": 22196,
+      "accuracy": 0.64991801358632,
+      "nll": 1.1331211983199687
+    },
+    {
+      "method": "DyT",
+      "physical_case": "F0",
+      "update": 0,
+      "role": "HEADER",
+      "n": 2258,
+      "correct": 2021,
+      "accuracy": 0.8950398582816652,
+      "nll": 0.24413686220056513
+    },
+    {
+      "method": "DyT",
+      "physical_case": "F0",
+      "update": 0,
+      "role": "NODE",
+      "n": 2577,
+      "correct": 1745,
+      "accuracy": 0.6771439658517656,
+      "nll": 1.407794258334701
+    },
+    {
+      "method": "DyT",
+      "physical_case": "F0",
+      "update": 0,
+      "role": "U",
+      "n": 9693,
+      "correct": 8884,
+      "accuracy": 0.9165377076240586,
+      "nll": 0.2462625896473785
+    },
+    {
+      "method": "DyT",
+      "physical_case": "F0",
+      "update": 0,
+      "role": "V",
+      "n": 9693,
+      "correct": 4173,
+      "accuracy": 0.43051686784277315,
+      "nll": 1.6936939541091587
+    },
+    {
+      "method": "DyT",
+      "physical_case": "F0",
+      "update": 0,
+      "role": "PERIOD",
+      "n": 9693,
+      "correct": 5197,
+      "accuracy": 0.5361601155473021,
+      "nll": 1.6002825625612442
+    },
+    {
+      "method": "DyT",
+      "physical_case": "F0",
+      "update": 0,
+      "role": "EOS",
+      "n": 238,
+      "correct": 176,
+      "accuracy": 0.7394957983193278,
+      "nll": 0.8557591130584955
+    },
+    {
+      "method": "xIELU",
+      "physical_case": "F0",
+      "update": 0,
+      "role": "ALL",
+      "n": 34152,
+      "correct": 22196,
+      "accuracy": 0.64991801358632,
+      "nll": 1.1331211983199687
+    },
+    {
+      "method": "xIELU",
+      "physical_case": "F0",
+      "update": 0,
+      "role": "HEADER",
+      "n": 2258,
+      "correct": 2021,
+      "accuracy": 0.8950398582816652,
+      "nll": 0.24413686220056513
+    },
+    {
+      "method": "xIELU",
+      "physical_case": "F0",
+      "update": 0,
+      "role": "NODE",
+      "n": 2577,
+      "correct": 1745,
+      "accuracy": 0.6771439658517656,
+      "nll": 1.407794258334701
+    },
+    {
+      "method": "xIELU",
+      "physical_case": "F0",
+      "update": 0,
+      "role": "U",
+      "n": 9693,
+      "correct": 8884,
+      "accuracy": 0.9165377076240586,
+      "nll": 0.2462625896473785
+    },
+    {
+      "method": "xIELU",
+      "physical_case": "F0",
+      "update": 0,
+      "role": "V",
+      "n": 9693,
+      "correct": 4173,
+      "accuracy": 0.43051686784277315,
+      "nll": 1.6936939541091587
+    },
+    {
+      "method": "xIELU",
+      "physical_case": "F0",
+      "update": 0,
+      "role": "PERIOD",
+      "n": 9693,
+      "correct": 5197,
+      "accuracy": 0.5361601155473021,
+      "nll": 1.6002825625612442
+    },
+    {
+      "method": "xIELU",
+      "physical_case": "F0",
+      "update": 0,
+      "role": "EOS",
+      "n": 238,
+      "correct": 176,
+      "accuracy": 0.7394957983193278,
+      "nll": 0.8557591130584955
+    },
+    {
+      "method": "Engram",
+      "physical_case": "Engram-s2000",
+      "update": 2000,
+      "role": "ALL",
+      "n": 34152,
+      "correct": 24984,
+      "accuracy": 0.7315530569219958,
+      "nll": 0.7857962081106133
+    },
+    {
+      "method": "Engram",
+      "physical_case": "Engram-s2000",
+      "update": 2000,
+      "role": "HEADER",
+      "n": 2258,
+      "correct": 2022,
+      "accuracy": 0.895482728077945,
+      "nll": 0.2293731016436539
+    },
+    {
+      "method": "Engram",
+      "physical_case": "Engram-s2000",
+      "update": 2000,
+      "role": "NODE",
+      "n": 2577,
+      "correct": 1916,
+      "accuracy": 0.743500194024059,
+      "nll": 1.0420260440787734
+    },
+    {
+      "method": "Engram",
+      "physical_case": "Engram-s2000",
+      "update": 2000,
+      "role": "U",
+      "n": 9693,
+      "correct": 9122,
+      "accuracy": 0.9410915093366347,
+      "nll": 0.1526178997985916
+    },
+    {
+      "method": "Engram",
+      "physical_case": "Engram-s2000",
+      "update": 2000,
+      "role": "V",
+      "n": 9693,
+      "correct": 5163,
+      "accuracy": 0.5326524295883628,
+      "nll": 1.2876380960913525
+    },
+    {
+      "method": "Engram",
+      "physical_case": "Engram-s2000",
+      "update": 2000,
+      "role": "PERIOD",
+      "n": 9693,
+      "correct": 6547,
+      "accuracy": 0.6754358815640152,
+      "nll": 0.9909570210023794
+    },
+    {
+      "method": "Engram",
+      "physical_case": "Engram-s2000",
+      "update": 2000,
+      "role": "EOS",
+      "n": 238,
+      "correct": 214,
+      "accuracy": 0.8991596638655462,
+      "nll": 0.28377625022691033
+    },
+    {
+      "method": "HyperConnections",
+      "physical_case": "F0",
+      "update": 0,
+      "role": "ALL",
+      "n": 34152,
+      "correct": 22196,
+      "accuracy": 0.64991801358632,
+      "nll": 1.1331211983199687
+    },
+    {
+      "method": "HyperConnections",
+      "physical_case": "F0",
+      "update": 0,
+      "role": "HEADER",
+      "n": 2258,
+      "correct": 2021,
+      "accuracy": 0.8950398582816652,
+      "nll": 0.24413686220056513
+    },
+    {
+      "method": "HyperConnections",
+      "physical_case": "F0",
+      "update": 0,
+      "role": "NODE",
+      "n": 2577,
+      "correct": 1745,
+      "accuracy": 0.6771439658517656,
+      "nll": 1.407794258334701
+    },
+    {
+      "method": "HyperConnections",
+      "physical_case": "F0",
+      "update": 0,
+      "role": "U",
+      "n": 9693,
+      "correct": 8884,
+      "accuracy": 0.9165377076240586,
+      "nll": 0.2462625896473785
+    },
+    {
+      "method": "HyperConnections",
+      "physical_case": "F0",
+      "update": 0,
+      "role": "V",
+      "n": 9693,
+      "correct": 4173,
+      "accuracy": 0.43051686784277315,
+      "nll": 1.6936939541091587
+    },
+    {
+      "method": "HyperConnections",
+      "physical_case": "F0",
+      "update": 0,
+      "role": "PERIOD",
+      "n": 9693,
+      "correct": 5197,
+      "accuracy": 0.5361601155473021,
+      "nll": 1.6002825625612442
+    },
+    {
+      "method": "HyperConnections",
+      "physical_case": "F0",
+      "update": 0,
+      "role": "EOS",
+      "n": 238,
+      "correct": 176,
+      "accuracy": 0.7394957983193278,
+      "nll": 0.8557591130584955
+    },
+    {
+      "method": "MegaEMA",
+      "physical_case": "MegaEMA-s2000",
+      "update": 2000,
+      "role": "ALL",
+      "n": 34152,
+      "correct": 24963,
+      "accuracy": 0.7309381588193956,
+      "nll": 0.7864471602627099
+    },
+    {
+      "method": "MegaEMA",
+      "physical_case": "MegaEMA-s2000",
+      "update": 2000,
+      "role": "HEADER",
+      "n": 2258,
+      "correct": 2024,
+      "accuracy": 0.8963684676705048,
+      "nll": 0.22950003220867954
+    },
+    {
+      "method": "MegaEMA",
+      "physical_case": "MegaEMA-s2000",
+      "update": 2000,
+      "role": "NODE",
+      "n": 2577,
+      "correct": 1915,
+      "accuracy": 0.7431121459060923,
+      "nll": 1.0417789102416046
+    },
+    {
+      "method": "MegaEMA",
+      "physical_case": "MegaEMA-s2000",
+      "update": 2000,
+      "role": "U",
+      "n": 9693,
+      "correct": 9121,
+      "accuracy": 0.9409883421025482,
+      "nll": 0.15253838514822785
+    },
+    {
+      "method": "MegaEMA",
+      "physical_case": "MegaEMA-s2000",
+      "update": 2000,
+      "role": "V",
+      "n": 9693,
+      "correct": 5136,
+      "accuracy": 0.5298669142680285,
+      "nll": 1.289029607124195
+    },
+    {
+      "method": "MegaEMA",
+      "physical_case": "MegaEMA-s2000",
+      "update": 2000,
+      "role": "PERIOD",
+      "n": 9693,
+      "correct": 6553,
+      "accuracy": 0.6760548849685339,
+      "nll": 0.9918485425668614
+    },
+    {
+      "method": "MegaEMA",
+      "physical_case": "MegaEMA-s2000",
+      "update": 2000,
+      "role": "EOS",
+      "n": 238,
+      "correct": 214,
+      "accuracy": 0.8991596638655462,
+      "nll": 0.2889143725843504
+    },
+    {
+      "method": "SquaredReLU",
+      "physical_case": "SquaredReLU-s2000",
+      "update": 2000,
+      "role": "ALL",
+      "n": 34152,
+      "correct": 24938,
+      "accuracy": 0.7302061372686812,
+      "nll": 0.787081820506464
+    },
+    {
+      "method": "SquaredReLU",
+      "physical_case": "SquaredReLU-s2000",
+      "update": 2000,
+      "role": "HEADER",
+      "n": 2258,
+      "correct": 2023,
+      "accuracy": 0.895925597874225,
+      "nll": 0.22962532123664786
+    },
+    {
+      "method": "SquaredReLU",
+      "physical_case": "SquaredReLU-s2000",
+      "update": 2000,
+      "role": "NODE",
+      "n": 2577,
+      "correct": 1920,
+      "accuracy": 0.7450523864959255,
+      "nll": 1.0422169638803322
+    },
+    {
+      "method": "SquaredReLU",
+      "physical_case": "SquaredReLU-s2000",
+      "update": 2000,
+      "role": "U",
+      "n": 9693,
+      "correct": 9122,
+      "accuracy": 0.9410915093366347,
+      "nll": 0.15259252726948266
+    },
+    {
+      "method": "SquaredReLU",
+      "physical_case": "SquaredReLU-s2000",
+      "update": 2000,
+      "role": "V",
+      "n": 9693,
+      "correct": 5128,
+      "accuracy": 0.5290415763953369,
+      "nll": 1.2902760246883278
+    },
+    {
+      "method": "SquaredReLU",
+      "physical_case": "SquaredReLU-s2000",
+      "update": 2000,
+      "role": "PERIOD",
+      "n": 9693,
+      "correct": 6531,
+      "accuracy": 0.673785205818632,
+      "nll": 0.9926632365842868
+    },
+    {
+      "method": "SquaredReLU",
+      "physical_case": "SquaredReLU-s2000",
+      "update": 2000,
+      "role": "EOS",
+      "n": 238,
+      "correct": 214,
+      "accuracy": 0.8991596638655462,
+      "nll": 0.2879059509506009
+    }
+  ]
+}

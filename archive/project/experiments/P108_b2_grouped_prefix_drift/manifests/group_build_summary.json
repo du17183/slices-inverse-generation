@@ -1,0 +1,401 @@
+{
+  "p104_structures": {
+    "train": 1844,
+    "val": 238,
+    "test": 238
+  },
+  "unique_certified_views": 4665,
+  "cross_split_views": 0,
+  "d20000": {
+    "anchors": 59715,
+    "exact_condition_groups": 59715,
+    "identical_prefix_collision_groups": 0,
+    "rejected": 0,
+    "rejection_sample": {}
+  },
+  "p38": {
+    "vectors": 62529,
+    "requests": 300,
+    "mask_rechecked": 54447
+  },
+  "group_census": [
+    {
+      "panel": "P104",
+      "type": "same_complete_event_state",
+      "split": "test",
+      "groups": 252,
+      "prefixes": 504,
+      "unique_structures": 238,
+      "unique_requests": null,
+      "average_group_size": 2.0,
+      "mismatch_token_groups": 1,
+      "mismatch_event_groups": 3,
+      "support_mismatch_groups": 0,
+      "distinct_graph_groups": 0,
+      "position_range": [
+        21,
+        371
+      ],
+      "legal_support_range": [
+        2,
+        21
+      ],
+      "nodes_range": [
+        1,
+        20
+      ],
+      "edges_range": [
+        2,
+        114
+      ]
+    },
+    {
+      "panel": "P104",
+      "type": "same_complete_event_state",
+      "split": "train",
+      "groups": 2800,
+      "prefixes": 5625,
+      "unique_structures": 1844,
+      "unique_requests": null,
+      "average_group_size": 2.0089285714285716,
+      "mismatch_token_groups": 6,
+      "mismatch_event_groups": 44,
+      "support_mismatch_groups": 0,
+      "distinct_graph_groups": 0,
+      "position_range": [
+        18,
+        414
+      ],
+      "legal_support_range": [
+        1,
+        21
+      ],
+      "nodes_range": [
+        1,
+        20
+      ],
+      "edges_range": [
+        2,
+        129
+      ]
+    },
+    {
+      "panel": "P104",
+      "type": "same_complete_event_state",
+      "split": "val",
+      "groups": 245,
+      "prefixes": 490,
+      "unique_structures": 238,
+      "unique_requests": null,
+      "average_group_size": 2.0,
+      "mismatch_token_groups": 0,
+      "mismatch_event_groups": 0,
+      "support_mismatch_groups": 0,
+      "distinct_graph_groups": 0,
+      "position_range": [
+        29,
+        381
+      ],
+      "legal_support_range": [
+        2,
+        21
+      ],
+      "nodes_range": [
+        1,
+        20
+      ],
+      "edges_range": [
+        6,
+        118
+      ]
+    },
+    {
+      "panel": "P104",
+      "type": "same_live_event_state",
+      "split": "test",
+      "groups": 25,
+      "prefixes": 50,
+      "unique_structures": 10,
+      "unique_requests": null,
+      "average_group_size": 2.0,
+      "mismatch_token_groups": 2,
+      "mismatch_event_groups": 3,
+      "support_mismatch_groups": 0,
+      "distinct_graph_groups": 0,
+      "position_range": [
+        40,
+        209
+      ],
+      "legal_support_range": [
+        2,
+        27
+      ],
+      "nodes_range": [
+        2,
+        20
+      ],
+      "edges_range": [
+        8,
+        60
+      ]
+    },
+    {
+      "panel": "P104",
+      "type": "same_live_event_state",
+      "split": "train",
+      "groups": 1865,
+      "prefixes": 3730,
+      "unique_structures": 87,
+      "unique_requests": null,
+      "average_group_size": 2.0,
+      "mismatch_token_groups": 38,
+      "mismatch_event_groups": 41,
+      "support_mismatch_groups": 0,
+      "distinct_graph_groups": 0,
+      "position_range": [
+        20,
+        396
+      ],
+      "legal_support_range": [
+        2,
+        27
+      ],
+      "nodes_range": [
+        2,
+        20
+      ],
+      "edges_range": [
+        2,
+        122
+      ]
+    },
+    {
+      "panel": "P104",
+      "type": "same_live_event_state",
+      "split": "val",
+      "groups": 14,
+      "prefixes": 28,
+      "unique_structures": 7,
+      "unique_requests": null,
+      "average_group_size": 2.0,
+      "mismatch_token_groups": 0,
+      "mismatch_event_groups": 0,
+      "support_mismatch_groups": 0,
+      "distinct_graph_groups": 0,
+      "position_range": [
+        65,
+        254
+      ],
+      "legal_support_range": [
+        4,
+        27
+      ],
+      "nodes_range": [
+        4,
+        18
+      ],
+      "edges_range": [
+        15,
+        75
+      ]
+    },
+    {
+      "panel": "P104",
+      "type": "same_structure_equivalent",
+      "split": "test",
+      "groups": 277,
+      "prefixes": 554,
+      "unique_structures": 238,
+      "unique_requests": null,
+      "average_group_size": 2.0,
+      "mismatch_token_groups": 3,
+      "mismatch_event_groups": 6,
+      "support_mismatch_groups": 0,
+      "distinct_graph_groups": 0,
+      "position_range": [
+        21,
+        371
+      ],
+      "legal_support_range": [
+        2,
+        27
+      ],
+      "nodes_range": [
+        1,
+        20
+      ],
+      "edges_range": [
+        2,
+        114
+      ]
+    },
+    {
+      "panel": "P104",
+      "type": "same_structure_equivalent",
+      "split": "train",
+      "groups": 4665,
+      "prefixes": 9355,
+      "unique_structures": 1844,
+      "unique_requests": null,
+      "average_group_size": 2.005359056806002,
+      "mismatch_token_groups": 44,
+      "mismatch_event_groups": 85,
+      "support_mismatch_groups": 0,
+      "distinct_graph_groups": 0,
+      "position_range": [
+        18,
+        414
+      ],
+      "legal_support_range": [
+        1,
+        27
+      ],
+      "nodes_range": [
+        1,
+        20
+      ],
+      "edges_range": [
+        2,
+        129
+      ]
+    },
+    {
+      "panel": "P104",
+      "type": "same_structure_equivalent",
+      "split": "val",
+      "groups": 259,
+      "prefixes": 518,
+      "unique_structures": 238,
+      "unique_requests": null,
+      "average_group_size": 2.0,
+      "mismatch_token_groups": 0,
+      "mismatch_event_groups": 0,
+      "support_mismatch_groups": 0,
+      "distinct_graph_groups": 0,
+      "position_range": [
+        29,
+        381
+      ],
+      "legal_support_range": [
+        2,
+        27
+      ],
+      "nodes_range": [
+        1,
+        20
+      ],
+      "edges_range": [
+        6,
+        118
+      ]
+    },
+    {
+      "panel": "P38",
+      "type": "same_local_semantics",
+      "split": "archived_rollout",
+      "groups": 129,
+      "prefixes": 372,
+      "unique_structures": null,
+      "unique_requests": 243,
+      "average_group_size": 2.883720930232558,
+      "mismatch_token_groups": 89,
+      "mismatch_event_groups": 114,
+      "support_mismatch_groups": 4,
+      "distinct_graph_groups": 129,
+      "position_range": [
+        16,
+        256
+      ],
+      "legal_support_range": [
+        3,
+        99
+      ],
+      "nodes_range": [
+        1,
+        20
+      ],
+      "edges_range": [
+        0,
+        77
+      ]
+    },
+    {
+      "panel": "P38",
+      "type": "same_property",
+      "split": "archived_rollout",
+      "groups": 63,
+      "prefixes": 1179,
+      "unique_structures": null,
+      "unique_requests": 300,
+      "average_group_size": 18.714285714285715,
+      "mismatch_token_groups": 63,
+      "mismatch_event_groups": 63,
+      "support_mismatch_groups": 63,
+      "distinct_graph_groups": 63,
+      "position_range": [
+        16,
+        256
+      ],
+      "legal_support_range": [
+        2,
+        104
+      ],
+      "nodes_range": [
+        0,
+        20
+      ],
+      "edges_range": [
+        0,
+        79
+      ]
+    },
+    {
+      "panel": "P38",
+      "type": "same_property_different_stage",
+      "split": "archived_rollout",
+      "groups": 63,
+      "prefixes": 1179,
+      "unique_structures": null,
+      "unique_requests": 300,
+      "average_group_size": 18.714285714285715,
+      "mismatch_token_groups": 63,
+      "mismatch_event_groups": 63,
+      "support_mismatch_groups": 63,
+      "distinct_graph_groups": 63,
+      "position_range": [
+        16,
+        256
+      ],
+      "legal_support_range": [
+        2,
+        104
+      ],
+      "nodes_range": [
+        0,
+        20
+      ],
+      "edges_range": [
+        0,
+        79
+      ]
+    },
+    {
+      "panel": "D20000",
+      "type": "same_partial_graph",
+      "split": "train",
+      "groups": 0,
+      "prefixes": 0,
+      "unique_structures": 0
+    },
+    {
+      "panel": "P38",
+      "type": "same_partial_graph",
+      "split": "archived_rollout",
+      "groups": 0,
+      "prefixes": 0,
+      "unique_structures": 0
+    }
+  ],
+  "pair_count": 1557,
+  "evidence": "group keys observed tokens only; stored teacher/rollout tokens retained as distinct outcomes"
+}

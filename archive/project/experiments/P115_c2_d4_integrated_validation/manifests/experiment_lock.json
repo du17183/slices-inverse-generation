@@ -1,0 +1,162 @@
+{
+  "status": "PASS",
+  "models": [
+    {
+      "training_seed": 9301,
+      "method": "MLE",
+      "path": "@PROJECT_ROOT@/experiments/P93_pra_k2_synergy_validation/runs/9301/training/MLE/step_2000.pt",
+      "sha256": "f3714a035ae043cdc678cd1d0579df5e3428f235eb08acc64dcdc170bb14d191",
+      "step": 2000,
+      "tokens": 9203010,
+      "auxiliary_tokens": 0,
+      "exposures": 64000,
+      "gpu_event_s": 109.85175063705445,
+      "step_wall_s": 116.40852920943871
+    },
+    {
+      "training_seed": 9302,
+      "method": "MLE",
+      "path": "@PROJECT_ROOT@/experiments/P93_pra_k2_synergy_validation/runs/9302/training/MLE/step_2000.pt",
+      "sha256": "1b95d126190f9a5f8b417def2bcb6c4367aaffbaaef0caf708b0fee2bd4ab5aa",
+      "step": 2000,
+      "tokens": 9201316,
+      "auxiliary_tokens": 0,
+      "exposures": 64000,
+      "gpu_event_s": 110.88403167724601,
+      "step_wall_s": 118.19682479929179
+    },
+    {
+      "training_seed": 9303,
+      "method": "MLE",
+      "path": "@PROJECT_ROOT@/experiments/P93_pra_k2_synergy_validation/runs/9303/training/MLE/step_2000.pt",
+      "sha256": "3cadb0e96d8c769139e777bc3e955784bce8b60dfb31bcf50eaa6ccbe33d877c",
+      "step": 2000,
+      "tokens": 9202382,
+      "auxiliary_tokens": 0,
+      "exposures": 64000,
+      "gpu_event_s": 109.89825696182257,
+      "step_wall_s": 116.63813432212919
+    }
+  ],
+  "panels": {
+    "pilot": {
+      "targets": 32,
+      "seeds": [
+        9301
+      ],
+      "requests": 256,
+      "selection_blocks": 64,
+      "request_path": "manifests/pilot_requests.json",
+      "request_sha": "071d98c91665149ae59b4fcaf93f6aaa053d672f755c4029a685e362ed1f6feb"
+    },
+    "test": {
+      "targets": 104,
+      "seeds": [
+        9301,
+        9302,
+        9303
+      ],
+      "requests": 2496,
+      "selection_blocks": 624,
+      "request_path": "manifests/test_requests.json",
+      "request_sha": "f9fad4dc34c69cfb59543341d071ece95b712a0f225edbfed8c9be1732ec94ae"
+    }
+  },
+  "config": {
+    "files": {
+      "checkpoint": "../P104_equivalence_aware_transformer_pilot/checkpoints/10401/MLE/step_625.pt",
+      "vocabulary": "../P100_node_identity_reference_query/manifests/vocabulary.json",
+      "c2": "../P30_constrained_curriculum/src/mask30.py",
+      "training": "../P104_equivalence_aware_transformer_pilot/manifests/training_contract.json"
+    },
+    "service": {
+      "scheduler": "B2",
+      "checkpoint_sha256": "6c63a6ca5ca79043bb4ef16e9a5c6be8849dd4d18016fbe3450fb3cb2057bfa6",
+      "vocabulary_sha256": "55027afe9651cf41aa0736e58649a942cd8147cde0ebe054c00b05650a281001",
+      "c2_source_sha256": "a5427f8aa303644e694ae98060387914dbd983a3689d2e793252608cd82b3e2f",
+      "precision": "float32"
+    },
+    "training_contract_sha256": "28b2d2c63da138ab51f3d6f09c506c244dcd017aa0526cc7583e0a0e16f1ed7c",
+    "frozen_policy": {
+      "width": 20,
+      "window": 415,
+      "temperature": 0.9,
+      "top_k": 50,
+      "top_p": 0.9
+    }
+  },
+  "files": {
+    "@PROJECT_ROOT@/experiments/P111_diversity_preserving_generation/manifests/identity.json": "3b1c9e8ddef6cdaa32073ca36f583bcd91967c56c89d8186a4578d0b0c2dcb1c",
+    "@PROJECT_ROOT@/experiments/P111_diversity_preserving_generation/manifests/C0_protocol.md": "2b9146015de3874c4aa4cd851ea500cde2c10a6570abd2d3259e191d39bef9cd",
+    "@PROJECT_ROOT@/experiments/P111_diversity_preserving_generation/manifests/C0_result.json": "df7126b4765e318225da7b2b89b4925b68139b91215c6e7ff86ad8ed9f0d7ab6",
+    "@PROJECT_ROOT@/experiments/P111_diversity_preserving_generation/src/select111.py": "913f17c1f8131f572552719cb5ef7f75e7696f525c99070dee378211c2055227",
+    "@PROJECT_ROOT@/experiments/P111_diversity_preserving_generation/src/metrics111.py": "f8dc759b312b4fc8fab45cffa9ff3781ca3cc353721617d150c4be6001d90e68",
+    "@PROJECT_ROOT@/experiments/P111_diversity_preserving_generation/src/property111.py": "4d254b7fd83f5818f347bc973d19c39e75197e1e03e304d2980d66273eb08e5c",
+    "@PROJECT_ROOT@/experiments/P111_diversity_preserving_generation/src/reconstruct111.py": "f1aec0bfa91f7de1ca7c1e2f5392f8224829c1f5e81e4c76be5a275781e60f30",
+    "@PROJECT_ROOT@/experiments/P111_diversity_preserving_generation/src/b2_prompt.py": "7514eb48ae67d19152e9c771b4496d34a4043f378682a279cb8cc38330160719",
+    "@PROJECT_ROOT@/experiments/P111_diversity_preserving_generation/data/C0_confirmation/generation_receipt.json": "b81de53c934a917b42176ec7f2adb7071e9e794cdfa86aa12b591cc46e82a33d",
+    "@PROJECT_ROOT@/experiments/P111_diversity_preserving_generation/reports/P111_GO_STOP_Decision.md": "4d5ac8aee128361a02f22bb4ec8fa2228ad8c8235383430bb95f2aeece7ccf80",
+    "@PROJECT_ROOT@/experiments/P112_algorithm_combination_reva_audit/manifests/combination_lock.json": "6d12508da0434b36320eb32ebedc611d5b45c9c3a3c2be4656227b65f9523aed",
+    "@PROJECT_ROOT@/experiments/P112_algorithm_combination_reva_audit/reports/P112_D4_Combination_Results.md": "3f744bb28e11d357f174f4a2e1952aee433054a81777c2212af4853dac25be36",
+    "@PROJECT_ROOT@/experiments/P112_algorithm_combination_reva_audit/manifests/historical_sources.sha256": "e46f78fa167f5c983b8109dbed6857780176088919ade35c6bdfb228d40fb642",
+    "@PROJECT_ROOT@/experiments/P112_algorithm_combination_reva_audit/data/test/D4_decision.json": "264bfa9586ae25d9a0ebe060d7248c93d5d693e2beb83fd4fdca32edf2fce2ba",
+    "@PROJECT_ROOT@/experiments/P112_algorithm_combination_reva_audit/data/test/D4_anchor_diagnostic.csv": "4471da13e74d0701e845e786309786eeac1eea129146b2f0aefabd64ad990653",
+    "@PROJECT_ROOT@/experiments/P112_algorithm_combination_reva_audit/src/scheduling112.py": "2fc897fc89f9cf8664a53ceeaa19956dd67ac9e19d21af890a8199f27096d014",
+    "@PROJECT_ROOT@/experiments/P113_pra_k2_d4_triple_combination/manifests/experiment_lock.json": "48dd67f149b6f64e1c128e0327cb211f330c783374649b8656a5c6e25eb34439",
+    "@PROJECT_ROOT@/experiments/P113_pra_k2_d4_triple_combination/manifests/test_targets.json": "5a059109ed6cb3544830df53d6427fec473df4350259b87899effa806c08115f",
+    "@PROJECT_ROOT@/experiments/P113_pra_k2_d4_triple_combination/manifests/pilot_targets.json": "a1c35317534beca88fff6573b3b66b122a06a6de82a4f012b08600a940974853",
+    "@PROJECT_ROOT@/experiments/P113_pra_k2_d4_triple_combination/manifests/delivery_verification.json": "5d66fa564987aef10dfaa9f3b399837068de149e9879025c10df3622b15aed7e",
+    "@PROJECT_ROOT@/experiments/P113_pra_k2_d4_triple_combination/manifests/test_completed_lease.json": "40fc0719d9fa8a7957fbaeb9462033352f6b93db7c8fa9e78e9dd319fde3e785",
+    "@PROJECT_ROOT@/experiments/P113_pra_k2_d4_triple_combination/manifests/pilot_lease.json": "59162565bf7606298a0f880902e249e73f5b85798f69ea76b2cfa948eb5d5af0",
+    "@PROJECT_ROOT@/experiments/P113_pra_k2_d4_triple_combination/src/generate113.py": "b3e85b177eed45b3dc2385fc4fd9b25f21c8996772b545e3e6f1a373eabf97ef",
+    "@PROJECT_ROOT@/experiments/P113_pra_k2_d4_triple_combination/data/pilot/generated.json": "57546c0ad7a7c8a3678dbe0f825705c0f4e8878567bcae37aeb5fb5a0d4f9483",
+    "@PROJECT_ROOT@/experiments/P113_pra_k2_d4_triple_combination/data/pilot/pools.json": "8e7bd24576cc5d7e9d1d5b1c24abdb7ec5358840ed64f14230fef369827694cf",
+    "@PROJECT_ROOT@/experiments/P113_pra_k2_d4_triple_combination/data/pilot/generation_receipt.json": "d7f0e0ed7f5c810fbc2a415cd284a51060755890e37db97ec249cd152587003f",
+    "@PROJECT_ROOT@/experiments/P113_pra_k2_d4_triple_combination/data/pilot/eight_group_selection.json": "b04c650fcf57ef18373f5ae904d1e110d62794aef4b910ffe7c03f37d5832804",
+    "@PROJECT_ROOT@/experiments/P113_pra_k2_d4_triple_combination/data/pilot/evaluation/work/endpoint_records.json": "946b661b9c73000f667dc13850773bde8e9ff5aa6199672ff29724f3363d583b",
+    "@PROJECT_ROOT@/experiments/P113_pra_k2_d4_triple_combination/data/pilot/fingerprints.npz": "89378a61e4753f5e7a317f0f91d33c6a0d3219aff4e7a8882a5ba519ee263859",
+    "@PROJECT_ROOT@/experiments/P113_pra_k2_d4_triple_combination/data/pilot/metric_receipt.json": "2ee79c063b7bb25fccd843827e9c44bb4766de570bbc593102b04de73bdad4f2",
+    "@PROJECT_ROOT@/experiments/P113_pra_k2_d4_triple_combination/data/pilot/evaluation/work/geometry_receipt.json": "f46beef23cb04c938201a996e0d2fe1e96cc098973cfa2dbdc440460a743209d",
+    "@PROJECT_ROOT@/experiments/P113_pra_k2_d4_triple_combination/data/pilot/evaluation/work/p0/receipt.json": "2c6cd61ea7165102cda863c2eaf28e1263d19e1a6e7e03e058c5174047ba56cd",
+    "@PROJECT_ROOT@/experiments/P113_pra_k2_d4_triple_combination/data/pilot/evaluation/work/alignn/receipt.json": "5f9e71a1c0342cedd0a5653513898db81c2a8dadbecf2376ef2aea9b10efb516",
+    "@PROJECT_ROOT@/experiments/P113_pra_k2_d4_triple_combination/data/test/generated.json": "2221b99c49dd82de5f6d182ca1c18e204e625384de2a95676310d6cbf91a1a89",
+    "@PROJECT_ROOT@/experiments/P113_pra_k2_d4_triple_combination/data/test/pools.json": "8ab670835fde8ddc66ffca1a7965d0cc0ae4db0fb05b7f931a411b1b5405def9",
+    "@PROJECT_ROOT@/experiments/P113_pra_k2_d4_triple_combination/data/test/generation_receipt.json": "da8553883d29e6f86640ea54135a2690bf3cb6e265844ea86957f5297d7cc1ac",
+    "@PROJECT_ROOT@/experiments/P113_pra_k2_d4_triple_combination/data/test/eight_group_selection.json": "02a83de25e058e227bc2535000321615c48173c9858a659c84c9ee82b8bee39d",
+    "@PROJECT_ROOT@/experiments/P113_pra_k2_d4_triple_combination/data/test/evaluation/work/endpoint_records.json": "f8a8dcc39d0d3baf3349eb9ce53dca3b9bcd3dfd99b29cb1e7aba2b2e3f17359",
+    "@PROJECT_ROOT@/experiments/P113_pra_k2_d4_triple_combination/data/test/fingerprints.npz": "16fc04c97f8f5ae1fa240f93029e9b1c419ba98e4350d2f9e7acadba758ec9b5",
+    "@PROJECT_ROOT@/experiments/P113_pra_k2_d4_triple_combination/data/test/metric_receipt.json": "96b1ac7d591fb023e15935157a9e5a19aa52f0ba64aef79a4869f47e54d53521",
+    "@PROJECT_ROOT@/experiments/P113_pra_k2_d4_triple_combination/data/test/evaluation/work/geometry_receipt.json": "5e05193d6720fb806fc066d1d355ba4876916dcb3fea79884ee25a4db5e8feed",
+    "@PROJECT_ROOT@/experiments/P113_pra_k2_d4_triple_combination/data/test/evaluation/work/p0/receipt.json": "ab35a05c02d1b95d5ec89f829a7225785ebc36a1683e796f24171e76931abd08",
+    "@PROJECT_ROOT@/experiments/P113_pra_k2_d4_triple_combination/data/test/evaluation/work/alignn/receipt.json": "7583693a51ca8ebc4393e5735d1d371bcb0511a9faba2f40bd78eef23149484c",
+    "@PROJECT_ROOT@/experiments/P114_c2_k2_incremental_benefit/reports/P114_GO_STOP_Decision.md": "dbdb31103989bc92a88fbea907a8687903a2ff1bceb86d89ac0c701f94b790c9",
+    "@PROJECT_ROOT@/experiments/P114_c2_k2_incremental_benefit/manifests/cif_verification.json": "1761d3e4a14f2748e2921511be6591d3ae05f882e4993e74293ebe18db050ae1",
+    "@PROJECT_ROOT@/experiments/P114_c2_k2_incremental_benefit/manifests/source_identities.json": "0241045f4d22eeafe7d2796f36f43c4c0f77b6011dd0d81e749198caa710e528",
+    "@PROJECT_ROOT@/experiments/P114_c2_k2_incremental_benefit/data/checkpoint_verification.csv": "3de566e473ef3972059903bc7ddd4617d577bc10dd182f40de3e8242183aba04",
+    "@PROJECT_ROOT@/experiments/P93_pra_k2_synergy_validation/runs/9301/training/MLE/step_2000.pt": "f3714a035ae043cdc678cd1d0579df5e3428f235eb08acc64dcdc170bb14d191",
+    "@PROJECT_ROOT@/experiments/P93_pra_k2_synergy_validation/runs/9302/training/MLE/step_2000.pt": "1b95d126190f9a5f8b417def2bcb6c4367aaffbaaef0caf708b0fee2bd4ab5aa",
+    "@PROJECT_ROOT@/experiments/P93_pra_k2_synergy_validation/runs/9303/training/MLE/step_2000.pt": "3cadb0e96d8c769139e777bc3e955784bce8b60dfb31bcf50eaa6ccbe33d877c",
+    "@PROJECT_ROOT@/experiments/P112_algorithm_combination_reva_audit/README.md": "f0b206e3eb8ab40ee4d4c11e2e9fcca0e4d1a46e1c1a212092c531c28e6a1b27",
+    "@PROJECT_ROOT@/experiments/P97_multitarget_pra_k2_validation/manifests/checkpoint_admission.csv": "11b0c24e6f2d5b8a6ce9900c03fde0d96af9715e480b3621c7b7cecbf34c4556",
+    "@PROJECT_ROOT@/experiments/P93_pra_k2_synergy_validation/src/combination.py": "dfff4d0f83f2cad7585891079012bb4dbae5128d44e2bd5a3b6ec806cea726b5",
+    "@PROJECT_ROOT@/experiments/P93_pra_k2_synergy_validation/src/train93.py": "796855c0a730041d5be6cda1a6635cec26f4ccf9b590d1e8dfec96b57b1866db",
+    "@PROJECT_ROOT@/experiments/P45_advanced_sequence_architecture/src/mtp45.py": "b673b0e380f032e615f124ff42103af63212f53a05b821eefa39c8cd1cda2b9e",
+    "@PROJECT_ROOT@/experiments/P45_advanced_sequence_architecture/src/data45.py": "4892a87cfd355f534f80e9986ec69841fc98fe61e104b53d6574c39af0de9245",
+    "@PROJECT_ROOT@/experiments/P92_structured_transformer_architecture/src/models92.py": "cde7ac52c58407503fe55e88e699ebed4bd03fb20846b0e1ae7e1e24047dad4f",
+    "@PROJECT_ROOT@/experiments/P112_algorithm_combination_reva_audit/src/comb112.py": "7e0edabfd1cc98cfedcd8c8a218e38034cb7cf8d1716e64585660c0818bc2c52",
+    "@PROJECT_ROOT@/experiments/P107_c2_aware_active_row_scheduling/src/request_state_manager.py": "df9ae5aee2e9d22b6e623402deb9b33b50bd494dfad99268cf35000d2150fa6a",
+    "@PROJECT_ROOT@/experiments/P108_b2_grouped_prefix_drift/inference/scheduler_interface.py": "750ff26fbbb268fc25fd37364e4963c0f11c6450a28ca2712f3c8ca240b061e9",
+    "@PROJECT_ROOT@/experiments/P30_constrained_curriculum/src/mask30.py": "a5427f8aa303644e694ae98060387914dbd983a3689d2e793252608cd82b3e2f",
+    "@PROJECT_ROOT@/experiments/P100_node_identity_reference_query/manifests/vocabulary.json": "55027afe9651cf41aa0736e58649a942cd8147cde0ebe054c00b05650a281001"
+  },
+  "K": 8,
+  "R": 3,
+  "p111_c0_observed_rows": 384,
+  "p111_c0_checkpoint": "6c63a6ca5ca79043bb4ef16e9a5c6be8849dd4d18016fbe3450fb3cb2057bfa6",
+  "p111_c0_eligible_for_reuse": false,
+  "test_conditions_previously_used": 104,
+  "new_gpu_caps": {
+    "pilot_seconds": 240,
+    "total_seconds": 900
+  }
+}

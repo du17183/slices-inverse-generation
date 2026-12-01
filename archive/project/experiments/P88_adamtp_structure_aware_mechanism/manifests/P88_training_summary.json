@@ -1,0 +1,667 @@
+{
+  "MLE": {
+    "arm": "MLE",
+    "main": 9198199,
+    "aux_warm": 0,
+    "aux": [
+      0,
+      0
+    ],
+    "role_count": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "roles_per_span": [
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        null
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        null
+      ]
+    ],
+    "edge_counts": [
+      2619987,
+      0,
+      0,
+      0
+    ],
+    "complete_edge_rate": 0.0,
+    "span_p05_p50_p95": [
+      [
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0
+      ]
+    ],
+    "method": "MLE",
+    "seed": 8801,
+    "step": 2000,
+    "total_updates": 2000,
+    "warm_steps": 0,
+    "totals": {
+      "tokens": 9198199,
+      "auxiliary_tokens": 0,
+      "exposures": 64000,
+      "gpu_event_s": 109.67568682479866,
+      "step_wall_s": 116.16154104890302
+    },
+    "parameters": 51370496,
+    "new_parameters": 0,
+    "peak_allocated_bytes": 5712910848,
+    "peak_reserved_bytes": 10689183744,
+    "attempt_wall_s": 152.61643915856257,
+    "physical_card": 0,
+    "mask_sha256": "4b99de7f5a8b0704c74cfd1a3b676050d561ae8bcc0590e247eae708ba198199",
+    "trace_sha256": "c2c98523d8df05e0352e8e2d45398d190a96bfe1f1fc1f1420e4471926d4dcd8",
+    "gpu_h": 0.05061448938316769,
+    "token_rate": 83867.25687611745,
+    "whole_training_token_rate": 50480.70836860965,
+    "joint_forward_calls": 2000,
+    "joint_update_backward_calls": 2000
+  },
+  "K2": {
+    "arm": "K2",
+    "main": 9198199,
+    "aux_warm": 0,
+    "aux": [
+      9134199,
+      0
+    ],
+    "role_count": [
+      [
+        554547,
+        655691,
+        2619987,
+        2619987,
+        2619987,
+        64000,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "roles_per_span": [
+      [
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        null
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        null
+      ]
+    ],
+    "edge_counts": [
+      0,
+      0,
+      0,
+      2619987
+    ],
+    "complete_edge_rate": 1.0,
+    "span_p05_p50_p95": [
+      [
+        3941.95,
+        0.0
+      ],
+      [
+        4544.5,
+        0.0
+      ],
+      [
+        5291.05,
+        0.0
+      ]
+    ],
+    "method": "K2",
+    "seed": 8801,
+    "step": 2000,
+    "total_updates": 2000,
+    "warm_steps": 0,
+    "totals": {
+      "tokens": 9198199,
+      "auxiliary_tokens": 9134199,
+      "exposures": 64000,
+      "gpu_event_s": 117.8992218513487,
+      "step_wall_s": 124.53367004962638
+    },
+    "parameters": 54522880,
+    "new_parameters": 3152384,
+    "peak_allocated_bytes": 5973676032,
+    "peak_reserved_bytes": 10825498624,
+    "attempt_wall_s": 167.01881277514622,
+    "physical_card": 0,
+    "mask_sha256": "b8b6b0185f76486bebc24f4b723f8ee05293aa31a5f0fc38ebdcc2c5d48efcc5",
+    "trace_sha256": "4b1587f7052fa3964e80f28161124d8a2c27f5f7f84f0a764cab4305ff7c3fd1",
+    "gpu_h": 0.048930536376105414,
+    "token_rate": 78017.46996767628,
+    "whole_training_token_rate": 52218.01081717767,
+    "joint_forward_calls": 2000,
+    "joint_update_backward_calls": 2000
+  },
+  "AdaMTP": {
+    "arm": "AdaMTP",
+    "main": 8968806,
+    "aux_warm": 459016,
+    "aux": [
+      5935016,
+      3378966
+    ],
+    "role_count": [
+      [
+        418502,
+        450403,
+        581679,
+        1970403,
+        2514029,
+        0,
+        0
+      ],
+      [
+        297415,
+        235992,
+        558662,
+        353151,
+        1933746,
+        0,
+        0
+      ]
+    ],
+    "roles_per_span": [
+      [
+        77.40218426625485,
+        70.43511849097203,
+        22.769678946505177,
+        77.13093253363219,
+        98.41103631419298,
+        0.0,
+        null
+      ],
+      [
+        62.18363528021995,
+        36.90500392519915,
+        21.868684239266802,
+        13.824007553370931,
+        75.69600343847482,
+        0.0,
+        null
+      ]
+    ],
+    "edge_counts": [
+      256,
+      384146,
+      1828692,
+      341527
+    ],
+    "complete_edge_rate": 0.13368988981144364,
+    "span_p05_p50_p95": [
+      [
+        2652.35,
+        1467.45
+      ],
+      [
+        3031.5,
+        1729.5
+      ],
+      [
+        3485.55,
+        2001.1
+      ]
+    ],
+    "method": "AdaMTP",
+    "seed": 8801,
+    "step": 1950,
+    "total_updates": 2000,
+    "warm_steps": 50,
+    "totals": {
+      "tokens": 8968806,
+      "auxiliary_tokens": 9772998,
+      "exposures": 62400,
+      "gpu_event_s": 112.76626929950723,
+      "step_wall_s": 119.35834482498467
+    },
+    "parameters": 52083566,
+    "new_parameters": 713070,
+    "peak_allocated_bytes": 5722464768,
+    "peak_reserved_bytes": 10196353024,
+    "attempt_wall_s": 155.81522769108415,
+    "physical_card": 6,
+    "mask_sha256": "61758593353c8d54f04509de67252f38f14ecd332d8bbd3e51dcc8cd9cdfe32e",
+    "trace_sha256": "d62f1488281580be827a3929cf5e92490ff94a76214f89c7daa8684b4e4b2837",
+    "gpu_h": 0.051468717455863955,
+    "token_rate": 80857.80958985632,
+    "whole_training_token_rate": 48404.83934996823,
+    "joint_forward_calls": 1950,
+    "joint_update_backward_calls": 1950
+  },
+  "RandomMatched": {
+    "arm": "RandomMatched",
+    "main": 8968806,
+    "aux_warm": 459016,
+    "aux": [
+      5935016,
+      3378966
+    ],
+    "role_count": [
+      [
+        360801,
+        426025,
+        1702550,
+        1701728,
+        1702517,
+        41395,
+        0
+      ],
+      [
+        185037,
+        244319,
+        975710,
+        975446,
+        974448,
+        24006,
+        0
+      ]
+    ],
+    "roles_per_span": [
+      [
+        66.73035131361144,
+        66.62282745700266,
+        66.64589385274763,
+        66.61371686837305,
+        66.64460207600267,
+        66.33814102564102,
+        null
+      ],
+      [
+        38.687602580051646,
+        38.20720047290049,
+        38.19392387363918,
+        38.183589659679456,
+        38.14452319933172,
+        38.47115384615385,
+        null
+      ]
+    ],
+    "edge_counts": [
+      23102,
+      261978,
+      991682,
+      1277859
+    ],
+    "complete_edge_rate": 0.5002147089529132,
+    "span_p05_p50_p95": [
+      [
+        2652.35,
+        1467.45
+      ],
+      [
+        3031.5,
+        1729.5
+      ],
+      [
+        3485.55,
+        2001.1
+      ]
+    ],
+    "method": "RandomMatched",
+    "seed": 8801,
+    "step": 1950,
+    "total_updates": 2000,
+    "warm_steps": 50,
+    "totals": {
+      "tokens": 8968806,
+      "auxiliary_tokens": 9772998,
+      "exposures": 62400,
+      "gpu_event_s": 111.16515688991579,
+      "step_wall_s": 117.69960585655645
+    },
+    "parameters": 52083566,
+    "new_parameters": 713070,
+    "peak_allocated_bytes": 5722358272,
+    "peak_reserved_bytes": 10196353024,
+    "attempt_wall_s": 157.41745191207156,
+    "physical_card": 6,
+    "mask_sha256": "6131647db367a47c0316272ea8f58e1db1721b79e056934245af29898b247ab5",
+    "trace_sha256": "65e16f28abb04b2661d1dc1784aa2ba36f04c3051b61af29b513af8d66449140",
+    "gpu_h": 0.049189106557104324,
+    "token_rate": 81657.34137815764,
+    "whole_training_token_rate": 50648.10431366088,
+    "joint_forward_calls": 1950,
+    "joint_update_backward_calls": 1950
+  },
+  "TypeMatchedRandom": {
+    "arm": "TypeMatchedRandom",
+    "main": 8968806,
+    "aux_warm": 459016,
+    "aux": [
+      5935016,
+      3378966
+    ],
+    "role_count": [
+      [
+        418502,
+        450403,
+        581679,
+        1970403,
+        2514029,
+        0,
+        0
+      ],
+      [
+        297415,
+        235992,
+        558662,
+        353151,
+        1933746,
+        0,
+        0
+      ]
+    ],
+    "roles_per_span": [
+      [
+        77.40218426625485,
+        70.43511849097203,
+        22.769678946505177,
+        77.13093253363219,
+        98.41103631419298,
+        0.0,
+        null
+      ],
+      [
+        62.18363528021995,
+        36.90500392519915,
+        21.868684239266802,
+        13.824007553370931,
+        75.69600343847482,
+        0.0,
+        null
+      ]
+    ],
+    "edge_counts": [
+      1230,
+      310376,
+      1438417,
+      804598
+    ],
+    "complete_edge_rate": 0.3149578743774517,
+    "span_p05_p50_p95": [
+      [
+        2652.35,
+        1467.45
+      ],
+      [
+        3031.5,
+        1729.5
+      ],
+      [
+        3485.55,
+        2001.1
+      ]
+    ],
+    "method": "TypeMatchedRandom",
+    "seed": 8801,
+    "step": 1950,
+    "total_updates": 2000,
+    "warm_steps": 50,
+    "totals": {
+      "tokens": 8968806,
+      "auxiliary_tokens": 9772998,
+      "exposures": 62400,
+      "gpu_event_s": 111.24097709178918,
+      "step_wall_s": 117.79931762581691
+    },
+    "parameters": 52083566,
+    "new_parameters": 713070,
+    "peak_allocated_bytes": 5722358272,
+    "peak_reserved_bytes": 10196353024,
+    "attempt_wall_s": 158.20105232298374,
+    "physical_card": 0,
+    "mask_sha256": "220e4c91289453161bf421e5702d59eadea591e4c6aa994efb00deaf21b9ca27",
+    "trace_sha256": "902c38d2f0288ae91c8b1e6bb423500e47a400343072930ded0b3a6fd8684f4f",
+    "gpu_h": 0.04944750090440114,
+    "token_rate": 81602.7797469828,
+    "whole_training_token_rate": 50383.43605709415,
+    "joint_forward_calls": 1950,
+    "joint_update_backward_calls": 1950
+  },
+  "FixedCoverage": {
+    "arm": "FixedCoverage",
+    "main": 8968806,
+    "aux_warm": 459016,
+    "aux": [
+      5935016,
+      3378966
+    ],
+    "role_count": [
+      [
+        0,
+        639458,
+        1744395,
+        1743727,
+        1745036,
+        62400,
+        0
+      ],
+      [
+        0,
+        639031,
+        892507,
+        891879,
+        893149,
+        62400,
+        0
+      ]
+    ],
+    "roles_per_span": [
+      [
+        0.0,
+        100.0,
+        68.28390591011348,
+        68.25775721721539,
+        68.30899769476568,
+        100.0,
+        null
+      ],
+      [
+        0.0,
+        99.93322469966753,
+        34.93696325208319,
+        34.912380349178996,
+        34.962094181485234,
+        100.0,
+        null
+      ]
+    ],
+    "edge_counts": [
+      24360,
+      264226,
+      988875,
+      1277160
+    ],
+    "complete_edge_rate": 0.4999410871514796,
+    "span_p05_p50_p95": [
+      [
+        2652.35,
+        1467.45
+      ],
+      [
+        3031.5,
+        1729.5
+      ],
+      [
+        3485.55,
+        2001.1
+      ]
+    ],
+    "method": "FixedCoverage",
+    "seed": 8801,
+    "step": 1950,
+    "total_updates": 2000,
+    "warm_steps": 50,
+    "totals": {
+      "tokens": 8968806,
+      "auxiliary_tokens": 9772998,
+      "exposures": 62400,
+      "gpu_event_s": 111.62381116199509,
+      "step_wall_s": 118.18149830540642
+    },
+    "parameters": 52083566,
+    "new_parameters": 713070,
+    "peak_allocated_bytes": 5722358272,
+    "peak_reserved_bytes": 10196353024,
+    "attempt_wall_s": 156.5565857491456,
+    "physical_card": 0,
+    "mask_sha256": "1fe62e9b784764b4f51f7293b02981e89f49ba0ebb4ce83e38db92e244cd2f7d",
+    "trace_sha256": "4c7086a628b6c25e3ca72318dc2ea706e1cc052eaf45c4eacd3a9e5f432c71d5",
+    "gpu_h": 0.04742900398042467,
+    "token_rate": 81396.63081331264,
+    "whole_training_token_rate": 52527.66853438977,
+    "joint_forward_calls": 1950,
+    "joint_update_backward_calls": 1950
+  },
+  "StructureAware": {
+    "arm": "StructureAware",
+    "main": 8968806,
+    "aux_warm": 459016,
+    "aux": [
+      5935016,
+      3378966
+    ],
+    "role_count": [
+      [
+        0,
+        639458,
+        1744395,
+        1743727,
+        1745036,
+        62400,
+        0
+      ],
+      [
+        0,
+        639031,
+        892507,
+        891879,
+        893149,
+        62400,
+        0
+      ]
+    ],
+    "roles_per_span": [
+      [
+        0.0,
+        100.0,
+        68.28390591011348,
+        68.25775721721539,
+        68.30899769476568,
+        100.0,
+        null
+      ],
+      [
+        0.0,
+        99.93322469966753,
+        34.93696325208319,
+        34.912380349178996,
+        34.962094181485234,
+        100.0,
+        null
+      ]
+    ],
+    "edge_counts": [
+      33633,
+      0,
+      0,
+      2520988
+    ],
+    "complete_edge_rate": 0.9868344462838128,
+    "span_p05_p50_p95": [
+      [
+        2652.35,
+        1467.45
+      ],
+      [
+        3031.5,
+        1729.5
+      ],
+      [
+        3485.55,
+        2001.1
+      ]
+    ],
+    "method": "StructureAware",
+    "seed": 8801,
+    "step": 1950,
+    "total_updates": 2000,
+    "warm_steps": 50,
+    "totals": {
+      "tokens": 8968806,
+      "auxiliary_tokens": 9772998,
+      "exposures": 62400,
+      "gpu_event_s": 110.79275849246967,
+      "step_wall_s": 117.36530995601788
+    },
+    "parameters": 52083566,
+    "new_parameters": 713070,
+    "peak_allocated_bytes": 5722358272,
+    "peak_reserved_bytes": 10196353024,
+    "attempt_wall_s": 155.38225341495126,
+    "physical_card": 6,
+    "mask_sha256": "aed6995d20a2afaa628a60853db4b188db201c3b4573559359d4e0670affc4ad",
+    "trace_sha256": "cf39d455b4db2e49a03b9d73bdc6a274cc524a22c137c14124a463bf7c21d7ac",
+    "gpu_h": 0.04698301374912262,
+    "token_rate": 82006.93334423724,
+    "whole_training_token_rate": 53026.291870144756,
+    "joint_forward_calls": 1950,
+    "joint_update_backward_calls": 1950
+  }
+}

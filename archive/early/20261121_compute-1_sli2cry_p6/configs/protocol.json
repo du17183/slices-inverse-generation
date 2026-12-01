@@ -1,0 +1,24 @@
+{
+  "source": "official SLICES v4.0.2, AMFR P0 frozen 500 input cohort",
+  "cpu_only": true,
+  "seed": 2601121,
+  "baseline_workers": 6,
+  "prototype_n": 48,
+  "selection": "12 per atom bin 1-5/6-10/11-15/16-20, historical solver-entered only, evenly spaced across previous iteration count sorted by iteration and SHA; all 500 rows retained for profiling",
+  "bounds_and_stopping": "official L-BFGS-B parameters including all budgets. Scaled coordinates map physical bounds and projected-gradient stopping units back to x",
+  "jac_gate": {
+    "objective_atol": 1e-8, "objective_rtol": 1e-10,
+    "relative_l2_max": 0.0002, "cosine_min": 0.999999, "central_step": 0.000003,
+    "checkpoints": ["initial", "interior near initial", "interior random", "near baseline endpoint"],
+    "boundary_policy": "test smooth points with two FD scales and disclose ties/cutoff crossings; report nonfinite values and gradient uncertainty; no production use when geometry or numerical gate fails"
+  },
+  "quality_gate": {
+    "bootstrap": 20000,
+    "endpoint_match_noninferiority_absolute": -0.05,
+    "reference_match_noninferiority_absolute": -0.05,
+    "convergence_noninferiority_absolute": -0.05,
+    "final_objective_comparison": "prototype objective reevaluated by original; guard 1% relative worsening with absolute floor 1e-6; report every outlier",
+    "geometry": "all failures retained; also minimum periodic distance, lattice volume, reference matcher, native matcher"
+  },
+  "decision": "Look for positive paired wall benefit with 95% CI, credible endpoint/reference/convergence retention, and no systematic complexity subgroup loss. Prototype engineering throughput alone does not establish scientific benefit or thesis novelty"
+}

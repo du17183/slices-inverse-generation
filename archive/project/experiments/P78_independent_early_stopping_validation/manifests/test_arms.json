@@ -1,0 +1,74 @@
+{
+  "Frozen": {
+    "case": "A0s0000",
+    "selected_method_arm": "A1",
+    "step": 0,
+    "temperature": 0.9,
+    "scope": "main",
+    "weight_sha256": "ec952a4de9e207b4686e3ae16f195243f64dc3b0f88ebe1108aa63aaa8f5230e"
+  },
+  "Frozen-T": {
+    "case": "ATs0000",
+    "selected_method_arm": "A1",
+    "step": 0,
+    "temperature": 1.08,
+    "scope": "main",
+    "weight_sha256": "ec952a4de9e207b4686e3ae16f195243f64dc3b0f88ebe1108aa63aaa8f5230e"
+  },
+  "MLE": {
+    "case": "A1s1000",
+    "selected_method_arm": "A1",
+    "step": 1000,
+    "temperature": 0.9,
+    "scope": "main",
+    "weight_sha256": "afe7143c607b7c2cc35eefddb7d39c9c3670edacd5b46026b459dbd322b686da"
+  },
+  "K2": {
+    "case": "A2s1000",
+    "selected_method_arm": "A2",
+    "step": 1000,
+    "temperature": 0.9,
+    "scope": "main",
+    "weight_sha256": "a6e3fe7f3cfafdc9268ce2abc7e74cf37466bb759043442a87eb250e0cb57cfc"
+  },
+  "BSP": {
+    "case": "A3s0500",
+    "selected_method_arm": "A3",
+    "step": 500,
+    "temperature": 0.9,
+    "scope": "main",
+    "weight_sha256": "a69d60dbff6355c426935aeb0e2cf54174c88991626adfe244ab83ba04ebc84d"
+  },
+  "BSP-Shuffled": {
+    "case": "A4s0250",
+    "selected_method_arm": "A4",
+    "step": 250,
+    "temperature": 0.9,
+    "scope": "main",
+    "weight_sha256": "9294878d739f16e0865a9434c9800b4cd1afb46ebb080a952c0816840a1efb21"
+  },
+  "Matched-Shuffled": {
+    "case": "A4s0500",
+    "selected_method_arm": "A4",
+    "step": 500,
+    "temperature": 0.9,
+    "scope": "exploratory",
+    "weight_sha256": "97b99d622fe4edebd2cc0b3b126d849506226a94e0c835e04ab17a1d67eb1648"
+  },
+  "Historic-BSP500": {
+    "case": "A3s0500",
+    "selected_method_arm": "A3",
+    "step": 500,
+    "temperature": 0.9,
+    "scope": "exploratory",
+    "weight_sha256": "a69d60dbff6355c426935aeb0e2cf54174c88991626adfe244ab83ba04ebc84d"
+  },
+  "Historic-K2-1000": {
+    "case": "A2s1000",
+    "selected_method_arm": "A2",
+    "step": 1000,
+    "temperature": 0.9,
+    "scope": "exploratory",
+    "weight_sha256": "a6e3fe7f3cfafdc9268ce2abc7e74cf37466bb759043442a87eb250e0cb57cfc"
+  }
+}

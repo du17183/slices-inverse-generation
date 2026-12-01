@@ -1,0 +1,21 @@
+{
+  "model_block_size": 415,
+  "lengths": [32, 64, 128, 256, 512],
+  "node_counts": [0, 8, 16, 32],
+  "history_arms": ["C2"],
+  "history_train_seeds": [42, 43, 44],
+  "fp32_recurrence_abs": 0.00001,
+  "fp32_adapter_abs": 0.00001,
+  "fp32_backbone_abs": 0.00025,
+  "fp32_probability_abs": 0.000025,
+  "bf16_projection_fp32_state_abs": 0.000015,
+  "bf16_change_vs_fp32_atol": 0.012,
+  "bf16_change_vs_fp32_rtol": 0.035,
+  "steady_repeats": 30,
+  "warmup_repeats": 5,
+  "min_free_mib": 8192,
+  "max_shared_utilization_pct": 85,
+  "gpu_process_hard_seconds": 3300,
+  "gpu_total_hours": 1.0,
+  "overhead": {"p50_decode_ratio": 1.35, "p95_decode_ratio": 1.65, "extra_allocated_bytes": 536870912, "rollback_p95_ms": 10.0}
+}

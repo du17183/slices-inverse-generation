@@ -1,0 +1,29 @@
+{
+  "host": "compute-1",
+  "gpu_hours": 0,
+  "cuda_initialized": false,
+  "historical_slices": 48,
+  "cpu_process_workers": 6,
+  "threads_per_worker": 1,
+  "affinity_configuration": "numerical libraries 1 thread; core pinning not requested",
+  "immutable_io_pool_max_threads": 10,
+  "completed_replay_receipts": 96,
+  "completed_replay_calls_cpu_s": 278.915619679,
+  "persistent_pass_wall_s": 78.67613964667544,
+  "reused_cold_receipts": 12,
+  "timing_scope": "replay CPU sum excludes parent I/O, compilation and startup. Persistent wall includes its setup but excludes the earlier cold start attempt.",
+  "resource_preflight": "logs/preflight.log",
+  "preserved_initial_interruption": [
+    "logs/replay_preflight_interrupted.log",
+    "replay_preflight_interrupted/"
+  ],
+  "preserved_cold_launch": [
+    "logs/replay_cold_launch_attempt.log",
+    "replay/"
+  ],
+  "p0_evaluation": "disabled during all verified old SLICES replays",
+  "training_runs": 0,
+  "transformer_generation_runs": 0,
+  "alignn_predictions": 0,
+  "dft_calls": 0
+}

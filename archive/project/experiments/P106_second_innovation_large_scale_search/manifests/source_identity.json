@@ -1,0 +1,64 @@
+{
+  "official_source_git_head": "94ef8e079b69c37138159805e3c701b8df87a5d7",
+  "project_root_git": "not a standalone checkout",
+  "model_run_identity": "P104 generation and training manifests; no checkpoint loaded",
+  "frozen_sources": [
+    {
+      "path": "configs/v4_source.sha256",
+      "sha256": "ca9786dece595b1eddf6d10d2ad2a471ba7ecba94808ace5e5c99a66ddb2932e",
+      "bytes": 7289
+    },
+    {
+      "path": "reports/source_versions.csv",
+      "sha256": "dddb9a5c5b5525736a16569df36307070c9ea6a4fab48d31cf1eba78406da041",
+      "bytes": 697
+    },
+    {
+      "path": "reports/code_audit.md",
+      "sha256": "10451916c78ad7ae58807457350077a593a8b425bc7f7f22a18b6e2774ae2f8b",
+      "bytes": 9137
+    },
+    {
+      "path": "experiments/P104_equivalence_aware_transformer_pilot/manifests/P104_formal_sources.sha256",
+      "sha256": "07a32cb963f56c9e7d720e99fe9deaf842deaa10c802f4f90abf586528791abf",
+      "bytes": 440
+    },
+    {
+      "path": "experiments/P104_equivalence_aware_transformer_pilot/manifests/P104_offline_sources.sha256",
+      "sha256": "3c35c2fbfbd271e53e36422642b604b7c21334c87ebf4c40a4e065d0c4fcf801",
+      "bytes": 175
+    },
+    {
+      "path": "experiments/P104_equivalence_aware_transformer_pilot/manifests/P104_generation_manifest.csv",
+      "sha256": "c51bcbc6a313aca8ff3174d5cb364e325cb6d78d24e6fca71588852ca763dfa0",
+      "bytes": 274565
+    },
+    {
+      "path": "experiments/P104_equivalence_aware_transformer_pilot/manifests/training_contract.json",
+      "sha256": "28b2d2c63da138ab51f3d6f09c506c244dcd017aa0526cc7583e0a0e16f1ed7c",
+      "bytes": 1945
+    },
+    {
+      "path": "experiments/P103_equivalence_rollout_transformer/src/equivalence_validator.py",
+      "sha256": "c215f79bd0c78cae67178df5429d0dd94fa9b3c9e848a777e700a48034b7ba19",
+      "bytes": 3451
+    },
+    {
+      "path": "experiments/P97_multitarget_pra_k2_validation/src/match97.py",
+      "sha256": "5b17c21e8a2458d4fc957d6d28ef80266ead8af41b489ef36d3da2e259b9ea3e",
+      "bytes": 11987
+    },
+    {
+      "path": "experiments/P65_evaluation_reliability_audit/src/resample65.py",
+      "sha256": "5071f6acb53f2c30b7113bfe08565d40dd95403c1a35a4cb9086f5c4b0ff38dd",
+      "bytes": 7733
+    },
+    {
+      "path": "experiments/P30_constrained_curriculum/src/sample30.py",
+      "sha256": "1fa3c591cf5a25f61750b8a29cd1355edb8c49e0949ed11589db7d94c790b824",
+      "bytes": 5052
+    }
+  ],
+  "python": "3.10.12 (main, Jul 15 2026, 23:40:17) [GCC 11.4.0]",
+  "hostname": "compute-2"
+}

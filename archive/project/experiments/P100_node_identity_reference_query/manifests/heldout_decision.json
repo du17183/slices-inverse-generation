@@ -1,0 +1,20 @@
+{
+  "verdict": "GO",
+  "mechanism_assessment": {
+    "NIAM": {
+      "status": "GO",
+      "all_negative_nll_vs_control": true,
+      "all_negative_nll_vs_b0": true
+    },
+    "RCRQ": {
+      "status": "NO_GO",
+      "all_negative_nll_vs_control": false,
+      "all_negative_nll_vs_b0": true
+    },
+    "ICRA": {
+      "status": "NOT_ADMITTED"
+    }
+  },
+  "sealed_lock_sha256": "eaaa490202a25055dd7d514437a37c60e2bbc5fbfe82b1928b42e36e42e95500",
+  "evaluation_wall_s": 11.140702591277659
+}

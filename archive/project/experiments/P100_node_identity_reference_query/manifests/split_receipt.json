@@ -1,0 +1,37 @@
+{
+  "status": "PASS",
+  "source_counts": {
+    "train_source": 20000,
+    "dev_source": 238,
+    "test_source": 238
+  },
+  "counts": {
+    "train": 384,
+    "dev": 206,
+    "test": 200
+  },
+  "tapes": [
+    {
+      "seed": 9301,
+      "draws": 64000,
+      "unique_rows": 20000
+    },
+    {
+      "seed": 9302,
+      "draws": 64000,
+      "unique_rows": 20000
+    },
+    {
+      "seed": 9303,
+      "draws": 64000,
+      "unique_rows": 20000
+    }
+  ],
+  "P14_P17_train_groups": 1903,
+  "cross_sets_group_material_cif_collision": 0,
+  "cross_equivalent_view_action": "exclude any identical reduced elemental composition across scopes (sufficient guard; excludes some distinct structures)",
+  "historical_test_usage": "P82 and P97 condition response used A_test as evaluation. Excluded from P93 train/dev selection, not newly unseen to project.",
+  "selection_path": "P93 generation dev and P79 validation, no A_test",
+  "tokenizer_sha256": "55027afe9651cf41aa0736e58649a942cd8147cde0ebe054c00b05650a281001",
+  "cpu_wall_s": 6.495935404207557
+}

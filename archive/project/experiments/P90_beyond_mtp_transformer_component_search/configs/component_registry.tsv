@@ -1,0 +1,20 @@
+method	family	paper	optimum	implementation	limitation
+QKNorm	Attention	QKNorm	quality	逐头 L2 Q/K 与正可学温度；以冻结点积路径为初始化，归一化分支从零混合	完整原生转换在混合系数为1时；首门必须检验温度能学习
+TalkingHeads	Attention	TalkingHeads	quality	双流两末层，softmax前后各有8×8独立头混合，单位初始化	固定8头；显式矩阵实现影响内核
+Sigmoid	Attention	Sigmoid	quality	双流两末层，因果长度log偏置的sigmoid分支，从原softmax输出平滑注入	迁移混合版本，未用论文FlashSigmoid
+SwiGLU	FFN/MoE	GLU	quality	双流两末层；独立值门初始化恒1，GELU→SiLU可学插值	宽度继承原FFN，非原论文等参数缩窄
+GEGLU	FFN/MoE	GLU	quality	双流两末层；GELU独立值门初始化恒1	宽度未按2/3缩减，单独记参数
+SwitchMoE	FFN/MoE	Switch	quality	两个末块各4专家；top1、无跨token容量丢弃、直通概率权重、原FFN逐专家复制	路由无论文的固定容量；DenseExperts对照总参相同
+FineSharedMoE	FFN/MoE	DeepSeekMoE	quality	一个共享FFN切片加两个分组top1；每组两路；保持激活宽度和原起点	分组而非全局top2；两个末块
+DenseExperts	FFN/MoE	Switch	control	与Switch总参一致，四FFN连续softmax加权全部激活	计算上限对照，不能等激活算量
+NormFormer	Normalization/Residual	NormFormer	quality	逐头scaling、注意力后LN及FFN中间激活LN，单位或零混合迁移	归一化作用点参照原文，迁移使用新增混合标量
+SandwichLN	Normalization/Residual	CogView	quality	注意力与FFN末端同时加LN，原Pre-LN保持，identity blend	无NormFormer的头缩放与中间隐藏LN
+LayerScale	Normalization/Residual	LayerScale	quality	逐通道注意力与FFN残差缩放，单位初始化	迁移沿用原深度，非视觉深网的小尺度初始化
+CoPE	Position	CoPE	quality	末块因果门分数sigmoid反向累积，分数位置和可训练表线性插值	64位置，保留冻结绝对表
+FIRE	Position	FIRE	quality	双流两末层，log1p距离/可限幅log1p前缀位置，小MLP per-head bias	零输出层初始化，固定16最小分母
+ALiBi	Position	ALiBi	quality	每头线性距离斜率，含可学零入射强度	保留绝对位置，与原文直接不用绝对表有别
+RoPE	Position	RoPE	quality	按相邻纬成对旋转Q/K，学一个由0开始的角频率系数	保留绝对表，角频率转移为自定义迁移
+CausalMoD	Dynamic Depth	MoD	efficiency	每个流第6/8块按当前前缀门决定参加，未选择跳过QKV/FFN并不做有效键	阈值非序列topk；缓存与部分attention仍密集；非函数保持
+RecurrentDepth	Dynamic Depth	Universal	quality	末块权重共享重复一次，独立递归槽缓存，第二次残差从零进入	较浅的固定递归对照；原UT与ACT广义版本不在此复刻
+FactorEmb	Embedding/Output	ALBERT	quality	原183×512 token表截断SVD至rank64，替代为代码表加线性矩阵	非函数保持；只改输入，不迁移ALBERT预训练
+TieHead	Embedding/Output	T5	quality	无偏置输出从冻结 untied 路径逐步混合输入词表权重	局部部分绑定，保留原矩阵参数

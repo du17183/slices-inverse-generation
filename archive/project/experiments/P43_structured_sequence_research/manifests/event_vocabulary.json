@@ -1,0 +1,56 @@
+{
+  "types": [
+    "HEADER",
+    "NODE",
+    "EDGE",
+    "EOS"
+  ],
+  "fields": [
+    "event_id",
+    "type",
+    "start",
+    "end",
+    "original_token_ids",
+    "payload",
+    "prefix_state",
+    "complete",
+    "state_after",
+    "next_event_id"
+  ],
+  "token_vocab": 183,
+  "positions": "half_open_include_BOS_index_0",
+  "phases": [
+    "header",
+    "atoms",
+    "edge",
+    "second",
+    "image",
+    "ended"
+  ],
+  "prefix_state": [
+    "phase",
+    "node_count",
+    "raw_accepted_edges",
+    "coverage_bits",
+    "header_state",
+    "duplicate_edges"
+  ],
+  "token_vocab_sha": "f7af0c7561c7b4699b78b0cbe99db65f4371b7631c6db243e3654831027401fd",
+  "payload": {
+    "HEADER": [
+      "header_token"
+    ],
+    "NODE": [
+      "implicit_node_id",
+      "element"
+    ],
+    "EDGE": [
+      "u",
+      "v",
+      "periodic_label",
+      "image",
+      "duplicate"
+    ],
+    "EOS": []
+  }
+}

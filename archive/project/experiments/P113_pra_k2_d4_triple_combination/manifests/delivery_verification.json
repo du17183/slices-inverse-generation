@@ -1,0 +1,103 @@
+{
+  "status": "PASS",
+  "stages": {
+    "pilot": {
+      "requests": 1024,
+      "same_stream_groups": 256,
+      "verified_unique_cifs": 807,
+      "selected_cells": 256,
+      "diagnostics": [
+        {
+          "model": "MLE",
+          "teacher_groups": 32,
+          "NPZ_sha256": "395347dbbf449112d339421de620ccf69c6e3b5fe8ccc22f092792cc9b2089ce"
+        },
+        {
+          "model": "K2",
+          "teacher_groups": 32,
+          "NPZ_sha256": "ce8076ca651057815f046e9af2c86c96552aab6efb5ef285afb6e3f9745ad49c"
+        },
+        {
+          "model": "PRA",
+          "teacher_groups": 32,
+          "NPZ_sha256": "0ea961be6519d0449a552a8ed3dc7dc2e87cdec47e7f9aa8e49fef20df37a41c"
+        },
+        {
+          "model": "PRA-K2",
+          "teacher_groups": 32,
+          "NPZ_sha256": "602439fe1d9c77fe62ed867a6444752647b92052fc3c690b6ae401f7ad890529"
+        }
+      ],
+      "billed_gpu_h": 0.05421735274191532
+    },
+    "test": {
+      "requests": 9984,
+      "same_stream_groups": 2496,
+      "verified_unique_cifs": 6608,
+      "selected_cells": 2496,
+      "diagnostics": [
+        {
+          "model": "MLE",
+          "teacher_groups": 104,
+          "NPZ_sha256": "1bcda24fba53be5709271d51664378fc4ec4c4c2b437fd39d438da0faaede13d"
+        },
+        {
+          "model": "K2",
+          "teacher_groups": 104,
+          "NPZ_sha256": "1e8f7a955c00b29e56e2654e5a80fafe4ee1e227efeb5b1d878532cfc0b795be"
+        },
+        {
+          "model": "PRA",
+          "teacher_groups": 104,
+          "NPZ_sha256": "de7e1dcc0989044aa8f39d2ad4912bcdaea0bffe8b51fbb2d87de4a25766ffc5"
+        },
+        {
+          "model": "PRA-K2",
+          "teacher_groups": 104,
+          "NPZ_sha256": "3a9fde56d7ee49457cbb3b74bbdea45ecd78b431e279c3ae188a9d8858472e4c"
+        },
+        {
+          "model": "MLE",
+          "teacher_groups": 104,
+          "NPZ_sha256": "b6ffdb2668fe843d6fcdf78ae2bfdcaa18e6c21fc042998277f3d04192027d92"
+        },
+        {
+          "model": "K2",
+          "teacher_groups": 104,
+          "NPZ_sha256": "572b71af508606ab83b23640d0d21e3ca55120ded71ba139aa7c877d8843c3b4"
+        },
+        {
+          "model": "PRA",
+          "teacher_groups": 104,
+          "NPZ_sha256": "fdeb91046c7aa0f071f65191d4e32e526ec02377c6394a0eac86eddcde6224da"
+        },
+        {
+          "model": "PRA-K2",
+          "teacher_groups": 104,
+          "NPZ_sha256": "cc02cf7380bdb63f20cf60cd73ad01627fc87ded2838166e3f46f25504286011"
+        },
+        {
+          "model": "MLE",
+          "teacher_groups": 104,
+          "NPZ_sha256": "40b046750c3381618bba37e43b80f8b795f770dd0c76c147c28de416d7ebb0cd"
+        },
+        {
+          "model": "K2",
+          "teacher_groups": 104,
+          "NPZ_sha256": "d15736339429a0c89ec5a1505ec5684acc9cfb32485a0fceac52c29a63491c08"
+        },
+        {
+          "model": "PRA",
+          "teacher_groups": 104,
+          "NPZ_sha256": "2ab89302bcf3f1a1d4d6cdefeac502be9760a0696098bc04ed89dcf6652d566c"
+        },
+        {
+          "model": "PRA-K2",
+          "teacher_groups": 104,
+          "NPZ_sha256": "23564cb1c02e258f5ca18ba102186934e7756b5b642abb7a8bb10b7a4a0ef2f7"
+        }
+      ],
+      "billed_gpu_h": 0.3559863428771496
+    }
+  }
+}

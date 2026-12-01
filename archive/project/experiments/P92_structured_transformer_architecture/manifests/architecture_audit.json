@@ -1,0 +1,20 @@
+{
+  "module": "@PROJECT_ROOT@/repositories/SLICES-v4.0.2/MatterGPT/1_train_generate/model.py",
+  "module_sha256": "706e9651c0bf704d001d508593deec5cb0b85416605f2553738e3bf7745464cc",
+  "kv": "@PROJECT_ROOT@/experiments/P17_cross_attention/src/kv.py",
+  "kv_sha256": "b6df669c284c3423acbd2cb0d71943fb6d3c43c995005be8a1b58ea310be1903",
+  "vocab": 183,
+  "n_head": 8,
+  "n_embd": 512,
+  "layers_per_stream": 8,
+  "nsym": 7,
+  "width": 415,
+  "actual_checkpoint": "@PROJECT_ROOT@/experiments/P17_cross_attention/runs/eform/42/M1/model.pt",
+  "actual_checkpoint_sha256": "ec952a4de9e207b4686e3ae16f195243f64dc3b0f88ebe1108aa63aaa8f5230e",
+  "maximum_authenticated_training_group": "cif_2114",
+  "group_len": 416,
+  "token_embedding_tied": false,
+  "native_params": 51370496,
+  "streams": 2,
+  "uses_flash_module": false
+}

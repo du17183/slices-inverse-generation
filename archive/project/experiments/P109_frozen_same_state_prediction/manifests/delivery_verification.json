@@ -1,0 +1,30 @@
+{
+  "status": "PASS",
+  "science_decision": "CONDITIONAL_GO",
+  "science_gpu_h": 0,
+  "data": {
+    "pilot": {
+      "structures": 256,
+      "rows": 1024,
+      "batches": 128,
+      "wall_s": 49.040422641672194
+    },
+    "test": {
+      "structures": 237,
+      "rows": 948,
+      "batches": 120,
+      "wall_s": 42.95592602016404
+    }
+  },
+  "scientific_within_same_state_generation": 0,
+  "scientific_training_steps": 0,
+  "b2_gpu_h": 0.1487337853150287,
+  "b2_released": true,
+  "b2_raw_trace": "PASS",
+  "b2_replay": "PASS",
+  "b2_raw_logits_rows": {
+    "B0": 54118,
+    "B2": 54118
+  },
+  "source_protocol_sha256": "d7f9c5c192c52a6c46adf56a5e07f54a093fcc1ea63aacc5e58e3038430a84c8"
+}

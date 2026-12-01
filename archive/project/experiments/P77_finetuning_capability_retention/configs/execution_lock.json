@@ -1,0 +1,25 @@
+{
+  "requests_per_case": 300,
+  "roster_sha256": "5017931d0a9554b239ab36a2d64746d0862b103a77545d43e027f3c014d5d4f8",
+  "predecessor_roster_sha256": "68c97791f5adaa2a7a41029b45d52b033ea2b6d58232f83a4a0339049a03b609",
+  "params": {
+    "training_seed": 45042,
+    "top_k": 50,
+    "top_p": 0.9,
+    "temperature": 0.9,
+    "temperature_A0_T": 1.08,
+    "horizon": 415,
+    "window_half_width": 0.35,
+    "primary_target": -1.0
+  },
+  "seed": 45042,
+  "cards": {
+    "5": "GPU-REDACTED",
+    "6": "GPU-REDACTED"
+  },
+  "total_gpu_s": 7200,
+  "benchmark_wall_max_s": 180,
+  "extra_gate_pp": 3.0,
+  "bootstrap_reps": 2000,
+  "bootstrap_seed": 76031139
+}

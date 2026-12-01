@@ -1,0 +1,23 @@
+{
+  "status": "PASS",
+  "device": "cpu",
+  "initial_pointer_params": 98817,
+  "auxiliary_params": 3152384,
+  "native_K2_bitwise_when_PRA_OFF": true,
+  "PRA_logits_bitwise_at_init": true,
+  "native_loss_bitwise_when_PRA_OFF": true,
+  "t1_future_perturbation": 0.0,
+  "t2_future_perturbation": 0.0,
+  "t2_pointer_candidates": 0,
+  "positions": 415,
+  "kv_max_abs": 7.62939453125e-06,
+  "C0_support": true,
+  "C2_masks_identical": 11,
+  "EOS_and_padding": true,
+  "BF16_backward": true,
+  "gradient_norms": [
+    0.44461309909820557,
+    0.07816271483898163,
+    2.0222156047821045
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "rows": {
+    "roster": 2379,
+    "views": 10738,
+    "rollouts": 13500,
+    "admitted_alternates": 7788
+  },
+  "archive_source_hash_receipts": 23,
+  "p102_D20000_exact_crosscheck": {
+    "train": {
+      "groups": 1903,
+      "same_id_with_D20000": 1847,
+      "same_cif_sha_with_D20000": 1847,
+      "same_original_slices_sha_with_D20000": 1847
+    },
+    "val": {
+      "groups": 238,
+      "same_id_with_D20000": 0,
+      "same_cif_sha_with_D20000": 0,
+      "same_original_slices_sha_with_D20000": 0
+    },
+    "test": {
+      "groups": 238,
+      "same_id_with_D20000": 0,
+      "same_cif_sha_with_D20000": 0,
+      "same_original_slices_sha_with_D20000": 0
+    }
+  },
+  "view_certificate_scope": [
+    [
+      "train",
+      "False",
+      "CERTIFIED",
+      509
+    ],
+    [
+      "train",
+      "False",
+      "UNKNOWN",
+      283
+    ],
+    [
+      "train",
+      "True",
+      "CERTIFIED",
+      8751
+    ],
+    [
+      "val",
+      "False",
+      "CERTIFIED",
+      73
+    ],
+    [
+      "val",
+      "True",
+      "CERTIFIED",
+      1122
+    ]
+  ],
+  "P93_archived_canonical_NLL_mean_across_training_seeds": {
+    "MLE": 0.7849518808779042,
+    "K2": 0.8169798825322729,
+    "PRA": 0.7843324767442091,
+    "PRA-K2": 0.8136542874197216
+  },
+  "generation_or_neural_forward_in_P103": false
+}

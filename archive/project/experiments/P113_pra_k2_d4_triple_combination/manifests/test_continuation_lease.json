@@ -1,0 +1,26 @@
+{
+  "status": "PASS",
+  "returncode": 0,
+  "reason": null,
+  "seconds": 977.9501818357967,
+  "gpu_h": 0.2716528282877213,
+  "card": {
+    "index": 1,
+    "uuid": "GPU-REDACTED",
+    "name": "NVIDIA H20",
+    "used_mib": 4,
+    "free_mib": 97619,
+    "utilization": 0
+  },
+  "pre": [],
+  "after": [],
+  "device_released": true,
+  "begin": "2026-11-30T14:11:29.438933+00:00",
+  "end": "2026-11-30T14:27:47.389109+00:00",
+  "command": [
+    "src/generate113.py",
+    "test",
+    "resume"
+  ],
+  "cap_seconds": 3101.216877607163
+}

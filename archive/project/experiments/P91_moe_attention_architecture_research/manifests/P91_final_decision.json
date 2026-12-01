@@ -1,0 +1,85 @@
+{
+  "status": "PILOT STOP",
+  "approved_stage": 1,
+  "trained_components": 7,
+  "trained_total": 9,
+  "evaluation_logical": 3300,
+  "evaluation_physical": 3300,
+  "literature_body_count": 16,
+  "challengers": [],
+  "go": {
+    "DenseExperts": {
+      "decision": "CONTROL"
+    },
+    "DenseWide": {
+      "decision": "CONTROL"
+    },
+    "SwitchMass": {
+      "decision": "PREDICTION IMPROVEMENT ONLY",
+      "main_gain": 0.6666666666666714,
+      "K2": -9.333333333333329,
+      "quality_guard": false,
+      "strong_quality": false,
+      "efficiency": false,
+      "latency_saving": 0.1444053786770434,
+      "training_cuda_saving": -0.13580534287887325,
+      "capacity_saving": 0.0,
+      "optimum": "quality"
+    },
+    "SharedResidual": {
+      "decision": "PREDICTION IMPROVEMENT ONLY",
+      "main_gain": -1.3333333333333286,
+      "K2": -11.333333333333329,
+      "quality_guard": false,
+      "strong_quality": false,
+      "efficiency": false,
+      "latency_saving": 0.12568832783868822,
+      "training_cuda_saving": -0.13707992131882651,
+      "capacity_saving": 0.0,
+      "optimum": "quality"
+    },
+    "CausalSoft": {
+      "decision": "PREDICTION IMPROVEMENT ONLY",
+      "main_gain": -3.6666666666666643,
+      "K2": -13.666666666666664,
+      "quality_guard": false,
+      "strong_quality": false,
+      "efficiency": false,
+      "latency_saving": 0.25150084376957593,
+      "training_cuda_saving": -0.3108601926846488,
+      "capacity_saving": -0.0012042705829327094,
+      "optimum": "quality"
+    },
+    "QKNormLate": {
+      "decision": "PREDICTION IMPROVEMENT ONLY",
+      "main_gain": -2.0,
+      "K2": -12.0,
+      "quality_guard": false,
+      "strong_quality": false,
+      "efficiency": false,
+      "latency_saving": 0.26672481611054477,
+      "training_cuda_saving": -0.09372096225061366,
+      "capacity_saving": 0.0,
+      "optimum": "quality"
+    },
+    "TalkPostLate": {
+      "decision": "PREDICTION IMPROVEMENT ONLY",
+      "main_gain": 2.3333333333333357,
+      "K2": -7.666666666666664,
+      "quality_guard": true,
+      "strong_quality": false,
+      "efficiency": false,
+      "latency_saving": 0.31289211647968795,
+      "training_cuda_saving": -0.2274831687722405,
+      "capacity_saving": 0.0,
+      "optimum": "quality"
+    }
+  },
+  "unfinished": {},
+  "GPU_hours": 1.2119370988342497,
+  "stage2_launched": false,
+  "composition_launched": false,
+  "qc": {
+    "exit": 0
+  }
+}

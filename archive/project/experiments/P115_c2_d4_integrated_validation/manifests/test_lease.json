@@ -1,0 +1,50 @@
+{
+  "status": "PASS",
+  "stage": "test",
+  "host": "compute-1",
+  "card": {
+    "index": 1,
+    "uuid": "GPU-REDACTED",
+    "name": "NVIDIA H20",
+    "used_mib": 4,
+    "free_mib": 97619,
+    "utilization": 0
+  },
+  "seconds": 284.4345435248688,
+  "gpu_h": 0.07900959542357466,
+  "cap_s": 856.5499409576878,
+  "reason": null,
+  "returncode": 0,
+  "device_released": true,
+  "pre": [],
+  "all_preflight_apps": [
+    {
+      "uuid": "GPU-REDACTED",
+      "pid": 2609642,
+      "mib": 77780
+    },
+    {
+      "uuid": "GPU-REDACTED",
+      "pid": 1383989,
+      "mib": 5074
+    },
+    {
+      "uuid": "GPU-REDACTED",
+      "pid": 2609643,
+      "mib": 77322
+    },
+    {
+      "uuid": "GPU-REDACTED",
+      "pid": 2609644,
+      "mib": 77262
+    },
+    {
+      "uuid": "GPU-REDACTED",
+      "pid": 2609645,
+      "mib": 77238
+    }
+  ],
+  "after": [],
+  "begin": "2026-12-01T03:30:29.960089+00:00",
+  "end": "2026-12-01T03:35:14.394624+00:00"
+}

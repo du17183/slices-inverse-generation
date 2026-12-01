@@ -1,0 +1,48 @@
+{
+  "total_gpu_hours": 2.536798021064864,
+  "track_gpu_hours": 0.5629460568560495,
+  "hard_gpu_hours": 8,
+  "campaign_reservations": 49,
+  "track_reservations": 14,
+  "gpu_contexts_released": true,
+  "cards": [
+    "GPU-REDACTED",
+    "GPU-REDACTED"
+  ],
+  "failures": [
+    {
+      "track": "P92",
+      "seed": 9201,
+      "action": "generate",
+      "panel_or_arm": "dev",
+      "card": 0,
+      "uuid": "GPU-REDACTED",
+      "device": "GPU-REDACTED, NVIDIA H20, 96958, Default",
+      "processes_before": "GPU-REDACTED, 2045021, 322\nGPU-5105bf39-ad89-9b5a-8db7-9de2d4383f19, 2514654, 322",
+      "wall_start": 1795862311.8760126,
+      "reserved_s": 1700,
+      "status": 1,
+      "wall_end": 1795862475.6739745,
+      "wall_s": 163.79796195030212,
+      "pid": 3027392,
+      "processes_after": "GPU-REDACTED, 2045021, 322\nGPU-5105bf39-ad89-9b5a-8db7-9de2d4383f19, 2514654, 322"
+    },
+    {
+      "track": "P92",
+      "seed": 9201,
+      "action": "generate",
+      "panel_or_arm": "dev",
+      "card": 6,
+      "uuid": "GPU-REDACTED",
+      "device": "GPU-REDACTED, NVIDIA H20, 97619, Default",
+      "processes_before": "",
+      "wall_start": 1795862311.8920257,
+      "reserved_s": 1700,
+      "status": 1,
+      "wall_end": 1795862445.6430457,
+      "wall_s": 133.7510199546814,
+      "pid": 3027393,
+      "processes_after": ""
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "status": "PASS",
+  "device": "cuda",
+  "original_weights_exact": true,
+  "disabled_logits_exact": true,
+  "full_parameters": 51558272,
+  "new_parameters": 187776,
+  "step0_max_prob_diff": 0.0,
+  "initial_kv_max_abs": 4.76837158203125e-06,
+  "nonzero_kv_max_abs": 3.814697265625e-06,
+  "compact_415_kv_max_abs": 2.7939677238464355e-07,
+  "causal_max_abs": 0.0,
+  "trimmed_prefix_difference": 1.9073486328125e-06,
+  "mixed_precision_backward": true,
+  "gradients": {
+    "down.weight": 0.0034111635759472847,
+    "position.weight": 0.00025635745259933174,
+    "norm.weight": 3.559599645086564e-05,
+    "norm.bias": 3.0066468752920628e-05,
+    "qkv.weight": 0.000640281883534044,
+    "combine.weight": 0.0005152292433194816,
+    "ff.0.weight": 4.792657637153752e-05,
+    "ff.0.bias": 2.8886224754387513e-05,
+    "ff.1.weight": 0.0007903288351371884,
+    "ff.3.weight": 0.001029113307595253,
+    "up.weight": 0.39262738823890686
+  },
+  "eos_padding_inputs": true,
+  "strict_roundtrip_sha256": "9168398c616be061c2f454d99988803ea690161566d35212ecd0a51b54b78a13",
+  "parser_positions": 619,
+  "c2_positions": 613
+}

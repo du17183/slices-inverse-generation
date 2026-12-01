@@ -1,0 +1,94 @@
+{
+  "host": "compute-2",
+  "visible_cuda": "",
+  "gpu_h": 0,
+  "actual_frozen_checkpoint_forward": 0,
+  "reconstruction": 0,
+  "proxy_forward": 0,
+  "training_updates": 0,
+  "time_scope": "GNU time for execution commands; excludes document editing and web literature reading",
+  "total_measured_wall_s": 189.51999999999998,
+  "total_measured_cpu_s": 151.73000000000002,
+  "runs": [
+    {
+      "kind": "scheduler regression",
+      "log": "logs/scheduler_cpu.log",
+      "elapsed_s": 29.86,
+      "user_s": 13.5,
+      "system_s": 0.81,
+      "max_rss_kib": 912000,
+      "exit": 0,
+      "gpu_h": 0
+    },
+    {
+      "kind": "initial grouping",
+      "log": "logs/prefix_groups_cpu_attempt_001.log",
+      "elapsed_s": 73.77,
+      "user_s": 59.1,
+      "system_s": 2.45,
+      "max_rss_kib": 1218420,
+      "exit": 0,
+      "gpu_h": 0
+    },
+    {
+      "kind": "final grouping",
+      "log": "logs/prefix_groups_cpu.log",
+      "elapsed_s": 62.36,
+      "user_s": 58.35,
+      "system_s": 1.55,
+      "max_rss_kib": 1218232,
+      "exit": 0,
+      "gpu_h": 0
+    },
+    {
+      "kind": "initial archive audit",
+      "log": "logs/archive_audit_cpu_attempt_001.log",
+      "elapsed_s": 0.23,
+      "user_s": 0.1,
+      "system_s": 0.0,
+      "max_rss_kib": 29868,
+      "exit": 1,
+      "gpu_h": 0
+    },
+    {
+      "kind": "sealed archive audit",
+      "log": "logs/archive_audit_cpu.log",
+      "elapsed_s": 5.82,
+      "user_s": 1.67,
+      "system_s": 0.88,
+      "max_rss_kib": 448584,
+      "exit": 0,
+      "gpu_h": 0
+    },
+    {
+      "kind": "actual FP32 load, no forward",
+      "log": "logs/locked_entrypoint_cpu.log",
+      "elapsed_s": 7.71,
+      "user_s": 4.12,
+      "system_s": 1.21,
+      "max_rss_kib": 1383812,
+      "exit": 0,
+      "gpu_h": 0
+    },
+    {
+      "kind": "mathematics",
+      "log": "logs/diagnostic_tests.log",
+      "elapsed_s": 3.6,
+      "user_s": 1.9,
+      "system_s": 0.25,
+      "max_rss_kib": 251224,
+      "exit": 0,
+      "gpu_h": 0
+    },
+    {
+      "kind": "historical descriptive breakdown",
+      "log": "logs/archived_strata_cpu.log",
+      "elapsed_s": 6.17,
+      "user_s": 5.71,
+      "system_s": 0.13,
+      "max_rss_kib": 50088,
+      "exit": 0,
+      "gpu_h": 0
+    }
+  ]
+}

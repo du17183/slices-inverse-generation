@@ -1,0 +1,546 @@
+{
+  "SwitchMass": {
+    "same_hidden_input": {
+      "0:7": {
+        "n": 192,
+        "pairs": [
+          {
+            "experts": [
+              0,
+              1
+            ],
+            "parameter_cosine": 1.000069499015808,
+            "same_input_output_cosine": 1.0,
+            "same_input_relative_l2": 0.0
+          },
+          {
+            "experts": [
+              0,
+              2
+            ],
+            "parameter_cosine": 1.000069499015808,
+            "same_input_output_cosine": 1.0,
+            "same_input_relative_l2": 0.0
+          },
+          {
+            "experts": [
+              0,
+              3
+            ],
+            "parameter_cosine": 1.000069499015808,
+            "same_input_output_cosine": 1.0,
+            "same_input_relative_l2": 0.0
+          },
+          {
+            "experts": [
+              1,
+              2
+            ],
+            "parameter_cosine": 1.000069499015808,
+            "same_input_output_cosine": 1.0,
+            "same_input_relative_l2": 0.0
+          },
+          {
+            "experts": [
+              1,
+              3
+            ],
+            "parameter_cosine": 1.000069499015808,
+            "same_input_output_cosine": 1.0,
+            "same_input_relative_l2": 0.0
+          },
+          {
+            "experts": [
+              2,
+              3
+            ],
+            "parameter_cosine": 1.000069499015808,
+            "same_input_output_cosine": 1.0,
+            "same_input_relative_l2": 0.0
+          }
+        ]
+      },
+      "1:7": {
+        "n": 192,
+        "pairs": [
+          {
+            "experts": [
+              0,
+              1
+            ],
+            "parameter_cosine": 1.0000667572021484,
+            "same_input_output_cosine": 1.0,
+            "same_input_relative_l2": 0.0
+          },
+          {
+            "experts": [
+              0,
+              2
+            ],
+            "parameter_cosine": 1.0000667572021484,
+            "same_input_output_cosine": 1.0,
+            "same_input_relative_l2": 0.0
+          },
+          {
+            "experts": [
+              0,
+              3
+            ],
+            "parameter_cosine": 1.0000667572021484,
+            "same_input_output_cosine": 1.0,
+            "same_input_relative_l2": 0.0
+          },
+          {
+            "experts": [
+              1,
+              2
+            ],
+            "parameter_cosine": 1.0000667572021484,
+            "same_input_output_cosine": 1.0,
+            "same_input_relative_l2": 0.0
+          },
+          {
+            "experts": [
+              1,
+              3
+            ],
+            "parameter_cosine": 1.0000667572021484,
+            "same_input_output_cosine": 1.0,
+            "same_input_relative_l2": 0.0
+          },
+          {
+            "experts": [
+              2,
+              3
+            ],
+            "parameter_cosine": 1.0000667572021484,
+            "same_input_output_cosine": 1.0,
+            "same_input_relative_l2": 0.0
+          }
+        ]
+      }
+    },
+    "role_conditioned_on_token_and_32position_bin": {
+      "0:7": {
+        "n": 490,
+        "matched_groups": 11,
+        "matched_positions": 118,
+        "plugin_mi_nats_per_all_token": 0.03957870948367424,
+        "permuted_mean_nats": 0.02835534956846381,
+        "descriptive_upper_tail": 0.0398406374501992
+      },
+      "1:7": {
+        "n": 490,
+        "matched_groups": 11,
+        "matched_positions": 118,
+        "plugin_mi_nats_per_all_token": 0.01707561823239503,
+        "permuted_mean_nats": 0.023951395982242545,
+        "descriptive_upper_tail": 0.896414342629482
+      }
+    },
+    "limit": "Token-level resampling is descriptive. Positions within a sequence are dependent. Similarity measures direct module responses to the same input."
+  },
+  "SharedResidual": {
+    "same_hidden_input": {
+      "0:7": {
+        "n": 192,
+        "pairs": [
+          {
+            "experts": [
+              0,
+              1
+            ],
+            "parameter_cosine": 1.0000240802764893,
+            "same_input_output_cosine": 1.0,
+            "same_input_relative_l2": 0.0
+          },
+          {
+            "experts": [
+              0,
+              2
+            ],
+            "parameter_cosine": 1.0000240802764893,
+            "same_input_output_cosine": 1.0,
+            "same_input_relative_l2": 0.0
+          },
+          {
+            "experts": [
+              0,
+              3
+            ],
+            "parameter_cosine": 1.0000240802764893,
+            "same_input_output_cosine": 1.0,
+            "same_input_relative_l2": 0.0
+          },
+          {
+            "experts": [
+              1,
+              2
+            ],
+            "parameter_cosine": 1.0000240802764893,
+            "same_input_output_cosine": 1.0,
+            "same_input_relative_l2": 0.0
+          },
+          {
+            "experts": [
+              1,
+              3
+            ],
+            "parameter_cosine": 1.0000240802764893,
+            "same_input_output_cosine": 1.0,
+            "same_input_relative_l2": 0.0
+          },
+          {
+            "experts": [
+              2,
+              3
+            ],
+            "parameter_cosine": 1.0000240802764893,
+            "same_input_output_cosine": 1.0,
+            "same_input_relative_l2": 0.0
+          }
+        ],
+        "shared_output_rms": 0.21752871572971344,
+        "experts_output_rms": [
+          0.23021478950977325,
+          0.23021478950977325,
+          0.23021478950977325,
+          0.23021478950977325
+        ]
+      },
+      "1:7": {
+        "n": 192,
+        "pairs": [
+          {
+            "experts": [
+              0,
+              1
+            ],
+            "parameter_cosine": 1.0000264644622803,
+            "same_input_output_cosine": 1.0,
+            "same_input_relative_l2": 0.0
+          },
+          {
+            "experts": [
+              0,
+              2
+            ],
+            "parameter_cosine": 1.0000264644622803,
+            "same_input_output_cosine": 1.0,
+            "same_input_relative_l2": 0.0
+          },
+          {
+            "experts": [
+              0,
+              3
+            ],
+            "parameter_cosine": 1.0000264644622803,
+            "same_input_output_cosine": 1.0,
+            "same_input_relative_l2": 0.0
+          },
+          {
+            "experts": [
+              1,
+              2
+            ],
+            "parameter_cosine": 1.0000264644622803,
+            "same_input_output_cosine": 1.0,
+            "same_input_relative_l2": 0.0
+          },
+          {
+            "experts": [
+              1,
+              3
+            ],
+            "parameter_cosine": 1.0000264644622803,
+            "same_input_output_cosine": 1.0,
+            "same_input_relative_l2": 0.0
+          },
+          {
+            "experts": [
+              2,
+              3
+            ],
+            "parameter_cosine": 1.0000264644622803,
+            "same_input_output_cosine": 1.0,
+            "same_input_relative_l2": 0.0
+          }
+        ],
+        "shared_output_rms": 0.2580900192260742,
+        "experts_output_rms": [
+          0.25861480832099915,
+          0.25861480832099915,
+          0.25861480832099915,
+          0.25861480832099915
+        ]
+      }
+    },
+    "role_conditioned_on_token_and_32position_bin": {
+      "0:7": {
+        "n": 490,
+        "matched_groups": 11,
+        "matched_positions": 118,
+        "plugin_mi_nats_per_all_token": 0.03957870948367424,
+        "permuted_mean_nats": 0.02835534956846381,
+        "descriptive_upper_tail": 0.0398406374501992
+      },
+      "1:7": {
+        "n": 490,
+        "matched_groups": 11,
+        "matched_positions": 118,
+        "plugin_mi_nats_per_all_token": 0.04403277332646345,
+        "permuted_mean_nats": 0.020543113030894903,
+        "descriptive_upper_tail": 0.00398406374501992
+      }
+    },
+    "limit": "Token-level resampling is descriptive. Positions within a sequence are dependent. Similarity measures direct module responses to the same input."
+  },
+  "DenseExperts": {
+    "same_hidden_input": {
+      "0:7": {
+        "n": 192,
+        "pairs": [
+          {
+            "experts": [
+              0,
+              1
+            ],
+            "parameter_cosine": 1.000069499015808,
+            "same_input_output_cosine": 1.0,
+            "same_input_relative_l2": 0.0
+          },
+          {
+            "experts": [
+              0,
+              2
+            ],
+            "parameter_cosine": 1.000069499015808,
+            "same_input_output_cosine": 1.0,
+            "same_input_relative_l2": 0.0
+          },
+          {
+            "experts": [
+              0,
+              3
+            ],
+            "parameter_cosine": 1.000069499015808,
+            "same_input_output_cosine": 1.0,
+            "same_input_relative_l2": 0.0
+          },
+          {
+            "experts": [
+              1,
+              2
+            ],
+            "parameter_cosine": 1.000069499015808,
+            "same_input_output_cosine": 1.0,
+            "same_input_relative_l2": 0.0
+          },
+          {
+            "experts": [
+              1,
+              3
+            ],
+            "parameter_cosine": 1.000069499015808,
+            "same_input_output_cosine": 1.0,
+            "same_input_relative_l2": 0.0
+          },
+          {
+            "experts": [
+              2,
+              3
+            ],
+            "parameter_cosine": 1.000069499015808,
+            "same_input_output_cosine": 1.0,
+            "same_input_relative_l2": 0.0
+          }
+        ]
+      },
+      "1:7": {
+        "n": 192,
+        "pairs": [
+          {
+            "experts": [
+              0,
+              1
+            ],
+            "parameter_cosine": 1.0000667572021484,
+            "same_input_output_cosine": 1.0,
+            "same_input_relative_l2": 0.0
+          },
+          {
+            "experts": [
+              0,
+              2
+            ],
+            "parameter_cosine": 1.0000667572021484,
+            "same_input_output_cosine": 1.0,
+            "same_input_relative_l2": 0.0
+          },
+          {
+            "experts": [
+              0,
+              3
+            ],
+            "parameter_cosine": 1.0000667572021484,
+            "same_input_output_cosine": 1.0,
+            "same_input_relative_l2": 0.0
+          },
+          {
+            "experts": [
+              1,
+              2
+            ],
+            "parameter_cosine": 1.0000667572021484,
+            "same_input_output_cosine": 1.0,
+            "same_input_relative_l2": 0.0
+          },
+          {
+            "experts": [
+              1,
+              3
+            ],
+            "parameter_cosine": 1.0000667572021484,
+            "same_input_output_cosine": 1.0,
+            "same_input_relative_l2": 0.0
+          },
+          {
+            "experts": [
+              2,
+              3
+            ],
+            "parameter_cosine": 1.0000667572021484,
+            "same_input_output_cosine": 1.0,
+            "same_input_relative_l2": 0.0
+          }
+        ]
+      }
+    },
+    "role_conditioned_on_token_and_32position_bin": {},
+    "limit": "Token-level resampling is descriptive. Positions within a sequence are dependent. Similarity measures direct module responses to the same input."
+  },
+  "CausalSoft": {
+    "same_hidden_input": {
+      "0:7": {
+        "n": 192,
+        "pairs": [
+          {
+            "experts": [
+              0,
+              1
+            ],
+            "parameter_cosine": 0.012087838724255562,
+            "same_input_output_cosine": 0.24276404082775116,
+            "same_input_relative_l2": 1.2177879810333252
+          },
+          {
+            "experts": [
+              0,
+              2
+            ],
+            "parameter_cosine": 0.010266614146530628,
+            "same_input_output_cosine": 0.25054267048835754,
+            "same_input_relative_l2": 1.207694411277771
+          },
+          {
+            "experts": [
+              0,
+              3
+            ],
+            "parameter_cosine": 0.012554512359201908,
+            "same_input_output_cosine": 0.24123966693878174,
+            "same_input_relative_l2": 1.2212297916412354
+          },
+          {
+            "experts": [
+              1,
+              2
+            ],
+            "parameter_cosine": 0.011822371743619442,
+            "same_input_output_cosine": 0.2309967279434204,
+            "same_input_relative_l2": 1.227118968963623
+          },
+          {
+            "experts": [
+              1,
+              3
+            ],
+            "parameter_cosine": 0.009930117055773735,
+            "same_input_output_cosine": 0.242852583527565,
+            "same_input_relative_l2": 1.2133947610855103
+          },
+          {
+            "experts": [
+              2,
+              3
+            ],
+            "parameter_cosine": 0.013287861831486225,
+            "same_input_output_cosine": 0.2505568861961365,
+            "same_input_relative_l2": 1.2009773254394531
+          }
+        ]
+      },
+      "1:7": {
+        "n": 192,
+        "pairs": [
+          {
+            "experts": [
+              0,
+              1
+            ],
+            "parameter_cosine": 0.011865947395563126,
+            "same_input_output_cosine": 0.24484996497631073,
+            "same_input_relative_l2": 1.2066497802734375
+          },
+          {
+            "experts": [
+              0,
+              2
+            ],
+            "parameter_cosine": 0.011088556610047817,
+            "same_input_output_cosine": 0.24920617043972015,
+            "same_input_relative_l2": 1.2034554481506348
+          },
+          {
+            "experts": [
+              0,
+              3
+            ],
+            "parameter_cosine": 0.011222129687666893,
+            "same_input_output_cosine": 0.23563675582408905,
+            "same_input_relative_l2": 1.2092262506484985
+          },
+          {
+            "experts": [
+              1,
+              2
+            ],
+            "parameter_cosine": 0.01021946594119072,
+            "same_input_output_cosine": 0.24008788168430328,
+            "same_input_relative_l2": 1.214653730392456
+          },
+          {
+            "experts": [
+              1,
+              3
+            ],
+            "parameter_cosine": 0.01228895504027605,
+            "same_input_output_cosine": 0.23386169970035553,
+            "same_input_relative_l2": 1.218143105506897
+          },
+          {
+            "experts": [
+              2,
+              3
+            ],
+            "parameter_cosine": 0.014067525044083595,
+            "same_input_output_cosine": 0.25176239013671875,
+            "same_input_relative_l2": 1.1991788148880005
+          }
+        ]
+      }
+    },
+    "role_conditioned_on_token_and_32position_bin": {},
+    "limit": "Token-level resampling is descriptive. Positions within a sequence are dependent. Similarity measures direct module responses to the same input."
+  }
+}

@@ -1,0 +1,2789 @@
+{
+  "arms": [
+    "C0",
+    "C1",
+    "N1",
+    "N2",
+    "C2",
+    "C3"
+  ],
+  "source": "94ef8e079b69c37138159805e3c701b8df87a5d7",
+  "horizon": 415,
+  "t": 0.9,
+  "k": 50,
+  "p": 0.9,
+  "bootstrap": 20000,
+  "statistics_rng": 261122989,
+  "thresholds": {
+    "task_reversal_pp": -5,
+    "composition_ratio": 0.9,
+    "crystal_system_js_max": 0.1,
+    "normalized_unique_throughput_ratio": 1.1,
+    "replay_match_min": 0.9,
+    "geometry_disagreements_max": 0
+  },
+  "assets": [
+    [
+      "checkpoints/hts_model_state_only.pt",
+      "fd7fbc2db86d0b0b5a85bd62729b8b39c4a1ed5848fc3fba26317e4ee3e67c12"
+    ],
+    [
+      "configs/development.json",
+      "3a8b71715353ec5612e9c3dc8cab4f67c97a5e673ff52caa990cffd9b9cb8761"
+    ],
+    [
+      "data/metadata/structure_groups.csv",
+      "2e397554dc6313910412762d3571d2e57f30a81712331f9a2e6a2c4bb25254d6"
+    ],
+    [
+      "data/raw/cifs_filtered.json",
+      "33d467d00c0478a9f8dacccb2551d7c322dec6186ebe5ea61ac0fcf6bafcdda5"
+    ],
+    [
+      "data/splits/split_manifest_v2.json",
+      "2e330bf90597b4a4057d9b4bd24164ee10655574d674deb9b99089264716fe5a"
+    ],
+    [
+      "data/splits/test.csv",
+      "8f983b8e358fb86d116a26be897e5a8c1299ae92927dc44af75d54f1aa75c502"
+    ],
+    [
+      "data/splits/train.csv",
+      "e6f32d6e900c2895e92f205cc818d2e56622ee48e41a210e805d981955006a77"
+    ],
+    [
+      "data/splits/val.csv",
+      "e232bec03542f5714547d9aac4c1efd2d0954ff269cdd30f9f61a5db06cef880"
+    ],
+    [
+      "experiments/baseline_bandgap_seed42/baseline.pt",
+      "ad409397ef4f64398c3563f45a7c92fb57647d6140e114232e1e59336f1754b3"
+    ],
+    [
+      "experiments/baseline_bandgap_seed42/config.yaml",
+      "75cb967a9fa01b6154149aa99ad89e10fbf74ad57950f503b53f7d7381c0383c"
+    ],
+    [
+      "experiments/baseline_bandgap_seed42/provenance.json",
+      "c12b8367ce74e55b323042523acaf3d72dde15e269b9049ebfe7b5f50d7aaa57"
+    ],
+    [
+      "experiments/baseline_bandgap_seed42/samples.jsonl",
+      "cdc68632ab2339f6fe216215086a5161247eae4cd54fe602067973f2affa0907"
+    ],
+    [
+      "experiments/baseline_bandgap_seed42/vocab.json",
+      "f7af0c7561c7b4699b78b0cbe99db65f4371b7631c6db243e3654831027401fd"
+    ],
+    [
+      "experiments/baseline_bandgap_seed43/baseline.pt",
+      "7abb4be41104364ba40ada156f6c6ca4b167d407b34ebfe8003083ca16785a1d"
+    ],
+    [
+      "experiments/baseline_bandgap_seed43/config.yaml",
+      "c35a2a1462eae9075c82efa3d5c1ce987380cc17a5f5f0e21493419aa0375da3"
+    ],
+    [
+      "experiments/baseline_bandgap_seed43/provenance.json",
+      "d80d710fd17fd40b5730a1866b21ec3d66c4df7af7bff8bb68bc1419885cf562"
+    ],
+    [
+      "experiments/baseline_bandgap_seed43/samples.jsonl",
+      "8e3b49f5276a4e274d645fcb19af602aa27dff4fc3170a15b580bfe3dc8dea9a"
+    ],
+    [
+      "experiments/baseline_bandgap_seed43/vocab.json",
+      "f7af0c7561c7b4699b78b0cbe99db65f4371b7631c6db243e3654831027401fd"
+    ],
+    [
+      "experiments/baseline_bandgap_seed44/baseline.pt",
+      "7815977f1dd78358bca83232c4e33a28913f6149cbc5a8ef2638ff1e6d0f0b87"
+    ],
+    [
+      "experiments/baseline_bandgap_seed44/config.yaml",
+      "4cd004ece5ce33bc638b963ab1a65da269155ccb012d9dfb729f2e01e9ebe510"
+    ],
+    [
+      "experiments/baseline_bandgap_seed44/provenance.json",
+      "e993e4eb2115ae492a5d3bcef61eea0d4e46fad921ee3e91d80d70d008783c53"
+    ],
+    [
+      "experiments/baseline_bandgap_seed44/samples.jsonl",
+      "f18924af2550456c22337653cd1cef347308efb5b52f471e9648fa41098680d6"
+    ],
+    [
+      "experiments/baseline_bandgap_seed44/vocab.json",
+      "f7af0c7561c7b4699b78b0cbe99db65f4371b7631c6db243e3654831027401fd"
+    ],
+    [
+      "experiments/baseline_eform_seed42/baseline.pt",
+      "9ad96e171646421ddf61bed23ec85a90f61217054cc565aa5773df33901858ab"
+    ],
+    [
+      "experiments/baseline_eform_seed42/config.yaml",
+      "b4f325b60442f865d217d62bcd3b6c95e88b9cf81f3ab4189869912718e0b930"
+    ],
+    [
+      "experiments/baseline_eform_seed42/provenance.json",
+      "216c334a2194f36986bdf324aedbbee45b0cd006b4120b30b05b5adb07d66208"
+    ],
+    [
+      "experiments/baseline_eform_seed42/samples.jsonl",
+      "30f3e8de13a54561a48d19f6c9f2b3030dda513c3ac19098c1cd966e5429f17c"
+    ],
+    [
+      "experiments/baseline_eform_seed42/vocab.json",
+      "f7af0c7561c7b4699b78b0cbe99db65f4371b7631c6db243e3654831027401fd"
+    ],
+    [
+      "experiments/baseline_eform_seed43/baseline.pt",
+      "a59aff4646239c4a903ced93a7da4e9904de180537ac186208a739f035015fc8"
+    ],
+    [
+      "experiments/baseline_eform_seed43/config.yaml",
+      "2407d7ef9285fcf7033791896167e5a3c5f9474b420d04ac924343279e34a44c"
+    ],
+    [
+      "experiments/baseline_eform_seed43/provenance.json",
+      "0b668e08344a71bd99cd3e994cd8e6f99ce024a3a4c5b3cb10a8d5fb1320d4a3"
+    ],
+    [
+      "experiments/baseline_eform_seed43/samples.jsonl",
+      "8212d89c6d2b54cbdcf7729ee69116a3ec8ea774e915730479afb83c3d1deb73"
+    ],
+    [
+      "experiments/baseline_eform_seed43/vocab.json",
+      "f7af0c7561c7b4699b78b0cbe99db65f4371b7631c6db243e3654831027401fd"
+    ],
+    [
+      "experiments/baseline_eform_seed44/baseline.pt",
+      "0dab3a2be95145ef62619c00c0af12a51b2f06a9859c75b477254a1b771b68dc"
+    ],
+    [
+      "experiments/baseline_eform_seed44/config.yaml",
+      "8ac8bfb54d5d5781968a68beae43d8bbd02d32099b69e99552282dd7859e3cf0"
+    ],
+    [
+      "experiments/baseline_eform_seed44/provenance.json",
+      "b8d0074e6fd6a0ca0a0289d0c2a6ba693fc4b061eb02d99c4b1bb1f513c0ecab"
+    ],
+    [
+      "experiments/baseline_eform_seed44/samples.jsonl",
+      "e367e7a03725f51fc24ffac3fb0856eed21bb9b936f1ad2912d45b03d6224396"
+    ],
+    [
+      "experiments/baseline_eform_seed44/vocab.json",
+      "f7af0c7561c7b4699b78b0cbe99db65f4371b7631c6db243e3654831027401fd"
+    ],
+    [
+      "experiments/baseline_joint_seed42/baseline.pt",
+      "0e754948f630b655ecb002632c8cb2c7b702cbfe0e5c3782b5f5bbb2b92ff0b2"
+    ],
+    [
+      "experiments/baseline_joint_seed42/config.yaml",
+      "51e79848118a84c6bd184015ad6b14efb4e8a66f8a07a3e94e1d991d9cd8e51d"
+    ],
+    [
+      "experiments/baseline_joint_seed42/provenance.json",
+      "c22b5401a617bce671eab5c5202c944787db3aa789c7b93fbd208dfe5489cfbd"
+    ],
+    [
+      "experiments/baseline_joint_seed42/samples.jsonl",
+      "1af52900d985da838b4689e4671efa171ed0788c7cd5f3d9a8fa595a8e617158"
+    ],
+    [
+      "experiments/baseline_joint_seed42/vocab.json",
+      "f7af0c7561c7b4699b78b0cbe99db65f4371b7631c6db243e3654831027401fd"
+    ],
+    [
+      "experiments/baseline_joint_seed43/baseline.pt",
+      "e674bde478800ae2d7b3e759826c60aa148763f72ddf32f6d1cd2ffdd98aa29e"
+    ],
+    [
+      "experiments/baseline_joint_seed43/config.yaml",
+      "1a678242f5b3235bd1eaf1b9a9fb98233214ff52685976e36f695bca49a8f9e2"
+    ],
+    [
+      "experiments/baseline_joint_seed43/provenance.json",
+      "de2a849b226d3b2fe775777182e362d14ac09c011b6635f7310714f3c7122d5c"
+    ],
+    [
+      "experiments/baseline_joint_seed43/samples.jsonl",
+      "10a762c54861e71e5ff7259014f354b242a70b47c50049449c2645fa7bb4303e"
+    ],
+    [
+      "experiments/baseline_joint_seed43/vocab.json",
+      "f7af0c7561c7b4699b78b0cbe99db65f4371b7631c6db243e3654831027401fd"
+    ],
+    [
+      "experiments/baseline_joint_seed44/baseline.pt",
+      "006e8c3d9bd48c9f2415039aa44a4a5af54c3f71e215481b6aa65c1a54254ee7"
+    ],
+    [
+      "experiments/baseline_joint_seed44/config.yaml",
+      "138bb46c4ffbb1dd6eb2c498b139ebe7e2e3f20e2be3706485f0348d7ede99c8"
+    ],
+    [
+      "experiments/baseline_joint_seed44/provenance.json",
+      "520a301d03fe6ddb9214258b0401b77c0016e08a1f06739a16d8fca4b4e5b772"
+    ],
+    [
+      "experiments/baseline_joint_seed44/samples.jsonl",
+      "ad3c9005acc2c04f188be8880e6219807e4177ca522e49e637ac95151cdaa300"
+    ],
+    [
+      "experiments/baseline_joint_seed44/vocab.json",
+      "f7af0c7561c7b4699b78b0cbe99db65f4371b7631c6db243e3654831027401fd"
+    ],
+    [
+      "p15_20261122/src/constraints.py",
+      "693fdfac638fea279b60f8d90c558d20a54cf6fd817f2458e080cee3f42e301f"
+    ],
+    [
+      "p15_20261122/src/infer.py",
+      "9c3a0c648d20f72714664f19989e7727fc8c3e6e4251a70f69bad844beadbef3"
+    ],
+    [
+      "runtime/cache/slices_nequip/NequIP-OAM-L-0.1__torchscript__cpu__torch2.9.0__nequip0.17.1.nequip.pth",
+      "d5471e528161b67b74391917e190aefcac87b4dc8650eb7b2af4ec56aa6bd04e"
+    ],
+    [
+      "runtime/cache/slices_nequip/NequIP-OAM-S-0.1__torchscript__cpu__torch2.9.0__nequip0.17.1.nequip.pth",
+      "19ace91e7fc1a2eaf457628db25b32935948b5fe29ea28f516e81bf531660c0b"
+    ],
+    [
+      "scripts/evaluate.py",
+      "9c296d0761470e22658386f67ef2a8c35d1d8241d9e6533f3cff369ae5f91438"
+    ],
+    [
+      "scripts/property_proxy.py",
+      "0037bc2804d1ec52da16deac4bd2623f78fdf4bb4f3eef5d725b3faf63c2a53c"
+    ]
+  ],
+  "blocks": [
+    {
+      "id": "eform_42_0",
+      "task": "eform",
+      "train_seed": 42,
+      "gpu": 3,
+      "run": "baseline_eform_seed42",
+      "rng": 2611221000,
+      "template_offset": 0,
+      "count": 11,
+      "requests": [
+        {
+          "candidate_id": 0,
+          "condition": {
+            "formation_energy_per_atom": -1.0
+          },
+          "target_system": "triclinic"
+        },
+        {
+          "candidate_id": 1,
+          "condition": {
+            "formation_energy_per_atom": -1.0
+          },
+          "target_system": "monoclinic"
+        },
+        {
+          "candidate_id": 2,
+          "condition": {
+            "formation_energy_per_atom": -1.0
+          },
+          "target_system": "orthorhombic"
+        },
+        {
+          "candidate_id": 3,
+          "condition": {
+            "formation_energy_per_atom": -1.0
+          },
+          "target_system": "tetragonal"
+        },
+        {
+          "candidate_id": 4,
+          "condition": {
+            "formation_energy_per_atom": -1.0
+          },
+          "target_system": "trigonal"
+        },
+        {
+          "candidate_id": 5,
+          "condition": {
+            "formation_energy_per_atom": -1.0
+          },
+          "target_system": "hexagonal"
+        },
+        {
+          "candidate_id": 6,
+          "condition": {
+            "formation_energy_per_atom": -1.0
+          },
+          "target_system": "cubic"
+        },
+        {
+          "candidate_id": 7,
+          "condition": {
+            "formation_energy_per_atom": -1.0
+          },
+          "target_system": "triclinic"
+        },
+        {
+          "candidate_id": 8,
+          "condition": {
+            "formation_energy_per_atom": -1.0
+          },
+          "target_system": "monoclinic"
+        },
+        {
+          "candidate_id": 9,
+          "condition": {
+            "formation_energy_per_atom": -1.0
+          },
+          "target_system": "orthorhombic"
+        },
+        {
+          "candidate_id": 10,
+          "condition": {
+            "formation_energy_per_atom": -1.0
+          },
+          "target_system": "tetragonal"
+        }
+      ]
+    },
+    {
+      "id": "eform_42_1",
+      "task": "eform",
+      "train_seed": 42,
+      "gpu": 4,
+      "run": "baseline_eform_seed42",
+      "rng": 2611221001,
+      "template_offset": 11,
+      "count": 11,
+      "requests": [
+        {
+          "candidate_id": 11,
+          "condition": {
+            "formation_energy_per_atom": -1.0
+          },
+          "target_system": "trigonal"
+        },
+        {
+          "candidate_id": 12,
+          "condition": {
+            "formation_energy_per_atom": -1.0
+          },
+          "target_system": "hexagonal"
+        },
+        {
+          "candidate_id": 13,
+          "condition": {
+            "formation_energy_per_atom": -1.0
+          },
+          "target_system": "cubic"
+        },
+        {
+          "candidate_id": 14,
+          "condition": {
+            "formation_energy_per_atom": -1.0
+          },
+          "target_system": "triclinic"
+        },
+        {
+          "candidate_id": 15,
+          "condition": {
+            "formation_energy_per_atom": -1.0
+          },
+          "target_system": "monoclinic"
+        },
+        {
+          "candidate_id": 16,
+          "condition": {
+            "formation_energy_per_atom": -1.0
+          },
+          "target_system": "orthorhombic"
+        },
+        {
+          "candidate_id": 17,
+          "condition": {
+            "formation_energy_per_atom": -1.0
+          },
+          "target_system": "tetragonal"
+        },
+        {
+          "candidate_id": 18,
+          "condition": {
+            "formation_energy_per_atom": -1.0
+          },
+          "target_system": "trigonal"
+        },
+        {
+          "candidate_id": 19,
+          "condition": {
+            "formation_energy_per_atom": -1.0
+          },
+          "target_system": "hexagonal"
+        },
+        {
+          "candidate_id": 20,
+          "condition": {
+            "formation_energy_per_atom": -1.0
+          },
+          "target_system": "cubic"
+        },
+        {
+          "candidate_id": 21,
+          "condition": {
+            "formation_energy_per_atom": -1.0
+          },
+          "target_system": "triclinic"
+        }
+      ]
+    },
+    {
+      "id": "eform_42_2",
+      "task": "eform",
+      "train_seed": 42,
+      "gpu": 3,
+      "run": "baseline_eform_seed42",
+      "rng": 2611221002,
+      "template_offset": 22,
+      "count": 12,
+      "requests": [
+        {
+          "candidate_id": 22,
+          "condition": {
+            "formation_energy_per_atom": -1.0
+          },
+          "target_system": "monoclinic"
+        },
+        {
+          "candidate_id": 23,
+          "condition": {
+            "formation_energy_per_atom": -1.0
+          },
+          "target_system": "orthorhombic"
+        },
+        {
+          "candidate_id": 24,
+          "condition": {
+            "formation_energy_per_atom": -1.0
+          },
+          "target_system": "tetragonal"
+        },
+        {
+          "candidate_id": 25,
+          "condition": {
+            "formation_energy_per_atom": -1.0
+          },
+          "target_system": "trigonal"
+        },
+        {
+          "candidate_id": 26,
+          "condition": {
+            "formation_energy_per_atom": -1.0
+          },
+          "target_system": "hexagonal"
+        },
+        {
+          "candidate_id": 27,
+          "condition": {
+            "formation_energy_per_atom": -1.0
+          },
+          "target_system": "cubic"
+        },
+        {
+          "candidate_id": 28,
+          "condition": {
+            "formation_energy_per_atom": -1.0
+          },
+          "target_system": "triclinic"
+        },
+        {
+          "candidate_id": 29,
+          "condition": {
+            "formation_energy_per_atom": -1.0
+          },
+          "target_system": "monoclinic"
+        },
+        {
+          "candidate_id": 30,
+          "condition": {
+            "formation_energy_per_atom": -1.0
+          },
+          "target_system": "orthorhombic"
+        },
+        {
+          "candidate_id": 31,
+          "condition": {
+            "formation_energy_per_atom": -1.0
+          },
+          "target_system": "tetragonal"
+        },
+        {
+          "candidate_id": 32,
+          "condition": {
+            "formation_energy_per_atom": -1.0
+          },
+          "target_system": "trigonal"
+        },
+        {
+          "candidate_id": 33,
+          "condition": {
+            "formation_energy_per_atom": -1.0
+          },
+          "target_system": "hexagonal"
+        }
+      ]
+    },
+    {
+      "id": "eform_43_0",
+      "task": "eform",
+      "train_seed": 43,
+      "gpu": 4,
+      "run": "baseline_eform_seed43",
+      "rng": 2611221010,
+      "template_offset": 34,
+      "count": 11,
+      "requests": [
+        {
+          "candidate_id": 34,
+          "condition": {
+            "formation_energy_per_atom": -1.0
+          },
+          "target_system": "cubic"
+        },
+        {
+          "candidate_id": 35,
+          "condition": {
+            "formation_energy_per_atom": -1.0
+          },
+          "target_system": "triclinic"
+        },
+        {
+          "candidate_id": 36,
+          "condition": {
+            "formation_energy_per_atom": -1.0
+          },
+          "target_system": "monoclinic"
+        },
+        {
+          "candidate_id": 37,
+          "condition": {
+            "formation_energy_per_atom": -1.0
+          },
+          "target_system": "orthorhombic"
+        },
+        {
+          "candidate_id": 38,
+          "condition": {
+            "formation_energy_per_atom": -1.0
+          },
+          "target_system": "tetragonal"
+        },
+        {
+          "candidate_id": 39,
+          "condition": {
+            "formation_energy_per_atom": -1.0
+          },
+          "target_system": "trigonal"
+        },
+        {
+          "candidate_id": 40,
+          "condition": {
+            "formation_energy_per_atom": -1.0
+          },
+          "target_system": "hexagonal"
+        },
+        {
+          "candidate_id": 41,
+          "condition": {
+            "formation_energy_per_atom": -1.0
+          },
+          "target_system": "cubic"
+        },
+        {
+          "candidate_id": 42,
+          "condition": {
+            "formation_energy_per_atom": -1.0
+          },
+          "target_system": "triclinic"
+        },
+        {
+          "candidate_id": 43,
+          "condition": {
+            "formation_energy_per_atom": -1.0
+          },
+          "target_system": "monoclinic"
+        },
+        {
+          "candidate_id": 44,
+          "condition": {
+            "formation_energy_per_atom": -1.0
+          },
+          "target_system": "orthorhombic"
+        }
+      ]
+    },
+    {
+      "id": "eform_43_1",
+      "task": "eform",
+      "train_seed": 43,
+      "gpu": 3,
+      "run": "baseline_eform_seed43",
+      "rng": 2611221011,
+      "template_offset": 45,
+      "count": 11,
+      "requests": [
+        {
+          "candidate_id": 45,
+          "condition": {
+            "formation_energy_per_atom": -1.0
+          },
+          "target_system": "tetragonal"
+        },
+        {
+          "candidate_id": 46,
+          "condition": {
+            "formation_energy_per_atom": -1.0
+          },
+          "target_system": "trigonal"
+        },
+        {
+          "candidate_id": 47,
+          "condition": {
+            "formation_energy_per_atom": -1.0
+          },
+          "target_system": "hexagonal"
+        },
+        {
+          "candidate_id": 48,
+          "condition": {
+            "formation_energy_per_atom": -1.0
+          },
+          "target_system": "cubic"
+        },
+        {
+          "candidate_id": 49,
+          "condition": {
+            "formation_energy_per_atom": -1.0
+          },
+          "target_system": "triclinic"
+        },
+        {
+          "candidate_id": 50,
+          "condition": {
+            "formation_energy_per_atom": -1.0
+          },
+          "target_system": "monoclinic"
+        },
+        {
+          "candidate_id": 51,
+          "condition": {
+            "formation_energy_per_atom": -1.0
+          },
+          "target_system": "orthorhombic"
+        },
+        {
+          "candidate_id": 52,
+          "condition": {
+            "formation_energy_per_atom": -1.0
+          },
+          "target_system": "tetragonal"
+        },
+        {
+          "candidate_id": 53,
+          "condition": {
+            "formation_energy_per_atom": -1.0
+          },
+          "target_system": "trigonal"
+        },
+        {
+          "candidate_id": 54,
+          "condition": {
+            "formation_energy_per_atom": -1.0
+          },
+          "target_system": "hexagonal"
+        },
+        {
+          "candidate_id": 55,
+          "condition": {
+            "formation_energy_per_atom": -1.0
+          },
+          "target_system": "cubic"
+        }
+      ]
+    },
+    {
+      "id": "eform_43_2",
+      "task": "eform",
+      "train_seed": 43,
+      "gpu": 4,
+      "run": "baseline_eform_seed43",
+      "rng": 2611221012,
+      "template_offset": 56,
+      "count": 11,
+      "requests": [
+        {
+          "candidate_id": 56,
+          "condition": {
+            "formation_energy_per_atom": -1.0
+          },
+          "target_system": "triclinic"
+        },
+        {
+          "candidate_id": 57,
+          "condition": {
+            "formation_energy_per_atom": -1.0
+          },
+          "target_system": "monoclinic"
+        },
+        {
+          "candidate_id": 58,
+          "condition": {
+            "formation_energy_per_atom": -1.0
+          },
+          "target_system": "orthorhombic"
+        },
+        {
+          "candidate_id": 59,
+          "condition": {
+            "formation_energy_per_atom": -1.0
+          },
+          "target_system": "tetragonal"
+        },
+        {
+          "candidate_id": 60,
+          "condition": {
+            "formation_energy_per_atom": -1.0
+          },
+          "target_system": "trigonal"
+        },
+        {
+          "candidate_id": 61,
+          "condition": {
+            "formation_energy_per_atom": -1.0
+          },
+          "target_system": "hexagonal"
+        },
+        {
+          "candidate_id": 62,
+          "condition": {
+            "formation_energy_per_atom": -1.0
+          },
+          "target_system": "cubic"
+        },
+        {
+          "candidate_id": 63,
+          "condition": {
+            "formation_energy_per_atom": -1.0
+          },
+          "target_system": "triclinic"
+        },
+        {
+          "candidate_id": 64,
+          "condition": {
+            "formation_energy_per_atom": -1.0
+          },
+          "target_system": "monoclinic"
+        },
+        {
+          "candidate_id": 65,
+          "condition": {
+            "formation_energy_per_atom": -1.0
+          },
+          "target_system": "orthorhombic"
+        },
+        {
+          "candidate_id": 66,
+          "condition": {
+            "formation_energy_per_atom": -1.0
+          },
+          "target_system": "tetragonal"
+        }
+      ]
+    },
+    {
+      "id": "eform_44_0",
+      "task": "eform",
+      "train_seed": 44,
+      "gpu": 3,
+      "run": "baseline_eform_seed44",
+      "rng": 2611221020,
+      "template_offset": 67,
+      "count": 11,
+      "requests": [
+        {
+          "candidate_id": 67,
+          "condition": {
+            "formation_energy_per_atom": -1.0
+          },
+          "target_system": "trigonal"
+        },
+        {
+          "candidate_id": 68,
+          "condition": {
+            "formation_energy_per_atom": -1.0
+          },
+          "target_system": "hexagonal"
+        },
+        {
+          "candidate_id": 69,
+          "condition": {
+            "formation_energy_per_atom": -1.0
+          },
+          "target_system": "cubic"
+        },
+        {
+          "candidate_id": 70,
+          "condition": {
+            "formation_energy_per_atom": -1.0
+          },
+          "target_system": "triclinic"
+        },
+        {
+          "candidate_id": 71,
+          "condition": {
+            "formation_energy_per_atom": -1.0
+          },
+          "target_system": "monoclinic"
+        },
+        {
+          "candidate_id": 72,
+          "condition": {
+            "formation_energy_per_atom": -1.0
+          },
+          "target_system": "orthorhombic"
+        },
+        {
+          "candidate_id": 73,
+          "condition": {
+            "formation_energy_per_atom": -1.0
+          },
+          "target_system": "tetragonal"
+        },
+        {
+          "candidate_id": 74,
+          "condition": {
+            "formation_energy_per_atom": -1.0
+          },
+          "target_system": "trigonal"
+        },
+        {
+          "candidate_id": 75,
+          "condition": {
+            "formation_energy_per_atom": -1.0
+          },
+          "target_system": "hexagonal"
+        },
+        {
+          "candidate_id": 76,
+          "condition": {
+            "formation_energy_per_atom": -1.0
+          },
+          "target_system": "cubic"
+        },
+        {
+          "candidate_id": 77,
+          "condition": {
+            "formation_energy_per_atom": -1.0
+          },
+          "target_system": "triclinic"
+        }
+      ]
+    },
+    {
+      "id": "eform_44_1",
+      "task": "eform",
+      "train_seed": 44,
+      "gpu": 4,
+      "run": "baseline_eform_seed44",
+      "rng": 2611221021,
+      "template_offset": 78,
+      "count": 11,
+      "requests": [
+        {
+          "candidate_id": 78,
+          "condition": {
+            "formation_energy_per_atom": -1.0
+          },
+          "target_system": "monoclinic"
+        },
+        {
+          "candidate_id": 79,
+          "condition": {
+            "formation_energy_per_atom": -1.0
+          },
+          "target_system": "orthorhombic"
+        },
+        {
+          "candidate_id": 80,
+          "condition": {
+            "formation_energy_per_atom": -1.0
+          },
+          "target_system": "tetragonal"
+        },
+        {
+          "candidate_id": 81,
+          "condition": {
+            "formation_energy_per_atom": -1.0
+          },
+          "target_system": "trigonal"
+        },
+        {
+          "candidate_id": 82,
+          "condition": {
+            "formation_energy_per_atom": -1.0
+          },
+          "target_system": "hexagonal"
+        },
+        {
+          "candidate_id": 83,
+          "condition": {
+            "formation_energy_per_atom": -1.0
+          },
+          "target_system": "cubic"
+        },
+        {
+          "candidate_id": 84,
+          "condition": {
+            "formation_energy_per_atom": -1.0
+          },
+          "target_system": "triclinic"
+        },
+        {
+          "candidate_id": 85,
+          "condition": {
+            "formation_energy_per_atom": -1.0
+          },
+          "target_system": "monoclinic"
+        },
+        {
+          "candidate_id": 86,
+          "condition": {
+            "formation_energy_per_atom": -1.0
+          },
+          "target_system": "orthorhombic"
+        },
+        {
+          "candidate_id": 87,
+          "condition": {
+            "formation_energy_per_atom": -1.0
+          },
+          "target_system": "tetragonal"
+        },
+        {
+          "candidate_id": 88,
+          "condition": {
+            "formation_energy_per_atom": -1.0
+          },
+          "target_system": "trigonal"
+        }
+      ]
+    },
+    {
+      "id": "eform_44_2",
+      "task": "eform",
+      "train_seed": 44,
+      "gpu": 3,
+      "run": "baseline_eform_seed44",
+      "rng": 2611221022,
+      "template_offset": 89,
+      "count": 11,
+      "requests": [
+        {
+          "candidate_id": 89,
+          "condition": {
+            "formation_energy_per_atom": -1.0
+          },
+          "target_system": "hexagonal"
+        },
+        {
+          "candidate_id": 90,
+          "condition": {
+            "formation_energy_per_atom": -1.0
+          },
+          "target_system": "cubic"
+        },
+        {
+          "candidate_id": 91,
+          "condition": {
+            "formation_energy_per_atom": -1.0
+          },
+          "target_system": "triclinic"
+        },
+        {
+          "candidate_id": 92,
+          "condition": {
+            "formation_energy_per_atom": -1.0
+          },
+          "target_system": "monoclinic"
+        },
+        {
+          "candidate_id": 93,
+          "condition": {
+            "formation_energy_per_atom": -1.0
+          },
+          "target_system": "orthorhombic"
+        },
+        {
+          "candidate_id": 94,
+          "condition": {
+            "formation_energy_per_atom": -1.0
+          },
+          "target_system": "tetragonal"
+        },
+        {
+          "candidate_id": 95,
+          "condition": {
+            "formation_energy_per_atom": -1.0
+          },
+          "target_system": "trigonal"
+        },
+        {
+          "candidate_id": 96,
+          "condition": {
+            "formation_energy_per_atom": -1.0
+          },
+          "target_system": "hexagonal"
+        },
+        {
+          "candidate_id": 97,
+          "condition": {
+            "formation_energy_per_atom": -1.0
+          },
+          "target_system": "cubic"
+        },
+        {
+          "candidate_id": 98,
+          "condition": {
+            "formation_energy_per_atom": -1.0
+          },
+          "target_system": "triclinic"
+        },
+        {
+          "candidate_id": 99,
+          "condition": {
+            "formation_energy_per_atom": -1.0
+          },
+          "target_system": "monoclinic"
+        }
+      ]
+    },
+    {
+      "id": "bandgap_42_0",
+      "task": "bandgap",
+      "train_seed": 42,
+      "gpu": 4,
+      "run": "baseline_bandgap_seed42",
+      "rng": 2611221100,
+      "template_offset": 0,
+      "count": 11,
+      "requests": [
+        {
+          "candidate_id": 0,
+          "condition": {
+            "band_gap": 2.0
+          },
+          "target_system": "triclinic"
+        },
+        {
+          "candidate_id": 1,
+          "condition": {
+            "band_gap": 2.0
+          },
+          "target_system": "monoclinic"
+        },
+        {
+          "candidate_id": 2,
+          "condition": {
+            "band_gap": 2.0
+          },
+          "target_system": "orthorhombic"
+        },
+        {
+          "candidate_id": 3,
+          "condition": {
+            "band_gap": 2.0
+          },
+          "target_system": "tetragonal"
+        },
+        {
+          "candidate_id": 4,
+          "condition": {
+            "band_gap": 2.0
+          },
+          "target_system": "trigonal"
+        },
+        {
+          "candidate_id": 5,
+          "condition": {
+            "band_gap": 2.0
+          },
+          "target_system": "hexagonal"
+        },
+        {
+          "candidate_id": 6,
+          "condition": {
+            "band_gap": 2.0
+          },
+          "target_system": "cubic"
+        },
+        {
+          "candidate_id": 7,
+          "condition": {
+            "band_gap": 2.0
+          },
+          "target_system": "triclinic"
+        },
+        {
+          "candidate_id": 8,
+          "condition": {
+            "band_gap": 2.0
+          },
+          "target_system": "monoclinic"
+        },
+        {
+          "candidate_id": 9,
+          "condition": {
+            "band_gap": 2.0
+          },
+          "target_system": "orthorhombic"
+        },
+        {
+          "candidate_id": 10,
+          "condition": {
+            "band_gap": 2.0
+          },
+          "target_system": "tetragonal"
+        }
+      ]
+    },
+    {
+      "id": "bandgap_42_1",
+      "task": "bandgap",
+      "train_seed": 42,
+      "gpu": 3,
+      "run": "baseline_bandgap_seed42",
+      "rng": 2611221101,
+      "template_offset": 11,
+      "count": 11,
+      "requests": [
+        {
+          "candidate_id": 11,
+          "condition": {
+            "band_gap": 2.0
+          },
+          "target_system": "trigonal"
+        },
+        {
+          "candidate_id": 12,
+          "condition": {
+            "band_gap": 2.0
+          },
+          "target_system": "hexagonal"
+        },
+        {
+          "candidate_id": 13,
+          "condition": {
+            "band_gap": 2.0
+          },
+          "target_system": "cubic"
+        },
+        {
+          "candidate_id": 14,
+          "condition": {
+            "band_gap": 2.0
+          },
+          "target_system": "triclinic"
+        },
+        {
+          "candidate_id": 15,
+          "condition": {
+            "band_gap": 2.0
+          },
+          "target_system": "monoclinic"
+        },
+        {
+          "candidate_id": 16,
+          "condition": {
+            "band_gap": 2.0
+          },
+          "target_system": "orthorhombic"
+        },
+        {
+          "candidate_id": 17,
+          "condition": {
+            "band_gap": 2.0
+          },
+          "target_system": "tetragonal"
+        },
+        {
+          "candidate_id": 18,
+          "condition": {
+            "band_gap": 2.0
+          },
+          "target_system": "trigonal"
+        },
+        {
+          "candidate_id": 19,
+          "condition": {
+            "band_gap": 2.0
+          },
+          "target_system": "hexagonal"
+        },
+        {
+          "candidate_id": 20,
+          "condition": {
+            "band_gap": 2.0
+          },
+          "target_system": "cubic"
+        },
+        {
+          "candidate_id": 21,
+          "condition": {
+            "band_gap": 2.0
+          },
+          "target_system": "triclinic"
+        }
+      ]
+    },
+    {
+      "id": "bandgap_42_2",
+      "task": "bandgap",
+      "train_seed": 42,
+      "gpu": 4,
+      "run": "baseline_bandgap_seed42",
+      "rng": 2611221102,
+      "template_offset": 22,
+      "count": 11,
+      "requests": [
+        {
+          "candidate_id": 22,
+          "condition": {
+            "band_gap": 2.0
+          },
+          "target_system": "monoclinic"
+        },
+        {
+          "candidate_id": 23,
+          "condition": {
+            "band_gap": 2.0
+          },
+          "target_system": "orthorhombic"
+        },
+        {
+          "candidate_id": 24,
+          "condition": {
+            "band_gap": 2.0
+          },
+          "target_system": "tetragonal"
+        },
+        {
+          "candidate_id": 25,
+          "condition": {
+            "band_gap": 2.0
+          },
+          "target_system": "trigonal"
+        },
+        {
+          "candidate_id": 26,
+          "condition": {
+            "band_gap": 2.0
+          },
+          "target_system": "hexagonal"
+        },
+        {
+          "candidate_id": 27,
+          "condition": {
+            "band_gap": 2.0
+          },
+          "target_system": "cubic"
+        },
+        {
+          "candidate_id": 28,
+          "condition": {
+            "band_gap": 2.0
+          },
+          "target_system": "triclinic"
+        },
+        {
+          "candidate_id": 29,
+          "condition": {
+            "band_gap": 2.0
+          },
+          "target_system": "monoclinic"
+        },
+        {
+          "candidate_id": 30,
+          "condition": {
+            "band_gap": 2.0
+          },
+          "target_system": "orthorhombic"
+        },
+        {
+          "candidate_id": 31,
+          "condition": {
+            "band_gap": 2.0
+          },
+          "target_system": "tetragonal"
+        },
+        {
+          "candidate_id": 32,
+          "condition": {
+            "band_gap": 2.0
+          },
+          "target_system": "trigonal"
+        }
+      ]
+    },
+    {
+      "id": "bandgap_43_0",
+      "task": "bandgap",
+      "train_seed": 43,
+      "gpu": 3,
+      "run": "baseline_bandgap_seed43",
+      "rng": 2611221110,
+      "template_offset": 33,
+      "count": 11,
+      "requests": [
+        {
+          "candidate_id": 33,
+          "condition": {
+            "band_gap": 2.0
+          },
+          "target_system": "hexagonal"
+        },
+        {
+          "candidate_id": 34,
+          "condition": {
+            "band_gap": 2.0
+          },
+          "target_system": "cubic"
+        },
+        {
+          "candidate_id": 35,
+          "condition": {
+            "band_gap": 2.0
+          },
+          "target_system": "triclinic"
+        },
+        {
+          "candidate_id": 36,
+          "condition": {
+            "band_gap": 2.0
+          },
+          "target_system": "monoclinic"
+        },
+        {
+          "candidate_id": 37,
+          "condition": {
+            "band_gap": 2.0
+          },
+          "target_system": "orthorhombic"
+        },
+        {
+          "candidate_id": 38,
+          "condition": {
+            "band_gap": 2.0
+          },
+          "target_system": "tetragonal"
+        },
+        {
+          "candidate_id": 39,
+          "condition": {
+            "band_gap": 2.0
+          },
+          "target_system": "trigonal"
+        },
+        {
+          "candidate_id": 40,
+          "condition": {
+            "band_gap": 2.0
+          },
+          "target_system": "hexagonal"
+        },
+        {
+          "candidate_id": 41,
+          "condition": {
+            "band_gap": 2.0
+          },
+          "target_system": "cubic"
+        },
+        {
+          "candidate_id": 42,
+          "condition": {
+            "band_gap": 2.0
+          },
+          "target_system": "triclinic"
+        },
+        {
+          "candidate_id": 43,
+          "condition": {
+            "band_gap": 2.0
+          },
+          "target_system": "monoclinic"
+        }
+      ]
+    },
+    {
+      "id": "bandgap_43_1",
+      "task": "bandgap",
+      "train_seed": 43,
+      "gpu": 4,
+      "run": "baseline_bandgap_seed43",
+      "rng": 2611221111,
+      "template_offset": 44,
+      "count": 11,
+      "requests": [
+        {
+          "candidate_id": 44,
+          "condition": {
+            "band_gap": 2.0
+          },
+          "target_system": "orthorhombic"
+        },
+        {
+          "candidate_id": 45,
+          "condition": {
+            "band_gap": 2.0
+          },
+          "target_system": "tetragonal"
+        },
+        {
+          "candidate_id": 46,
+          "condition": {
+            "band_gap": 2.0
+          },
+          "target_system": "trigonal"
+        },
+        {
+          "candidate_id": 47,
+          "condition": {
+            "band_gap": 2.0
+          },
+          "target_system": "hexagonal"
+        },
+        {
+          "candidate_id": 48,
+          "condition": {
+            "band_gap": 2.0
+          },
+          "target_system": "cubic"
+        },
+        {
+          "candidate_id": 49,
+          "condition": {
+            "band_gap": 2.0
+          },
+          "target_system": "triclinic"
+        },
+        {
+          "candidate_id": 50,
+          "condition": {
+            "band_gap": 2.0
+          },
+          "target_system": "monoclinic"
+        },
+        {
+          "candidate_id": 51,
+          "condition": {
+            "band_gap": 2.0
+          },
+          "target_system": "orthorhombic"
+        },
+        {
+          "candidate_id": 52,
+          "condition": {
+            "band_gap": 2.0
+          },
+          "target_system": "tetragonal"
+        },
+        {
+          "candidate_id": 53,
+          "condition": {
+            "band_gap": 2.0
+          },
+          "target_system": "trigonal"
+        },
+        {
+          "candidate_id": 54,
+          "condition": {
+            "band_gap": 2.0
+          },
+          "target_system": "hexagonal"
+        }
+      ]
+    },
+    {
+      "id": "bandgap_43_2",
+      "task": "bandgap",
+      "train_seed": 43,
+      "gpu": 3,
+      "run": "baseline_bandgap_seed43",
+      "rng": 2611221112,
+      "template_offset": 55,
+      "count": 12,
+      "requests": [
+        {
+          "candidate_id": 55,
+          "condition": {
+            "band_gap": 2.0
+          },
+          "target_system": "cubic"
+        },
+        {
+          "candidate_id": 56,
+          "condition": {
+            "band_gap": 2.0
+          },
+          "target_system": "triclinic"
+        },
+        {
+          "candidate_id": 57,
+          "condition": {
+            "band_gap": 2.0
+          },
+          "target_system": "monoclinic"
+        },
+        {
+          "candidate_id": 58,
+          "condition": {
+            "band_gap": 2.0
+          },
+          "target_system": "orthorhombic"
+        },
+        {
+          "candidate_id": 59,
+          "condition": {
+            "band_gap": 2.0
+          },
+          "target_system": "tetragonal"
+        },
+        {
+          "candidate_id": 60,
+          "condition": {
+            "band_gap": 2.0
+          },
+          "target_system": "trigonal"
+        },
+        {
+          "candidate_id": 61,
+          "condition": {
+            "band_gap": 2.0
+          },
+          "target_system": "hexagonal"
+        },
+        {
+          "candidate_id": 62,
+          "condition": {
+            "band_gap": 2.0
+          },
+          "target_system": "cubic"
+        },
+        {
+          "candidate_id": 63,
+          "condition": {
+            "band_gap": 2.0
+          },
+          "target_system": "triclinic"
+        },
+        {
+          "candidate_id": 64,
+          "condition": {
+            "band_gap": 2.0
+          },
+          "target_system": "monoclinic"
+        },
+        {
+          "candidate_id": 65,
+          "condition": {
+            "band_gap": 2.0
+          },
+          "target_system": "orthorhombic"
+        },
+        {
+          "candidate_id": 66,
+          "condition": {
+            "band_gap": 2.0
+          },
+          "target_system": "tetragonal"
+        }
+      ]
+    },
+    {
+      "id": "bandgap_44_0",
+      "task": "bandgap",
+      "train_seed": 44,
+      "gpu": 4,
+      "run": "baseline_bandgap_seed44",
+      "rng": 2611221120,
+      "template_offset": 67,
+      "count": 11,
+      "requests": [
+        {
+          "candidate_id": 67,
+          "condition": {
+            "band_gap": 2.0
+          },
+          "target_system": "trigonal"
+        },
+        {
+          "candidate_id": 68,
+          "condition": {
+            "band_gap": 2.0
+          },
+          "target_system": "hexagonal"
+        },
+        {
+          "candidate_id": 69,
+          "condition": {
+            "band_gap": 2.0
+          },
+          "target_system": "cubic"
+        },
+        {
+          "candidate_id": 70,
+          "condition": {
+            "band_gap": 2.0
+          },
+          "target_system": "triclinic"
+        },
+        {
+          "candidate_id": 71,
+          "condition": {
+            "band_gap": 2.0
+          },
+          "target_system": "monoclinic"
+        },
+        {
+          "candidate_id": 72,
+          "condition": {
+            "band_gap": 2.0
+          },
+          "target_system": "orthorhombic"
+        },
+        {
+          "candidate_id": 73,
+          "condition": {
+            "band_gap": 2.0
+          },
+          "target_system": "tetragonal"
+        },
+        {
+          "candidate_id": 74,
+          "condition": {
+            "band_gap": 2.0
+          },
+          "target_system": "trigonal"
+        },
+        {
+          "candidate_id": 75,
+          "condition": {
+            "band_gap": 2.0
+          },
+          "target_system": "hexagonal"
+        },
+        {
+          "candidate_id": 76,
+          "condition": {
+            "band_gap": 2.0
+          },
+          "target_system": "cubic"
+        },
+        {
+          "candidate_id": 77,
+          "condition": {
+            "band_gap": 2.0
+          },
+          "target_system": "triclinic"
+        }
+      ]
+    },
+    {
+      "id": "bandgap_44_1",
+      "task": "bandgap",
+      "train_seed": 44,
+      "gpu": 3,
+      "run": "baseline_bandgap_seed44",
+      "rng": 2611221121,
+      "template_offset": 78,
+      "count": 11,
+      "requests": [
+        {
+          "candidate_id": 78,
+          "condition": {
+            "band_gap": 2.0
+          },
+          "target_system": "monoclinic"
+        },
+        {
+          "candidate_id": 79,
+          "condition": {
+            "band_gap": 2.0
+          },
+          "target_system": "orthorhombic"
+        },
+        {
+          "candidate_id": 80,
+          "condition": {
+            "band_gap": 2.0
+          },
+          "target_system": "tetragonal"
+        },
+        {
+          "candidate_id": 81,
+          "condition": {
+            "band_gap": 2.0
+          },
+          "target_system": "trigonal"
+        },
+        {
+          "candidate_id": 82,
+          "condition": {
+            "band_gap": 2.0
+          },
+          "target_system": "hexagonal"
+        },
+        {
+          "candidate_id": 83,
+          "condition": {
+            "band_gap": 2.0
+          },
+          "target_system": "cubic"
+        },
+        {
+          "candidate_id": 84,
+          "condition": {
+            "band_gap": 2.0
+          },
+          "target_system": "triclinic"
+        },
+        {
+          "candidate_id": 85,
+          "condition": {
+            "band_gap": 2.0
+          },
+          "target_system": "monoclinic"
+        },
+        {
+          "candidate_id": 86,
+          "condition": {
+            "band_gap": 2.0
+          },
+          "target_system": "orthorhombic"
+        },
+        {
+          "candidate_id": 87,
+          "condition": {
+            "band_gap": 2.0
+          },
+          "target_system": "tetragonal"
+        },
+        {
+          "candidate_id": 88,
+          "condition": {
+            "band_gap": 2.0
+          },
+          "target_system": "trigonal"
+        }
+      ]
+    },
+    {
+      "id": "bandgap_44_2",
+      "task": "bandgap",
+      "train_seed": 44,
+      "gpu": 4,
+      "run": "baseline_bandgap_seed44",
+      "rng": 2611221122,
+      "template_offset": 89,
+      "count": 11,
+      "requests": [
+        {
+          "candidate_id": 89,
+          "condition": {
+            "band_gap": 2.0
+          },
+          "target_system": "hexagonal"
+        },
+        {
+          "candidate_id": 90,
+          "condition": {
+            "band_gap": 2.0
+          },
+          "target_system": "cubic"
+        },
+        {
+          "candidate_id": 91,
+          "condition": {
+            "band_gap": 2.0
+          },
+          "target_system": "triclinic"
+        },
+        {
+          "candidate_id": 92,
+          "condition": {
+            "band_gap": 2.0
+          },
+          "target_system": "monoclinic"
+        },
+        {
+          "candidate_id": 93,
+          "condition": {
+            "band_gap": 2.0
+          },
+          "target_system": "orthorhombic"
+        },
+        {
+          "candidate_id": 94,
+          "condition": {
+            "band_gap": 2.0
+          },
+          "target_system": "tetragonal"
+        },
+        {
+          "candidate_id": 95,
+          "condition": {
+            "band_gap": 2.0
+          },
+          "target_system": "trigonal"
+        },
+        {
+          "candidate_id": 96,
+          "condition": {
+            "band_gap": 2.0
+          },
+          "target_system": "hexagonal"
+        },
+        {
+          "candidate_id": 97,
+          "condition": {
+            "band_gap": 2.0
+          },
+          "target_system": "cubic"
+        },
+        {
+          "candidate_id": 98,
+          "condition": {
+            "band_gap": 2.0
+          },
+          "target_system": "triclinic"
+        },
+        {
+          "candidate_id": 99,
+          "condition": {
+            "band_gap": 2.0
+          },
+          "target_system": "monoclinic"
+        }
+      ]
+    },
+    {
+      "id": "joint_42_0",
+      "task": "joint",
+      "train_seed": 42,
+      "gpu": 3,
+      "run": "baseline_joint_seed42",
+      "rng": 2611221200,
+      "template_offset": 0,
+      "count": 11,
+      "requests": [
+        {
+          "candidate_id": 0,
+          "condition": {
+            "formation_energy_per_atom": -1.0,
+            "band_gap": 2.0
+          },
+          "target_system": "triclinic"
+        },
+        {
+          "candidate_id": 1,
+          "condition": {
+            "formation_energy_per_atom": -1.0,
+            "band_gap": 2.0
+          },
+          "target_system": "monoclinic"
+        },
+        {
+          "candidate_id": 2,
+          "condition": {
+            "formation_energy_per_atom": -1.0,
+            "band_gap": 2.0
+          },
+          "target_system": "orthorhombic"
+        },
+        {
+          "candidate_id": 3,
+          "condition": {
+            "formation_energy_per_atom": -1.0,
+            "band_gap": 2.0
+          },
+          "target_system": "tetragonal"
+        },
+        {
+          "candidate_id": 4,
+          "condition": {
+            "formation_energy_per_atom": -1.0,
+            "band_gap": 2.0
+          },
+          "target_system": "trigonal"
+        },
+        {
+          "candidate_id": 5,
+          "condition": {
+            "formation_energy_per_atom": -1.0,
+            "band_gap": 2.0
+          },
+          "target_system": "hexagonal"
+        },
+        {
+          "candidate_id": 6,
+          "condition": {
+            "formation_energy_per_atom": -1.0,
+            "band_gap": 2.0
+          },
+          "target_system": "cubic"
+        },
+        {
+          "candidate_id": 7,
+          "condition": {
+            "formation_energy_per_atom": -1.0,
+            "band_gap": 2.0
+          },
+          "target_system": "triclinic"
+        },
+        {
+          "candidate_id": 8,
+          "condition": {
+            "formation_energy_per_atom": -1.0,
+            "band_gap": 2.0
+          },
+          "target_system": "monoclinic"
+        },
+        {
+          "candidate_id": 9,
+          "condition": {
+            "formation_energy_per_atom": -1.0,
+            "band_gap": 2.0
+          },
+          "target_system": "orthorhombic"
+        },
+        {
+          "candidate_id": 10,
+          "condition": {
+            "formation_energy_per_atom": -1.0,
+            "band_gap": 2.0
+          },
+          "target_system": "tetragonal"
+        }
+      ]
+    },
+    {
+      "id": "joint_42_1",
+      "task": "joint",
+      "train_seed": 42,
+      "gpu": 4,
+      "run": "baseline_joint_seed42",
+      "rng": 2611221201,
+      "template_offset": 11,
+      "count": 11,
+      "requests": [
+        {
+          "candidate_id": 11,
+          "condition": {
+            "formation_energy_per_atom": -1.0,
+            "band_gap": 2.0
+          },
+          "target_system": "trigonal"
+        },
+        {
+          "candidate_id": 12,
+          "condition": {
+            "formation_energy_per_atom": -1.0,
+            "band_gap": 2.0
+          },
+          "target_system": "hexagonal"
+        },
+        {
+          "candidate_id": 13,
+          "condition": {
+            "formation_energy_per_atom": -1.0,
+            "band_gap": 2.0
+          },
+          "target_system": "cubic"
+        },
+        {
+          "candidate_id": 14,
+          "condition": {
+            "formation_energy_per_atom": -1.0,
+            "band_gap": 2.0
+          },
+          "target_system": "triclinic"
+        },
+        {
+          "candidate_id": 15,
+          "condition": {
+            "formation_energy_per_atom": -1.0,
+            "band_gap": 2.0
+          },
+          "target_system": "monoclinic"
+        },
+        {
+          "candidate_id": 16,
+          "condition": {
+            "formation_energy_per_atom": -1.0,
+            "band_gap": 2.0
+          },
+          "target_system": "orthorhombic"
+        },
+        {
+          "candidate_id": 17,
+          "condition": {
+            "formation_energy_per_atom": -1.0,
+            "band_gap": 2.0
+          },
+          "target_system": "tetragonal"
+        },
+        {
+          "candidate_id": 18,
+          "condition": {
+            "formation_energy_per_atom": -1.0,
+            "band_gap": 2.0
+          },
+          "target_system": "trigonal"
+        },
+        {
+          "candidate_id": 19,
+          "condition": {
+            "formation_energy_per_atom": -1.0,
+            "band_gap": 2.0
+          },
+          "target_system": "hexagonal"
+        },
+        {
+          "candidate_id": 20,
+          "condition": {
+            "formation_energy_per_atom": -1.0,
+            "band_gap": 2.0
+          },
+          "target_system": "cubic"
+        },
+        {
+          "candidate_id": 21,
+          "condition": {
+            "formation_energy_per_atom": -1.0,
+            "band_gap": 2.0
+          },
+          "target_system": "triclinic"
+        }
+      ]
+    },
+    {
+      "id": "joint_42_2",
+      "task": "joint",
+      "train_seed": 42,
+      "gpu": 3,
+      "run": "baseline_joint_seed42",
+      "rng": 2611221202,
+      "template_offset": 22,
+      "count": 11,
+      "requests": [
+        {
+          "candidate_id": 22,
+          "condition": {
+            "formation_energy_per_atom": -1.0,
+            "band_gap": 2.0
+          },
+          "target_system": "monoclinic"
+        },
+        {
+          "candidate_id": 23,
+          "condition": {
+            "formation_energy_per_atom": -1.0,
+            "band_gap": 2.0
+          },
+          "target_system": "orthorhombic"
+        },
+        {
+          "candidate_id": 24,
+          "condition": {
+            "formation_energy_per_atom": -1.0,
+            "band_gap": 2.0
+          },
+          "target_system": "tetragonal"
+        },
+        {
+          "candidate_id": 25,
+          "condition": {
+            "formation_energy_per_atom": -1.0,
+            "band_gap": 2.0
+          },
+          "target_system": "trigonal"
+        },
+        {
+          "candidate_id": 26,
+          "condition": {
+            "formation_energy_per_atom": -1.0,
+            "band_gap": 2.0
+          },
+          "target_system": "hexagonal"
+        },
+        {
+          "candidate_id": 27,
+          "condition": {
+            "formation_energy_per_atom": -1.0,
+            "band_gap": 2.0
+          },
+          "target_system": "cubic"
+        },
+        {
+          "candidate_id": 28,
+          "condition": {
+            "formation_energy_per_atom": -1.0,
+            "band_gap": 2.0
+          },
+          "target_system": "triclinic"
+        },
+        {
+          "candidate_id": 29,
+          "condition": {
+            "formation_energy_per_atom": -1.0,
+            "band_gap": 2.0
+          },
+          "target_system": "monoclinic"
+        },
+        {
+          "candidate_id": 30,
+          "condition": {
+            "formation_energy_per_atom": -1.0,
+            "band_gap": 2.0
+          },
+          "target_system": "orthorhombic"
+        },
+        {
+          "candidate_id": 31,
+          "condition": {
+            "formation_energy_per_atom": -1.0,
+            "band_gap": 2.0
+          },
+          "target_system": "tetragonal"
+        },
+        {
+          "candidate_id": 32,
+          "condition": {
+            "formation_energy_per_atom": -1.0,
+            "band_gap": 2.0
+          },
+          "target_system": "trigonal"
+        }
+      ]
+    },
+    {
+      "id": "joint_43_0",
+      "task": "joint",
+      "train_seed": 43,
+      "gpu": 4,
+      "run": "baseline_joint_seed43",
+      "rng": 2611221210,
+      "template_offset": 33,
+      "count": 11,
+      "requests": [
+        {
+          "candidate_id": 33,
+          "condition": {
+            "formation_energy_per_atom": -1.0,
+            "band_gap": 2.0
+          },
+          "target_system": "hexagonal"
+        },
+        {
+          "candidate_id": 34,
+          "condition": {
+            "formation_energy_per_atom": -1.0,
+            "band_gap": 2.0
+          },
+          "target_system": "cubic"
+        },
+        {
+          "candidate_id": 35,
+          "condition": {
+            "formation_energy_per_atom": -1.0,
+            "band_gap": 2.0
+          },
+          "target_system": "triclinic"
+        },
+        {
+          "candidate_id": 36,
+          "condition": {
+            "formation_energy_per_atom": -1.0,
+            "band_gap": 2.0
+          },
+          "target_system": "monoclinic"
+        },
+        {
+          "candidate_id": 37,
+          "condition": {
+            "formation_energy_per_atom": -1.0,
+            "band_gap": 2.0
+          },
+          "target_system": "orthorhombic"
+        },
+        {
+          "candidate_id": 38,
+          "condition": {
+            "formation_energy_per_atom": -1.0,
+            "band_gap": 2.0
+          },
+          "target_system": "tetragonal"
+        },
+        {
+          "candidate_id": 39,
+          "condition": {
+            "formation_energy_per_atom": -1.0,
+            "band_gap": 2.0
+          },
+          "target_system": "trigonal"
+        },
+        {
+          "candidate_id": 40,
+          "condition": {
+            "formation_energy_per_atom": -1.0,
+            "band_gap": 2.0
+          },
+          "target_system": "hexagonal"
+        },
+        {
+          "candidate_id": 41,
+          "condition": {
+            "formation_energy_per_atom": -1.0,
+            "band_gap": 2.0
+          },
+          "target_system": "cubic"
+        },
+        {
+          "candidate_id": 42,
+          "condition": {
+            "formation_energy_per_atom": -1.0,
+            "band_gap": 2.0
+          },
+          "target_system": "triclinic"
+        },
+        {
+          "candidate_id": 43,
+          "condition": {
+            "formation_energy_per_atom": -1.0,
+            "band_gap": 2.0
+          },
+          "target_system": "monoclinic"
+        }
+      ]
+    },
+    {
+      "id": "joint_43_1",
+      "task": "joint",
+      "train_seed": 43,
+      "gpu": 3,
+      "run": "baseline_joint_seed43",
+      "rng": 2611221211,
+      "template_offset": 44,
+      "count": 11,
+      "requests": [
+        {
+          "candidate_id": 44,
+          "condition": {
+            "formation_energy_per_atom": -1.0,
+            "band_gap": 2.0
+          },
+          "target_system": "orthorhombic"
+        },
+        {
+          "candidate_id": 45,
+          "condition": {
+            "formation_energy_per_atom": -1.0,
+            "band_gap": 2.0
+          },
+          "target_system": "tetragonal"
+        },
+        {
+          "candidate_id": 46,
+          "condition": {
+            "formation_energy_per_atom": -1.0,
+            "band_gap": 2.0
+          },
+          "target_system": "trigonal"
+        },
+        {
+          "candidate_id": 47,
+          "condition": {
+            "formation_energy_per_atom": -1.0,
+            "band_gap": 2.0
+          },
+          "target_system": "hexagonal"
+        },
+        {
+          "candidate_id": 48,
+          "condition": {
+            "formation_energy_per_atom": -1.0,
+            "band_gap": 2.0
+          },
+          "target_system": "cubic"
+        },
+        {
+          "candidate_id": 49,
+          "condition": {
+            "formation_energy_per_atom": -1.0,
+            "band_gap": 2.0
+          },
+          "target_system": "triclinic"
+        },
+        {
+          "candidate_id": 50,
+          "condition": {
+            "formation_energy_per_atom": -1.0,
+            "band_gap": 2.0
+          },
+          "target_system": "monoclinic"
+        },
+        {
+          "candidate_id": 51,
+          "condition": {
+            "formation_energy_per_atom": -1.0,
+            "band_gap": 2.0
+          },
+          "target_system": "orthorhombic"
+        },
+        {
+          "candidate_id": 52,
+          "condition": {
+            "formation_energy_per_atom": -1.0,
+            "band_gap": 2.0
+          },
+          "target_system": "tetragonal"
+        },
+        {
+          "candidate_id": 53,
+          "condition": {
+            "formation_energy_per_atom": -1.0,
+            "band_gap": 2.0
+          },
+          "target_system": "trigonal"
+        },
+        {
+          "candidate_id": 54,
+          "condition": {
+            "formation_energy_per_atom": -1.0,
+            "band_gap": 2.0
+          },
+          "target_system": "hexagonal"
+        }
+      ]
+    },
+    {
+      "id": "joint_43_2",
+      "task": "joint",
+      "train_seed": 43,
+      "gpu": 4,
+      "run": "baseline_joint_seed43",
+      "rng": 2611221212,
+      "template_offset": 55,
+      "count": 11,
+      "requests": [
+        {
+          "candidate_id": 55,
+          "condition": {
+            "formation_energy_per_atom": -1.0,
+            "band_gap": 2.0
+          },
+          "target_system": "cubic"
+        },
+        {
+          "candidate_id": 56,
+          "condition": {
+            "formation_energy_per_atom": -1.0,
+            "band_gap": 2.0
+          },
+          "target_system": "triclinic"
+        },
+        {
+          "candidate_id": 57,
+          "condition": {
+            "formation_energy_per_atom": -1.0,
+            "band_gap": 2.0
+          },
+          "target_system": "monoclinic"
+        },
+        {
+          "candidate_id": 58,
+          "condition": {
+            "formation_energy_per_atom": -1.0,
+            "band_gap": 2.0
+          },
+          "target_system": "orthorhombic"
+        },
+        {
+          "candidate_id": 59,
+          "condition": {
+            "formation_energy_per_atom": -1.0,
+            "band_gap": 2.0
+          },
+          "target_system": "tetragonal"
+        },
+        {
+          "candidate_id": 60,
+          "condition": {
+            "formation_energy_per_atom": -1.0,
+            "band_gap": 2.0
+          },
+          "target_system": "trigonal"
+        },
+        {
+          "candidate_id": 61,
+          "condition": {
+            "formation_energy_per_atom": -1.0,
+            "band_gap": 2.0
+          },
+          "target_system": "hexagonal"
+        },
+        {
+          "candidate_id": 62,
+          "condition": {
+            "formation_energy_per_atom": -1.0,
+            "band_gap": 2.0
+          },
+          "target_system": "cubic"
+        },
+        {
+          "candidate_id": 63,
+          "condition": {
+            "formation_energy_per_atom": -1.0,
+            "band_gap": 2.0
+          },
+          "target_system": "triclinic"
+        },
+        {
+          "candidate_id": 64,
+          "condition": {
+            "formation_energy_per_atom": -1.0,
+            "band_gap": 2.0
+          },
+          "target_system": "monoclinic"
+        },
+        {
+          "candidate_id": 65,
+          "condition": {
+            "formation_energy_per_atom": -1.0,
+            "band_gap": 2.0
+          },
+          "target_system": "orthorhombic"
+        }
+      ]
+    },
+    {
+      "id": "joint_44_0",
+      "task": "joint",
+      "train_seed": 44,
+      "gpu": 3,
+      "run": "baseline_joint_seed44",
+      "rng": 2611221220,
+      "template_offset": 66,
+      "count": 11,
+      "requests": [
+        {
+          "candidate_id": 66,
+          "condition": {
+            "formation_energy_per_atom": -1.0,
+            "band_gap": 2.0
+          },
+          "target_system": "tetragonal"
+        },
+        {
+          "candidate_id": 67,
+          "condition": {
+            "formation_energy_per_atom": -1.0,
+            "band_gap": 2.0
+          },
+          "target_system": "trigonal"
+        },
+        {
+          "candidate_id": 68,
+          "condition": {
+            "formation_energy_per_atom": -1.0,
+            "band_gap": 2.0
+          },
+          "target_system": "hexagonal"
+        },
+        {
+          "candidate_id": 69,
+          "condition": {
+            "formation_energy_per_atom": -1.0,
+            "band_gap": 2.0
+          },
+          "target_system": "cubic"
+        },
+        {
+          "candidate_id": 70,
+          "condition": {
+            "formation_energy_per_atom": -1.0,
+            "band_gap": 2.0
+          },
+          "target_system": "triclinic"
+        },
+        {
+          "candidate_id": 71,
+          "condition": {
+            "formation_energy_per_atom": -1.0,
+            "band_gap": 2.0
+          },
+          "target_system": "monoclinic"
+        },
+        {
+          "candidate_id": 72,
+          "condition": {
+            "formation_energy_per_atom": -1.0,
+            "band_gap": 2.0
+          },
+          "target_system": "orthorhombic"
+        },
+        {
+          "candidate_id": 73,
+          "condition": {
+            "formation_energy_per_atom": -1.0,
+            "band_gap": 2.0
+          },
+          "target_system": "tetragonal"
+        },
+        {
+          "candidate_id": 74,
+          "condition": {
+            "formation_energy_per_atom": -1.0,
+            "band_gap": 2.0
+          },
+          "target_system": "trigonal"
+        },
+        {
+          "candidate_id": 75,
+          "condition": {
+            "formation_energy_per_atom": -1.0,
+            "band_gap": 2.0
+          },
+          "target_system": "hexagonal"
+        },
+        {
+          "candidate_id": 76,
+          "condition": {
+            "formation_energy_per_atom": -1.0,
+            "band_gap": 2.0
+          },
+          "target_system": "cubic"
+        }
+      ]
+    },
+    {
+      "id": "joint_44_1",
+      "task": "joint",
+      "train_seed": 44,
+      "gpu": 4,
+      "run": "baseline_joint_seed44",
+      "rng": 2611221221,
+      "template_offset": 77,
+      "count": 11,
+      "requests": [
+        {
+          "candidate_id": 77,
+          "condition": {
+            "formation_energy_per_atom": -1.0,
+            "band_gap": 2.0
+          },
+          "target_system": "triclinic"
+        },
+        {
+          "candidate_id": 78,
+          "condition": {
+            "formation_energy_per_atom": -1.0,
+            "band_gap": 2.0
+          },
+          "target_system": "monoclinic"
+        },
+        {
+          "candidate_id": 79,
+          "condition": {
+            "formation_energy_per_atom": -1.0,
+            "band_gap": 2.0
+          },
+          "target_system": "orthorhombic"
+        },
+        {
+          "candidate_id": 80,
+          "condition": {
+            "formation_energy_per_atom": -1.0,
+            "band_gap": 2.0
+          },
+          "target_system": "tetragonal"
+        },
+        {
+          "candidate_id": 81,
+          "condition": {
+            "formation_energy_per_atom": -1.0,
+            "band_gap": 2.0
+          },
+          "target_system": "trigonal"
+        },
+        {
+          "candidate_id": 82,
+          "condition": {
+            "formation_energy_per_atom": -1.0,
+            "band_gap": 2.0
+          },
+          "target_system": "hexagonal"
+        },
+        {
+          "candidate_id": 83,
+          "condition": {
+            "formation_energy_per_atom": -1.0,
+            "band_gap": 2.0
+          },
+          "target_system": "cubic"
+        },
+        {
+          "candidate_id": 84,
+          "condition": {
+            "formation_energy_per_atom": -1.0,
+            "band_gap": 2.0
+          },
+          "target_system": "triclinic"
+        },
+        {
+          "candidate_id": 85,
+          "condition": {
+            "formation_energy_per_atom": -1.0,
+            "band_gap": 2.0
+          },
+          "target_system": "monoclinic"
+        },
+        {
+          "candidate_id": 86,
+          "condition": {
+            "formation_energy_per_atom": -1.0,
+            "band_gap": 2.0
+          },
+          "target_system": "orthorhombic"
+        },
+        {
+          "candidate_id": 87,
+          "condition": {
+            "formation_energy_per_atom": -1.0,
+            "band_gap": 2.0
+          },
+          "target_system": "tetragonal"
+        }
+      ]
+    },
+    {
+      "id": "joint_44_2",
+      "task": "joint",
+      "train_seed": 44,
+      "gpu": 3,
+      "run": "baseline_joint_seed44",
+      "rng": 2611221222,
+      "template_offset": 88,
+      "count": 12,
+      "requests": [
+        {
+          "candidate_id": 88,
+          "condition": {
+            "formation_energy_per_atom": -1.0,
+            "band_gap": 2.0
+          },
+          "target_system": "trigonal"
+        },
+        {
+          "candidate_id": 89,
+          "condition": {
+            "formation_energy_per_atom": -1.0,
+            "band_gap": 2.0
+          },
+          "target_system": "hexagonal"
+        },
+        {
+          "candidate_id": 90,
+          "condition": {
+            "formation_energy_per_atom": -1.0,
+            "band_gap": 2.0
+          },
+          "target_system": "cubic"
+        },
+        {
+          "candidate_id": 91,
+          "condition": {
+            "formation_energy_per_atom": -1.0,
+            "band_gap": 2.0
+          },
+          "target_system": "triclinic"
+        },
+        {
+          "candidate_id": 92,
+          "condition": {
+            "formation_energy_per_atom": -1.0,
+            "band_gap": 2.0
+          },
+          "target_system": "monoclinic"
+        },
+        {
+          "candidate_id": 93,
+          "condition": {
+            "formation_energy_per_atom": -1.0,
+            "band_gap": 2.0
+          },
+          "target_system": "orthorhombic"
+        },
+        {
+          "candidate_id": 94,
+          "condition": {
+            "formation_energy_per_atom": -1.0,
+            "band_gap": 2.0
+          },
+          "target_system": "tetragonal"
+        },
+        {
+          "candidate_id": 95,
+          "condition": {
+            "formation_energy_per_atom": -1.0,
+            "band_gap": 2.0
+          },
+          "target_system": "trigonal"
+        },
+        {
+          "candidate_id": 96,
+          "condition": {
+            "formation_energy_per_atom": -1.0,
+            "band_gap": 2.0
+          },
+          "target_system": "hexagonal"
+        },
+        {
+          "candidate_id": 97,
+          "condition": {
+            "formation_energy_per_atom": -1.0,
+            "band_gap": 2.0
+          },
+          "target_system": "cubic"
+        },
+        {
+          "candidate_id": 98,
+          "condition": {
+            "formation_energy_per_atom": -1.0,
+            "band_gap": 2.0
+          },
+          "target_system": "triclinic"
+        },
+        {
+          "candidate_id": 99,
+          "condition": {
+            "formation_energy_per_atom": -1.0,
+            "band_gap": 2.0
+          },
+          "target_system": "monoclinic"
+        }
+      ]
+    }
+  ]
+}

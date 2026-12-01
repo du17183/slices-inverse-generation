@@ -1,0 +1,6 @@
+{
+  "authorization":{"host":"compute-2","cards":{"0":"GPU-REDACTED","6":"GPU-REDACTED"},"max_gpu_seconds":57600,"shared":true,"source":"manifests/user_protocol.md §20, §25","stage2_authorized":false},
+  "seed":9001,"branch_layers":8,"max_updates":2000,"steps":[0,250,500,1000,1500,2000],"dev_n":200,"formal_n":300,
+  "budget_n":100,"c0_n":100,"bootstrap_reps":4000,"bootstrap_seed":900041,"target":-1.0,"half_window":0.35,
+  "temperature":0.9,"comparison_temperature":1.08,"quality_pp":3,"guard_pp":-2,"efficiency_gain":0.2,"max_shortlist":5
+}

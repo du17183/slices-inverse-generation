@@ -1,0 +1,240 @@
+{
+  "card": 6,
+  "torch": "2.9.0+cu128",
+  "cuda": "12.8",
+  "arms": {
+    "SATFormer": {
+      "status": "PASS",
+      "engineering": {
+        "method": "SATFormer",
+        "device": "cuda",
+        "step0_fp32_max_abs": 0.0,
+        "causal_max_abs": 0.0,
+        "prefix_no_padding_max_abs": 2.384185791015625e-06,
+        "right_padding_max_abs": 0.0,
+        "targets_change_max_abs": 0.0,
+        "step0_kv_max_abs": 5.245208740234375e-06,
+        "nonzero_adapters_kv_max_abs": 4.649162292480469e-06,
+        "kv_and_canon_capacity_bytes_batch2": 54525952,
+        "adapter_gradient_norms": {
+          "base.adapters.0.1.gate.weight": 0.30763980746269226,
+          "base.adapters.0.2.gate.weight": 0.21489575505256653,
+          "base.adapters.0.3.gate.weight": 0.2400466352701187,
+          "base.adapters.0.4.gate.weight": 0.24491314589977264,
+          "base.adapters.0.5.gate.weight": 0.19152727723121643,
+          "base.adapters.0.6.gate.weight": 0.23291291296482086,
+          "base.adapters.0.7.gate.weight": 0.17796164751052856,
+          "base.adapters.1.1.gate.weight": 0.7255356907844543,
+          "base.adapters.1.2.gate.weight": 0.48052695393562317,
+          "base.adapters.1.3.gate.weight": 0.4748038053512573,
+          "base.adapters.1.4.gate.weight": 0.32050466537475586,
+          "base.adapters.1.5.gate.weight": 0.31658935546875,
+          "base.adapters.1.6.gate.weight": 0.342615008354187,
+          "base.adapters.1.7.gate.weight": 0.27834707498550415
+        },
+        "adapter_names": [
+          "base.adapters.0.1.gate.weight",
+          "base.adapters.0.2.gate.weight",
+          "base.adapters.0.3.gate.weight",
+          "base.adapters.0.4.gate.weight",
+          "base.adapters.0.5.gate.weight",
+          "base.adapters.0.6.gate.weight",
+          "base.adapters.0.7.gate.weight",
+          "base.adapters.1.1.gate.weight",
+          "base.adapters.1.2.gate.weight",
+          "base.adapters.1.3.gate.weight",
+          "base.adapters.1.4.gate.weight",
+          "base.adapters.1.5.gate.weight",
+          "base.adapters.1.6.gate.weight",
+          "base.adapters.1.7.gate.weight"
+        ],
+        "without_base_update_drift": 0.05422496795654297,
+        "saved_strict_reload": false,
+        "old_parameters_identical": true,
+        "status": "PASS",
+        "full_415_token_kv_max_abs": 8.83638858795166e-06
+      },
+      "update_rows": [
+        {
+          "total": 1.0955774784088135,
+          "generation": 1.0955774784088135,
+          "auxiliary": null,
+          "gradient_norm": 2.192417860031128,
+          "gpu_event_s": 0.09193421173095703,
+          "step_wall_s": 0.096125777810812,
+          "tokens": 4403,
+          "auxiliary_tokens": 0,
+          "model_calls": 1,
+          "backward_calls": 1
+        },
+        {
+          "total": 0.9822116494178772,
+          "generation": 0.9822116494178772,
+          "auxiliary": null,
+          "gradient_norm": 2.1086995601654053,
+          "gpu_event_s": 0.07706710052490234,
+          "step_wall_s": 0.0810190187767148,
+          "tokens": 4845,
+          "auxiliary_tokens": 0,
+          "model_calls": 1,
+          "backward_calls": 1
+        },
+        {
+          "total": 1.149820327758789,
+          "generation": 1.149820327758789,
+          "auxiliary": null,
+          "gradient_norm": 1.7832025289535522,
+          "gpu_event_s": 0.07893558502197266,
+          "step_wall_s": 0.08334445301443338,
+          "tokens": 4577,
+          "auxiliary_tokens": 0,
+          "model_calls": 1,
+          "backward_calls": 1
+        },
+        {
+          "total": 1.0730737447738647,
+          "generation": 1.0730737447738647,
+          "auxiliary": null,
+          "gradient_norm": 1.5928391218185425,
+          "gpu_event_s": 0.07763401794433594,
+          "step_wall_s": 0.0820383601821959,
+          "tokens": 5014,
+          "auxiliary_tokens": 0,
+          "model_calls": 1,
+          "backward_calls": 1
+        },
+        {
+          "total": 1.1086115837097168,
+          "generation": 1.1086115837097168,
+          "auxiliary": null,
+          "gradient_norm": 1.9375818967819214,
+          "gpu_event_s": 0.07036515045166016,
+          "step_wall_s": 0.07455609505996108,
+          "tokens": 4579,
+          "auxiliary_tokens": 0,
+          "model_calls": 1,
+          "backward_calls": 1
+        },
+        {
+          "total": 1.1620615720748901,
+          "generation": 1.1620615720748901,
+          "auxiliary": null,
+          "gradient_norm": 1.7363001108169556,
+          "gpu_event_s": 0.07660230255126953,
+          "step_wall_s": 0.08089855266734958,
+          "tokens": 4653,
+          "auxiliary_tokens": 0,
+          "model_calls": 1,
+          "backward_calls": 1
+        },
+        {
+          "total": 1.1062291860580444,
+          "generation": 1.1062291860580444,
+          "auxiliary": null,
+          "gradient_norm": 2.0727367401123047,
+          "gpu_event_s": 0.07096678161621094,
+          "step_wall_s": 0.07514517521485686,
+          "tokens": 4870,
+          "auxiliary_tokens": 0,
+          "model_calls": 1,
+          "backward_calls": 1
+        },
+        {
+          "total": 1.056413173675537,
+          "generation": 1.056413173675537,
+          "auxiliary": null,
+          "gradient_norm": 2.123270034790039,
+          "gpu_event_s": 0.05815087890625,
+          "step_wall_s": 0.061630446929484606,
+          "tokens": 3860,
+          "auxiliary_tokens": 0,
+          "model_calls": 1,
+          "backward_calls": 1
+        }
+      ],
+      "first_measured_rows": [
+        {
+          "total": 1.2819108963012695,
+          "generation": 1.2819108963012695,
+          "auxiliary": null,
+          "gradient_norm": 2.8968002796173096,
+          "gpu_event_s": 0.217546630859375,
+          "step_wall_s": 0.22117317467927933,
+          "tokens": 4901,
+          "auxiliary_tokens": 0,
+          "model_calls": 1,
+          "backward_calls": 1
+        },
+        {
+          "total": 1.0434764623641968,
+          "generation": 1.0434764623641968,
+          "auxiliary": null,
+          "gradient_norm": 3.19260573387146,
+          "gpu_event_s": 0.08950707244873046,
+          "step_wall_s": 0.09409106988459826,
+          "tokens": 5605,
+          "auxiliary_tokens": 0,
+          "model_calls": 1,
+          "backward_calls": 1
+        },
+        {
+          "total": 1.0177887678146362,
+          "generation": 1.0177887678146362,
+          "auxiliary": null,
+          "gradient_norm": 2.0371766090393066,
+          "gpu_event_s": 0.07470432281494141,
+          "step_wall_s": 0.07883331784978509,
+          "tokens": 4582,
+          "auxiliary_tokens": 0,
+          "model_calls": 1,
+          "backward_calls": 1
+        },
+        {
+          "total": 0.9167609214782715,
+          "generation": 0.9167609214782715,
+          "auxiliary": null,
+          "gradient_norm": 2.615866184234619,
+          "gpu_event_s": 0.07413868713378906,
+          "step_wall_s": 0.07821236224845052,
+          "tokens": 4489,
+          "auxiliary_tokens": 0,
+          "model_calls": 1,
+          "backward_calls": 1
+        }
+      ],
+      "update_wall_p90": 0.08717885045334696,
+      "event_p90": 0.08283517303466797,
+      "decode": {
+        "C2": {
+          "timing": {
+            "wall_s": 2.9183301427401602,
+            "requests": 20,
+            "physical_steps": 415,
+            "calculated_row_tokens": 8300,
+            "checks": 4036,
+            "mask_cpu_s": 0.12347516,
+            "update_cpu_s": 0.013331511,
+            "cache_hits": 2631,
+            "interval_reuse": 4245
+          },
+          "wall_s": 2.924450393766165
+        },
+        "C0": {
+          "timing": {
+            "wall_s": 2.489449474029243,
+            "requests": 20,
+            "physical_steps": 415,
+            "calculated_row_tokens": 8300,
+            "checks": 0,
+            "mask_cpu_s": 0.0,
+            "update_cpu_s": 0.0,
+            "cache_hits": 0,
+            "interval_reuse": 0
+          },
+          "wall_s": 2.492581143975258
+        }
+      },
+      "peak_allocated": 5622707200
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "status": "PASS",
+  "checkpoint_sha256": "6c63a6ca5ca79043bb4ef16e9a5c6be8849dd4d18016fbe3450fb3cb2057bfa6",
+  "gpu_h": 0.1788883146639758,
+  "stages": {
+    "pilot": {
+      "requests": 512,
+      "actual_pool_count": 176,
+      "input_endpoint_links": 512,
+      "selection_rows": 320,
+      "verified_paths": 734,
+      "cif_rows": 439,
+      "valid_geometry": 439
+    },
+    "validation": {
+      "requests": 576,
+      "actual_pool_count": 128,
+      "input_endpoint_links": 576,
+      "selection_rows": 320,
+      "verified_paths": 844,
+      "cif_rows": 483,
+      "valid_geometry": 483
+    },
+    "test": {
+      "requests": 4000,
+      "actual_pool_count": 640,
+      "input_endpoint_links": 4000,
+      "selection_rows": 5920,
+      "verified_paths": 5666,
+      "cif_rows": 3543,
+      "valid_geometry": 3543
+    },
+    "C0": {
+      "requests": 384,
+      "paired_crystals": 64,
+      "verified_logit_chunks": 21
+    }
+  },
+  "decision": "GO",
+  "precommitted_files_reverified": true,
+  "historical_sources_modified": false
+}

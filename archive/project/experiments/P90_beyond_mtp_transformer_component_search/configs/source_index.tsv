@@ -1,0 +1,39 @@
+key	family	id	venue	repo	file
+QKNorm	Attention	2010.04245	Findings of EMNLP 2020	CyndxAI/QKNorm	
+TalkingHeads	Attention	2003.02436	Preprint	tensorflow/mesh	mesh_tensorflow/transformer/transformer_layers.py
+Sigmoid	Attention	2409.04431	ICLR 2025	apple/ml-sigmoid-attention	README.md
+GQA	Attention	2305.13245	EMNLP 2023	google/flaxformer	flaxformer/components/attention/dense_attention.py
+FlashAttention	Attention	2205.14135	NeurIPS 2022	Dao-AILab/flash-attention	README.md
+Qwen3	Attention	2505.09388	Technical report	QwenLM/Qwen3	README.md
+GLU	FFN/MoE	2002.05202	Preprint	google-research/text-to-text-transfer-transformer	t5/models/mesh_transformer.py
+Switch	FFN/MoE	2101.03961	JMLR 2022	google/flaxformer	flaxformer/t5x/configs/moe/models/switch_base.gin
+DeepSeekMoE	FFN/MoE	2401.06066	ACL 2024	deepseek-ai/DeepSeek-MoE	README.md
+ExpertChoice	FFN/MoE	2202.09368	NeurIPS 2022	google/flaxformer	flaxformer/architectures/moe/routing.py
+SoftMoE	FFN/MoE	2308.00951	ICLR 2024	google-research/vision_transformer	
+GShard	FFN/MoE	2006.16668	ICLR 2021	tensorflow/lingvo	lingvo/core/gshard_layers.py
+STMoE	FFN/MoE	2202.08906	Preprint	google/flaxformer	flaxformer/architectures/moe/routing.py
+Mixtral	FFN/MoE	2401.04088	Technical report	mistralai/mistral-inference	README.md
+NormFormer	Normalization/Residual	2110.09456	Preprint	facebookresearch/fairseq	fairseq/modules/transformer_layer.py
+DeepNorm	Normalization/Residual	2203.00555	IEEE TPAMI 2024	microsoft/torchscale	torchscale/architecture/decoder.py
+ReZero	Normalization/Residual	2003.04887	UAI 2021	majumderb/rezero	README.md
+LayerScale	Normalization/Residual	2103.17239	ICCV 2021	facebookresearch/deit	cait_models.py
+CogView	Normalization/Residual	2105.13290	NeurIPS 2021	THUDM/CogView	README.md
+OLMo2	Normalization/Residual	2501.00656	Technical report	allenai/OLMo-core	README.md
+CoPE	Position	2405.18719	NeurIPS 2024	facebookresearch/CoPE	
+FIRE	Position	2310.04418	ICLR 2024	google-research/google-research	functional_interpolation/README.md
+ALiBi	Position	2108.12409	ICLR 2022	ofirpress/attention_with_linear_biases	README.md
+RoPE	Position	2104.09864	Neurocomputing 2024	ZhuiyiTechnology/roformer	README.md
+T5	Position	1910.10683	JMLR 2020	google-research/text-to-text-transfer-transformer	README.md
+NoPE	Position	2305.19466	NeurIPS 2023	McGill-NLP/length-generalization	README.md
+YaRN	Position	2309.00071	ICLR 2024	jquesnelle/yarn	README.md
+MoD	Dynamic Depth	2404.02258	Preprint		
+BlockRecurrent	Dynamic Depth	2203.07852	NeurIPS 2022	google-research/meliad	README.md
+DeeBERT	Dynamic Depth	2004.12993	ACL 2020	castorini/DeeBERT	README.md
+CALM	Dynamic Depth	2207.07061	NeurIPS 2022	google-research/t5x	t5x/contrib/calm/README.md
+DynaBERT	Dynamic Depth	2004.04037	NeurIPS 2020	huawei-noah/Pretrained-Language-Model	DynaBERT/README.md
+FastBERT	Dynamic Depth	2004.02178	ACL 2020	autoliuweijie/FastBERT	README.md
+Universal	Legacy depth	1807.03819	ICLR 2019	tensorflow/tensor2tensor	tensor2tensor/models/research/universal_transformer.py
+ACT	Legacy depth	1603.08983	Preprint		
+ALBERT	Embedding/Output	1909.11942	ICLR 2020	google-research/albert	modeling.py
+DeFINE	Embedding/Output	1911.12385	ICLR 2020	apple/ml-cv-nets	
+VocabScale	Embedding/Output	2407.13623	NeurIPS 2024	sail-sg/scaling-with-vocab	

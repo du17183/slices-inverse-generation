@@ -1,0 +1,9 @@
+{
+ "seed":42,"batch":32,"lr":0.0001,"betas":[0.9,0.95],"weight_decay":0.1,"gradient_clip":1.0,
+ "stages":[500,1000,2000],"bench_updates":24,"gpu_cap_s":10800,"bench_reserve_s":3600,
+ "train_arms":["M1","M2","M3","M3K2"],"eval_arms":["M0","M1","M2","M3","M3K2","M3F"],
+ "lambda":1.0,"gen_count":300,"gen_batch":20,"cpu_workers":24,"bootstrap_n":4000,"stats_seed":4504242,
+ "target":-1.0,"proxy_half_window":0.35,"long_tokens":240,"min_gain_pp":5.0,"unique_noninferiority_pp":-5.0,
+ "geometry_ratio":0.90,"proxy_mae_tolerance":0.05,"validation_noninferiority":0.02,"ea_long_decrease":0.02,
+ "minimum_valid_input_fraction":0.50
+}

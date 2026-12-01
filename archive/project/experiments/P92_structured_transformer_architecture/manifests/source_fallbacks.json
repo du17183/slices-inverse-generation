@@ -1,0 +1,214 @@
+[
+  {
+    "key": "Hourglass",
+    "arxiv": "",
+    "repo": "google/trax",
+    "paper_override": "https://aclanthology.org/2022.findings-naacl.117.pdf",
+    "pdf_failures": [],
+    "pdf_url": "https://aclanthology.org/2022.findings-naacl.117.pdf",
+    "pdf_sha256": "6d8f3727a260d884c8f54e03d9d60392ebc45643d7c1f74a035bb8e07e08e514",
+    "commit": "31022d6cd7dd525ed11a04d84cd3936228499173",
+    "source": {
+      "README.md": {
+        "url": "https://raw.githubusercontent.com/google/trax/31022d6cd7dd525ed11a04d84cd3936228499173/README.md",
+        "sha256": "b97e2d47ed0f47d9eae06b040f83feac273fddca1a2e2c6a853dd68cd7a96399"
+      }
+    }
+  },
+  {
+    "key": "PerceiverAR",
+    "arxiv": "",
+    "repo": "google-research/perceiver-ar",
+    "paper_override": "https://proceedings.mlr.press/v162/hawthorne22a/hawthorne22a.pdf",
+    "pdf_failures": [
+      [
+        "https://proceedings.mlr.press/v162/hawthorne22a/hawthorne22a.pdf",
+        "TimeoutError('The read operation timed out')"
+      ]
+    ],
+    "commit": "cc756f5e43f3863733d58e41f701716558184d62",
+    "source": {
+      "perceiver_ar/perceiver_ar_model.py": {
+        "url": "https://raw.githubusercontent.com/google-research/perceiver-ar/cc756f5e43f3863733d58e41f701716558184d62/perceiver_ar/perceiver_ar_model.py",
+        "sha256": "66c0e0510e1c4f8b443ea81cd8b332add4823b0b4bcf95baf48b3b2adbec220c"
+      },
+      "README.md": {
+        "url": "https://raw.githubusercontent.com/google-research/perceiver-ar/cc756f5e43f3863733d58e41f701716558184d62/README.md",
+        "sha256": "d1b605faaeb467ceaa76de5fb54cbe429bc3ed6d098f65b55b2b404e060ee440"
+      }
+    }
+  },
+  {
+    "key": "GraphRNN",
+    "arxiv": "",
+    "repo": "JiaxuanYou/graph-generation",
+    "paper_override": "https://proceedings.mlr.press/v80/you18a/you18a.pdf",
+    "pdf_failures": [],
+    "pdf_url": "https://proceedings.mlr.press/v80/you18a/you18a.pdf",
+    "pdf_sha256": "ecc7e212eae0550933d90a79af27f225fa76315e32c9281bfcc154d5a9d8992c",
+    "commit": "3444b8ad2fd7ecb6ade45086b4c75f8e2e9f29d1",
+    "source": {
+      "model.py": {
+        "url": "https://raw.githubusercontent.com/JiaxuanYou/graph-generation/3444b8ad2fd7ecb6ade45086b4c75f8e2e9f29d1/model.py",
+        "sha256": "4367b992e91fde28a86095dc35f121ebc1b3f08326c0233e197b9286db731d9d"
+      },
+      "README.md": {
+        "url": "https://raw.githubusercontent.com/JiaxuanYou/graph-generation/3444b8ad2fd7ecb6ade45086b4c75f8e2e9f29d1/README.md",
+        "sha256": "aee52e442013db2c080846ad2a58b9ab2b1aff8b8ab43c27bbf693bd6a24e5e2"
+      }
+    }
+  },
+  {
+    "key": "GRAN",
+    "arxiv": "",
+    "repo": "lrjconan/GRAN",
+    "paper_override": "https://papers.neurips.cc/paper_files/paper/2019/file/d0921d442ee91b896ad95059d13df618-Paper.pdf",
+    "pdf_failures": [
+      [
+        "https://papers.neurips.cc/paper_files/paper/2019/file/d0921d442ee91b896ad95059d13df618-Paper.pdf",
+        "TimeoutError('The read operation timed out')"
+      ]
+    ],
+    "commit": "fc9c04a3f002c55acf892f864c03c6040947bc6b",
+    "source": {
+      "model/gran_mixture_bernoulli.py": {
+        "url": "https://raw.githubusercontent.com/lrjconan/GRAN/fc9c04a3f002c55acf892f864c03c6040947bc6b/model/gran_mixture_bernoulli.py",
+        "sha256": "c13bfafc0d2d1513e9030935bce5b2eb7ac52ffc9ea371a116a53aa75c0eae91"
+      },
+      "README.md": {
+        "url": "https://raw.githubusercontent.com/lrjconan/GRAN/fc9c04a3f002c55acf892f864c03c6040947bc6b/README.md",
+        "sha256": "36dcf459d0c09c795db460d082ea7b1805074f5b7ec919bfb8e26efe8a2b018a"
+      }
+    }
+  },
+  {
+    "key": "BLT",
+    "arxiv": "",
+    "repo": "facebookresearch/blt",
+    "paper_override": "https://aclanthology.org/2025.acl-long.453.pdf",
+    "pdf_failures": [],
+    "pdf_url": "https://aclanthology.org/2025.acl-long.453.pdf",
+    "pdf_sha256": "69fdaab9d6b4d8b7dbbc81892029b9f568dbb75c93413b6b4cb09dc84392cfbb",
+    "commit": "9774ed4fcc78313f9f218295f3d7e4decdadf2ae",
+    "source": {
+      "bytelatent/model/blt.py": {
+        "url": "https://raw.githubusercontent.com/facebookresearch/blt/9774ed4fcc78313f9f218295f3d7e4decdadf2ae/bytelatent/model/blt.py",
+        "sha256": "1604981b9218e81f3b4f04d02d3d7d8431184d1af94d28baa41867a76c0ecf27"
+      },
+      "README.md": {
+        "url": "https://raw.githubusercontent.com/facebookresearch/blt/9774ed4fcc78313f9f218295f3d7e4decdadf2ae/README.md",
+        "sha256": "c9bc4017ff5c067fd6765b16517a68c8f2f876b43437307dcdaba1220549a1b1"
+      }
+    }
+  },
+  {
+    "key": "GraphGen",
+    "arxiv": "",
+    "repo": "idea-iitd/graphgen",
+    "paper_override": "https://arxiv.org/pdf/2001.08184",
+    "pdf_failures": [
+      [
+        "https://arxiv.org/pdf/2001.08184",
+        "TimeoutError('The read operation timed out')"
+      ]
+    ],
+    "commit": "626ab73a1a4ecf2b2c1863c0f4d63eeee3023240",
+    "source": {
+      "README.md": {
+        "url": "https://raw.githubusercontent.com/idea-iitd/graphgen/626ab73a1a4ecf2b2c1863c0f4d63eeee3023240/README.md",
+        "sha256": "27a324615d0e769ccc5f03e7dd82df13972dd1adbd0558d0375b6dbd20d922eb"
+      }
+    }
+  },
+  {
+    "key": "GCD",
+    "arxiv": "",
+    "repo": "epfl-dlab/GCD",
+    "paper_override": "https://aclanthology.org/2023.emnlp-main.674.pdf",
+    "pdf_failures": [],
+    "pdf_url": "https://aclanthology.org/2023.emnlp-main.674.pdf",
+    "pdf_sha256": "38372e463f8b7142390bd15bcf57dbbac65fc330c693b125d250153e585a1b61",
+    "commit": "d45378338131a7fc08fc06aeec5eee26238cb25d",
+    "source": {
+      "README.md": {
+        "url": "https://raw.githubusercontent.com/epfl-dlab/GCD/d45378338131a7fc08fc06aeec5eee26238cb25d/README.md",
+        "sha256": "0166d59ffde89da7ba462ee62f0a3771f738541f46fce37830c0f29a7121215f"
+      }
+    }
+  },
+  {
+    "key": "MatterGPT",
+    "arxiv": "",
+    "repo": "xiaohang007/SLICES",
+    "paper_override": "https://arxiv.org/pdf/2408.07608",
+    "pdf_failures": [],
+    "pdf_url": "https://arxiv.org/pdf/2408.07608",
+    "pdf_sha256": "393ecffc9b1af637811a872a107411412b306eddad637b4451ad9367a34a8c2f",
+    "commit": "94ef8e079b69c37138159805e3c701b8df87a5d7",
+    "source": {
+      "MatterGPT/1_train_generate/model.py": {
+        "url": "https://raw.githubusercontent.com/xiaohang007/SLICES/94ef8e079b69c37138159805e3c701b8df87a5d7/MatterGPT/1_train_generate/model.py",
+        "sha256": "706e9651c0bf704d001d508593deec5cb0b85416605f2553738e3bf7745464cc"
+      },
+      "README.md": {
+        "url": "https://raw.githubusercontent.com/xiaohang007/SLICES/94ef8e079b69c37138159805e3c701b8df87a5d7/README.md",
+        "sha256": "db7948d864b6b602875542b551c0e20eb72e7d221d86c90820f3d78197d877f5"
+      }
+    }
+  },
+  {
+    "key": "Transformer",
+    "arxiv": "",
+    "repo": "tensorflow/tensor2tensor",
+    "paper_override": "https://papers.nips.cc/paper_files/paper/2017/file/3f5ee243547dee91fbd053c1c4a845aa-Paper.pdf",
+    "pdf_failures": [],
+    "pdf_url": "https://papers.nips.cc/paper_files/paper/2017/file/3f5ee243547dee91fbd053c1c4a845aa-Paper.pdf",
+    "pdf_sha256": "d87d482d5ae7960e2e43d7dd6d21377e60e73e8fce1bf2a01aff7aca8a08c537",
+    "commit": "bafdc1b67730430d38d6ab802cbd51f9d053ba2e",
+    "source": {
+      "README.md": {
+        "url": "https://raw.githubusercontent.com/tensorflow/tensor2tensor/bafdc1b67730430d38d6ab802cbd51f9d053ba2e/README.md",
+        "sha256": "f5c84772c4f81e941cea69c0f493cbad6eb86024d16573f550ad457bf87898ec"
+      }
+    }
+  },
+  {
+    "key": "StructCoder",
+    "arxiv": "",
+    "repo": "reddy-lab-code-research/StructCoder",
+    "paper_override": "https://arxiv.org/pdf/2206.05239v3",
+    "pdf_failures": [
+      [
+        "https://arxiv.org/pdf/2206.05239v3",
+        "TimeoutError('The read operation timed out')"
+      ]
+    ],
+    "commit": "b3e5325cf9ae5a94b669a35f5b065ae1b2fa09c5",
+    "source": {
+      "README.md": {
+        "url": "https://raw.githubusercontent.com/reddy-lab-code-research/StructCoder/b3e5325cf9ae5a94b669a35f5b065ae1b2fa09c5/README.md",
+        "sha256": "11af02d78f8fc0cf51c42f3159fe8b1d307de2012fb792190659095e7e0a5355"
+      }
+    }
+  },
+  {
+    "key": "TransformerXL",
+    "arxiv": "",
+    "repo": "kimiyoung/transformer-xl",
+    "paper_override": "https://aclanthology.org/P19-1285.pdf",
+    "pdf_failures": [],
+    "pdf_url": "https://aclanthology.org/P19-1285.pdf",
+    "pdf_sha256": "2438bdcddc0db3328a78d108df6438c180f97ef6a12c555eb10a5d6e0e4d734b",
+    "commit": "44781ed21dbaec88b280f74d9ae2877f52b492a5",
+    "source": {
+      "pytorch/mem_transformer.py": {
+        "url": "https://raw.githubusercontent.com/kimiyoung/transformer-xl/44781ed21dbaec88b280f74d9ae2877f52b492a5/pytorch/mem_transformer.py",
+        "sha256": "38cbc93a8f7b06b85976e88e161349b34f2ac226b8a7796bd6d82c30dc592827"
+      },
+      "README.md": {
+        "url": "https://raw.githubusercontent.com/kimiyoung/transformer-xl/44781ed21dbaec88b280f74d9ae2877f52b492a5/README.md",
+        "sha256": "e858ccf15c8a39c6bbf36febb78c409b8891deac63c095cb2a9f9f01a30cb9a3"
+      }
+    }
+  }
+]

@@ -1,0 +1,11 @@
+{
+  "seed": 42, "training_seed": 45042, "updates": 2000, "milestones": [0, 500, 1000, 1500, 2000],
+  "batch": 32, "lambda0": 1.0, "lr": 0.0001, "betas": [0.9, 0.95], "weight_decay": 0.1,
+  "gradient_clip": 1.0, "gpu_cap_s": 18000, "smoke_updates": 24, "smoke_requests": 32,
+  "dev_count": 300, "pilot_count": 500, "gen_batch": 20, "requests_per_group": 10,
+  "cpu_workers": 24, "cpu_core_offset": 12, "target": -1.0, "proxy_window": 0.35,
+  "long_tokens": 240, "bootstrap": 10000, "geo_bootstrap": 4000, "geo_cluster_at": 0.10,
+  "stats_seed": 480042, "sampling_seed_root": "P48-MTP-AUX-42", "diagnostic_batches": 32,
+  "c0_min": 0.03, "c2_margin": -0.02, "novelty_margin": -0.02, "geometry_ratio": 0.9,
+  "proxy_margin": 0.05, "proxy_coverage": 0.9
+}

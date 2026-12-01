@@ -1,0 +1,17 @@
+{
+  "training_seed": 45042,
+  "test_comparison": "D20000 minus D1847 separately for MLE and K2 at independent early-stop checkpoints",
+  "baselines": ["Frozen+C2", "Frozen+C2+T1.08", "same-scale MLE"],
+  "bootstraps": 4000,
+  "bootstrap_seed": 811410,
+  "bootstrap_unit": "paired 20-request generation batch, stratified by target, reconstruct set in each draw",
+  "decision_interval": "centered 95% quantiles; save raw percentile interval as sensitivity",
+  "practical_joint_gain_pp": 3,
+  "joint_95_lower_must_exceed": 0,
+  "common_novel_point_floor_pp": -5,
+  "common_novel_95_upper_floor_pp": 0,
+  "P0_joint_95_upper_floor_pp": 0,
+  "matched_support": "one of exact token or equal CUDA event time must have nonnegative ALIGNN and novel loss no larger than 5 points, with no clearly adverse ALIGNN interval",
+  "smallest_meaningful_change_pp": 3,
+  "scope": "single frozen initialization and training seed, pilot only; no additional GPU runs implied"
+}

@@ -1,0 +1,1133 @@
+{
+  "choices": {
+    "MLE": {
+      "candidates": [
+        {
+          "key": "F0",
+          "step": 0,
+          "joint": 40.5,
+          "novel": 85.5,
+          "allowed": true
+        },
+        {
+          "key": "MLE-s250",
+          "step": 250,
+          "joint": 37.5,
+          "novel": 80.5,
+          "allowed": true
+        },
+        {
+          "key": "MLE-s500",
+          "step": 500,
+          "joint": 34.0,
+          "novel": 75.5,
+          "allowed": false
+        },
+        {
+          "key": "MLE-s1000",
+          "step": 1000,
+          "joint": 45.0,
+          "novel": 81.0,
+          "allowed": true
+        },
+        {
+          "key": "MLE-s1500",
+          "step": 1500,
+          "joint": 54.5,
+          "novel": 82.5,
+          "allowed": true
+        },
+        {
+          "key": "MLE-s2000",
+          "step": 2000,
+          "joint": 51.0,
+          "novel": 83.5,
+          "allowed": true
+        }
+      ],
+      "selected": {
+        "key": "MLE-s1500",
+        "step": 1500,
+        "joint": 54.5,
+        "novel": 82.5,
+        "allowed": true
+      }
+    },
+    "K2": {
+      "candidates": [
+        {
+          "key": "F0",
+          "step": 0,
+          "joint": 40.5,
+          "novel": 85.5,
+          "allowed": true
+        },
+        {
+          "key": "K2-s250",
+          "step": 250,
+          "joint": 34.5,
+          "novel": 87.5,
+          "allowed": true
+        },
+        {
+          "key": "K2-s500",
+          "step": 500,
+          "joint": 36.0,
+          "novel": 86.5,
+          "allowed": true
+        },
+        {
+          "key": "K2-s1000",
+          "step": 1000,
+          "joint": 44.0,
+          "novel": 88.0,
+          "allowed": true
+        },
+        {
+          "key": "K2-s1500",
+          "step": 1500,
+          "joint": 51.5,
+          "novel": 91.5,
+          "allowed": true
+        },
+        {
+          "key": "K2-s2000",
+          "step": 2000,
+          "joint": 44.5,
+          "novel": 91.5,
+          "allowed": true
+        }
+      ],
+      "selected": {
+        "key": "K2-s1500",
+        "step": 1500,
+        "joint": 51.5,
+        "novel": 91.5,
+        "allowed": true
+      }
+    },
+    "QKNorm": {
+      "candidates": [
+        {
+          "key": "F0",
+          "step": 0,
+          "joint": 40.5,
+          "novel": 85.5,
+          "allowed": true
+        },
+        {
+          "key": "QKNorm-s250",
+          "step": 250,
+          "joint": 39.5,
+          "novel": 78.5,
+          "allowed": false
+        },
+        {
+          "key": "QKNorm-s500",
+          "step": 500,
+          "joint": 34.5,
+          "novel": 77.0,
+          "allowed": false
+        },
+        {
+          "key": "QKNorm-s1000",
+          "step": 1000,
+          "joint": 45.5,
+          "novel": 82.5,
+          "allowed": true
+        },
+        {
+          "key": "QKNorm-s1500",
+          "step": 1500,
+          "joint": 55.0,
+          "novel": 84.0,
+          "allowed": true
+        },
+        {
+          "key": "QKNorm-s2000",
+          "step": 2000,
+          "joint": 50.5,
+          "novel": 86.0,
+          "allowed": true
+        }
+      ],
+      "selected": {
+        "key": "QKNorm-s1500",
+        "step": 1500,
+        "joint": 55.0,
+        "novel": 84.0,
+        "allowed": true
+      }
+    },
+    "TalkingHeads": {
+      "candidates": [
+        {
+          "key": "F0",
+          "step": 0,
+          "joint": 40.5,
+          "novel": 85.5,
+          "allowed": true
+        },
+        {
+          "key": "TalkingHeads-s250",
+          "step": 250,
+          "joint": 33.5,
+          "novel": 80.5,
+          "allowed": true
+        },
+        {
+          "key": "TalkingHeads-s500",
+          "step": 500,
+          "joint": 40.5,
+          "novel": 84.0,
+          "allowed": true
+        },
+        {
+          "key": "TalkingHeads-s1000",
+          "step": 1000,
+          "joint": 43.0,
+          "novel": 79.5,
+          "allowed": false
+        },
+        {
+          "key": "TalkingHeads-s1500",
+          "step": 1500,
+          "joint": 51.0,
+          "novel": 80.0,
+          "allowed": false
+        },
+        {
+          "key": "TalkingHeads-s2000",
+          "step": 2000,
+          "joint": 47.5,
+          "novel": 84.5,
+          "allowed": true
+        }
+      ],
+      "selected": {
+        "key": "TalkingHeads-s2000",
+        "step": 2000,
+        "joint": 47.5,
+        "novel": 84.5,
+        "allowed": true
+      }
+    },
+    "Sigmoid": {
+      "candidates": [
+        {
+          "key": "F0",
+          "step": 0,
+          "joint": 40.5,
+          "novel": 85.5,
+          "allowed": true
+        },
+        {
+          "key": "Sigmoid-s250",
+          "step": 250,
+          "joint": 36.0,
+          "novel": 82.0,
+          "allowed": true
+        },
+        {
+          "key": "Sigmoid-s500",
+          "step": 500,
+          "joint": 34.0,
+          "novel": 84.5,
+          "allowed": true
+        },
+        {
+          "key": "Sigmoid-s1000",
+          "step": 1000,
+          "joint": 43.5,
+          "novel": 77.5,
+          "allowed": false
+        },
+        {
+          "key": "Sigmoid-s1500",
+          "step": 1500,
+          "joint": 55.0,
+          "novel": 80.5,
+          "allowed": true
+        },
+        {
+          "key": "Sigmoid-s2000",
+          "step": 2000,
+          "joint": 52.0,
+          "novel": 83.0,
+          "allowed": true
+        }
+      ],
+      "selected": {
+        "key": "Sigmoid-s1500",
+        "step": 1500,
+        "joint": 55.0,
+        "novel": 80.5,
+        "allowed": true
+      }
+    },
+    "SwiGLU": {
+      "candidates": [
+        {
+          "key": "F0",
+          "step": 0,
+          "joint": 40.5,
+          "novel": 85.5,
+          "allowed": true
+        },
+        {
+          "key": "SwiGLU-s250",
+          "step": 250,
+          "joint": 39.0,
+          "novel": 79.0,
+          "allowed": false
+        },
+        {
+          "key": "SwiGLU-s500",
+          "step": 500,
+          "joint": 36.0,
+          "novel": 77.0,
+          "allowed": false
+        },
+        {
+          "key": "SwiGLU-s1000",
+          "step": 1000,
+          "joint": 47.5,
+          "novel": 81.0,
+          "allowed": true
+        },
+        {
+          "key": "SwiGLU-s1500",
+          "step": 1500,
+          "joint": 54.5,
+          "novel": 82.0,
+          "allowed": true
+        },
+        {
+          "key": "SwiGLU-s2000",
+          "step": 2000,
+          "joint": 53.5,
+          "novel": 86.0,
+          "allowed": true
+        }
+      ],
+      "selected": {
+        "key": "SwiGLU-s1500",
+        "step": 1500,
+        "joint": 54.5,
+        "novel": 82.0,
+        "allowed": true
+      }
+    },
+    "GEGLU": {
+      "candidates": [
+        {
+          "key": "F0",
+          "step": 0,
+          "joint": 40.5,
+          "novel": 85.5,
+          "allowed": true
+        },
+        {
+          "key": "GEGLU-s250",
+          "step": 250,
+          "joint": 39.5,
+          "novel": 80.0,
+          "allowed": false
+        },
+        {
+          "key": "GEGLU-s500",
+          "step": 500,
+          "joint": 36.0,
+          "novel": 75.5,
+          "allowed": false
+        },
+        {
+          "key": "GEGLU-s1000",
+          "step": 1000,
+          "joint": 46.5,
+          "novel": 82.5,
+          "allowed": true
+        },
+        {
+          "key": "GEGLU-s1500",
+          "step": 1500,
+          "joint": 51.0,
+          "novel": 79.0,
+          "allowed": false
+        },
+        {
+          "key": "GEGLU-s2000",
+          "step": 2000,
+          "joint": 52.5,
+          "novel": 85.5,
+          "allowed": true
+        }
+      ],
+      "selected": {
+        "key": "GEGLU-s2000",
+        "step": 2000,
+        "joint": 52.5,
+        "novel": 85.5,
+        "allowed": true
+      }
+    },
+    "SwitchMoE": {
+      "candidates": [
+        {
+          "key": "F0",
+          "step": 0,
+          "joint": 40.5,
+          "novel": 85.5,
+          "allowed": true
+        },
+        {
+          "key": "SwitchMoE-s250",
+          "step": 250,
+          "joint": 37.5,
+          "novel": 77.0,
+          "allowed": false
+        },
+        {
+          "key": "SwitchMoE-s500",
+          "step": 500,
+          "joint": 36.5,
+          "novel": 77.5,
+          "allowed": false
+        },
+        {
+          "key": "SwitchMoE-s1000",
+          "step": 1000,
+          "joint": 44.5,
+          "novel": 80.5,
+          "allowed": true
+        },
+        {
+          "key": "SwitchMoE-s1500",
+          "step": 1500,
+          "joint": 52.0,
+          "novel": 83.5,
+          "allowed": true
+        },
+        {
+          "key": "SwitchMoE-s2000",
+          "step": 2000,
+          "joint": 48.0,
+          "novel": 82.0,
+          "allowed": true
+        }
+      ],
+      "selected": {
+        "key": "SwitchMoE-s1500",
+        "step": 1500,
+        "joint": 52.0,
+        "novel": 83.5,
+        "allowed": true
+      }
+    },
+    "FineSharedMoE": {
+      "candidates": [
+        {
+          "key": "F0",
+          "step": 0,
+          "joint": 40.5,
+          "novel": 85.5,
+          "allowed": true
+        },
+        {
+          "key": "FineSharedMoE-s250",
+          "step": 250,
+          "joint": 40.5,
+          "novel": 80.5,
+          "allowed": true
+        },
+        {
+          "key": "FineSharedMoE-s500",
+          "step": 500,
+          "joint": 33.0,
+          "novel": 77.0,
+          "allowed": false
+        },
+        {
+          "key": "FineSharedMoE-s1000",
+          "step": 1000,
+          "joint": 46.5,
+          "novel": 80.0,
+          "allowed": false
+        },
+        {
+          "key": "FineSharedMoE-s1500",
+          "step": 1500,
+          "joint": 54.0,
+          "novel": 80.5,
+          "allowed": true
+        },
+        {
+          "key": "FineSharedMoE-s2000",
+          "step": 2000,
+          "joint": 55.0,
+          "novel": 85.0,
+          "allowed": true
+        }
+      ],
+      "selected": {
+        "key": "FineSharedMoE-s2000",
+        "step": 2000,
+        "joint": 55.0,
+        "novel": 85.0,
+        "allowed": true
+      }
+    },
+    "DenseExperts": {
+      "candidates": [
+        {
+          "key": "F0",
+          "step": 0,
+          "joint": 40.5,
+          "novel": 85.5,
+          "allowed": true
+        },
+        {
+          "key": "DenseExperts-s250",
+          "step": 250,
+          "joint": 38.0,
+          "novel": 78.5,
+          "allowed": false
+        },
+        {
+          "key": "DenseExperts-s500",
+          "step": 500,
+          "joint": 36.0,
+          "novel": 79.0,
+          "allowed": false
+        },
+        {
+          "key": "DenseExperts-s1000",
+          "step": 1000,
+          "joint": 45.0,
+          "novel": 79.5,
+          "allowed": false
+        },
+        {
+          "key": "DenseExperts-s1500",
+          "step": 1500,
+          "joint": 56.5,
+          "novel": 84.0,
+          "allowed": true
+        },
+        {
+          "key": "DenseExperts-s2000",
+          "step": 2000,
+          "joint": 52.0,
+          "novel": 85.0,
+          "allowed": true
+        }
+      ],
+      "selected": {
+        "key": "DenseExperts-s1500",
+        "step": 1500,
+        "joint": 56.5,
+        "novel": 84.0,
+        "allowed": true
+      }
+    },
+    "NormFormer": {
+      "candidates": [
+        {
+          "key": "F0",
+          "step": 0,
+          "joint": 40.5,
+          "novel": 85.5,
+          "allowed": true
+        },
+        {
+          "key": "NormFormer-s250",
+          "step": 250,
+          "joint": 38.5,
+          "novel": 79.0,
+          "allowed": false
+        },
+        {
+          "key": "NormFormer-s500",
+          "step": 500,
+          "joint": 36.5,
+          "novel": 80.0,
+          "allowed": false
+        },
+        {
+          "key": "NormFormer-s1000",
+          "step": 1000,
+          "joint": 45.0,
+          "novel": 78.5,
+          "allowed": false
+        },
+        {
+          "key": "NormFormer-s1500",
+          "step": 1500,
+          "joint": 54.0,
+          "novel": 84.5,
+          "allowed": true
+        },
+        {
+          "key": "NormFormer-s2000",
+          "step": 2000,
+          "joint": 52.0,
+          "novel": 83.5,
+          "allowed": true
+        }
+      ],
+      "selected": {
+        "key": "NormFormer-s1500",
+        "step": 1500,
+        "joint": 54.0,
+        "novel": 84.5,
+        "allowed": true
+      }
+    },
+    "SandwichLN": {
+      "candidates": [
+        {
+          "key": "F0",
+          "step": 0,
+          "joint": 40.5,
+          "novel": 85.5,
+          "allowed": true
+        },
+        {
+          "key": "SandwichLN-s250",
+          "step": 250,
+          "joint": 38.5,
+          "novel": 79.5,
+          "allowed": false
+        },
+        {
+          "key": "SandwichLN-s500",
+          "step": 500,
+          "joint": 36.0,
+          "novel": 80.0,
+          "allowed": false
+        },
+        {
+          "key": "SandwichLN-s1000",
+          "step": 1000,
+          "joint": 46.0,
+          "novel": 80.0,
+          "allowed": false
+        },
+        {
+          "key": "SandwichLN-s1500",
+          "step": 1500,
+          "joint": 53.0,
+          "novel": 82.5,
+          "allowed": true
+        },
+        {
+          "key": "SandwichLN-s2000",
+          "step": 2000,
+          "joint": 54.5,
+          "novel": 84.5,
+          "allowed": true
+        }
+      ],
+      "selected": {
+        "key": "SandwichLN-s2000",
+        "step": 2000,
+        "joint": 54.5,
+        "novel": 84.5,
+        "allowed": true
+      }
+    },
+    "LayerScale": {
+      "candidates": [
+        {
+          "key": "F0",
+          "step": 0,
+          "joint": 40.5,
+          "novel": 85.5,
+          "allowed": true
+        },
+        {
+          "key": "LayerScale-s250",
+          "step": 250,
+          "joint": 37.0,
+          "novel": 80.0,
+          "allowed": false
+        },
+        {
+          "key": "LayerScale-s500",
+          "step": 500,
+          "joint": 34.0,
+          "novel": 77.0,
+          "allowed": false
+        },
+        {
+          "key": "LayerScale-s1000",
+          "step": 1000,
+          "joint": 45.5,
+          "novel": 82.5,
+          "allowed": true
+        },
+        {
+          "key": "LayerScale-s1500",
+          "step": 1500,
+          "joint": 56.0,
+          "novel": 84.0,
+          "allowed": true
+        },
+        {
+          "key": "LayerScale-s2000",
+          "step": 2000,
+          "joint": 52.0,
+          "novel": 85.0,
+          "allowed": true
+        }
+      ],
+      "selected": {
+        "key": "LayerScale-s1500",
+        "step": 1500,
+        "joint": 56.0,
+        "novel": 84.0,
+        "allowed": true
+      }
+    },
+    "CoPE": {
+      "candidates": [
+        {
+          "key": "F0",
+          "step": 0,
+          "joint": 40.5,
+          "novel": 85.5,
+          "allowed": true
+        },
+        {
+          "key": "CoPE-s250",
+          "step": 250,
+          "joint": 43.0,
+          "novel": 83.0,
+          "allowed": true
+        },
+        {
+          "key": "CoPE-s500",
+          "step": 500,
+          "joint": 40.5,
+          "novel": 85.0,
+          "allowed": true
+        },
+        {
+          "key": "CoPE-s1000",
+          "step": 1000,
+          "joint": 45.5,
+          "novel": 80.5,
+          "allowed": true
+        },
+        {
+          "key": "CoPE-s1500",
+          "step": 1500,
+          "joint": 54.5,
+          "novel": 83.0,
+          "allowed": true
+        },
+        {
+          "key": "CoPE-s2000",
+          "step": 2000,
+          "joint": 48.0,
+          "novel": 79.5,
+          "allowed": false
+        }
+      ],
+      "selected": {
+        "key": "CoPE-s1500",
+        "step": 1500,
+        "joint": 54.5,
+        "novel": 83.0,
+        "allowed": true
+      }
+    },
+    "FIRE": {
+      "candidates": [
+        {
+          "key": "F0",
+          "step": 0,
+          "joint": 40.5,
+          "novel": 85.5,
+          "allowed": true
+        },
+        {
+          "key": "FIRE-s250",
+          "step": 250,
+          "joint": 33.5,
+          "novel": 78.0,
+          "allowed": false
+        },
+        {
+          "key": "FIRE-s500",
+          "step": 500,
+          "joint": 40.0,
+          "novel": 84.0,
+          "allowed": true
+        },
+        {
+          "key": "FIRE-s1000",
+          "step": 1000,
+          "joint": 44.0,
+          "novel": 82.5,
+          "allowed": true
+        },
+        {
+          "key": "FIRE-s1500",
+          "step": 1500,
+          "joint": 52.5,
+          "novel": 83.5,
+          "allowed": true
+        },
+        {
+          "key": "FIRE-s2000",
+          "step": 2000,
+          "joint": 46.0,
+          "novel": 81.0,
+          "allowed": true
+        }
+      ],
+      "selected": {
+        "key": "FIRE-s1500",
+        "step": 1500,
+        "joint": 52.5,
+        "novel": 83.5,
+        "allowed": true
+      }
+    },
+    "ALiBi": {
+      "candidates": [
+        {
+          "key": "F0",
+          "step": 0,
+          "joint": 40.5,
+          "novel": 85.5,
+          "allowed": true
+        },
+        {
+          "key": "ALiBi-s250",
+          "step": 250,
+          "joint": 35.5,
+          "novel": 83.0,
+          "allowed": true
+        },
+        {
+          "key": "ALiBi-s500",
+          "step": 500,
+          "joint": 38.5,
+          "novel": 84.0,
+          "allowed": true
+        },
+        {
+          "key": "ALiBi-s1000",
+          "step": 1000,
+          "joint": 47.0,
+          "novel": 85.5,
+          "allowed": true
+        },
+        {
+          "key": "ALiBi-s1500",
+          "step": 1500,
+          "joint": 55.5,
+          "novel": 82.0,
+          "allowed": true
+        },
+        {
+          "key": "ALiBi-s2000",
+          "step": 2000,
+          "joint": 45.5,
+          "novel": 79.0,
+          "allowed": false
+        }
+      ],
+      "selected": {
+        "key": "ALiBi-s1500",
+        "step": 1500,
+        "joint": 55.5,
+        "novel": 82.0,
+        "allowed": true
+      }
+    },
+    "RoPE": {
+      "candidates": [
+        {
+          "key": "F0",
+          "step": 0,
+          "joint": 40.5,
+          "novel": 85.5,
+          "allowed": true
+        },
+        {
+          "key": "RoPE-s250",
+          "step": 250,
+          "joint": 38.5,
+          "novel": 80.5,
+          "allowed": true
+        },
+        {
+          "key": "RoPE-s500",
+          "step": 500,
+          "joint": 34.0,
+          "novel": 79.0,
+          "allowed": false
+        },
+        {
+          "key": "RoPE-s1000",
+          "step": 1000,
+          "joint": 49.0,
+          "novel": 80.0,
+          "allowed": false
+        },
+        {
+          "key": "RoPE-s1500",
+          "step": 1500,
+          "joint": 57.0,
+          "novel": 84.5,
+          "allowed": true
+        },
+        {
+          "key": "RoPE-s2000",
+          "step": 2000,
+          "joint": 48.5,
+          "novel": 85.5,
+          "allowed": true
+        }
+      ],
+      "selected": {
+        "key": "RoPE-s1500",
+        "step": 1500,
+        "joint": 57.0,
+        "novel": 84.5,
+        "allowed": true
+      }
+    },
+    "CausalMoD": {
+      "candidates": [
+        {
+          "key": "F0",
+          "step": 0,
+          "joint": 40.5,
+          "novel": 85.5,
+          "allowed": true
+        },
+        {
+          "key": "CausalMoD-s0",
+          "step": 0,
+          "joint": 37.0,
+          "novel": 85.5,
+          "allowed": true
+        },
+        {
+          "key": "CausalMoD-s250",
+          "step": 250,
+          "joint": 44.5,
+          "novel": 80.5,
+          "allowed": true
+        },
+        {
+          "key": "CausalMoD-s500",
+          "step": 500,
+          "joint": 36.0,
+          "novel": 85.5,
+          "allowed": true
+        },
+        {
+          "key": "CausalMoD-s1000",
+          "step": 1000,
+          "joint": 42.5,
+          "novel": 79.0,
+          "allowed": false
+        },
+        {
+          "key": "CausalMoD-s1500",
+          "step": 1500,
+          "joint": 55.0,
+          "novel": 82.5,
+          "allowed": true
+        },
+        {
+          "key": "CausalMoD-s2000",
+          "step": 2000,
+          "joint": 51.0,
+          "novel": 86.0,
+          "allowed": true
+        }
+      ],
+      "selected": {
+        "key": "CausalMoD-s1500",
+        "step": 1500,
+        "joint": 55.0,
+        "novel": 82.5,
+        "allowed": true
+      }
+    },
+    "RecurrentDepth": {
+      "candidates": [
+        {
+          "key": "F0",
+          "step": 0,
+          "joint": 40.5,
+          "novel": 85.5,
+          "allowed": true
+        },
+        {
+          "key": "RecurrentDepth-s250",
+          "step": 250,
+          "joint": 43.0,
+          "novel": 88.5,
+          "allowed": true
+        },
+        {
+          "key": "RecurrentDepth-s500",
+          "step": 500,
+          "joint": 37.0,
+          "novel": 82.5,
+          "allowed": true
+        },
+        {
+          "key": "RecurrentDepth-s1000",
+          "step": 1000,
+          "joint": 42.0,
+          "novel": 78.0,
+          "allowed": false
+        },
+        {
+          "key": "RecurrentDepth-s1500",
+          "step": 1500,
+          "joint": 53.0,
+          "novel": 83.5,
+          "allowed": true
+        },
+        {
+          "key": "RecurrentDepth-s2000",
+          "step": 2000,
+          "joint": 45.5,
+          "novel": 80.5,
+          "allowed": true
+        }
+      ],
+      "selected": {
+        "key": "RecurrentDepth-s1500",
+        "step": 1500,
+        "joint": 53.0,
+        "novel": 83.5,
+        "allowed": true
+      }
+    },
+    "FactorEmb": {
+      "candidates": [
+        {
+          "key": "F0",
+          "step": 0,
+          "joint": 40.5,
+          "novel": 85.5,
+          "allowed": true
+        },
+        {
+          "key": "FactorEmb-s0",
+          "step": 0,
+          "joint": 41.0,
+          "novel": 90.0,
+          "allowed": true
+        },
+        {
+          "key": "FactorEmb-s250",
+          "step": 250,
+          "joint": 44.0,
+          "novel": 84.0,
+          "allowed": true
+        },
+        {
+          "key": "FactorEmb-s500",
+          "step": 500,
+          "joint": 41.0,
+          "novel": 85.0,
+          "allowed": true
+        },
+        {
+          "key": "FactorEmb-s1000",
+          "step": 1000,
+          "joint": 44.5,
+          "novel": 82.5,
+          "allowed": true
+        },
+        {
+          "key": "FactorEmb-s1500",
+          "step": 1500,
+          "joint": 49.5,
+          "novel": 85.5,
+          "allowed": true
+        },
+        {
+          "key": "FactorEmb-s2000",
+          "step": 2000,
+          "joint": 43.5,
+          "novel": 84.5,
+          "allowed": true
+        }
+      ],
+      "selected": {
+        "key": "FactorEmb-s1500",
+        "step": 1500,
+        "joint": 49.5,
+        "novel": 85.5,
+        "allowed": true
+      }
+    },
+    "TieHead": {
+      "candidates": [
+        {
+          "key": "F0",
+          "step": 0,
+          "joint": 40.5,
+          "novel": 85.5,
+          "allowed": true
+        },
+        {
+          "key": "TieHead-s250",
+          "step": 250,
+          "joint": 40.0,
+          "novel": 80.0,
+          "allowed": false
+        },
+        {
+          "key": "TieHead-s500",
+          "step": 500,
+          "joint": 36.0,
+          "novel": 79.0,
+          "allowed": false
+        },
+        {
+          "key": "TieHead-s1000",
+          "step": 1000,
+          "joint": 48.5,
+          "novel": 81.0,
+          "allowed": true
+        },
+        {
+          "key": "TieHead-s1500",
+          "step": 1500,
+          "joint": 53.0,
+          "novel": 82.0,
+          "allowed": true
+        },
+        {
+          "key": "TieHead-s2000",
+          "step": 2000,
+          "joint": 53.0,
+          "novel": 83.5,
+          "allowed": true
+        }
+      ],
+      "selected": {
+        "key": "TieHead-s1500",
+        "step": 1500,
+        "joint": 53.0,
+        "novel": 82.0,
+        "allowed": true
+      }
+    }
+  },
+  "novel_cutoff": 80.5,
+  "dev_metrics_sha256": "901b2a77eb02814f5c797f6d2f11599c46be3f91b18a760262c36e6105b04329"
+}

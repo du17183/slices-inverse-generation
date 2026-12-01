@@ -1,0 +1,70 @@
+{
+  "status": "PASS",
+  "method": "CausalMoD",
+  "init_logit_max_abs": 2.9507012367248535,
+  "init_nll": 0.7737523913383484,
+  "reference_nll": 0.7164329290390015,
+  "causal_max_abs": 1.9073486328125e-06,
+  "pad_max_abs": 3.337860107421875e-06,
+  "full_415_cache_points": [
+    [
+      0,
+      1.9073486328125e-06
+    ],
+    [
+      16,
+      2.1457672119140625e-06
+    ],
+    [
+      100,
+      2.384185791015625e-06
+    ],
+    [
+      200,
+      1.9073486328125e-06
+    ],
+    [
+      300,
+      3.814697265625e-06
+    ],
+    [
+      414,
+      2.250075340270996e-06
+    ]
+  ],
+  "new_gradients": [
+    [
+      "base.adapters.0.5.mod.weight",
+      0.0634995698928833
+    ],
+    [
+      "base.adapters.0.5.mod.bias",
+      0.0017829409334808588
+    ],
+    [
+      "base.adapters.0.7.mod.weight",
+      0.05483483523130417
+    ],
+    [
+      "base.adapters.0.7.mod.bias",
+      0.0009258071659132838
+    ],
+    [
+      "base.adapters.1.5.mod.weight",
+      0.09396291524171829
+    ],
+    [
+      "base.adapters.1.5.mod.bias",
+      0.004651491530239582
+    ],
+    [
+      "base.adapters.1.7.mod.weight",
+      0.08698293566703796
+    ],
+    [
+      "base.adapters.1.7.mod.bias",
+      0.0035760868340730667
+    ]
+  ],
+  "checkpoint_restore_max_abs": 0.0
+}

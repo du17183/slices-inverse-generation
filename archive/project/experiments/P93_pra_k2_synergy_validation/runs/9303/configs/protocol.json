@@ -1,0 +1,76 @@
+{
+  "seed": 9303,
+  "arms": [
+    "MLE",
+    "K2",
+    "PRA",
+    "PRA-K2"
+  ],
+  "target": -1.0,
+  "temperature": 0.9,
+  "top_k": 50,
+  "top_p": 0.9,
+  "window": 415,
+  "halfwidth": 0.35,
+  "training_cards": {
+    "MLE": 0,
+    "K2": 6,
+    "PRA": 0,
+    "PRA-K2": 6
+  },
+  "train_options": {
+    "total_gpu_s": 14400,
+    "train_seed": 45042,
+    "batch": 32,
+    "lr": 0.0001,
+    "betas": [
+      0.9,
+      0.95
+    ],
+    "weight_decay": 0.1,
+    "clip": 1,
+    "rank": 8,
+    "alpha": 16,
+    "adapter_dropout": 0.05,
+    "conditions_trainable": false,
+    "time_relative_tolerance": 0.05,
+    "held_baseline_job_max_s": 960,
+    "primary_target": -1.0,
+    "half_width": 0.35,
+    "dev_n": 100,
+    "test_n_preferred": 500,
+    "comparability_n": 100,
+    "strict_guard_pp": 5.0,
+    "tie_pp": 1.0,
+    "positive_pp": 3.0,
+    "noninferiority_pp": 2.0,
+    "boot_reps": 4000,
+    "boot_seed": 790141
+  },
+  "batch": 32,
+  "max_updates": 2000,
+  "steps": [
+    0,
+    250,
+    500,
+    1000,
+    1500,
+    2000
+  ],
+  "main_tokens": 2000000,
+  "full_clock": 120.0,
+  "full_clock_tolerance_s": 2.0,
+  "no_warmup": true,
+  "boot_seed": 930341,
+  "reps": 4000,
+  "authorization": {
+    "host": "compute-2",
+    "cards": {
+      "0": "GPU-REDACTED",
+      "6": "GPU-REDACTED"
+    },
+    "shared": true,
+    "max_gpu_seconds": 21600,
+    "protocol": "@PROJECT_ROOT@/experiments/P93_pra_k2_synergy_validation/manifests/user_protocol.md"
+  }
+}

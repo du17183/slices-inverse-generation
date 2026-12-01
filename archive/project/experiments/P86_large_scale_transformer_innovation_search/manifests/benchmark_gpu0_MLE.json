@@ -1,0 +1,209 @@
+{
+  "card": 0,
+  "torch": "2.9.0+cu128",
+  "cuda": "12.8",
+  "arms": {
+    "MLE": {
+      "status": "PASS",
+      "engineering": {
+        "method": "MLE",
+        "device": "cuda",
+        "step0_fp32_max_abs": 0.0,
+        "causal_max_abs": 0.0,
+        "prefix_no_padding_max_abs": 2.384185791015625e-06,
+        "right_padding_max_abs": 0.0,
+        "targets_change_max_abs": 0.0,
+        "step0_kv_max_abs": 5.245208740234375e-06,
+        "nonzero_adapters_kv_max_abs": 5.245208740234375e-06,
+        "kv_and_canon_capacity_bytes_batch2": 54525952,
+        "adapter_gradient_norms": {},
+        "adapter_names": [],
+        "without_base_update_drift": 0.0,
+        "saved_strict_reload": false,
+        "old_parameters_identical": true,
+        "status": "PASS"
+      },
+      "update_rows": [
+        {
+          "total": 1.0954971313476562,
+          "generation": 1.0954971313476562,
+          "auxiliary": null,
+          "gradient_norm": 2.190396547317505,
+          "gpu_event_s": 0.09600713348388672,
+          "step_wall_s": 0.10768286883831024,
+          "tokens": 4403,
+          "auxiliary_tokens": 0,
+          "model_calls": 1,
+          "backward_calls": 1
+        },
+        {
+          "total": 0.9822036027908325,
+          "generation": 0.9822036027908325,
+          "auxiliary": null,
+          "gradient_norm": 2.1091794967651367,
+          "gpu_event_s": 0.056289726257324216,
+          "step_wall_s": 0.0595906306989491,
+          "tokens": 4845,
+          "auxiliary_tokens": 0,
+          "model_calls": 1,
+          "backward_calls": 1
+        },
+        {
+          "total": 1.1495925188064575,
+          "generation": 1.1495925188064575,
+          "auxiliary": null,
+          "gradient_norm": 1.7806257009506226,
+          "gpu_event_s": 0.13817298889160157,
+          "step_wall_s": 0.14468818111345172,
+          "tokens": 4577,
+          "auxiliary_tokens": 0,
+          "model_calls": 1,
+          "backward_calls": 1
+        },
+        {
+          "total": 1.0732110738754272,
+          "generation": 1.0732110738754272,
+          "auxiliary": null,
+          "gradient_norm": 1.595474362373352,
+          "gpu_event_s": 0.06853132629394532,
+          "step_wall_s": 0.07615246158093214,
+          "tokens": 5014,
+          "auxiliary_tokens": 0,
+          "model_calls": 1,
+          "backward_calls": 1
+        },
+        {
+          "total": 1.1086704730987549,
+          "generation": 1.1086704730987549,
+          "auxiliary": null,
+          "gradient_norm": 1.9423328638076782,
+          "gpu_event_s": 0.06414892578125,
+          "step_wall_s": 0.06779945222660899,
+          "tokens": 4579,
+          "auxiliary_tokens": 0,
+          "model_calls": 1,
+          "backward_calls": 1
+        },
+        {
+          "total": 1.1620841026306152,
+          "generation": 1.1620841026306152,
+          "auxiliary": null,
+          "gradient_norm": 1.737757682800293,
+          "gpu_event_s": 0.13514822387695313,
+          "step_wall_s": 0.1457346100360155,
+          "tokens": 4653,
+          "auxiliary_tokens": 0,
+          "model_calls": 1,
+          "backward_calls": 1
+        },
+        {
+          "total": 1.1061296463012695,
+          "generation": 1.1061296463012695,
+          "auxiliary": null,
+          "gradient_norm": 2.071422815322876,
+          "gpu_event_s": 0.061266880035400394,
+          "step_wall_s": 0.06542721204459667,
+          "tokens": 4870,
+          "auxiliary_tokens": 0,
+          "model_calls": 1,
+          "backward_calls": 1
+        },
+        {
+          "total": 1.0563969612121582,
+          "generation": 1.0563969612121582,
+          "auxiliary": null,
+          "gradient_norm": 2.1202096939086914,
+          "gpu_event_s": 0.051223934173583986,
+          "step_wall_s": 0.054159308318048716,
+          "tokens": 3860,
+          "auxiliary_tokens": 0,
+          "model_calls": 1,
+          "backward_calls": 1
+        }
+      ],
+      "first_measured_rows": [
+        {
+          "total": 1.2819108963012695,
+          "generation": 1.2819108963012695,
+          "auxiliary": null,
+          "gradient_norm": 2.89589524269104,
+          "gpu_event_s": 0.8218422241210938,
+          "step_wall_s": 0.8254188280552626,
+          "tokens": 4901,
+          "auxiliary_tokens": 0,
+          "model_calls": 1,
+          "backward_calls": 1
+        },
+        {
+          "total": 1.0432896614074707,
+          "generation": 1.0432896614074707,
+          "auxiliary": null,
+          "gradient_norm": 3.191518545150757,
+          "gpu_event_s": 0.12628518676757813,
+          "step_wall_s": 0.13028312101960182,
+          "tokens": 5605,
+          "auxiliary_tokens": 0,
+          "model_calls": 1,
+          "backward_calls": 1
+        },
+        {
+          "total": 1.0176602602005005,
+          "generation": 1.0176602602005005,
+          "auxiliary": null,
+          "gradient_norm": 2.0379855632781982,
+          "gpu_event_s": 0.07871196746826171,
+          "step_wall_s": 0.08986747404560447,
+          "tokens": 4582,
+          "auxiliary_tokens": 0,
+          "model_calls": 1,
+          "backward_calls": 1
+        },
+        {
+          "total": 0.9166891574859619,
+          "generation": 0.9166891574859619,
+          "auxiliary": null,
+          "gradient_norm": 2.610987663269043,
+          "gpu_event_s": 0.06438108825683594,
+          "step_wall_s": 0.06805754033848643,
+          "tokens": 4489,
+          "auxiliary_tokens": 0,
+          "model_calls": 1,
+          "backward_calls": 1
+        }
+      ],
+      "update_wall_p90": 0.14500210979022085,
+      "event_p90": 0.13605565338134767,
+      "decode": {
+        "C2": {
+          "timing": {
+            "wall_s": 2.9833484487608075,
+            "requests": 20,
+            "physical_steps": 415,
+            "calculated_row_tokens": 8300,
+            "checks": 3977,
+            "mask_cpu_s": 0.120234698,
+            "update_cpu_s": 0.013292351,
+            "cache_hits": 2621,
+            "interval_reuse": 4303
+          },
+          "wall_s": 2.9894574778154492
+        },
+        "C0": {
+          "timing": {
+            "wall_s": 2.107016118708998,
+            "requests": 20,
+            "physical_steps": 415,
+            "calculated_row_tokens": 8300,
+            "checks": 0,
+            "mask_cpu_s": 0.0,
+            "update_cpu_s": 0.0,
+            "cache_hits": 0,
+            "interval_reuse": 0
+          },
+          "wall_s": 2.107442392036319
+        }
+      },
+      "peak_allocated": 5533246464
+    }
+  }
+}

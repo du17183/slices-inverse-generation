@@ -1,0 +1,7 @@
+{
+  "seed": 42, "crossfit_seed": 2711250100, "certificate_seed": 2711250200, "sampling_seed": 2711251000,
+  "boot_seed": 2711250300, "boot_reps": 20000, "initial_task": "joint",
+  "less": {"folds": 5, "fractions": [0.25, 0.5, 0.75], "main_fraction": 0.5, "projection_dim": 256, "projection_seed": 2711250010, "warm_steps": [16, 32], "beta": [0.9, 0.999], "warm_batch": 4, "warm_fraction": 0.05, "warm_lr": [0.0001, 0.00005], "trial_query_step": 0.0002, "cpu_seed_spearman_min": 0.5},
+  "ul": {"top_k": 8, "cap_per_row": 8, "prefix_rollout": 32, "rollouts_per_seed": 64, "updates": 160, "true_batch": 12, "rollout_batch": 4, "main_lambda": 0.25, "lambda_ablation": 0.125, "max_mean_nll_harm": 0.015, "max_eos_nll_harm": 0.05, "negative_quality_min_labels": 120, "min_rollout_localized": 8, "generation_n": 100, "generation_batch": 20, "live_decoders": ["C0", "C2"]},
+  "optimizer": {"lr": 0.00005, "floor": 0.00001, "warmup": 25, "weight_decay": 0.1, "beta": [0.9, 0.95], "clip": 1.0}
+}

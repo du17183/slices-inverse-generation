@@ -1,0 +1,53 @@
+{
+  "formal_go": true,
+  "test_n": 160,
+  "lam": 0.5,
+  "calibration": [
+    {
+      "lam": 0.5,
+      "feasible": true,
+      "min_quality": -0.015625,
+      "delta": {
+        "valid": 0.0,
+        "eform_hit": -0.005208333333333259,
+        "gap_hit": -0.01041666666666663,
+        "joint": -0.015625,
+        "unique_ratio": 0.02083333333333337,
+        "geometry": 0.016136508265782168
+      }
+    },
+    {
+      "lam": 0.7,
+      "feasible": true,
+      "min_quality": -0.005208333333333259,
+      "delta": {
+        "valid": 0.0,
+        "eform_hit": -0.005208333333333259,
+        "gap_hit": 0.0,
+        "joint": 0.0,
+        "unique_ratio": 0.015624999999999889,
+        "geometry": 0.009960549435069688
+      }
+    },
+    {
+      "lam": 0.9,
+      "feasible": true,
+      "min_quality": 0.0,
+      "delta": {
+        "valid": 0.0,
+        "eform_hit": 0.0,
+        "gap_hit": 0.0,
+        "joint": 0.0,
+        "unique_ratio": 0.0,
+        "geometry": 0.0006055633810629069
+      }
+    }
+  ],
+  "coverage": 1.0,
+  "experiment_protocol": {
+    "reports/P111_Experiment_Protocol.md": "821923c3929419bc2819da95240bcfb12031659744607e222e5830bb690669e2",
+    "reports/P111_Metric_Protocol.md": "ac3a0f0f4319c54681a62d6a4ddea33b74267686e638a3853e06c9e9884efd7f"
+  },
+  "validation_pool_sha256": "cb50c0c56cac8f24f8a082d3f827aa05f69d06a470cfbe0a58adbec63103355c",
+  "selection_source_sha256": "913f17c1f8131f572552719cb5ef7f75e7696f525c99070dee378211c2055227"
+}

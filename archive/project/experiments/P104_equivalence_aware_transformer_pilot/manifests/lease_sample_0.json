@@ -1,0 +1,43 @@
+{
+  "stage": "sample",
+  "card": "0",
+  "uuid": "GPU-REDACTED",
+  "start_epoch": 1795960289.3385735,
+  "before": {
+    "uuid": "GPU-REDACTED",
+    "name": "NVIDIA H20",
+    "free_MiB": 93669,
+    "apps": [
+      "GPU-REDACTED, 2045021, 322",
+      "GPU-REDACTED, 2514654, 322",
+      "GPU-REDACTED, 2173356, 792",
+      "GPU-REDACTED, 2173355, 2488"
+    ]
+  },
+  "limit_s": 705,
+  "status": "PASS",
+  "children": [
+    {
+      "pid": 3128130,
+      "args": [
+        "src/generate104.py",
+        "0"
+      ],
+      "exit_code": 0
+    }
+  ],
+  "code": 0,
+  "after": {
+    "uuid": "GPU-REDACTED",
+    "name": "NVIDIA H20",
+    "free_MiB": 93669,
+    "apps": [
+      "GPU-REDACTED, 2045021, 322",
+      "GPU-REDACTED, 2514654, 322",
+      "GPU-REDACTED, 2173356, 792",
+      "GPU-REDACTED, 2173355, 2488"
+    ]
+  },
+  "contexts_released": true,
+  "seconds": 201.83525293320417
+}

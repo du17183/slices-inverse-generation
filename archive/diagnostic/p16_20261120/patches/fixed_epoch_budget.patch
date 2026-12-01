@@ -1,0 +1,12 @@
+--- native/trainer.py
++++ experimental/trainer_fixed_budget.py
+@@ -223,8 +223,7 @@
+                     self.patience_counter += 1
+                     print(f"No improvement in Val Loss. Patience: {self.patience_counter}/{config.patience}")
+                 if self.patience_counter >= config.patience:
+-                    print(f"Early stopping triggered after {epoch + 1} epochs")
+-                    break
++                    print(f"Patience reached at epoch {epoch + 1}; fixed 20-epoch budget retained")
+             else:
+                 if config.ckpt_path is not None:
+                     self.save_checkpoint()

@@ -1,0 +1,52 @@
+{
+  "go": true,
+  "test_n": 160,
+  "available": 237,
+  "assessed_scales": [
+    {
+      "n": 192,
+      "projected_total_cpu_s": 2933.743839506782,
+      "projected_total_gpu_s": 1127.7939461364178,
+      "go": false
+    },
+    {
+      "n": 160,
+      "projected_total_cpu_s": 2525.9437794435453,
+      "projected_total_gpu_s": 971.026871663172,
+      "go": true
+    },
+    {
+      "n": 128,
+      "projected_total_cpu_s": 2118.1437193803085,
+      "projected_total_gpu_s": 814.2597971899261,
+      "go": true
+    },
+    {
+      "n": 96,
+      "projected_total_cpu_s": 1710.3436593170718,
+      "projected_total_gpu_s": 657.4927227166802,
+      "go": true
+    },
+    {
+      "n": 64,
+      "projected_total_cpu_s": 1302.5435992538348,
+      "projected_total_gpu_s": 500.7256482434343,
+      "go": true
+    }
+  ],
+  "coverage": 1.0,
+  "default_pool_count": 64,
+  "default_valid": 227,
+  "targets_at_least_2": 63,
+  "charged_cpu_seconds": 193.32743588183075,
+  "charged_gpu_seconds": 74.31920567620546,
+  "stage_request_count": 512,
+  "use_pilot_outcome_direction": false,
+  "canary": {
+    "status": "PASS",
+    "no_prompt_exact_endpoints": 4,
+    "prompt_fp32_pairs": 4,
+    "max_logit_abs": 1.9073486328125e-06,
+    "code_identity": "P108 Scheduler._step, with isolated prefill/filter/readout adaptation"
+  }
+}

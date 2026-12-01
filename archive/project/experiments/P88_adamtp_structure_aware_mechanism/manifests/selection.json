@@ -1,0 +1,391 @@
+{
+  "choices": {
+    "MLE": {
+      "step": 1500,
+      "candidates": [
+        {
+          "key": "F0",
+          "step": 0,
+          "joint": 42.0,
+          "novel": 84.5,
+          "allowed": true
+        },
+        {
+          "key": "MLE-s250",
+          "step": 250,
+          "joint": 43.0,
+          "novel": 81.0,
+          "allowed": true
+        },
+        {
+          "key": "MLE-s500",
+          "step": 500,
+          "joint": 39.5,
+          "novel": 76.0,
+          "allowed": false
+        },
+        {
+          "key": "MLE-s1000",
+          "step": 1000,
+          "joint": 45.0,
+          "novel": 70.5,
+          "allowed": false
+        },
+        {
+          "key": "MLE-s1500",
+          "step": 1500,
+          "joint": 50.5,
+          "novel": 85.5,
+          "allowed": true
+        },
+        {
+          "key": "MLE-s2000",
+          "step": 2000,
+          "joint": 44.5,
+          "novel": 80.5,
+          "allowed": true
+        }
+      ],
+      "selected": {
+        "key": "MLE-s1500",
+        "step": 1500,
+        "joint": 50.5,
+        "novel": 85.5,
+        "allowed": true
+      },
+      "pretrained_fallback": false
+    },
+    "K2": {
+      "step": 1500,
+      "candidates": [
+        {
+          "key": "F0",
+          "step": 0,
+          "joint": 42.0,
+          "novel": 84.5,
+          "allowed": true
+        },
+        {
+          "key": "K2-s250",
+          "step": 250,
+          "joint": 47.5,
+          "novel": 91.0,
+          "allowed": true
+        },
+        {
+          "key": "K2-s500",
+          "step": 500,
+          "joint": 47.5,
+          "novel": 85.5,
+          "allowed": true
+        },
+        {
+          "key": "K2-s1000",
+          "step": 1000,
+          "joint": 45.5,
+          "novel": 83.5,
+          "allowed": true
+        },
+        {
+          "key": "K2-s1500",
+          "step": 1500,
+          "joint": 60.0,
+          "novel": 90.5,
+          "allowed": true
+        },
+        {
+          "key": "K2-s2000",
+          "step": 2000,
+          "joint": 50.5,
+          "novel": 90.5,
+          "allowed": true
+        }
+      ],
+      "selected": {
+        "key": "K2-s1500",
+        "step": 1500,
+        "joint": 60.0,
+        "novel": 90.5,
+        "allowed": true
+      },
+      "pretrained_fallback": false
+    },
+    "AdaMTP": {
+      "step": 1500,
+      "candidates": [
+        {
+          "key": "F0",
+          "step": 0,
+          "joint": 42.0,
+          "novel": 84.5,
+          "allowed": true
+        },
+        {
+          "key": "AdaMTP-s250",
+          "step": 250,
+          "joint": 34.0,
+          "novel": 81.0,
+          "allowed": true
+        },
+        {
+          "key": "AdaMTP-s500",
+          "step": 500,
+          "joint": 44.0,
+          "novel": 81.0,
+          "allowed": true
+        },
+        {
+          "key": "AdaMTP-s1000",
+          "step": 1000,
+          "joint": 44.5,
+          "novel": 82.5,
+          "allowed": true
+        },
+        {
+          "key": "AdaMTP-s1500",
+          "step": 1500,
+          "joint": 58.5,
+          "novel": 92.5,
+          "allowed": true
+        },
+        {
+          "key": "AdaMTP-s1950",
+          "step": 1950,
+          "joint": 49.5,
+          "novel": 83.0,
+          "allowed": true
+        }
+      ],
+      "selected": {
+        "key": "AdaMTP-s1500",
+        "step": 1500,
+        "joint": 58.5,
+        "novel": 92.5,
+        "allowed": true
+      },
+      "pretrained_fallback": false
+    },
+    "RandomMatched": {
+      "step": 1500,
+      "candidates": [
+        {
+          "key": "F0",
+          "step": 0,
+          "joint": 42.0,
+          "novel": 84.5,
+          "allowed": true
+        },
+        {
+          "key": "RandomMatched-s250",
+          "step": 250,
+          "joint": 34.5,
+          "novel": 79.5,
+          "allowed": true
+        },
+        {
+          "key": "RandomMatched-s500",
+          "step": 500,
+          "joint": 42.5,
+          "novel": 80.5,
+          "allowed": true
+        },
+        {
+          "key": "RandomMatched-s1000",
+          "step": 1000,
+          "joint": 41.0,
+          "novel": 76.5,
+          "allowed": false
+        },
+        {
+          "key": "RandomMatched-s1500",
+          "step": 1500,
+          "joint": 55.5,
+          "novel": 88.5,
+          "allowed": true
+        },
+        {
+          "key": "RandomMatched-s1950",
+          "step": 1950,
+          "joint": 53.0,
+          "novel": 82.0,
+          "allowed": true
+        }
+      ],
+      "selected": {
+        "key": "RandomMatched-s1500",
+        "step": 1500,
+        "joint": 55.5,
+        "novel": 88.5,
+        "allowed": true
+      },
+      "pretrained_fallback": false
+    },
+    "TypeMatchedRandom": {
+      "step": 1500,
+      "candidates": [
+        {
+          "key": "F0",
+          "step": 0,
+          "joint": 42.0,
+          "novel": 84.5,
+          "allowed": true
+        },
+        {
+          "key": "TypeMatchedRandom-s250",
+          "step": 250,
+          "joint": 33.5,
+          "novel": 81.0,
+          "allowed": true
+        },
+        {
+          "key": "TypeMatchedRandom-s500",
+          "step": 500,
+          "joint": 41.0,
+          "novel": 78.5,
+          "allowed": false
+        },
+        {
+          "key": "TypeMatchedRandom-s1000",
+          "step": 1000,
+          "joint": 43.0,
+          "novel": 80.5,
+          "allowed": true
+        },
+        {
+          "key": "TypeMatchedRandom-s1500",
+          "step": 1500,
+          "joint": 57.0,
+          "novel": 90.0,
+          "allowed": true
+        },
+        {
+          "key": "TypeMatchedRandom-s1950",
+          "step": 1950,
+          "joint": 50.0,
+          "novel": 78.5,
+          "allowed": false
+        }
+      ],
+      "selected": {
+        "key": "TypeMatchedRandom-s1500",
+        "step": 1500,
+        "joint": 57.0,
+        "novel": 90.0,
+        "allowed": true
+      },
+      "pretrained_fallback": false
+    },
+    "FixedCoverage": {
+      "step": 1500,
+      "candidates": [
+        {
+          "key": "F0",
+          "step": 0,
+          "joint": 42.0,
+          "novel": 84.5,
+          "allowed": true
+        },
+        {
+          "key": "FixedCoverage-s250",
+          "step": 250,
+          "joint": 35.5,
+          "novel": 77.0,
+          "allowed": false
+        },
+        {
+          "key": "FixedCoverage-s500",
+          "step": 500,
+          "joint": 45.5,
+          "novel": 80.0,
+          "allowed": true
+        },
+        {
+          "key": "FixedCoverage-s1000",
+          "step": 1000,
+          "joint": 48.5,
+          "novel": 80.5,
+          "allowed": true
+        },
+        {
+          "key": "FixedCoverage-s1500",
+          "step": 1500,
+          "joint": 51.5,
+          "novel": 87.5,
+          "allowed": true
+        },
+        {
+          "key": "FixedCoverage-s1950",
+          "step": 1950,
+          "joint": 45.5,
+          "novel": 78.5,
+          "allowed": false
+        }
+      ],
+      "selected": {
+        "key": "FixedCoverage-s1500",
+        "step": 1500,
+        "joint": 51.5,
+        "novel": 87.5,
+        "allowed": true
+      },
+      "pretrained_fallback": false
+    },
+    "StructureAware": {
+      "step": 1500,
+      "candidates": [
+        {
+          "key": "F0",
+          "step": 0,
+          "joint": 42.0,
+          "novel": 84.5,
+          "allowed": true
+        },
+        {
+          "key": "StructureAware-s250",
+          "step": 250,
+          "joint": 32.5,
+          "novel": 80.0,
+          "allowed": true
+        },
+        {
+          "key": "StructureAware-s500",
+          "step": 500,
+          "joint": 43.5,
+          "novel": 81.0,
+          "allowed": true
+        },
+        {
+          "key": "StructureAware-s1000",
+          "step": 1000,
+          "joint": 50.0,
+          "novel": 85.0,
+          "allowed": true
+        },
+        {
+          "key": "StructureAware-s1500",
+          "step": 1500,
+          "joint": 58.5,
+          "novel": 91.5,
+          "allowed": true
+        },
+        {
+          "key": "StructureAware-s1950",
+          "step": 1950,
+          "joint": 48.5,
+          "novel": 76.0,
+          "allowed": false
+        }
+      ],
+      "selected": {
+        "key": "StructureAware-s1500",
+        "step": 1500,
+        "joint": 58.5,
+        "novel": 91.5,
+        "allowed": true
+      },
+      "pretrained_fallback": false
+    }
+  },
+  "cutoff": 79.5,
+  "dev_metrics_sha256": "120fd0cea5fca023ca788201481a9f9f3ee83e049710fc960c13e65a48fe7cf7"
+}

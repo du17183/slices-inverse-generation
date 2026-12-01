@@ -1,0 +1,169 @@
+{
+  "host": "compute-1",
+  "gpu_hours": 0,
+  "blas_threads_per_worker": 1,
+  "main_worker_max": 8,
+  "matrix": {
+    "P93": 199,
+    "P74": 145,
+    "reproduced_p93": 194,
+    "reproduced_p74": 142,
+    "known_P73_failure_rows": 3000,
+    "exact_text_overlap": 0,
+    "normalized_numbered_overlap": 0,
+    "p93_relative_dof": {
+      "3": 191,
+      "9": 1,
+      "6": 7
+    },
+    "p93_lift": {
+      "COUNTABLY_INFINITE": 176,
+      "2": 22,
+      "3": 1
+    },
+    "max_edge_residual": 1.6653345369377348e-14,
+    "max_system_residual": 1.021405182655144e-14,
+    "min_rank_deficit_hist": 0,
+    "statuses": {
+      "PARAMETERIZED_FAMILY": 344
+    },
+    "wall_s": 12.844890998210758,
+    "cpu_s": 2.1836915650000006,
+    "peak_process_RSS_KiB": 436484
+  },
+  "geometry": {
+    "counts": 109,
+    "successful": 48,
+    "failed": 48,
+    "all_repeated": true,
+    "same_successful": 48,
+    "normal_same": 13,
+    "normal_count": 13,
+    "missing_historical_coverage": [
+      "single_node",
+      "no_axis_z_or_other"
+    ],
+    "statuses": {
+      "UNIQUE_CIF": 57,
+      "PARAMETERIZED_FAMILY": 32,
+      "NUMERIC_FAILURE": 16,
+      "GEOMETRY_REJECTED": 4
+    },
+    "failed_status_by_input": {
+      "PARAMETERIZED_FAMILY": 16,
+      "NUMERIC_FAILURE": 8
+    },
+    "worker_cpu_s": 293.16873471,
+    "worker_peak_RSS_KiB": 1155820,
+    "wall_s": 45.675559651106596,
+    "cpu_s": 1.0873383909999998,
+    "peak_process_RSS_KiB": 437684
+  },
+  "gfnff": {
+    "historical": 3,
+    "controls_equal": 5,
+    "GFN_parameter_asset": "@PROJECT_ROOT@/repositories/SLICES-v4.0.2/src/slices/_vendor/gfnff_extra/param_gfnff_legacy86.xtb",
+    "GF_param_sha256": "5cf2d1259dd3c65aa9594ea32a0c9a21bb819b6e16b81521888c5a3a1ec513e8",
+    "wall_s": 45.35531847877428,
+    "cpu_s": 45.16453177300001,
+    "peak_process_RSS_KiB": 363132
+  },
+  "archive": {
+    "n": 253,
+    "p74_subset": 145,
+    "transition": {
+      "INVALID_STRUCTURE": 78,
+      "PARAMETERIZED_FAMILY": 145,
+      "NUMERIC_FAILURE": 15,
+      "CELL_COLLAPSE": 11,
+      "TIMEOUT": 1,
+      "GEOMETRY_REJECTED": 3
+    },
+    "old_first_failure": {
+      "S4": 44,
+      "S5": 161,
+      "S6": 11,
+      "S1": 34,
+      "S7": 3
+    },
+    "p75_n": 34,
+    "p75_status": {
+      "UNDERDETERMINED": 22,
+      "PARAMETERIZED_FAMILY": 12
+    },
+    "p75_native": {
+      "True": 34
+    },
+    "wall_s": 113.51828187890351,
+    "cpu_s": 7.253553001,
+    "peak_process_RSS_KiB": 293036,
+    "forcefield_status_receipt": "@PROJECT_ROOT@/experiments/P96_component_aware_backend_repair/reports/P96_force_field_status_audit.csv"
+  },
+  "real_deadline_check": {
+    "success": true,
+    "input": "P93:9303:test:PRA-u2000:0237",
+    "output_cif": "@PROJECT_ROOT@/experiments/P96_component_aware_backend_repair/data/real_watchdog_regression/sample/structures/0237.cif",
+    "sha": "a86d34037eaa4fe9caf4db9ac761c6af6d3e25f7187229faf8d42e76961da1cf",
+    "subprocess_reaped": true,
+    "wall_s": 13.11473828786984,
+    "cpu_s": 0.552220175,
+    "peak_process_RSS_KiB": 223080
+  },
+  "panel_resume": {
+    "samples": 8100,
+    "routes": {
+      "VERIFIED_CONNECTED_CACHE": 7553,
+      "COMPONENT_FAMILY_SOLVE": 288,
+      "CPU_OPTIMIZATION_REPLAY": 58,
+      "FROZEN_INTAKE_ONLY": 201
+    },
+    "statuses": {
+      "UNIQUE_CIF": 7548,
+      "PARAMETERIZED_FAMILY": 288,
+      "NUMERIC_FAILURE": 55,
+      "INVALID_STRUCTURE": 201,
+      "GEOMETRY_REJECTED": 5,
+      "CELL_COLLAPSE": 2,
+      "TIMEOUT": 1
+    },
+    "proxies": {
+      "GEOMETRY_SHA_IDENTITY": 7553,
+      "NO_ENDPOINT": 547
+    },
+    "geometry_replayed": 58,
+    "worker_cpu_s": 441.9966469559996,
+    "worker_peak_RSS_KiB": 305996,
+    "wall_s": 59.288777615409344,
+    "cpu_s": 3.7905213490000005,
+    "peak_process_RSS_KiB": 451472,
+    "forcefield_status_receipt": "@PROJECT_ROOT@/experiments/P96_component_aware_backend_repair/reports/P96_force_field_status_audit.csv"
+  },
+  "panel_interruption": {
+    "case_id": "P93:9301:test:PRA-K2-u2000:0393",
+    "observed_worker_log": "@PROJECT_ROOT@/experiments/P96_component_aware_backend_repair/data/panel_cpu/5b0ed374b4b798a6a88d/worker_logs/0393.log",
+    "worker_log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "worker_log_open_mtime": "2026-11-29T10:55:49.850510+08:00",
+    "interruption_observed_at": "2026-11-29T10:59:57.611825+08:00",
+    "observed_elapsed_s_lower_bound": 247.761315,
+    "frozen_limit_s": 90,
+    "action": "Interrupted own process group after a native call failed to return through the frozen in-process timer; retain TIMEOUT, no second geometry attempt",
+    "process_exit_code": 130,
+    "other_completed_cpu_geometry_receipts": 57
+  },
+  "older_interruption": {
+    "id": "P71:natural_045_09:C2",
+    "old": "WATCHDOG_TIMEOUT",
+    "log": "@PROJECT_ROOT@/experiments/P96_component_aware_backend_repair/data/older_p73_failures/5d12befb2fc24f892ad0/worker_logs/0009.log",
+    "worker_log_sha": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "elapsed_min_s": 241.141659,
+    "recorded": "2026-11-29T11:01:15.811528+08:00",
+    "exit": 130
+  },
+  "cpu_accounting": "Stage counters exclude earlier discarded cache-pass CPU and native invocations' resource tails where not available.",
+  "forbidden_model_runs": {
+    "Transformer": 0,
+    "ALIGNN": 0,
+    "P0": 0,
+    "DFT": 0
+  }
+}

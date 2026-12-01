@@ -1,0 +1,128 @@
+{
+  "operands": "all padded rows from the frozen tape, plus one condition token per stream. Two FLOPs per MAC",
+  "excluded": "norms, token embedding reads, skip/add/gates, pointwise activation, softmax, stochastic dropout, indexing, padded tile overhead, optimizer",
+  "assumptions": "matmul backward approximated by two same-shape products, lower causal pairs and upper full square; no calibration to executed H20 instructions",
+  "dense_baseline": "two branches, eight blocks each, FFN 512x2048x512",
+  "arms": {
+    "MLE": {
+      "tokens": {
+        "step": 435,
+        "main_tokens": 2000000,
+        "minimum_nominal": 1517031043596288.0,
+        "full_rectangle_nominal": 1596193823490048.0,
+        "held_s": 78.03661298751831
+      },
+      "clock60": {
+        "step": 1099,
+        "main_tokens": 5055339,
+        "minimum_nominal": 3811914618077184.0,
+        "full_rectangle_nominal": 4010101355151360.0,
+        "held_s": 128.51928329467773
+      },
+      "full120": {
+        "step": 963,
+        "main_tokens": 4437824,
+        "minimum_nominal": 3342500193730560.0,
+        "full_rectangle_nominal": 3516316019687424.0,
+        "held_s": 117.01275539398193
+      },
+      "step_2000": {
+        "step": 2000,
+        "main_tokens": 9204592,
+        "minimum_nominal": 6950399715409920.0,
+        "full_rectangle_nominal": 7312286419353600.0,
+        "held_s": 193.66451597213745
+      }
+    },
+    "SwitchMoE": {
+      "tokens": {
+        "step": 435,
+        "main_tokens": 2000000,
+        "minimum_nominal": 1517146601127936.0,
+        "full_rectangle_nominal": 1596309381021696.0,
+        "held_s": 49.07949137687683
+      },
+      "clock60": {
+        "step": 960,
+        "main_tokens": 4424212,
+        "minimum_nominal": 3333174132965376.0,
+        "full_rectangle_nominal": 3506530037760000.0,
+        "held_s": 91.62672638893127
+      },
+      "full120": {
+        "step": 1255,
+        "main_tokens": 5775457,
+        "minimum_nominal": 4353040699490304.0,
+        "full_rectangle_nominal": 4579370515955712.0,
+        "held_s": 117.04422783851624
+      },
+      "step_2000": {
+        "step": 2000,
+        "main_tokens": 9204592,
+        "minimum_nominal": 6950929216143360.0,
+        "full_rectangle_nominal": 7312815920087040.0,
+        "held_s": 177.0823209285736
+      }
+    },
+    "FineSharedMoE": {
+      "tokens": {
+        "step": 435,
+        "main_tokens": 2000000,
+        "minimum_nominal": 1517146601127936.0,
+        "full_rectangle_nominal": 1596309381021696.0,
+        "held_s": 48.49898099899292
+      },
+      "clock60": {
+        "step": 954,
+        "main_tokens": 4396804,
+        "minimum_nominal": 3312945830461440.0,
+        "full_rectangle_nominal": 3485274082541568.0,
+        "held_s": 90.81971287727356
+      },
+      "full120": {
+        "step": 1263,
+        "main_tokens": 5811159,
+        "minimum_nominal": 4380230376652800.0,
+        "full_rectangle_nominal": 4607943492403200.0,
+        "held_s": 117.02782464027405
+      },
+      "step_2000": {
+        "step": 2000,
+        "main_tokens": 9204592,
+        "minimum_nominal": 6950929216143360.0,
+        "full_rectangle_nominal": 7312815920087040.0,
+        "held_s": 176.5535101890564
+      }
+    },
+    "DenseExperts": {
+      "tokens": {
+        "step": 435,
+        "main_tokens": 2000000,
+        "minimum_nominal": 1872139338350592.0,
+        "full_rectangle_nominal": 1951302118244352.0,
+        "held_s": 48.746963024139404
+      },
+      "clock60": {
+        "step": 930,
+        "main_tokens": 4284614,
+        "minimum_nominal": 3987913845276672.0,
+        "full_rectangle_nominal": 4156092948185088.0,
+        "held_s": 90.13580250740051
+      },
+      "full120": {
+        "step": 1243,
+        "main_tokens": 5719626,
+        "minimum_nominal": 5319199593431040.0,
+        "full_rectangle_nominal": 5543267876831232.0,
+        "held_s": 117.07489347457886
+      },
+      "step_2000": {
+        "step": 2000,
+        "main_tokens": 9204592,
+        "minimum_nominal": 8577555469271040.0,
+        "full_rectangle_nominal": 8939442173214720.0,
+        "held_s": 179.86777257919312
+      }
+    }
+  }
+}

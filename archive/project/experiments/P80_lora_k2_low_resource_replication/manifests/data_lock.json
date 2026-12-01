@@ -1,0 +1,155 @@
+{
+  "source_sha256": "ec952a4de9e207b4686e3ae16f195243f64dc3b0f88ebe1108aa63aaa8f5230e",
+  "P79_inputs": {
+    "manifests/D100_rows.json": "9c69e58be464df3b2bcb3d4e5797dd1baf6ab4fd7b9b46e2f9e4a6d43b46c12a",
+    "manifests/D25_rows.json": "33c20dc9c619923e4609d740a3223c4c0637bf4c376ca22ad03faa5a732bf675",
+    "manifests/validation_rows.json": "37f6fc9a6b65e4815153ca18740b46dfebe58ef0af180524b199b51a2895be13",
+    "src/lora79.py": "86912d00a3f602b882ed21fda4ad3e020dac60bc58548eceeed76a739adf22b3",
+    "src/train79.py": "5e8b25a96a6c8d9aee30c2fbeab9a1cff1d2c39b64d97ce9182be710066b59c8",
+    "src/stats79.py": "dee5adacfa9ea66b3350b8877524f4607b8ec7415d96a9ab6203a20f3cd70331",
+    "src/match79.py": "b183e4776fdd88e41d91a1cb39c6d2bcc2640475d528c5c0861d2b226c670bad",
+    "configs/execution_lock.json": "ec3ec730b3eab1abb40fae37f62ca9cba3f4747e60f81d611564c9064cac8dbf",
+    "reports/P79_final_decision.md": "c00f7b02a5e1858f90838a88c73e2a3585a5b3c2437a87aacd4b6da008cd51ff",
+    "reports/P79_lora_capacity_analysis.md": "ad3a4c80cb9f6ec4cceecd839002fe6750e84134a99f5546c11eefe46460958f",
+    "logs/gpu_budget.json": "b62ec6896d14427b743df280dda50c4ec2786a0f8ddd95c5da81d3c70cd6e5ae"
+  },
+  "data": {
+    "S1": {
+      "sample_seed": 80125,
+      "tape_seed": 80101,
+      "train_seed": 801,
+      "structures": 462,
+      "composition_count": 461,
+      "crystal_systems": {
+        "hexagonal": 47,
+        "monoclinic": 64,
+        "triclinic": 21,
+        "tetragonal": 73,
+        "trigonal": 46,
+        "cubic": 116,
+        "orthorhombic": 95
+      },
+      "energy_quantiles": [
+        -4.129118206666667,
+        -2.0116083871041663,
+        -0.7693247173368059,
+        -0.38681451358333363,
+        0.0566442599999996
+      ],
+      "length_quantiles": [
+        31.0,
+        105.0,
+        127.0,
+        182.0,
+        399.0
+      ]
+    },
+    "S2": {
+      "sample_seed": 80225,
+      "tape_seed": 80102,
+      "train_seed": 802,
+      "structures": 462,
+      "composition_count": 460,
+      "crystal_systems": {
+        "orthorhombic": 94,
+        "hexagonal": 46,
+        "monoclinic": 65,
+        "cubic": 117,
+        "tetragonal": 72,
+        "triclinic": 19,
+        "trigonal": 49
+      },
+      "energy_quantiles": [
+        -4.129118206666667,
+        -2.0350839884375,
+        -0.7756950208522728,
+        -0.3729594547499998,
+        0.0674616275000001
+      ],
+      "length_quantiles": [
+        24.0,
+        99.25,
+        131.5,
+        183.0,
+        399.0
+      ]
+    },
+    "S3": {
+      "sample_seed": 80325,
+      "tape_seed": 80103,
+      "train_seed": 803,
+      "structures": 462,
+      "composition_count": 460,
+      "crystal_systems": {
+        "tetragonal": 73,
+        "cubic": 114,
+        "orthorhombic": 97,
+        "hexagonal": 44,
+        "monoclinic": 67,
+        "trigonal": 46,
+        "triclinic": 21
+      },
+      "energy_quantiles": [
+        -4.17212035,
+        -2.027152751358567,
+        -0.7524890472321425,
+        -0.3723289301041661,
+        0.0753139281249994
+      ],
+      "length_quantiles": [
+        24.0,
+        105.0,
+        127.0,
+        180.5,
+        399.0
+      ]
+    }
+  },
+  "overlap": {
+    "P79-S1": {
+      "n": 122,
+      "of_462": 0.26406926406926406,
+      "jaccard": 0.15211970074812967
+    },
+    "P79-S2": {
+      "n": 128,
+      "of_462": 0.27705627705627706,
+      "jaccard": 0.16080402010050251
+    },
+    "P79-S3": {
+      "n": 100,
+      "of_462": 0.21645021645021645,
+      "jaccard": 0.12135922330097088
+    },
+    "S1-S2": {
+      "n": 115,
+      "of_462": 0.24891774891774893,
+      "jaccard": 0.14215080346106304
+    },
+    "S1-S3": {
+      "n": 120,
+      "of_462": 0.2597402597402597,
+      "jaccard": 0.14925373134328357
+    },
+    "S2-S3": {
+      "n": 119,
+      "of_462": 0.25757575757575757,
+      "jaccard": 0.14782608695652175
+    }
+  },
+  "historical_cutoffs": {
+    "energy": [
+      -2.0338062570416664,
+      -0.7663104499218747,
+      -0.3811663193055552
+    ],
+    "length": [
+      105.0,
+      158.0
+    ],
+    "nodes": [
+      4,
+      8
+    ]
+  }
+}

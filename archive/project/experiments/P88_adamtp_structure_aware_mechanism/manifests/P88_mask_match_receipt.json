@@ -1,0 +1,26 @@
+{
+  "RandomMatched": {
+    "n": 2000,
+    "per_span_and_main_exact": true,
+    "packed_masks_match_plan": true,
+    "role_counts_matched_to": null
+  },
+  "TypeMatchedRandom": {
+    "n": 2000,
+    "per_span_and_main_exact": true,
+    "packed_masks_match_plan": true,
+    "role_counts_matched_to": "AdaMTP"
+  },
+  "FixedCoverage": {
+    "n": 2000,
+    "per_span_and_main_exact": true,
+    "packed_masks_match_plan": true,
+    "role_counts_matched_to": null
+  },
+  "StructureAware": {
+    "n": 2000,
+    "per_span_and_main_exact": true,
+    "packed_masks_match_plan": true,
+    "role_counts_matched_to": "FixedCoverage"
+  }
+}

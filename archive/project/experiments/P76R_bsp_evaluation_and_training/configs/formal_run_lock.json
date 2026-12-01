@@ -1,0 +1,23 @@
+{
+  "stage": "NOT_RUN",
+  "gate": "P76R-C",
+  "gate_requirement": ["GO", "CONDITIONAL GO"],
+  "host": "compute-1",
+  "allowed_physical_gpus": [0, 1, 2, 3],
+  "shared_gpu": true,
+  "gpu_budget_hours": 4,
+  "gpu_hours_consumed": 0,
+  "arm_order": ["A0", "A0-T", "A1", "A2", "A3", "A4"],
+  "temperature_base": 0.90,
+  "temperature_A0_T": 1.08,
+  "top_k": 50,
+  "top_p": 0.90,
+  "length": 415,
+  "formations_primary_target": -1.00,
+  "formations_primary_window_half_width": 0.35,
+  "optional_lambda_development_grid": [0.1, 0.3, 1.0],
+  "max_equal_exposure_updates": 2000,
+  "max_requests_per_arm": 500,
+  "bootstrap_groups": 2000,
+  "current_status": "PRIMARY_WINDOW_PRECISION_BELOW_FROZEN_MINIMUM"
+}

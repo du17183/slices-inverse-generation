@@ -1,0 +1,50 @@
+{
+  "protocol_sha256": "8d3c1ea8d136d41516807a1bc63b66556f57490bae5b09bde81e73c5bfdfcdff",
+  "identity": {
+    "scheduler": "B2",
+    "checkpoint_sha256": "6c63a6ca5ca79043bb4ef16e9a5c6be8849dd4d18016fbe3450fb3cb2057bfa6",
+    "vocabulary_sha256": "55027afe9651cf41aa0736e58649a942cd8147cde0ebe054c00b05650a281001",
+    "c2_source_sha256": "a5427f8aa303644e694ae98060387914dbd983a3689d2e793252608cd82b3e2f",
+    "precision": "float32"
+  },
+  "pairs": {
+    "pilot": {
+      "n": 96,
+      "sha256": "2da51db89d14b6271048b3d71c2fc12b04df32c0e175de77c8f225877ab333bd",
+      "distribution": {
+        "EOS": 94,
+        "nonEOS": 2
+      },
+      "gap_refs": 48
+    },
+    "test": {
+      "n": 237,
+      "sha256": "e6aa440c01a6fcbed867c28c4de2de35085bba5b9c7395d653a111a6642c06ea",
+      "distribution": {
+        "EOS": 232,
+        "nonEOS": 5
+      },
+      "gap_refs": 237
+    }
+  },
+  "checkpoint_file": "@PROJECT_ROOT@/experiments/P104_equivalence_aware_transformer_pilot/checkpoints/10401/MLE/step_625.pt",
+  "source_vocabulary": "@PROJECT_ROOT@/experiments/P100_node_identity_reference_query/manifests/vocabulary.json",
+  "P109_manifest_sha256": "17a956c6c3b0745b7d3c06d8864caac6b5860f8f602d90c7d2675fd510029a74",
+  "P108_prefix_manifest_sha256": "033c98ad629c3df3313bf7c825856d0bd4cb90c70566b2726ceab537180113d2",
+  "bandgap_source": "@PROJECT_ROOT@/experiments/P26_dataset_reconstruction/reports/P26_dataset_A_manifest.csv",
+  "bandgap_source_sha256": "ffb111417b5dd034a306cfd8f1fabab44cb0e9dbecb0b66e43266450b35ff5d2",
+  "policy_choices": [
+    "C2",
+    "C0"
+  ],
+  "pilot_seeds": [
+    11001
+  ],
+  "test_seeds": [
+    11001,
+    11002,
+    11003
+  ],
+  "limit": 415,
+  "gpu_total_cap_s": 1800
+}

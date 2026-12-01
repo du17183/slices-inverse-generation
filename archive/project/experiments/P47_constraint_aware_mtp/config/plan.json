@@ -1,0 +1,12 @@
+{
+ "seed":42,"arms":["A0","A1","A2","A3","A4","A5","A6"],"trained":["A3","A4","A5","A6"],
+ "updates":2000,"milestones":[500,1000,2000],"smoke_updates":24,"smoke_requests":32,
+ "batch":32,"lr":0.0001,"betas":[0.9,0.95],"weight_decay":0.1,"gradient_clip":1.0,
+ "gen_count":500,"gen_batch":20,"requests_per_group":10,"gpu_cap_s":10800,
+ "cpu_workers":24,"cpu_core_offset":12,"target":-1.0,"proxy_window":0.35,"long_tokens":240,
+ "bootstrap":10000,"geo_bootstrap":4000,"geo_cluster_at":0.10,
+ "alpha":0.5,"c0_min_pp":3.0,"c2_ni_pp":-2.0,"novel_ni_pp":-2.0,
+ "geometry_min_ratio":0.90,"proxy_margin":0.05,"proxy_min_coverage":0.90,
+ "full_cost_max_ratio":1.20,"throughput_min_ratio":0.90,"control_equivalence_pp":2.0,
+ "stats_seed":470042,"sampling_seed_root":"P47-CA-MTP-42","length_bin":[120,240]
+}

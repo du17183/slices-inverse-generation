@@ -1,0 +1,37 @@
+{
+  "algorithm": "STOP",
+  "engineering": "工程 GO，保留 B2。静态基线工程门通过项为 B2, B3",
+  "passing_engineering_arms": [
+    "B2",
+    "B3"
+  ],
+  "structural": {
+    "requests": 240,
+    "workers": 16,
+    "reconstruction_wall_s": 103.01275134179741,
+    "matching_wall_s": 2.580401015933603,
+    "serial_total_cpu_wall_s": 107.85600300785154,
+    "p96_states": {
+      "UNIQUE_CIF": 200,
+      "PARAMETERIZED_FAMILY": 28,
+      "INVALID_STRUCTURE": 10,
+      "NUMERIC_FAILURE": 1,
+      "GEOMETRY_REJECTED": 1
+    },
+    "e2_classes": 200,
+    "novel": 190,
+    "unique": 200,
+    "reasonable": 200,
+    "ALIGNN": "NOT AVAILABLE: same request/endpoint evidence absent",
+    "P0": "NOT AVAILABLE: same request/endpoint evidence absent"
+  },
+  "formal_equivalence": {
+    "passed": 3600,
+    "total": 3600
+  },
+  "gpu": {
+    "measured_gpu_h": 0.16615033233525334,
+    "device": "GPU-REDACTED",
+    "card": 6
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "generator": "P14 baseline_eform_seed42, as P17 M0 replay",
+  "pinned_root": "experiments/P17_cross_attention/runs/eform/42/M0/generation",
+  "allocation": "first 64 request IDs per C0 and C2, including failures, no redraw",
+  "target": -1.0,
+  "mode_groups_separate": true,
+  "primary_reference": "uniform empirical weights among evaluable geometries",
+  "weighted_sensitivity": "raw teacher-forced sequence logp softmax with T=1; actual constrained proposal differs",
+  "independent_energy": "CHGNet 0.3.0 raw energy on same geometry, calibration-only composition offsets, validate before applying reward conclusions",
+  "independent_eval_gate": "near target MAE <= 0.175 eV/atom, full-range paired MAE superiority to both simple predictors, near nominal80 coverage >=65%; only same-window groups",
+  "structure_similarity": "primitive-reduced periodic RDF, elemental cosine and volume sensitivity, with bidirectional StructureMatcher confirmation"
+}

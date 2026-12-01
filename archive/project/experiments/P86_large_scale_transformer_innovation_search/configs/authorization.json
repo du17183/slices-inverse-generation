@@ -1,0 +1,10 @@
+{
+  "host": "compute-2",
+  "cards": {"0": "GPU-REDACTED", "6": "GPU-REDACTED"},
+  "max_gpu_seconds": 43200,
+  "shared": true,
+  "train_seed": 8600,
+  "training_cards": {"MLE":0,"K2":6,"DepthAttention":0,"M3Former":6,"DCA":0,"mHC":6,"HiRes":0,"VWN":6,"AttnRes":0,"SATFormer":6,"Differential":0,"AdaMTP":6,"MTPCurriculumForward":0,"MTPCurriculumReverse":6,"FSP":0,"MBF":6,"DyT":0,"xIELU":6,"Engram":0,"HyperConnections":6,"MegaEMA":0,"SquaredReLU":6},
+  "source": "manifests/user_protocol.md",
+  "round_2_authorized": false
+}

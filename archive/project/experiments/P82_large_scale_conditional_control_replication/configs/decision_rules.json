@@ -1,0 +1,12 @@
+{
+  "primary": "ALIGNN joint yield at -1.00 +/- 0.35 eV/atom, all requests",
+  "comparisons": ["A3-A2", "A3-F1", "A4-A3"],
+  "training_scale_gate": {"mean_gain_pp_min": 3.0, "all_three_seeds_positive": true, "seed_t95_lower_gt": 0, "P0_seed_t95_upper_ge": 0},
+  "independent_K2_gate": {"mean_gain_pp_min": 3.0, "all_three_seeds_positive": true, "seed_t95_lower_gt": 0, "novel_mean_loss_floor_pp": -5, "P0_seed_t95_upper_ge": 0},
+  "dev": {"shared_n": 100, "baseline_novel_floor_pp": -5, "tie_strictly_below_pp": 1, "max_step": 2000, "earliest_after_tie": true},
+  "sampling": {"half_width": 0.35, "primary_n": 500, "other_target_n": 160, "balanced_cross_target_paired_n": 160, "matched_n": 100},
+  "analysis": {"seed_unit": "paired 821/822/823", "seed_interval": "Student t 95%, df=2", "request_interval": "centered 4000 paired request-batch bootstraps", "hierarchical": "seed resampling plus shared request-batch weights across seeds, secondary sensitivity"},
+  "mechanism": {"require_scale_gate": true, "conditional_generation_weak_pp": 3.0, "decline_requires": "negative seed CI for exchange contribution or macro; slope is diagnostic only", "pretrained_guard_loss_pp": 5.0, "require_proxy_structure_and_coverage_checks": true},
+  "matching": {"cuda_event_seconds": 60.0, "cuda_relative_tolerance": 0.05, "effective_main_tokens": 2000000},
+  "primary_three_comparisons": "unadjusted effect intervals reported; confirmatory GO only for A3-A2; other primary contrasts prespecified supporting evidence"
+}

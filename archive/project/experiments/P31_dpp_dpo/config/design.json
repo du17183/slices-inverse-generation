@@ -1,0 +1,40 @@
+{
+  "seed": 3111222026,
+  "top_k": [1, 5, 10],
+  "bootstrap_reps": 10000,
+  "dpp_reps": 96,
+  "dpp_primary": "D6_Q0",
+  "dpp_primary_k": 10,
+  "held_out_metric": "mean distance of species-blind primitive rotation-invariant local Steinhardt fingerprints",
+  "required_strong_comparators": ["D2", "D3", "D4", "D5"],
+  "dpp_evidence": "at primary k, bootstrap lower bound > 0 vs each strong comparator on independent geometry with novelty count >= reference - .25, matched quality eligibility, selector less than 1 percent of shared pipeline. Conditional only if the same diversity gate passes for Top 10 and Top1 quality has no advantage.",
+  "cluster_cut_distance": 0.35,
+  "torch_cpu_threads_per_scorer": 4,
+  "parallel_scorers": 6,
+  "preference_audit": {
+    "task": "eform",
+    "target": -1.0,
+    "min_pairs": 60,
+    "min_distinct_crystal_systems": 5,
+    "min_pairs_per_supported_system": 3,
+    "min_train_seed_coverage": 2,
+    "max_system_share": 0.4,
+    "max_length_span_tokens": 24,
+    "max_abs_length_smd": 0.15,
+    "max_duplicate_pair_share": 0.0,
+    "min_validation_pairs": 12,
+    "holdout_by_structural_group": 0.2,
+    "mixed_label_controls": "no EOS/PAD errors, timeouts, late failures with unverified source, ambiguous errors, or pairs matched to validation/test.",
+    "negative_replay": "Original failure must reproduce in two isolated same-rule CPU reconstructions on exact normalized tokens with independently assigned RNG. Native graph failure must be repeatably rejected by native implementation, with deterministic graph cause or graph validation ledger."
+  },
+  "pilot": {
+    "train_seed": 42,
+    "beta": 0.1,
+    "lr": 0.00001,
+    "updates": 80,
+    "max_gpu_seconds": 1800,
+    "sample_per_arm_mode": 100,
+    "property_half": 0.35,
+    "structure_diversity_ratio": 0.90
+  }
+}

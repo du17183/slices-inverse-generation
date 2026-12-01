@@ -1,0 +1,17 @@
+{
+  "status": "A_STOP_FORMAL_RUN_LOCKED",
+  "actual_scope": "CPU forward/backward on small synthetic v4.0.2 instances, plus static load of known baseline",
+  "formal_initialization": "one frozen checkpoint for all arms, predeclare from P65-certified local lineage before running",
+  "target_formation_energy_eV_per_atom": -1.0,
+  "formation_energy_window_half_width": 0.35,
+  "train_only_property_normalization": true,
+  "lambda_development_candidates": [0.1, 0.3, 1.0],
+  "huber_delta_normalized": 1.0,
+  "property_head_width": 128,
+  "maximum_updates": 2000,
+  "planned_milestones": [0, 250, 500, 1000, 1500, 2000],
+  "formal_requests_per_arm": 500,
+  "bootstrap_request_groups": 2000,
+  "gpu_hours_maximum": 4,
+  "gpu_hours_actual": 0
+}

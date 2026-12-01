@@ -1,0 +1,8 @@
+{
+  "training": {"n_layer":8,"n_head":8,"n_embd":512,"sym_dim":7,"batch":36,"epochs":20,"learning_rate":0.00033,"seeds":[42,43,44]},
+  "sampling":{"temperature":0.9,"top_k":50,"top_p":0.9,"count":100,"batch":20},
+  "objectives":{"eform":{"labels":["formation_energy_per_atom"],"target":[-1.0]},"bandgap":{"labels":["band_gap"],"target":[2.0]},"joint":{"labels":["formation_energy_per_atom","band_gap"],"target":[-1.0,2.0]}},
+  "reconstruction":{"source":"SLICES v4.0.2 (94ef8e079b69c37138159805e3c701b8df87a5d7)","backend":"nequip","wall_timeout_s":90,"graph_method":"econnn","smoke_attempts":24},
+  "property_bounds":{"formation_energy_per_atom":0.35,"band_gap":0.35},
+  "scope":"Repository development corpus, original implementation of the v4.0.2 variant. Full paper cohort separately gated by exact author archive."
+}

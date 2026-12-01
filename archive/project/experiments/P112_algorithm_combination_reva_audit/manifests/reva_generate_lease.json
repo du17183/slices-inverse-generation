@@ -1,0 +1,56 @@
+{
+  "stage": "reva_generate",
+  "status": "PASS",
+  "returncode": 0,
+  "reason": null,
+  "seconds": 464.68950637616217,
+  "gpu_h": 0.12908041843782284,
+  "card": {
+    "index": 1,
+    "uuid": "GPU-REDACTED",
+    "name": "NVIDIA H20",
+    "used_mib": 4,
+    "free_mib": 97619,
+    "utilization": 0
+  },
+  "device_released": true,
+  "pre": [
+    {
+      "uuid": "GPU-REDACTED",
+      "pid": 2045021,
+      "mib": 322
+    },
+    {
+      "uuid": "GPU-REDACTED",
+      "pid": 2514654,
+      "mib": 322
+    },
+    {
+      "uuid": "GPU-REDACTED",
+      "pid": 3082236,
+      "mib": 776
+    },
+    {
+      "uuid": "GPU-REDACTED",
+      "pid": 3082237,
+      "mib": 776
+    }
+  ],
+  "after": [
+    {
+      "uuid": "GPU-REDACTED",
+      "pid": 2045021,
+      "mib": 322
+    },
+    {
+      "uuid": "GPU-REDACTED",
+      "pid": 2514654,
+      "mib": 322
+    }
+  ],
+  "begin": "2026-11-30T12:19:53.281441+00:00",
+  "end": "2026-11-30T12:27:37.970985+00:00",
+  "cmd": [
+    "src/reva_generate112.py"
+  ]
+}

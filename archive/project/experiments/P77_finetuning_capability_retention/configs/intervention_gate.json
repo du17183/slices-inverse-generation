@@ -1,0 +1,10 @@
+{
+  "parent": "A3s2000",
+  "candidate_group": "one complete native Transformer block",
+  "localization_rule": "Select the lowest-CKA block among blocks with CKA at least 0.05 below their median and relative parameter drift at least 1.25 times their median. Ties use original layer order.",
+  "required_endpoint_loss_pp": 3.0,
+  "counterfactual_probe_rule": "On the locked validation/external/frozen-output prefixes, restored raw KL vs Frozen must decrease at least 10%; normalized C2 KL must not increase; sign-correct condition margin on the labeled panels must retain at least half of the original positive gain over Frozen.",
+  "generated_test": "Only after the probe passes. First six locked 20-request batches; one selected block and, if equal parameter count, one independently hash-chosen other block. Reuse Frozen/BSP responses on precisely those requests.",
+  "threshold_status": "exploratory decision rules chosen before viewing block restoration outcomes",
+  "full_weight_interpolation": false
+}

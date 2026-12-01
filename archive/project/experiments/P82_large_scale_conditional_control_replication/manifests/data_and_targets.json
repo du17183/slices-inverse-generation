@@ -1,0 +1,109 @@
+{
+  "P81_source_sha256": "d811ff6234f4a00ebd8fd78c49779af66e4a8e0836d0ae92ab13dfc380f26d07",
+  "common_reference_sha256": "0a10d4e377a2c355516a5487c0356e1e046a305b7774758001457269495cdabc",
+  "profiles": {
+    "1847": {
+      "support": {
+        "-2.0": 227,
+        "-1.5": 194,
+        "-1.0": 369,
+        "-0.5": 817
+      },
+      "energy_q": [
+        -4.303609819880953,
+        -2.0338062570416664,
+        -0.7663104499218747,
+        -0.3811663193055552,
+        0.0753139281249994
+      ],
+      "token_q": [
+        23.0,
+        104.0,
+        127.0,
+        180.0,
+        415.0
+      ],
+      "node_q": [
+        1.0,
+        5.0,
+        10.0,
+        14.0,
+        20.0
+      ],
+      "crystal_systems": {
+        "monoclinic": 263,
+        "tetragonal": 290,
+        "cubic": 461,
+        "orthorhombic": 380,
+        "hexagonal": 182,
+        "triclinic": 86,
+        "trigonal": 185
+      },
+      "rows_sha": "9c69e58be464df3b2bcb3d4e5797dd1baf6ab4fd7b9b46e2f9e4a6d43b46c12a"
+    },
+    "20000": {
+      "support": {
+        "-2.0": 2395,
+        "-1.5": 2260,
+        "-1.0": 4246,
+        "-0.5": 8850
+      },
+      "energy_q": [
+        -5.153569277999999,
+        -1.9642340889513739,
+        -0.7706037140624993,
+        -0.38779795847222137,
+        0.0798248545000007
+      ],
+      "token_q": [
+        23.0,
+        100.0,
+        128.0,
+        176.0,
+        415.0
+      ],
+      "node_q": [
+        1.0,
+        5.0,
+        10.0,
+        14.0,
+        20.0
+      ],
+      "crystal_systems": {
+        "monoclinic": 2814,
+        "tetragonal": 3371,
+        "cubic": 4809,
+        "orthorhombic": 3928,
+        "hexagonal": 2138,
+        "triclinic": 847,
+        "trigonal": 2093
+      },
+      "rows_sha": "2b3f4e34ce7f34bc6933977f315b5ae48426a34990452b41106cba2044888bc2"
+    }
+  },
+  "targets": [
+    -2.0,
+    -1.5,
+    -1.0,
+    -0.5
+  ],
+  "swap": {
+    "-2.0": -1.0,
+    "-1.5": -0.5,
+    "-1.0": -2.0,
+    "-0.5": -1.5
+  },
+  "half_width": 0.35,
+  "train_seeds": [
+    821,
+    822,
+    823
+  ],
+  "P81_train_seed": 45042,
+  "target_support_floor": 100,
+  "common_reference_n": 24500,
+  "primary_n": 500,
+  "cross_condition_pairs_n": 160,
+  "dev_n": 100,
+  "n_validation_groups": 238
+}

@@ -1,0 +1,13 @@
+{
+  "user_instruction": "那你可以用0 5 7卡一起跑吗",
+  "authorized_at_local": "2026-11-27T18:20:40+08:00",
+  "host": "compute-2",
+  "sharing": true,
+  "gpu_seconds_cumulative_cap": 14400,
+  "devices": {
+    "0": {"uuid": "GPU-REDACTED", "phase": "test", "free_MiB_preflight": 95674},
+    "5": {"uuid": "GPU-REDACTED", "phase": "matched", "free_MiB_preflight": 78531},
+    "7": {"uuid": "GPU-REDACTED", "phase": "response", "free_MiB_preflight": 78531}
+  },
+  "scope": "Scheduling only. Keep original requests, checkpoints, inference executable and criteria. All comparators within a panel use the same physical device. Sum the durations on all cards."
+}

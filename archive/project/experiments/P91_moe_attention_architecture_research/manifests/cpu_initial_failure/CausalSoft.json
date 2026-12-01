@@ -1,0 +1,6 @@
+{
+  "method": "CausalSoft",
+  "status": "ENGINEERING BLOCKED",
+  "reason": "AttributeError(\"'Cache90' object has no attribute 'locals'\")",
+  "log": "Traceback (most recent call last):\n  File \"@PROJECT_ROOT@/experiments/P91_moe_attention_architecture_research/src/check91.py\", line 90, in main\n    receipt=preflight(arm)\n  File \"@PROJECT_ROOT@/experiments/P91_moe_attention_architecture_research/src/check91.py\", line 51, in preflight\n    z=small(a[:,:i+1],b,c)[0]\n  File \"@PROJECT_ROOT@/experiments/P17_cross_attention/src/kv.py\", line 59, in __call__\n    self.streams(p,s,0)\n  File \"@PROJECT_ROOT@/experiments/P90_beyond_mtp_transformer_component_search/src/models90.py\", line 374, in streams\n    left=self.base.stream(h,self.base.blocks_1,0,self,position)\n  File \"@PROJECT_ROOT@/experiments/P90_beyond_mtp_transformer_component_search/src/models90.py\", line 201, in stream\n    h=self.block(h,layer,ex,(stream,i),cache,pos)\n  File \"@PROJECT_ROOT@/experiments/P91_moe_attention_architecture_research/src/models91.py\", line 145, in block\n    router.slot_state=None if cache is None else cache.locals.setdefault(key,{})\nAttributeError: 'Cache90' object has no attribute 'locals'\n"
+}

@@ -1,0 +1,90 @@
+{
+  "rule": {
+    "min_groups": 20,
+    "min_span": 0.2,
+    "require_fixed_node_count": true,
+    "rationale": "Two distinct labeled groups at same formula and cell node count; signal span >=0.20 eV/atom (roughly twice the 0.0909 eV/atom D1 ALIGNN MAE). Global target support and P71 no-future-edge prefix remain fixed."
+  },
+  "summary": {
+    "1847_formula": {
+      "groups": 1323,
+      "repeat_groups": 15,
+      "span_max": 0.06777392000000049,
+      "support_by_span": {
+        "0.1": 0,
+        "0.15": 0,
+        "0.2": 0,
+        "0.25": 0,
+        "0.35": 0,
+        "0.5": 0
+      }
+    },
+    "1847_formula_nodes": {
+      "groups": 1331,
+      "repeat_groups": 7,
+      "span_max": 0.06777392000000049,
+      "support_by_span": {
+        "0.1": 0,
+        "0.15": 0,
+        "0.2": 0,
+        "0.25": 0,
+        "0.35": 0,
+        "0.5": 0
+      }
+    },
+    "1847_formula_nodes_system": {
+      "groups": 1334,
+      "repeat_groups": 4,
+      "span_max": 0.017579508333333216,
+      "support_by_span": {
+        "0.1": 0,
+        "0.15": 0,
+        "0.2": 0,
+        "0.25": 0,
+        "0.35": 0,
+        "0.5": 0
+      }
+    },
+    "20000_formula": {
+      "groups": 13641,
+      "repeat_groups": 682,
+      "span_max": 0.0796314661111106,
+      "support_by_span": {
+        "0.1": 0,
+        "0.15": 0,
+        "0.2": 0,
+        "0.25": 0,
+        "0.35": 0,
+        "0.5": 0
+      }
+    },
+    "20000_formula_nodes": {
+      "groups": 14071,
+      "repeat_groups": 371,
+      "span_max": 0.079593201,
+      "support_by_span": {
+        "0.1": 0,
+        "0.15": 0,
+        "0.2": 0,
+        "0.25": 0,
+        "0.35": 0,
+        "0.5": 0
+      }
+    },
+    "20000_formula_nodes_system": {
+      "groups": 14315,
+      "repeat_groups": 192,
+      "span_max": 0.07205162000000098,
+      "support_by_span": {
+        "0.1": 0,
+        "0.15": 0,
+        "0.2": 0,
+        "0.25": 0,
+        "0.35": 0,
+        "0.5": 0
+      }
+    }
+  },
+  "eligible": 0,
+  "outcome": "INCONCLUSIVE_COVERAGE"
+}

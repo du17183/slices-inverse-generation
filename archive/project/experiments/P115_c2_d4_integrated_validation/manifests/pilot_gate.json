@@ -1,0 +1,33 @@
+{
+  "status": "PASS",
+  "paired_targets": 32,
+  "valid_c0": 175,
+  "prediction_coverage": 1.0,
+  "pilot_GPU_s": 43.450059042312205,
+  "planned_formal_targets": 104,
+  "projected_total_gpu_s": 615.3614611867466,
+  "power": {
+    "raw_C2_valid": {
+      "sd": 0.2894470796106972,
+      "design_effect": 0.05,
+      "required_n_80": 264,
+      "approx_power_104": 0.4214812093960428,
+      "mde80_104": 0.07951633225776056
+    },
+    "C2_D4_geometry": {
+      "sd": 0.04646792927094478,
+      "design_effect": 0.0052,
+      "required_n_80": 627,
+      "approx_power_104": 0.2074176103196369,
+      "mde80_104": 0.012765578109159839
+    },
+    "C0_D4_geometry": {
+      "sd": 0.062203776154130586,
+      "design_effect": 0.0052,
+      "required_n_80": 1124,
+      "approx_power_104": 0.13650043853075122,
+      "mde80_104": 0.017088499006491308
+    }
+  },
+  "outcome_direction_used": false
+}

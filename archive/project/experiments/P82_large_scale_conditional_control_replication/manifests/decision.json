@@ -1,0 +1,72 @@
+{
+  "verdict": {
+    "scale": "INCONCLUSIVE",
+    "K2": "未建立独立优势",
+    "architectures": "不放行新条件模块"
+  },
+  "scale": {
+    "min3": false,
+    "all_positive": false,
+    "seed_positive": false,
+    "P0_not_opposite": true
+  },
+  "K2": {
+    "min3": true,
+    "all_positive": true,
+    "seed_positive": false,
+    "structure": true,
+    "P0_not_opposite": true
+  },
+  "conditional": {
+    "scale": false,
+    "multi_weak": false,
+    "swap_weak": false,
+    "late_events_below_half_node": true,
+    "P0_not_contradicting": true,
+    "coverage_floor": true
+  },
+  "retention": {
+    "scale": false,
+    "loss_ge5": true,
+    "all_negative": true,
+    "seed_loss": true
+  },
+  "matched_time_valid": true,
+  "A3_absolute_swap": {
+    "points": [
+      33.4375,
+      40.46875,
+      34.84375
+    ],
+    "mean": 36.25,
+    "seed_sd": 3.7205877811845807,
+    "seed95": [
+      27.007547582996434,
+      45.49245241700356
+    ]
+  },
+  "A3_condition_nll": {
+    "points": [
+      0.10725320028926186,
+      0.0981280653024168,
+      0.07882205858745309
+    ],
+    "mean": 0.09473444139304392,
+    "seed_sd": 0.014516196714214882,
+    "seed95": [
+      0.058674209704523375,
+      0.13079467308156445
+    ]
+  },
+  "edge_to_element_js": [
+    0.03711024207717447,
+    0.03143958315713878,
+    0.02928046447773089
+  ],
+  "scale_go": false,
+  "K2_go": false,
+  "conditional_go": false,
+  "retention_go": false,
+  "direction": "复核标准 K2 的等预算收益",
+  "gpu_h": 0.9803470144669215
+}

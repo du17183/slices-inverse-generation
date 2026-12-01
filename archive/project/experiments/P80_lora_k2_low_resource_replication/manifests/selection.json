@@ -1,0 +1,666 @@
+{
+  "selected": {
+    "11": {
+      "case": "11s0500",
+      "arm": "11",
+      "step": 500,
+      "sha256": "684aa2e625f2a39a8e0a3fb076653b2c855366314e8583a3ada21cfbbf34af1a",
+      "novelty": 90.0,
+      "joint": 55.0,
+      "gpu_event_s": 28.88306667327879,
+      "passed": true,
+      "reason": "Best shielded dev ALIGNN; ties under 1 pp use measured CUDA time then smaller step"
+    },
+    "12": {
+      "case": "12s0250",
+      "arm": "12",
+      "step": 250,
+      "sha256": "2fd549404e3a1d7a631e763d64bd0c1f09d3ef0f1047e21dd81fd7e4853ee14a",
+      "novelty": 94.0,
+      "joint": 52.0,
+      "gpu_event_s": 15.129873165130613,
+      "passed": true,
+      "reason": "Best shielded dev ALIGNN; ties under 1 pp use measured CUDA time then smaller step"
+    },
+    "13": {
+      "case": "13s1000",
+      "arm": "13",
+      "step": 1000,
+      "sha256": "bcf3d5965f6195b940a1bd6101a76e5c6e260c8b752951c457195d23ca9ebd69",
+      "novelty": 91.0,
+      "joint": 52.0,
+      "gpu_event_s": 58.406929866790705,
+      "passed": true,
+      "reason": "Best shielded dev ALIGNN; ties under 1 pp use measured CUDA time then smaller step"
+    },
+    "21": {
+      "case": "21s0250",
+      "arm": "21",
+      "step": 250,
+      "sha256": "bcf913f6a423397bdc2eb4b6a489f9c1c7a8e9c095da2f112feccd0ef01880ae",
+      "novelty": 91.0,
+      "joint": 53.0,
+      "gpu_event_s": 14.971353271484377,
+      "passed": true,
+      "reason": "Best shielded dev ALIGNN; ties under 1 pp use measured CUDA time then smaller step"
+    },
+    "22": {
+      "case": "22s0500",
+      "arm": "22",
+      "step": 500,
+      "sha256": "49f61987b2875bc5b80a2b60b8cb431161842352baddcb007f0e91f1860a00d6",
+      "novelty": 97.0,
+      "joint": 49.0,
+      "gpu_event_s": 31.066051445007343,
+      "passed": true,
+      "reason": "Best shielded dev ALIGNN; ties under 1 pp use measured CUDA time then smaller step"
+    },
+    "23": {
+      "case": "23s1500",
+      "arm": "23",
+      "step": 1500,
+      "sha256": "94a083b5eb2ac55e68ced07f5b97c2d6d146c8d8a43c3a3a6f9538f4ac2ee6c9",
+      "novelty": 87.0,
+      "joint": 63.0,
+      "gpu_event_s": 87.99484339904785,
+      "passed": true,
+      "reason": "Best shielded dev ALIGNN; ties under 1 pp use measured CUDA time then smaller step"
+    },
+    "31": {
+      "case": "31s0250",
+      "arm": "31",
+      "step": 250,
+      "sha256": "065bc9b86ce11ce2abba0d2275a50a3f46a2f3fb6ade423db274ae2e3356cdca",
+      "novelty": 94.0,
+      "joint": 50.0,
+      "gpu_event_s": 14.774141784667975,
+      "passed": true,
+      "reason": "Best shielded dev ALIGNN; ties under 1 pp use measured CUDA time then smaller step"
+    },
+    "32": {
+      "case": "32s1000",
+      "arm": "32",
+      "step": 1000,
+      "sha256": "0d1c80d940f60875cd1b85a8924e2fa21ccd0774439d424ff0700f641c670c7c",
+      "novelty": 89.0,
+      "joint": 46.0,
+      "gpu_event_s": 60.10597520065298,
+      "passed": true,
+      "reason": "Best shielded dev ALIGNN; ties under 1 pp use measured CUDA time then smaller step"
+    },
+    "33": {
+      "case": "33s2000",
+      "arm": "33",
+      "step": 2000,
+      "sha256": "2ebc0b5b14006681c1121705a73b4e7b0de1ec9dcc005f596e9b412f6d06848d",
+      "novelty": 91.0,
+      "joint": 55.0,
+      "gpu_event_s": 117.07069640731812,
+      "passed": true,
+      "reason": "Best shielded dev ALIGNN; ties under 1 pp use measured CUDA time then smaller step"
+    }
+  },
+  "minimum_novel_pp": 82.0,
+  "all_candidates": {
+    "11": [
+      {
+        "case": "F0s0000",
+        "arm": "11",
+        "step": 0,
+        "sha256": "ec952a4de9e207b4686e3ae16f195243f64dc3b0f88ebe1108aa63aaa8f5230e",
+        "novelty": 87.0,
+        "joint": 37.0,
+        "gpu_event_s": 0.0,
+        "passed": true
+      },
+      {
+        "case": "11s0250",
+        "arm": "11",
+        "step": 250,
+        "sha256": "6f2a64fb6ecdf09554ccaeae8a80513221e41492b9c75b385ef28b4106f51029",
+        "novelty": 90.0,
+        "joint": 45.0,
+        "gpu_event_s": 14.600189575195305,
+        "passed": true
+      },
+      {
+        "case": "11s0500",
+        "arm": "11",
+        "step": 500,
+        "sha256": "684aa2e625f2a39a8e0a3fb076653b2c855366314e8583a3ada21cfbbf34af1a",
+        "novelty": 90.0,
+        "joint": 55.0,
+        "gpu_event_s": 28.88306667327879,
+        "passed": true
+      },
+      {
+        "case": "11s1000",
+        "arm": "11",
+        "step": 1000,
+        "sha256": "200c44e90adfcfe8a6aeec6af109bda612a1634e8fb36870474f789a717ec26e",
+        "novelty": 64.0,
+        "joint": 46.0,
+        "gpu_event_s": 57.372490009307825,
+        "passed": false
+      },
+      {
+        "case": "11s1500",
+        "arm": "11",
+        "step": 1500,
+        "sha256": "47f4d576211e49e24b603874820ab928b4e43b93ce71155144da1599aff64cf3",
+        "novelty": 40.0,
+        "joint": 28.0,
+        "gpu_event_s": 85.83537000656113,
+        "passed": false
+      },
+      {
+        "case": "11s2000",
+        "arm": "11",
+        "step": 2000,
+        "sha256": "078481fbf6009c09f3aab8444139038d27376b27f314f2c36d8c79bd5662a2f7",
+        "novelty": 28.0,
+        "joint": 25.0,
+        "gpu_event_s": 114.36955681991567,
+        "passed": false
+      }
+    ],
+    "12": [
+      {
+        "case": "F0s0000",
+        "arm": "12",
+        "step": 0,
+        "sha256": "ec952a4de9e207b4686e3ae16f195243f64dc3b0f88ebe1108aa63aaa8f5230e",
+        "novelty": 87.0,
+        "joint": 37.0,
+        "gpu_event_s": 0.0,
+        "passed": true
+      },
+      {
+        "case": "12s0250",
+        "arm": "12",
+        "step": 250,
+        "sha256": "2fd549404e3a1d7a631e763d64bd0c1f09d3ef0f1047e21dd81fd7e4853ee14a",
+        "novelty": 94.0,
+        "joint": 52.0,
+        "gpu_event_s": 15.129873165130613,
+        "passed": true
+      },
+      {
+        "case": "12s0500",
+        "arm": "12",
+        "step": 500,
+        "sha256": "67b553bbd6775b58bb73f233d147e930947d1381f17cf3cc81c2ea8669cfff49",
+        "novelty": 89.0,
+        "joint": 47.0,
+        "gpu_event_s": 29.86817771911619,
+        "passed": true
+      },
+      {
+        "case": "12s1000",
+        "arm": "12",
+        "step": 1000,
+        "sha256": "a54939cf496a7c5c6ee90ae104e2d5b594441f3d6baaa568c5c419db7afe344d",
+        "novelty": 92.0,
+        "joint": 49.0,
+        "gpu_event_s": 59.344609600067145,
+        "passed": true
+      },
+      {
+        "case": "12s1500",
+        "arm": "12",
+        "step": 1500,
+        "sha256": "368e3cc7d5750b97737dd6d67ce8cea3c7dddb446072a9bf2d2a923eb16f597d",
+        "novelty": 86.0,
+        "joint": 37.0,
+        "gpu_event_s": 88.5665512924194,
+        "passed": true
+      },
+      {
+        "case": "12s2000",
+        "arm": "12",
+        "step": 2000,
+        "sha256": "a0d89624d3de2d0137f740a38e0fc10d5df8d1e57a61944b93fcc4c78f9a61c0",
+        "novelty": 90.0,
+        "joint": 45.0,
+        "gpu_event_s": 117.85860914611807,
+        "passed": true
+      }
+    ],
+    "13": [
+      {
+        "case": "F0s0000",
+        "arm": "13",
+        "step": 0,
+        "sha256": "ec952a4de9e207b4686e3ae16f195243f64dc3b0f88ebe1108aa63aaa8f5230e",
+        "novelty": 87.0,
+        "joint": 37.0,
+        "gpu_event_s": 0.0,
+        "passed": true
+      },
+      {
+        "case": "13s0250",
+        "arm": "13",
+        "step": 250,
+        "sha256": "7616dd76a68afda32c2f430aea65173a5b484359008f3fb09b56ee9acf0cf3f5",
+        "novelty": 97.0,
+        "joint": 44.0,
+        "gpu_event_s": 14.80551556777954,
+        "passed": true
+      },
+      {
+        "case": "13s0500",
+        "arm": "13",
+        "step": 500,
+        "sha256": "a6636b4a38e23029951a94318bcd3e8c1704832d2553e2738fb1de24593cec5b",
+        "novelty": 96.0,
+        "joint": 44.0,
+        "gpu_event_s": 29.36220105743407,
+        "passed": true
+      },
+      {
+        "case": "13s1000",
+        "arm": "13",
+        "step": 1000,
+        "sha256": "bcf3d5965f6195b940a1bd6101a76e5c6e260c8b752951c457195d23ca9ebd69",
+        "novelty": 91.0,
+        "joint": 52.0,
+        "gpu_event_s": 58.406929866790705,
+        "passed": true
+      },
+      {
+        "case": "13s1500",
+        "arm": "13",
+        "step": 1500,
+        "sha256": "188c25dbf76cb888248d46c99b529cc372ccd939e1da46bfe1f98a9288e6366f",
+        "novelty": 89.0,
+        "joint": 50.0,
+        "gpu_event_s": 87.42109569168089,
+        "passed": true
+      },
+      {
+        "case": "13s2000",
+        "arm": "13",
+        "step": 2000,
+        "sha256": "e4626b015d54d2ce4caea2f724b41058c9b4f554292f40e20a0a742860156511",
+        "novelty": 86.0,
+        "joint": 41.0,
+        "gpu_event_s": 116.62689013290394,
+        "passed": true
+      }
+    ],
+    "21": [
+      {
+        "case": "F0s0000",
+        "arm": "21",
+        "step": 0,
+        "sha256": "ec952a4de9e207b4686e3ae16f195243f64dc3b0f88ebe1108aa63aaa8f5230e",
+        "novelty": 87.0,
+        "joint": 37.0,
+        "gpu_event_s": 0.0,
+        "passed": true
+      },
+      {
+        "case": "21s0250",
+        "arm": "21",
+        "step": 250,
+        "sha256": "bcf913f6a423397bdc2eb4b6a489f9c1c7a8e9c095da2f112feccd0ef01880ae",
+        "novelty": 91.0,
+        "joint": 53.0,
+        "gpu_event_s": 14.971353271484377,
+        "passed": true
+      },
+      {
+        "case": "21s0500",
+        "arm": "21",
+        "step": 500,
+        "sha256": "7478f5368f3a643c0294ef170369df7ffe340cd678ee76744e51da62dd668d67",
+        "novelty": 94.0,
+        "joint": 53.0,
+        "gpu_event_s": 29.47079193496705,
+        "passed": true
+      },
+      {
+        "case": "21s1000",
+        "arm": "21",
+        "step": 1000,
+        "sha256": "242286a384a477b46d47075080ac6d8732ee1ef55783a8842037e9ca34fa0d05",
+        "novelty": 55.0,
+        "joint": 36.0,
+        "gpu_event_s": 58.55297641372683,
+        "passed": false
+      },
+      {
+        "case": "21s1500",
+        "arm": "21",
+        "step": 1500,
+        "sha256": "742b2199def448505047195ce5ffcad7187041f9608f2d80a0c8db63ffee873c",
+        "novelty": 36.0,
+        "joint": 20.0,
+        "gpu_event_s": 87.63361537551883,
+        "passed": false
+      },
+      {
+        "case": "21s2000",
+        "arm": "21",
+        "step": 2000,
+        "sha256": "f9b528e1b991ca566e681c64eb4352e4c74cb53057a2f6cb1860fceddd797f9c",
+        "novelty": 21.0,
+        "joint": 11.0,
+        "gpu_event_s": 116.46110358047491,
+        "passed": false
+      }
+    ],
+    "22": [
+      {
+        "case": "F0s0000",
+        "arm": "22",
+        "step": 0,
+        "sha256": "ec952a4de9e207b4686e3ae16f195243f64dc3b0f88ebe1108aa63aaa8f5230e",
+        "novelty": 87.0,
+        "joint": 37.0,
+        "gpu_event_s": 0.0,
+        "passed": true
+      },
+      {
+        "case": "22s0250",
+        "arm": "22",
+        "step": 250,
+        "sha256": "9701eaed142535995d7043336d26c8f3b492d92f8ea4d1ae1e10661c7e18ebee",
+        "novelty": 90.0,
+        "joint": 46.0,
+        "gpu_event_s": 15.83022563552856,
+        "passed": true
+      },
+      {
+        "case": "22s0500",
+        "arm": "22",
+        "step": 500,
+        "sha256": "49f61987b2875bc5b80a2b60b8cb431161842352baddcb007f0e91f1860a00d6",
+        "novelty": 97.0,
+        "joint": 49.0,
+        "gpu_event_s": 31.066051445007343,
+        "passed": true
+      },
+      {
+        "case": "22s1000",
+        "arm": "22",
+        "step": 1000,
+        "sha256": "61f314c6ba59b57c3aa7c87dda425097d930bc23e9f025f21e1b9d357bef2a08",
+        "novelty": 91.0,
+        "joint": 45.0,
+        "gpu_event_s": 61.600482677459794,
+        "passed": true
+      },
+      {
+        "case": "22s1500",
+        "arm": "22",
+        "step": 1500,
+        "sha256": "d1d403bbcee9a8b9ff28e72a3a12077d52b83f62806feade5a96a17a2ae21b13",
+        "novelty": 95.0,
+        "joint": 49.0,
+        "gpu_event_s": 92.26668434906013,
+        "passed": true
+      },
+      {
+        "case": "22s2000",
+        "arm": "22",
+        "step": 2000,
+        "sha256": "e7734fa5cc96988dc81ee5bd73d735d21ef69bc0ff66e972db7d6a33d3953d5c",
+        "novelty": 94.0,
+        "joint": 42.0,
+        "gpu_event_s": 122.63050243759152,
+        "passed": true
+      }
+    ],
+    "23": [
+      {
+        "case": "F0s0000",
+        "arm": "23",
+        "step": 0,
+        "sha256": "ec952a4de9e207b4686e3ae16f195243f64dc3b0f88ebe1108aa63aaa8f5230e",
+        "novelty": 87.0,
+        "joint": 37.0,
+        "gpu_event_s": 0.0,
+        "passed": true
+      },
+      {
+        "case": "23s0250",
+        "arm": "23",
+        "step": 250,
+        "sha256": "72cf88cf4763d5ada304b8fed0646ecaf685e78340db17e3bbe645b9c06f9dee",
+        "novelty": 96.0,
+        "joint": 48.0,
+        "gpu_event_s": 15.038050079345707,
+        "passed": true
+      },
+      {
+        "case": "23s0500",
+        "arm": "23",
+        "step": 500,
+        "sha256": "69035b546c26b00eb481654c41b6c8bd3430ae933c027e5e9107969dec8ebe12",
+        "novelty": 86.0,
+        "joint": 47.0,
+        "gpu_event_s": 29.709533634185796,
+        "passed": true
+      },
+      {
+        "case": "23s1000",
+        "arm": "23",
+        "step": 1000,
+        "sha256": "f1d07d3fd9e7acb7c89e88a62139b7c3e1a33fe6da15e394b6aedbe2fe114b97",
+        "novelty": 93.0,
+        "joint": 44.0,
+        "gpu_event_s": 58.77983735275273,
+        "passed": true
+      },
+      {
+        "case": "23s1500",
+        "arm": "23",
+        "step": 1500,
+        "sha256": "94a083b5eb2ac55e68ced07f5b97c2d6d146c8d8a43c3a3a6f9538f4ac2ee6c9",
+        "novelty": 87.0,
+        "joint": 63.0,
+        "gpu_event_s": 87.99484339904785,
+        "passed": true
+      },
+      {
+        "case": "23s2000",
+        "arm": "23",
+        "step": 2000,
+        "sha256": "f9df4612f6a2dbb78d455ea1af595d64a4cc94192a380bbfe6e8d040fb986e40",
+        "novelty": 90.0,
+        "joint": 40.0,
+        "gpu_event_s": 117.30548216629016,
+        "passed": true
+      }
+    ],
+    "31": [
+      {
+        "case": "F0s0000",
+        "arm": "31",
+        "step": 0,
+        "sha256": "ec952a4de9e207b4686e3ae16f195243f64dc3b0f88ebe1108aa63aaa8f5230e",
+        "novelty": 87.0,
+        "joint": 37.0,
+        "gpu_event_s": 0.0,
+        "passed": true
+      },
+      {
+        "case": "31s0250",
+        "arm": "31",
+        "step": 250,
+        "sha256": "065bc9b86ce11ce2abba0d2275a50a3f46a2f3fb6ade423db274ae2e3356cdca",
+        "novelty": 94.0,
+        "joint": 50.0,
+        "gpu_event_s": 14.774141784667975,
+        "passed": true
+      },
+      {
+        "case": "31s0500",
+        "arm": "31",
+        "step": 500,
+        "sha256": "ea5e7c04690819f01dbf7611245821a68b90e6a1220140db3d14df3328f8f980",
+        "novelty": 85.0,
+        "joint": 42.0,
+        "gpu_event_s": 29.16589558029176,
+        "passed": true
+      },
+      {
+        "case": "31s1000",
+        "arm": "31",
+        "step": 1000,
+        "sha256": "02b2facdce257b01f2f54e13fa59f4ba7a702da5921f73eca99656c9bb0230e8",
+        "novelty": 62.0,
+        "joint": 43.0,
+        "gpu_event_s": 57.93139279937752,
+        "passed": false
+      },
+      {
+        "case": "31s1500",
+        "arm": "31",
+        "step": 1500,
+        "sha256": "124b5e2b8681adbfaafeb08fbd12f890a9099ae6f8a3d6a33c048c68ddedfce1",
+        "novelty": 38.0,
+        "joint": 23.0,
+        "gpu_event_s": 86.5965877304078,
+        "passed": false
+      },
+      {
+        "case": "31s2000",
+        "arm": "31",
+        "step": 2000,
+        "sha256": "d3bcef00522523b8a8c2dd8041347eb46b72d780b9cfc50743d0441a07ae369e",
+        "novelty": 30.0,
+        "joint": 17.0,
+        "gpu_event_s": 115.37714548110976,
+        "passed": false
+      }
+    ],
+    "32": [
+      {
+        "case": "F0s0000",
+        "arm": "32",
+        "step": 0,
+        "sha256": "ec952a4de9e207b4686e3ae16f195243f64dc3b0f88ebe1108aa63aaa8f5230e",
+        "novelty": 87.0,
+        "joint": 37.0,
+        "gpu_event_s": 0.0,
+        "passed": true
+      },
+      {
+        "case": "32s0250",
+        "arm": "32",
+        "step": 250,
+        "sha256": "fc4ab96fdcabf82fa53e895403e4f347ad90a1f5c7ee973b4a9287fe6c152689",
+        "novelty": 95.0,
+        "joint": 41.0,
+        "gpu_event_s": 15.298898212432862,
+        "passed": true
+      },
+      {
+        "case": "32s0500",
+        "arm": "32",
+        "step": 500,
+        "sha256": "523a48cf39bb12c84522a4e4b09b132ac1c7f4cb0dfa4f0a04936833d951a1cb",
+        "novelty": 95.0,
+        "joint": 42.0,
+        "gpu_event_s": 30.33998222732543,
+        "passed": true
+      },
+      {
+        "case": "32s1000",
+        "arm": "32",
+        "step": 1000,
+        "sha256": "0d1c80d940f60875cd1b85a8924e2fa21ccd0774439d424ff0700f641c670c7c",
+        "novelty": 89.0,
+        "joint": 46.0,
+        "gpu_event_s": 60.10597520065298,
+        "passed": true
+      },
+      {
+        "case": "32s1500",
+        "arm": "32",
+        "step": 1500,
+        "sha256": "e2176491c3a3e36972ed4ce6483c0e951e4696a4ac777b3564a716b99dbc5dfd",
+        "novelty": 88.0,
+        "joint": 41.0,
+        "gpu_event_s": 89.7071856803894,
+        "passed": true
+      },
+      {
+        "case": "32s2000",
+        "arm": "32",
+        "step": 2000,
+        "sha256": "f204848a04f224d1d5a787adc4f297249f0a8742d53d033b35a8f1e86731b6e7",
+        "novelty": 92.0,
+        "joint": 40.0,
+        "gpu_event_s": 119.46179968261723,
+        "passed": true
+      }
+    ],
+    "33": [
+      {
+        "case": "F0s0000",
+        "arm": "33",
+        "step": 0,
+        "sha256": "ec952a4de9e207b4686e3ae16f195243f64dc3b0f88ebe1108aa63aaa8f5230e",
+        "novelty": 87.0,
+        "joint": 37.0,
+        "gpu_event_s": 0.0,
+        "passed": true
+      },
+      {
+        "case": "33s0250",
+        "arm": "33",
+        "step": 250,
+        "sha256": "dd5dad6fadf0b69c52327fba1143ed50261e62ad333ef5aea2d092aaa7bed9fe",
+        "novelty": 92.0,
+        "joint": 42.0,
+        "gpu_event_s": 14.918406433105465,
+        "passed": true
+      },
+      {
+        "case": "33s0500",
+        "arm": "33",
+        "step": 500,
+        "sha256": "f6b0c899029af3cedfd24ebead188b4d8766a23a3600720603f34d7b0aa01140",
+        "novelty": 92.0,
+        "joint": 41.0,
+        "gpu_event_s": 29.504964321136473,
+        "passed": true
+      },
+      {
+        "case": "33s1000",
+        "arm": "33",
+        "step": 1000,
+        "sha256": "8e2a7767bfa04dd770b0c23a2df90aa25bb65979671dcfd6d58cbbef8da85e68",
+        "novelty": 94.0,
+        "joint": 52.0,
+        "gpu_event_s": 58.71545727920538,
+        "passed": true
+      },
+      {
+        "case": "33s1500",
+        "arm": "33",
+        "step": 1500,
+        "sha256": "d08f1758b2dfed5ca27f8587e39667f1b155c715c2a02166499ffbb324610834",
+        "novelty": 89.0,
+        "joint": 53.0,
+        "gpu_event_s": 87.92650164794931,
+        "passed": true
+      },
+      {
+        "case": "33s2000",
+        "arm": "33",
+        "step": 2000,
+        "sha256": "2ebc0b5b14006681c1121705a73b4e7b0de1ec9dcc005f596e9b412f6d06848d",
+        "novelty": 91.0,
+        "joint": 55.0,
+        "gpu_event_s": 117.07069640731812,
+        "passed": true
+      }
+    ]
+  },
+  "dev_metrics_sha256": "29cb17e399fa983f600b8533e56484d7ef967baf84fbeb3c1e8afcce61bdfcc8",
+  "dev_manifest_sha256": "1d88d72d414168ad829742c919144815a7d41c64b2a48b8e6ed897998dc31f6f"
+}

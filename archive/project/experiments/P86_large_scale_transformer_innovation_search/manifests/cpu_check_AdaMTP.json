@@ -1,0 +1,36 @@
+{
+  "method": "AdaMTP",
+  "device": "cpu",
+  "step0_fp32_max_abs": 0.0,
+  "causal_max_abs": 0.0,
+  "prefix_no_padding_max_abs": 2.86102294921875e-06,
+  "right_padding_max_abs": 0.0,
+  "targets_change_max_abs": 0.0,
+  "step0_kv_max_abs": 3.814697265625e-06,
+  "nonzero_adapters_kv_max_abs": 3.814697265625e-06,
+  "kv_and_canon_capacity_bytes_batch2": 54525952,
+  "adapter_gradient_norms": {
+    "extra.0.0.weight": 0.7442291378974915,
+    "extra.0.0.bias": 0.0296931229531765,
+    "extra.0.2.weight": 0.728081226348877,
+    "extra.0.2.bias": 0.08021777123212814,
+    "extra.1.0.weight": 0.7607918977737427,
+    "extra.1.0.bias": 0.03084362857043743,
+    "extra.1.2.weight": 0.7000380754470825,
+    "extra.1.2.bias": 0.08041166514158249
+  },
+  "adapter_names": [
+    "extra.0.0.bias",
+    "extra.0.0.weight",
+    "extra.0.2.bias",
+    "extra.0.2.weight",
+    "extra.1.0.bias",
+    "extra.1.0.weight",
+    "extra.1.2.bias",
+    "extra.1.2.weight"
+  ],
+  "without_base_update_drift": 0.0,
+  "saved_strict_reload": true,
+  "old_parameters_identical": true,
+  "status": "PASS"
+}

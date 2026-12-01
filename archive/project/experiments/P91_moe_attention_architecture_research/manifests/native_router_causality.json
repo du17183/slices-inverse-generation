@@ -1,0 +1,41 @@
+{
+  "ExpertChoice": {
+    "status": "BLOCKED FOR CAUSAL LM",
+    "invariant_prefix": [
+      1.0,
+      1.0
+    ],
+    "expert_assignment_before": [
+      [
+        true,
+        false,
+        false
+      ],
+      [
+        false,
+        false,
+        true
+      ]
+    ],
+    "after": [
+      [
+        false,
+        true,
+        false
+      ],
+      [
+        false,
+        false,
+        true
+      ]
+    ],
+    "result": "Replacing a future token changes first token capacity membership"
+  },
+  "SoftMoE": {
+    "status": "BLOCKED FOR CAUSAL LM",
+    "prefix_delta": 0.41003474593162537,
+    "future_input_gradient_norm": 0.15227700769901276,
+    "result": "Original slot summary uses the complete sequence"
+  },
+  "device": "cpu"
+}

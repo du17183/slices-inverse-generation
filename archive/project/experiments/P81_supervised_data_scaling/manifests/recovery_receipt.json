@@ -1,0 +1,54 @@
+{
+  "MP20": {
+    "train": {
+      "rows": 27136,
+      "formation": 27136,
+      "band_gap": 27136,
+      "dual": 27136,
+      "git_blob": "b1c9d498565ac2fd8d075a51ff2ef5e51ba6c21f",
+      "sha256": "133bab58dba02d316f9f91174839f17802dce648be4e8659d1a42b32b97fa01d",
+      "url": "https://github.com/txie-93/cdvae/blob/main/data/mp_20/train.csv"
+    },
+    "val": {
+      "rows": 9047,
+      "formation": 9047,
+      "band_gap": 9047,
+      "dual": 9047,
+      "git_blob": "7efe4d7ebeb4f460ceaad35e5326c42111d9c9a1",
+      "sha256": "7b5f4085464b3eac9fd2123acee97ec372214004ce7e983b535b33395abc3e29",
+      "url": "https://github.com/txie-93/cdvae/blob/main/data/mp_20/val.csv"
+    },
+    "test": {
+      "rows": 9046,
+      "formation": 9046,
+      "band_gap": 9046,
+      "dual": 9046,
+      "git_blob": "5dc643041df53f5ce4970a79930ad262b4f07acd",
+      "sha256": "dd605c7543cf95a13e150aed630d0915e74edc8dea17e85301ee6fbfeb7f500a",
+      "url": "https://github.com/txie-93/cdvae/blob/main/data/mp_20/test.csv"
+    }
+  },
+  "heldout": {
+    "source_records": 465,
+    "D1": 320,
+    "D3": 146,
+    "e3_candidate_pairs": 41,
+    "matched_or_unresolved": 3,
+    "rejected_rows": 3
+  },
+  "source_row_count": 24668,
+  "anchor": 1847,
+  "recovered_external": 22821,
+  "admitted_external": 22675,
+  "external_alias_conflict": 143,
+  "c2": {
+    "PASS": 24668
+  },
+  "anchor_official_rows": 1847,
+  "A_source_split": {
+    "train": 1903,
+    "val": 238,
+    "test": 238
+  },
+  "CPU_wall_s": 21.12701748404652
+}

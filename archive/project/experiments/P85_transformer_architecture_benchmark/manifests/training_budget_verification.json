@@ -1,0 +1,68 @@
+{
+  "Canon": {
+    "step0_nll": 1.1330900033650115,
+    "max_updates": 2000,
+    "exposures": 64000,
+    "main_tokens": 9205686,
+    "added": 98304,
+    "valid_nll_final": 0.7831966268790078,
+    "clock_step": 763,
+    "clock_actual_s": 60.05164654159545,
+    "tokens_actual_event_s": 34.482165969848644
+  },
+  "DenseFormer": {
+    "step0_nll": 1.1330899747704197,
+    "max_updates": 2000,
+    "exposures": 64000,
+    "main_tokens": 9205686,
+    "added": 88,
+    "valid_nll_final": 0.7877846505832382,
+    "clock_step": 916,
+    "clock_actual_s": 60.005459266662555,
+    "tokens_actual_event_s": 28.78727732467649
+  },
+  "GatedAttention": {
+    "step0_nll": 1.1330900248109554,
+    "max_updates": 2000,
+    "exposures": 64000,
+    "main_tokens": 9205686,
+    "added": 4202496,
+    "valid_nll_final": 0.7803482481008616,
+    "clock_step": 1001,
+    "clock_actual_s": 60.027388473510726,
+    "tokens_actual_event_s": 26.329867614746096
+  },
+  "K2": {
+    "step0_nll": 1.1330899890677157,
+    "max_updates": 2000,
+    "exposures": 64000,
+    "main_tokens": 9205686,
+    "added": 3152384,
+    "valid_nll_final": 0.815580152242182,
+    "clock_step": 1026,
+    "clock_actual_s": 60.025936847686744,
+    "tokens_actual_event_s": 25.66961222839354
+  },
+  "MLE": {
+    "step0_nll": 1.1330899676217718,
+    "max_updates": 2000,
+    "exposures": 64000,
+    "main_tokens": 9205686,
+    "added": 0,
+    "valid_nll_final": 0.7884212770013012,
+    "clock_step": 1097,
+    "clock_actual_s": 60.057901184082105,
+    "tokens_actual_event_s": 24.078148029327412
+  },
+  "ResFormer": {
+    "step0_nll": 1.133089946175828,
+    "max_updates": 2000,
+    "exposures": 64000,
+    "main_tokens": 9205686,
+    "added": 28,
+    "valid_nll_final": 0.7881476339061859,
+    "clock_step": 1049,
+    "clock_actual_s": 60.00767158508294,
+    "tokens_actual_event_s": 25.151936920166005
+  }
+}

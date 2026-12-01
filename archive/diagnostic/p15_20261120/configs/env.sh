@@ -1,0 +1,16 @@
+parent=@DIAGNOSTIC_ROOT@
+source "$parent/scripts/project_env.sh"
+p15="$parent/p15_20261120"
+export TMPDIR="$p15/runtime/tmp" XDG_CACHE_HOME="$p15/runtime/cache" MPLCONFIGDIR="$p15/runtime/mpl"
+export CUDA_VISIBLE_DEVICES='' SLICES_DEVICE=cpu
+export PYTHONPATH="$p15/src/experimental:$PYTHONPATH"
+mkdir -p "$MPLCONFIGDIR"
+export SLICES_MODEL_CACHE="$p15/runtime/cache/slices"
+export NEQUIP_CACHE_DIR="$p15/runtime/cache/nequip"
+export TORCH_HOME="$p15/runtime/cache/torch"
+export CUDA_CACHE_PATH="$p15/runtime/cache/cuda"
+export TORCHINDUCTOR_CACHE_DIR="$p15/runtime/cache/inductor"
+export TORCH_EXTENSIONS_DIR="$p15/runtime/cache/extensions"
+export TRITON_CACHE_DIR="$p15/runtime/cache/triton"
+export SLICES_NEQUIP_MODEL_S="$parent/runtime/cache/slices_nequip/NequIP-OAM-S-0.1__torchscript__cpu__torch2.9.0__nequip0.17.1.nequip.pth"
+export SLICES_NEQUIP_MODEL_L="$parent/runtime/cache/slices_nequip/NequIP-OAM-L-0.1__torchscript__cpu__torch2.9.0__nequip0.17.1.nequip.pth"

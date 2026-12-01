@@ -1,0 +1,28 @@
+{
+  "counts": 109,
+  "successful": 48,
+  "failed": 48,
+  "all_repeated": true,
+  "same_successful": 48,
+  "normal_same": 13,
+  "normal_count": 13,
+  "missing_historical_coverage": [
+    "single_node",
+    "no_axis_z_or_other"
+  ],
+  "statuses": {
+    "UNIQUE_CIF": 57,
+    "PARAMETERIZED_FAMILY": 32,
+    "NUMERIC_FAILURE": 16,
+    "GEOMETRY_REJECTED": 4
+  },
+  "failed_status_by_input": {
+    "PARAMETERIZED_FAMILY": 16,
+    "NUMERIC_FAILURE": 8
+  },
+  "worker_cpu_s": 293.16873471,
+  "worker_peak_RSS_KiB": 1155820,
+  "wall_s": 45.675559651106596,
+  "cpu_s": 1.0873383909999998,
+  "peak_process_RSS_KiB": 437684
+}

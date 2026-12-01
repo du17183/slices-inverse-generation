@@ -1,0 +1,108 @@
+{
+  "status": "PASS",
+  "historical": "665a10696180c17506520de9e82950d491e7a39183acd00b3414e82439d7e94d",
+  "historical_rows": 6904,
+  "derived_view_groups": 1844,
+  "view_train_rows": 3713,
+  "generated_heldout": 1844,
+  "groups_without_extra_view": [],
+  "counts": {
+    "val": 238,
+    "test": 238,
+    "seen_unseen": 512
+  },
+  "identity_sha": "563219ff201ed6def2dee958651ee1d19cffc34989a1dd873b65c0d355b2ea78",
+  "known_leakage_and_split": {
+    "rosters": {
+      "train": 20000,
+      "val": 238,
+      "test": 238
+    },
+    "train_anchors_withP17_exposure_in_known_train": 1847,
+    "exposure_defined_frozen_D20000_full": false,
+    "original_official_val_test_alerts": {
+      "STRUCTURE_CONTRACT_PASS_LEGACY_SNAPSHOT": 1847,
+      "ORIGINAL_MP20_HELDOUT_MATCH": 52,
+      "MATCH_AMBIGUOUS": 4
+    },
+    "lineage": {
+      "initial": {
+        "path": "@PROJECT_ROOT@/experiments/P17_cross_attention/runs/eform/42/M1/model.pt",
+        "sha": "ec952a4de9e207b4686e3ae16f195243f64dc3b0f88ebe1108aa63aaa8f5230e"
+      },
+      "base_weight": "9ad96e171646421ddf61bed23ec85a90f61217054cc565aa5773df33901858ab",
+      "baseline_source_sha256": "4834dec35abe8b2c20bf4f399a4eca7e251f3eb72317187b742fdf8ca230355d",
+      "baseline_has_direct_random_initialization": true,
+      "known_P17_rows": 1903,
+      "P103_diagnostic_n": 238
+    },
+    "geometry_pair_census": {
+      "D20000_vs_P26_VAL": {
+        "pairs": 51,
+        "E2_DIFFERENT_BUCKET": 44,
+        "E3_DISTINCT": 51,
+        "exact_material": 0,
+        "exact_cif": 0,
+        "exact_slices": 0,
+        "E2_DIFFERENT": 7
+      },
+      "D20000_vs_P26_TEST": {
+        "pairs": 76,
+        "E2_DIFFERENT_BUCKET": 70,
+        "E3_DISTINCT": 76,
+        "exact_material": 0,
+        "exact_cif": 0,
+        "exact_slices": 0,
+        "E2_DIFFERENT": 6
+      },
+      "P26_VAL_vs_TEST": {}
+    },
+    "initial_exposure_against_current_heldouts": {
+      "LOCAL_P17_EXPOSURE_vs_P26_VAL": {
+        "pairs": 2,
+        "E2_DIFFERENT": 1,
+        "E3_DISTINCT": 2,
+        "exact_material": 0,
+        "exact_cif": 0,
+        "exact_slices": 0,
+        "E2_DIFFERENT_BUCKET": 1
+      },
+      "LOCAL_P17_EXPOSURE_vs_P26_TEST": {
+        "pairs": 7,
+        "E2_DIFFERENT_BUCKET": 6,
+        "E3_DISTINCT": 7,
+        "exact_material": 0,
+        "exact_cif": 0,
+        "exact_slices": 0,
+        "E2_DIFFERENT": 1
+      }
+    },
+    "exact_identity_cross_splits": {
+      "id": [],
+      "material": [],
+      "cif": [],
+      "text": []
+    },
+    "collisions": [],
+    "seconds": 11.924376238137484
+  },
+  "weights": {
+    "path": "@PROJECT_ROOT@/experiments/P17_cross_attention/runs/eform/42/M1/model.pt",
+    "sha": "ec952a4de9e207b4686e3ae16f195243f64dc3b0f88ebe1108aa63aaa8f5230e"
+  },
+  "dataset": "@PROJECT_ROOT@/experiments/P81_supervised_data_scaling/manifests/D20000_rows.json",
+  "dataset_sha": "2b3f4e34ce7f34bc6933977f315b5ae48426a34990452b41106cba2044888bc2",
+  "train_views_sha": "c1d8b5598c64bc9d25f7f78ddee6b4d474f1f6fd2c4f59da81c63bc2fbeda9cd",
+  "tapes": {
+    "11200": "222022ffaf817d762f5b6de18a5bbbc570487f4cf1b6833c3ee8c30f78fd97f6",
+    "11201": "f564fde4054cb9ad051799d860350bdb327fdc3d4173df35b1847ac915b36db9",
+    "11202": "3b541c84e35a89be6ff7ff1564759dd196327d92e0da96ea17e066c70dd805ee",
+    "11203": "6389ff94e531b71b0d12f468bdfc95b1d5265a7cf7b80b1febd81912d112289e"
+  },
+  "panels": {
+    "val": "3cc7d80a5b7e68926478ddda00d158c7aeed258d16a314fcd9f1c911844692fb",
+    "test": "78fb170641ee868a38660bf4241485621a5226f046b48c81965ace77ad533b78",
+    "seen_unseen": "d7e8be6c1fe208f12749c519206a77c02bf39e6e6ff807d51f85da2c548b934a"
+  },
+  "scope_sha": "385a3a170c1b92fd8839dffec4cbb175f6c71793b5324c8b7a65513ab523c25f"
+}

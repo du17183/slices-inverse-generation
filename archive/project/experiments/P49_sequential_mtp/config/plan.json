@@ -1,0 +1,10 @@
+{
+  "seed": 42, "training_seed": 45042, "batch": 32, "updates": 2000, "milestones": [0, 500, 1000, 1500, 2000],
+  "lr": 0.0001, "betas": [0.9, 0.95], "weight_decay": 0.1, "gradient_clip": 1.0,
+  "smoke_updates": 24, "smoke_requests": 32, "pilot_count": 500, "gen_batch": 20,
+  "planning_ceiling_s": 10800, "bootstrap": 10000, "geo_bootstrap": 4000, "bootstrap_seed": 490042,
+  "geo_cluster_at": 0.10, "cpu_workers": 24, "cpu_core_offset": 12, "long_tokens": 240,
+  "target": -1.0, "proxy_window": 0.35, "sampling_seed_root": "P49-sequential-MTP-42-v1",
+  "gain_min": 0.03, "noninf": -0.02, "diversity_ratio": 0.90, "proxy_margin": 0.05,
+  "coverage_min": 0.90, "time_ratio_max": 1.20, "clock_match_tolerance": 0.05
+}

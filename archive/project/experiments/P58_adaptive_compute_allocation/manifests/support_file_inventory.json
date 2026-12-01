@@ -1,0 +1,189 @@
+{
+  "P28_fudge_mbr": {
+    "data/*pool*": [
+      "P28_fudge_mbr/data/candidate_pool_summary.json",
+      "P28_fudge_mbr/data/locked_candidate_pool.json",
+      "P28_fudge_mbr/data/locked_candidate_pool_pre_scores.json",
+      "P28_fudge_mbr/data/mbr_pool_enriched.json"
+    ],
+    "data/*/raw.json": [],
+    "data/*/outcomes.json": [
+      "P28_fudge_mbr/data/fudge_cpu_smoke/outcomes.json",
+      "P28_fudge_mbr/data/fudge_gpu/outcomes.json",
+      "P28_fudge_mbr/data/fudge_unconditional_base/outcomes.json"
+    ]
+  },
+  "P30_constrained_curriculum": {
+    "runs/*/raw.json": [],
+    "runs/*/outcomes.json": [],
+    "data/*statistics*": [
+      "P30_constrained_curriculum/data/A_statistics.json",
+      "P30_constrained_curriculum/data/B_statistics.json"
+    ]
+  },
+  "P30_constrained_decoding": {
+    "runs/*/raw.json": [],
+    "runs/*/outcomes.json": [
+      "P30_constrained_decoding/runs/C0/outcomes.json",
+      "P30_constrained_decoding/runs/C1/outcomes.json",
+      "P30_constrained_decoding/runs/C2/outcomes.json",
+      "P30_constrained_decoding/runs/C3/outcomes.json",
+      "P30_constrained_decoding/runs/N1/outcomes.json",
+      "P30_constrained_decoding/runs/N2/outcomes.json"
+    ]
+  },
+  "P31_dpp_dpo": {
+    "data/*pool*": [
+      "P31_dpp_dpo/data/dpp_per_pool.csv",
+      "P31_dpp_dpo/data/p30_pool_inventory.json",
+      "P31_dpp_dpo/data/pool_manifest.json"
+    ],
+    "data/*selection*": [
+      "P31_dpp_dpo/data/selection_manifest.json"
+    ]
+  },
+  "P32_mrt_graph_dbs": {
+    "data/*trace*": [
+      "P32_mrt_graph_dbs/data/standard_dbs_trace_g1.json",
+      "P32_mrt_graph_dbs/data/standard_dbs_trace_g2.json",
+      "P32_mrt_graph_dbs/data/standard_dbs_trace_g4.json"
+    ],
+    "runs/pool/*.json": [
+      "P32_mrt_graph_dbs/runs/pool/outcomes.json",
+      "P32_mrt_graph_dbs/runs/pool/receipt.json"
+    ]
+  },
+  "P33_exact_speculative_decoding": {
+    "runs/endpoint/*/*.csv": [
+      "P33_exact_speculative_decoding/runs/endpoint/D0/gpu_batches.csv",
+      "P33_exact_speculative_decoding/runs/endpoint/S1-active/gpu_batches.csv"
+    ],
+    "data/*metrics*": [
+      "P33_exact_speculative_decoding/data/gpu_batch_metrics.csv"
+    ],
+    "data/*trace*": [
+      "P33_exact_speculative_decoding/data/trace_audit.json"
+    ]
+  },
+  "P34_mapelites_grpo": {
+    "runs/*/*/*.json": [
+      "P34_mapelites_grpo/runs/grpo/R1/training.json",
+      "P34_mapelites_grpo/runs/grpo/R2/training.json",
+      "P34_mapelites_grpo/runs/grpo/R3/round00.json",
+      "P34_mapelites_grpo/runs/grpo/R3/round01.json",
+      "P34_mapelites_grpo/runs/grpo/R3/round02.json",
+      "P34_mapelites_grpo/runs/grpo/R3/round03.json",
+      "P34_mapelites_grpo/runs/grpo/R3/round04.json",
+      "P34_mapelites_grpo/runs/grpo/R3/round05.json",
+      "P34_mapelites_grpo/runs/grpo/R3/training.json",
+      "P34_mapelites_grpo/runs/map/pool0/metrics.json",
+      "P34_mapelites_grpo/runs/map/pool1/metrics.json",
+      "P34_mapelites_grpo/runs/map/pool2/metrics.json",
+      "P34_mapelites_grpo/runs/reward_audit/C0/outcomes.json",
+      "P34_mapelites_grpo/runs/reward_audit/C2/outcomes.json"
+    ],
+    "data/*pool*": [],
+    "data/*multiview*": [
+      "P34_mapelites_grpo/data/actual_multiview_pairs.json"
+    ]
+  },
+  "P38_token_level_diversity_attribution": {
+    "runs/replay/*/*.npz": [
+      "P38_token_level_diversity_attribution/runs/replay/C0/bandgap_42_0.npz",
+      "P38_token_level_diversity_attribution/runs/replay/C0/bandgap_42_1.npz",
+      "P38_token_level_diversity_attribution/runs/replay/C0/bandgap_42_2.npz",
+      "P38_token_level_diversity_attribution/runs/replay/C0/bandgap_43_0.npz",
+      "P38_token_level_diversity_attribution/runs/replay/C0/bandgap_43_1.npz",
+      "P38_token_level_diversity_attribution/runs/replay/C0/bandgap_43_2.npz",
+      "P38_token_level_diversity_attribution/runs/replay/C0/bandgap_44_0.npz",
+      "P38_token_level_diversity_attribution/runs/replay/C0/bandgap_44_1.npz",
+      "P38_token_level_diversity_attribution/runs/replay/C0/bandgap_44_2.npz",
+      "P38_token_level_diversity_attribution/runs/replay/C0/eform_42_0.npz",
+      "P38_token_level_diversity_attribution/runs/replay/C0/eform_42_1.npz",
+      "P38_token_level_diversity_attribution/runs/replay/C0/eform_42_2.npz",
+      "P38_token_level_diversity_attribution/runs/replay/C0/eform_43_0.npz",
+      "P38_token_level_diversity_attribution/runs/replay/C0/eform_43_1.npz",
+      "P38_token_level_diversity_attribution/runs/replay/C0/eform_43_2.npz",
+      "P38_token_level_diversity_attribution/runs/replay/C0/eform_44_0.npz",
+      "P38_token_level_diversity_attribution/runs/replay/C0/eform_44_1.npz",
+      "P38_token_level_diversity_attribution/runs/replay/C0/eform_44_2.npz",
+      "P38_token_level_diversity_attribution/runs/replay/C0/joint_42_0.npz",
+      "P38_token_level_diversity_attribution/runs/replay/C0/joint_42_1.npz",
+      "P38_token_level_diversity_attribution/runs/replay/C0/joint_42_2.npz",
+      "P38_token_level_diversity_attribution/runs/replay/C0/joint_43_0.npz",
+      "P38_token_level_diversity_attribution/runs/replay/C0/joint_43_1.npz",
+      "P38_token_level_diversity_attribution/runs/replay/C0/joint_43_2.npz",
+      "P38_token_level_diversity_attribution/runs/replay/C0/joint_44_0.npz",
+      "P38_token_level_diversity_attribution/runs/replay/C0/joint_44_1.npz",
+      "P38_token_level_diversity_attribution/runs/replay/C0/joint_44_2.npz",
+      "P38_token_level_diversity_attribution/runs/replay/C2/bandgap_42_0.npz",
+      "P38_token_level_diversity_attribution/runs/replay/C2/bandgap_42_1.npz",
+      "P38_token_level_diversity_attribution/runs/replay/C2/bandgap_42_2.npz",
+      "P38_token_level_diversity_attribution/runs/replay/C2/bandgap_43_0.npz",
+      "P38_token_level_diversity_attribution/runs/replay/C2/bandgap_43_1.npz",
+      "P38_token_level_diversity_attribution/runs/replay/C2/bandgap_43_2.npz",
+      "P38_token_level_diversity_attribution/runs/replay/C2/bandgap_44_0.npz",
+      "P38_token_level_diversity_attribution/runs/replay/C2/bandgap_44_1.npz",
+      "P38_token_level_diversity_attribution/runs/replay/C2/bandgap_44_2.npz",
+      "P38_token_level_diversity_attribution/runs/replay/C2/eform_42_0.npz",
+      "P38_token_level_diversity_attribution/runs/replay/C2/eform_42_1.npz",
+      "P38_token_level_diversity_attribution/runs/replay/C2/eform_42_2.npz",
+      "P38_token_level_diversity_attribution/runs/replay/C2/eform_43_0.npz",
+      "P38_token_level_diversity_attribution/runs/replay/C2/eform_43_1.npz",
+      "P38_token_level_diversity_attribution/runs/replay/C2/eform_43_2.npz",
+      "P38_token_level_diversity_attribution/runs/replay/C2/eform_44_0.npz",
+      "P38_token_level_diversity_attribution/runs/replay/C2/eform_44_1.npz",
+      "P38_token_level_diversity_attribution/runs/replay/C2/eform_44_2.npz",
+      "P38_token_level_diversity_attribution/runs/replay/C2/joint_42_0.npz",
+      "P38_token_level_diversity_attribution/runs/replay/C2/joint_42_1.npz",
+      "P38_token_level_diversity_attribution/runs/replay/C2/joint_42_2.npz",
+      "P38_token_level_diversity_attribution/runs/replay/C2/joint_43_0.npz",
+      "P38_token_level_diversity_attribution/runs/replay/C2/joint_43_1.npz",
+      "P38_token_level_diversity_attribution/runs/replay/C2/joint_43_2.npz",
+      "P38_token_level_diversity_attribution/runs/replay/C2/joint_44_0.npz",
+      "P38_token_level_diversity_attribution/runs/replay/C2/joint_44_1.npz",
+      "P38_token_level_diversity_attribution/runs/replay/C2/joint_44_2.npz"
+    ],
+    "runs/intervention/*/raw.json": [
+      "P38_token_level_diversity_attribution/runs/intervention/baseline_bandgap_seed42/raw.json",
+      "P38_token_level_diversity_attribution/runs/intervention/baseline_bandgap_seed43/raw.json",
+      "P38_token_level_diversity_attribution/runs/intervention/baseline_bandgap_seed44/raw.json",
+      "P38_token_level_diversity_attribution/runs/intervention/baseline_eform_seed42/raw.json",
+      "P38_token_level_diversity_attribution/runs/intervention/baseline_eform_seed43/raw.json",
+      "P38_token_level_diversity_attribution/runs/intervention/baseline_eform_seed44/raw.json",
+      "P38_token_level_diversity_attribution/runs/intervention/baseline_joint_seed42/raw.json",
+      "P38_token_level_diversity_attribution/runs/intervention/baseline_joint_seed43/raw.json",
+      "P38_token_level_diversity_attribution/runs/intervention/baseline_joint_seed44/raw.json"
+    ]
+  },
+  "P39_eos_boundary_branching": {
+    "runs/pilot_v1_s42/*receipt*.json": [
+      "P39_eos_boundary_branching/runs/pilot_v1_s42/evaluation_receipt.json",
+      "P39_eos_boundary_branching/runs/pilot_v1_s42/generation_receipt.json",
+      "P39_eos_boundary_branching/runs/pilot_v1_s42/parent_discovery_receipt.json"
+    ],
+    "data/*per_endpoint*": [
+      "P39_eos_boundary_branching/data/pilot_v1_s42_per_endpoint.csv"
+    ]
+  },
+  "P57_grammar_addressed_ssm_memory": {
+    "P57B/runs/*/*/raw.json": [
+      "P57_grammar_addressed_ssm_memory/P57B/runs/A0/C0/raw.json",
+      "P57_grammar_addressed_ssm_memory/P57B/runs/A0/C2/raw.json",
+      "P57_grammar_addressed_ssm_memory/P57B/runs/A1/C0/raw.json",
+      "P57_grammar_addressed_ssm_memory/P57B/runs/A1/C2/raw.json",
+      "P57_grammar_addressed_ssm_memory/P57B/runs/A2/C0/raw.json",
+      "P57_grammar_addressed_ssm_memory/P57B/runs/A2/C2/raw.json",
+      "P57_grammar_addressed_ssm_memory/P57B/runs/A3/C0/raw.json",
+      "P57_grammar_addressed_ssm_memory/P57B/runs/A3/C2/raw.json",
+      "P57_grammar_addressed_ssm_memory/P57B/runs/A4/C0/raw.json",
+      "P57_grammar_addressed_ssm_memory/P57B/runs/A4/C2/raw.json",
+      "P57_grammar_addressed_ssm_memory/P57B/runs/W3/C0/raw.json",
+      "P57_grammar_addressed_ssm_memory/P57B/runs/W3/C2/raw.json"
+    ],
+    "P57B/runs/*/*/timing.json": [],
+    "P57B/data/retrieval_diagnostics.json": [
+      "P57_grammar_addressed_ssm_memory/P57B/data/retrieval_diagnostics.json"
+    ]
+  }
+}

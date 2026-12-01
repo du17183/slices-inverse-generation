@@ -1,0 +1,457 @@
+{
+  "status": "FROZEN_BEFORE_TEST",
+  "dev_evidence_sha256": "0b2efe14924511865f6d15bc44509cb69218da8dcc84cd4a38f88a3f2fba4254",
+  "frozen_novel": 89.0,
+  "selected": {
+    "A1": {
+      "case": "A1s0250",
+      "step": 250,
+      "cost_s": 20.45666782760621,
+      "sha256": "eff567f21348f4344c47668da5a8f3ed32aa2c05782a5820101760c9dd878add",
+      "novel": 88.0,
+      "joint": 49.0,
+      "eligible": true
+    },
+    "A2": {
+      "case": "A2s0500",
+      "step": 500,
+      "cost_s": 61.57530068969723,
+      "sha256": "3ae2b482ffad53eb8976fbcff38fa54a81dbc1bedb4fbb0aad42d016a5db1022",
+      "novel": 89.0,
+      "joint": 60.0,
+      "eligible": true
+    },
+    "A3": {
+      "case": "A3s0250",
+      "step": 250,
+      "cost_s": 29.684421600341803,
+      "sha256": "a2259fffe1a51dd63c41b3e2ee861ad98543981c2a8adb3acd7e69c55cafdeda",
+      "novel": 93.0,
+      "joint": 50.0,
+      "eligible": true
+    },
+    "A4": {
+      "case": "A4s2000",
+      "step": 2000,
+      "cost_s": 182.71938211822498,
+      "sha256": "751de528fea5d8e27be8efed2dc32e06a38d35ca7925936f4132d76480f9f1ee",
+      "novel": 91.0,
+      "joint": 52.0,
+      "eligible": true
+    },
+    "B1": {
+      "case": "B1s1000",
+      "step": 1000,
+      "cost_s": 115.75186849975573,
+      "sha256": "afe7143c607b7c2cc35eefddb7d39c9c3670edacd5b46026b459dbd322b686da",
+      "novel": 90.0,
+      "joint": 62.0,
+      "eligible": true
+    },
+    "B2": {
+      "case": "B2s0500",
+      "step": 500,
+      "cost_s": 62.84057850265505,
+      "sha256": "c9e472ebaa7982fd6116f1729fa8161b8e99e2e726083629312606d6895f298a",
+      "novel": 88.0,
+      "joint": 60.0,
+      "eligible": true
+    },
+    "B3": {
+      "case": "B3s0250",
+      "step": 250,
+      "cost_s": 21.237945705413818,
+      "sha256": "42cfa3844ac83e7c1d896f5b028a5fa1468ac01bdbf1245b3b5515b24dde3289",
+      "novel": 94.0,
+      "joint": 52.0,
+      "eligible": true
+    },
+    "B4": {
+      "case": "B4s0250",
+      "step": 250,
+      "cost_s": 31.959912864685066,
+      "sha256": "8e23b54924fe21df0a1224466cbeb0c34a234c80c29344ed59d64d963d56bc75",
+      "novel": 92.0,
+      "joint": 48.0,
+      "eligible": true
+    }
+  },
+  "choices": {
+    "A1": [
+      {
+        "case": "F0s0000",
+        "step": 0,
+        "cost_s": 0.0,
+        "sha256": "ec952a4de9e207b4686e3ae16f195243f64dc3b0f88ebe1108aa63aaa8f5230e",
+        "novel": 89.0,
+        "joint": 46.0,
+        "eligible": true
+      },
+      {
+        "case": "A1s0250",
+        "step": 250,
+        "cost_s": 20.45666782760621,
+        "sha256": "eff567f21348f4344c47668da5a8f3ed32aa2c05782a5820101760c9dd878add",
+        "novel": 88.0,
+        "joint": 49.0,
+        "eligible": true
+      },
+      {
+        "case": "A1s0500",
+        "step": 500,
+        "cost_s": 36.42306002044682,
+        "sha256": "efa7ff2a1fd976b1413d517d6412f3d0a5c76a98508bd976c494fdf9892f547a",
+        "novel": 54.0,
+        "joint": 37.0,
+        "eligible": false
+      },
+      {
+        "case": "A1s1000",
+        "step": 1000,
+        "cost_s": 78.33936752700819,
+        "sha256": "ba3491c00ba5767b6a1d3148d94a7189de1685f639c5ffd21bc8b4dad269b645",
+        "novel": 11.0,
+        "joint": 11.0,
+        "eligible": false
+      },
+      {
+        "case": "A1s2000",
+        "step": 2000,
+        "cost_s": 188.01793179702764,
+        "sha256": "25ee739ac507b2aa71d10d8cb675eeed89f5a843420a8de235cb8a315a428cfe",
+        "novel": 5.0,
+        "joint": 5.0,
+        "eligible": false
+      }
+    ],
+    "A2": [
+      {
+        "case": "F0s0000",
+        "step": 0,
+        "cost_s": 0.0,
+        "sha256": "ec952a4de9e207b4686e3ae16f195243f64dc3b0f88ebe1108aa63aaa8f5230e",
+        "novel": 89.0,
+        "joint": 46.0,
+        "eligible": true
+      },
+      {
+        "case": "A2s0250",
+        "step": 250,
+        "cost_s": 30.77011457061765,
+        "sha256": "5af67d6bd1f0be0628d24dd3444ab74ed0697f66e0919fa17594c651632874ea",
+        "novel": 92.0,
+        "joint": 51.0,
+        "eligible": true
+      },
+      {
+        "case": "A2s0500",
+        "step": 500,
+        "cost_s": 61.57530068969723,
+        "sha256": "3ae2b482ffad53eb8976fbcff38fa54a81dbc1bedb4fbb0aad42d016a5db1022",
+        "novel": 89.0,
+        "joint": 60.0,
+        "eligible": true
+      },
+      {
+        "case": "A2s1000",
+        "step": 1000,
+        "cost_s": 123.52961171722418,
+        "sha256": "96e92702535627a864bf66bfaef197375761efb2409936aef246f37bbf174324",
+        "novel": 50.0,
+        "joint": 37.0,
+        "eligible": false
+      },
+      {
+        "case": "A2s2000",
+        "step": 2000,
+        "cost_s": 246.78809424591088,
+        "sha256": "316785b0b9479313ae12808c6639de021e6773b51a06b6bc1a3c9087150ca7e4",
+        "novel": 20.0,
+        "joint": 16.0,
+        "eligible": false
+      }
+    ],
+    "A3": [
+      {
+        "case": "F0s0000",
+        "step": 0,
+        "cost_s": 0.0,
+        "sha256": "ec952a4de9e207b4686e3ae16f195243f64dc3b0f88ebe1108aa63aaa8f5230e",
+        "novel": 89.0,
+        "joint": 46.0,
+        "eligible": true
+      },
+      {
+        "case": "A3s0250",
+        "step": 250,
+        "cost_s": 29.684421600341803,
+        "sha256": "a2259fffe1a51dd63c41b3e2ee861ad98543981c2a8adb3acd7e69c55cafdeda",
+        "novel": 93.0,
+        "joint": 50.0,
+        "eligible": true
+      },
+      {
+        "case": "A3s0500",
+        "step": 500,
+        "cost_s": 59.279234500885,
+        "sha256": "a15c3580c36b7da7b96d57f1d8384b68b94ed070af19226ce978182131bc5238",
+        "novel": 90.0,
+        "joint": 49.0,
+        "eligible": true
+      },
+      {
+        "case": "A3s1000",
+        "step": 1000,
+        "cost_s": 118.25736708068843,
+        "sha256": "9c81dab9087822728ab638ce75a52c65f1c92aa7ddff7f3a0246b7ce0cda097d",
+        "novel": 91.0,
+        "joint": 48.0,
+        "eligible": true
+      },
+      {
+        "case": "A3s2000",
+        "step": 2000,
+        "cost_s": 236.82486234283465,
+        "sha256": "2bc8658f19af0d6b75f95684542df0674a398979e7327a91f81def7985a9fc70",
+        "novel": 92.0,
+        "joint": 47.0,
+        "eligible": true
+      }
+    ],
+    "A4": [
+      {
+        "case": "F0s0000",
+        "step": 0,
+        "cost_s": 0.0,
+        "sha256": "ec952a4de9e207b4686e3ae16f195243f64dc3b0f88ebe1108aa63aaa8f5230e",
+        "novel": 89.0,
+        "joint": 46.0,
+        "eligible": true
+      },
+      {
+        "case": "A4s0250",
+        "step": 250,
+        "cost_s": 23.204507820129383,
+        "sha256": "d0f0333ab3982809b2203a54edd6fe9f72e4a1d454cecb4f16969caf425e1b4b",
+        "novel": 92.0,
+        "joint": 45.0,
+        "eligible": true
+      },
+      {
+        "case": "A4s0500",
+        "step": 500,
+        "cost_s": 46.21735366058348,
+        "sha256": "08a2af0002297ea9040ba21766bd38f20b55659d92926b76a75bb085a953535c",
+        "novel": 89.0,
+        "joint": 43.0,
+        "eligible": true
+      },
+      {
+        "case": "A4s1000",
+        "step": 1000,
+        "cost_s": 91.61808401107791,
+        "sha256": "2a9a59e1689016419bca6f09fbf144626f77552632fcd9143a5e11063f9bac32",
+        "novel": 84.0,
+        "joint": 44.0,
+        "eligible": true
+      },
+      {
+        "case": "A4s2000",
+        "step": 2000,
+        "cost_s": 182.71938211822498,
+        "sha256": "751de528fea5d8e27be8efed2dc32e06a38d35ca7925936f4132d76480f9f1ee",
+        "novel": 91.0,
+        "joint": 52.0,
+        "eligible": true
+      }
+    ],
+    "B1": [
+      {
+        "case": "F0s0000",
+        "step": 0,
+        "cost_s": 0.0,
+        "sha256": "ec952a4de9e207b4686e3ae16f195243f64dc3b0f88ebe1108aa63aaa8f5230e",
+        "novel": 89.0,
+        "joint": 46.0,
+        "eligible": true
+      },
+      {
+        "case": "B1s0250",
+        "step": 250,
+        "cost_s": 29.07559584426879,
+        "sha256": "518e40497b5efe10aab38f32b91e0f0db2c443ddab4e674e617b1982a94bf7ca",
+        "novel": 92.0,
+        "joint": 40.0,
+        "eligible": true
+      },
+      {
+        "case": "B1s0500",
+        "step": 500,
+        "cost_s": 57.631915214538544,
+        "sha256": "951b791051e1b8f4a759f33933a780d84e9fdb4894dd121059933b7d23085082",
+        "novel": 89.0,
+        "joint": 46.0,
+        "eligible": true
+      },
+      {
+        "case": "B1s1000",
+        "step": 1000,
+        "cost_s": 115.75186849975573,
+        "sha256": "afe7143c607b7c2cc35eefddb7d39c9c3670edacd5b46026b459dbd322b686da",
+        "novel": 90.0,
+        "joint": 62.0,
+        "eligible": true
+      },
+      {
+        "case": "B1s2000",
+        "step": 2000,
+        "cost_s": 231.984998786926,
+        "sha256": "eb15b87b63b11c0ccf36d410e08a9e5cbe33fe4a8a086c9b254b8713c41dc0a0",
+        "novel": 64.0,
+        "joint": 36.0,
+        "eligible": false
+      }
+    ],
+    "B2": [
+      {
+        "case": "F0s0000",
+        "step": 0,
+        "cost_s": 0.0,
+        "sha256": "ec952a4de9e207b4686e3ae16f195243f64dc3b0f88ebe1108aa63aaa8f5230e",
+        "novel": 89.0,
+        "joint": 46.0,
+        "eligible": true
+      },
+      {
+        "case": "B2s0250",
+        "step": 250,
+        "cost_s": 31.996192775726325,
+        "sha256": "0a14b2c85e9c018951b17c8652407747f3ad35c002f5058d6266425e562403ae",
+        "novel": 95.0,
+        "joint": 52.0,
+        "eligible": true
+      },
+      {
+        "case": "B2s0500",
+        "step": 500,
+        "cost_s": 62.84057850265505,
+        "sha256": "c9e472ebaa7982fd6116f1729fa8161b8e99e2e726083629312606d6895f298a",
+        "novel": 88.0,
+        "joint": 60.0,
+        "eligible": true
+      },
+      {
+        "case": "B2s1000",
+        "step": 1000,
+        "cost_s": 124.88687602996812,
+        "sha256": "a6e3fe7f3cfafdc9268ce2abc7e74cf37466bb759043442a87eb250e0cb57cfc",
+        "novel": 91.0,
+        "joint": 51.0,
+        "eligible": true
+      },
+      {
+        "case": "B2s2000",
+        "step": 2000,
+        "cost_s": 249.24017660522486,
+        "sha256": "f70d2301e8c3d45fe3a6d78d739800a3d65736083103c1d624284108b6ba2105",
+        "novel": 84.0,
+        "joint": 54.0,
+        "eligible": true
+      }
+    ],
+    "B3": [
+      {
+        "case": "F0s0000",
+        "step": 0,
+        "cost_s": 0.0,
+        "sha256": "ec952a4de9e207b4686e3ae16f195243f64dc3b0f88ebe1108aa63aaa8f5230e",
+        "novel": 89.0,
+        "joint": 46.0,
+        "eligible": true
+      },
+      {
+        "case": "B3s0250",
+        "step": 250,
+        "cost_s": 21.237945705413818,
+        "sha256": "42cfa3844ac83e7c1d896f5b028a5fa1468ac01bdbf1245b3b5515b24dde3289",
+        "novel": 94.0,
+        "joint": 52.0,
+        "eligible": true
+      },
+      {
+        "case": "B3s0500",
+        "step": 500,
+        "cost_s": 42.335323520660424,
+        "sha256": "3c78973e72da98fb5b96306d8f7b62807f0bb938929c755b71666b6ce33c08b0",
+        "novel": 93.0,
+        "joint": 46.0,
+        "eligible": true
+      },
+      {
+        "case": "B3s1000",
+        "step": 1000,
+        "cost_s": 84.40937952423103,
+        "sha256": "a6c015b3bc67e0b1626a961c937d30b880073e89aee2ca2de4c6e316982d6023",
+        "novel": 90.0,
+        "joint": 45.0,
+        "eligible": true
+      },
+      {
+        "case": "B3s2000",
+        "step": 2000,
+        "cost_s": 169.91197406005875,
+        "sha256": "75f0524c3dabdb4c1ad637d88686187cdaa4b9bf97876a680e0050b800e27d18",
+        "novel": 89.0,
+        "joint": 46.0,
+        "eligible": true
+      }
+    ],
+    "B4": [
+      {
+        "case": "F0s0000",
+        "step": 0,
+        "cost_s": 0.0,
+        "sha256": "ec952a4de9e207b4686e3ae16f195243f64dc3b0f88ebe1108aa63aaa8f5230e",
+        "novel": 89.0,
+        "joint": 46.0,
+        "eligible": true
+      },
+      {
+        "case": "B4s0250",
+        "step": 250,
+        "cost_s": 31.959912864685066,
+        "sha256": "8e23b54924fe21df0a1224466cbeb0c34a234c80c29344ed59d64d963d56bc75",
+        "novel": 92.0,
+        "joint": 48.0,
+        "eligible": true
+      },
+      {
+        "case": "B4s0500",
+        "step": 500,
+        "cost_s": 63.695200950622585,
+        "sha256": "96159b2804389e7b803e1f978b2f9fe88a3e359e2592006308d50f1ceb2f4c9f",
+        "novel": 92.0,
+        "joint": 41.0,
+        "eligible": true
+      },
+      {
+        "case": "B4s1000",
+        "step": 1000,
+        "cost_s": 127.11217508697518,
+        "sha256": "7c8ccdab8ac1ede1eb2e6954c8d25bc0c48569843370a017fee296f4da6d2681",
+        "novel": 90.0,
+        "joint": 41.0,
+        "eligible": true
+      },
+      {
+        "case": "B4s2000",
+        "step": 2000,
+        "cost_s": 253.78121167373672,
+        "sha256": "f5bd60e3ee785cd5e1af4d34d2191c99363a6a27c64c915ad14faddb3ef7a12e",
+        "novel": 94.0,
+        "joint": 45.0,
+        "eligible": true
+      }
+    ]
+  }
+}

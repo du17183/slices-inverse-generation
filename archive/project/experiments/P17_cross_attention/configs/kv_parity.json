@@ -1,0 +1,37 @@
+{
+  "cache": true,
+  "checks": [
+    {
+      "arm": "M0",
+      "prefix_logit_max": 3.814697265625e-06,
+      "C0_exact": true,
+      "C0_cached_seconds": 1.6371804298833013,
+      "C0_matching_tokens": 1660,
+      "C2_exact": true,
+      "C2_cached_seconds": 1.8194252620451152,
+      "C2_matching_tokens": 1660
+    },
+    {
+      "arm": "M2",
+      "prefix_logit_max": 4.76837158203125e-06,
+      "C0_exact": true,
+      "C0_cached_seconds": 2.1816118261776865,
+      "C0_matching_tokens": 1660,
+      "C2_exact": true,
+      "C2_cached_seconds": 2.0706027220003307,
+      "C2_matching_tokens": 1660
+    },
+    {
+      "arm": "M3",
+      "prefix_logit_max": 4.887580871582031e-06,
+      "C0_exact": true,
+      "C0_cached_seconds": 2.228137487079948,
+      "C0_matching_tokens": 1660,
+      "C2_exact": true,
+      "C2_cached_seconds": 2.1420588409528136,
+      "C2_matching_tokens": 1660
+    }
+  ],
+  "tolerance": 0.0001,
+  "fallback": "P16 full-prefix for all models if any case fails"
+}

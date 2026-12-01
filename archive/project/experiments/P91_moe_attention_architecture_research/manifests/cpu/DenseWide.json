@@ -1,0 +1,70 @@
+{
+  "status": "PASS",
+  "method": "DenseWide",
+  "init_logit_max_abs": 3.814697265625e-06,
+  "init_nll": 0.7164328694343567,
+  "reference_nll": 0.7164329290390015,
+  "causal_max_abs": 0.0,
+  "pad_max_abs": 3.814697265625e-06,
+  "full_415_cache_points": [
+    [
+      0,
+      3.337860107421875e-06
+    ],
+    [
+      16,
+      3.814697265625e-06
+    ],
+    [
+      100,
+      2.384185791015625e-06
+    ],
+    [
+      200,
+      2.86102294921875e-06
+    ],
+    [
+      300,
+      3.814697265625e-06
+    ],
+    [
+      414,
+      2.384185791015625e-06
+    ]
+  ],
+  "new_gradients": [
+    [
+      "base.blocks_1.7.mlp.wi.weight",
+      0.07708340883255005
+    ],
+    [
+      "base.blocks_1.7.mlp.wi.bias",
+      0.003265244420617819
+    ],
+    [
+      "base.blocks_1.7.mlp.wo.weight",
+      0.29295384883880615
+    ],
+    [
+      "base.blocks_1.7.mlp.wo.bias",
+      0.01525141205638647
+    ],
+    [
+      "base.blocks_2.7.mlp.wi.weight",
+      0.1399369090795517
+    ],
+    [
+      "base.blocks_2.7.mlp.wi.bias",
+      0.0063859084621071815
+    ],
+    [
+      "base.blocks_2.7.mlp.wo.weight",
+      0.4175436794757843
+    ],
+    [
+      "base.blocks_2.7.mlp.wo.bias",
+      0.02108703926205635
+    ]
+  ],
+  "checkpoint_restore_max_abs": 0.0
+}

@@ -1,0 +1,15 @@
+{
+  "checkpoint_policy": "Author-published checkpoint, compatible with the SLICES v4.0.2 MatterGPT implementation and vocabulary, and strict state_dict load. Any local retrained checkpoint is historical reference only.",
+  "seeds": [1609210300, 1609210301, 1609210302, 1609210303, 1609210304],
+  "samples_per_seed_per_arm": 1000,
+  "arms_formal": ["B0", "B1", "B5"],
+  "arms_mechanistic": ["B2", "B3", "B4"],
+  "temperature": 0.9,
+  "top_k": 50,
+  "top_p": 0.9,
+  "batch_size": 20,
+  "context_tokens": 415,
+  "targets": [[-2,1],[-1,2],[-2,2],[-1,3],[-1,0]],
+  "safety": "Train freezes per-population requirements before separate validation. Hard constraints run only in observed support. Any tokenizable, independently established native-valid and horizon-eligible prefix failing replay blocks formal generation. Out of vocabulary and over-length counted and disclosed as separate coverage failures. Compare endpoint graph by BFS SymPy exact rank and official parser.",
+  "statistics": "Resample five paired seeds for paired exploratory 95% percentile intervals, and report each seed. Quality denominators include failed requests."
+}

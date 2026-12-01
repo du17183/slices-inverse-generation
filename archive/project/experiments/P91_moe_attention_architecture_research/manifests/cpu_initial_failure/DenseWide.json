@@ -1,0 +1,6 @@
+{
+  "method": "DenseWide",
+  "status": "ENGINEERING BLOCKED",
+  "reason": "AssertionError('DenseWide')",
+  "log": "Traceback (most recent call last):\n  File \"@PROJECT_ROOT@/experiments/P91_moe_attention_architecture_research/src/check91.py\", line 90, in main\n    receipt=preflight(arm)\n  File \"@PROJECT_ROOT@/experiments/P91_moe_attention_architecture_research/src/check91.py\", line 71, in preflight\n    assert len(new)>0 and max(z for _,z in new)>0,arm\nAssertionError: DenseWide\n"
+}

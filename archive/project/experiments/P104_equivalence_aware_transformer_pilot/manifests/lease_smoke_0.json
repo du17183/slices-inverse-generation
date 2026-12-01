@@ -1,0 +1,57 @@
+{
+  "stage": "smoke",
+  "card": "0",
+  "uuid": "GPU-REDACTED",
+  "start_epoch": 1795959851.4139948,
+  "before": {
+    "uuid": "GPU-REDACTED",
+    "name": "NVIDIA H20",
+    "free_MiB": 93671,
+    "apps": [
+      "GPU-REDACTED, 2045021, 322",
+      "GPU-REDACTED, 2514654, 322",
+      "GPU-REDACTED, 2173356, 792",
+      "GPU-REDACTED, 2173355, 2488"
+    ]
+  },
+  "limit_s": 350,
+  "status": "PASS",
+  "children": [
+    {
+      "pid": 3090411,
+      "args": [
+        "src/reva_training.py",
+        "0",
+        10401,
+        "MLE",
+        "--smoke"
+      ],
+      "exit_code": 0
+    },
+    {
+      "pid": 3091313,
+      "args": [
+        "src/reva_training.py",
+        "0",
+        10401,
+        "REVA",
+        "--smoke"
+      ],
+      "exit_code": 0
+    }
+  ],
+  "code": 0,
+  "after": {
+    "uuid": "GPU-REDACTED",
+    "name": "NVIDIA H20",
+    "free_MiB": 93991,
+    "apps": [
+      "GPU-REDACTED, 2045021, 322",
+      "GPU-REDACTED, 2514654, 322",
+      "GPU-REDACTED, 2173356, 472",
+      "GPU-REDACTED, 2173355, 2488"
+    ]
+  },
+  "contexts_released": true,
+  "seconds": 22.31129469629377
+}

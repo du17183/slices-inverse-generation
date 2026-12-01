@@ -1,0 +1,21 @@
+{
+  "task": "P99",
+  "analysis_host_required": "compute-2",
+  "cohorts": {"P92": {"seeds": [9201], "status": "exploratory"}, "P93": {"seeds": [9301, 9302, 9303], "status": "paired_descriptive_admission_limited"}, "P97": {"status": "condition_swap_and_generation_summary_only"}},
+  "predictor": "archived teacher-forced pre-sampling probabilities at temperature 1",
+  "legal_set": "A_t = archived exact C2 full set intersect frozen numeric endpoint vocabulary IDs, verify A_t subset of causally declared slots",
+  "scalar_identifiability": "recover base mass only where C2 full set equals endpoint subset and 1-gate >= 1e-3, no assumption on unknown non-endpoint mass",
+  "numerical_tolerances": {"archive_softmax_atol": 0.000002, "archive_relative": 0.00003, "mass_absolute_atol": 0.000002, "mass_min_one_minus_gate": 0.001},
+  "ablations_if_admitted": [0, 0.25, 0.5, 0.75, 1],
+  "fit_if_admitted": "choose 0.25,0.5 or 0.75 by min development NLL; ties within 1e-8 choose smaller; held-out stratified by training seed and absolute structure group ID, shared IDs use same hash split in all cohorts",
+  "group_split_rule_if_admitted": "SHA256('P99-alpha-v1|' + group); integer digest mod 2 = 0 development else evaluation; same group stays together across arms and seeds",
+  "admission_failure": "no alpha evaluation, selection, pseudo-ranks or synthetic missing probabilities; only identified archived/recovered scalar statistics, recorded pointer conditional vectors, and negative nonidentifiability proof",
+  "distance_bins": [[0,32],[33,64],[65,96],[97,128],[129,415]],
+  "visible_node_bins": [[1,5],[6,10],[11,15],[16,20]],
+  "completed_edge_bins": [[0,15],[16,31],[32,63],[64,137]],
+  "paired_seed_interval": "two-sided Student t(2), unadjusted descriptive",
+  "reliability": "10 fixed equal-width top-choice confidence bins, pooled formal diagnostics; no distance ECE when n<1000; class Brier=sum of squared errors",
+  "rank": "1+count(p_candidate>p_true) (best tie rank); Top1 argmax with endpoint slot order; ties counted",
+  "nll_zero": "no clipping; true probability zero implies infinite NLL; if true outside legal set report separately",
+  "resource_scope": "0 GPU-hours, no model imports or forwards, no sampling/training/reconstruction/proxy/DFT"
+}

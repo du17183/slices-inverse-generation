@@ -1,0 +1,8 @@
+method	family	paper	optimum	implementation	limitation
+DenseExperts	FFN/MoE	Switch	control	P90 相同函数与专家容量，Seed 9101 同队列重测	每修改层四个专家全激活
+DenseWide	FFN/MoE	GLU	control	4x FFN 更宽的隐层，固定混合，输出零和扰动 保持函数	和 DenseExperts 参数差 7168，略低约 0.0112%
+SwitchMass	FFN/MoE	Switch	quality	实际 top-1 概率对固定迁移概率取比，四专家，逐 token 独立	未实现跨样本竞争容量；比率限幅，固定路由计算单计
+SharedResidual	FFN/MoE	DeepSeekMoE	quality	共享非条件半宽，四个候选半宽路由专家每 token 取一	与 P90 两组 quarter-expert 不同；同时改变分割与共享，需要部件干预
+CausalSoft	FFN/MoE	SoftMoE	quality	每专家一个按因果前缀累积的槽，使用原 FFN 为起点学习软混合	原 SoftMoE 必须读整段；因果适配附加计算与状态
+QKNormLate	Attention	QKNorm	quality	两流每流末两层逐头 L2 与正温度，零混合起点	P90 全 16 层已测试，本轮隔离是否晚层才有用
+TalkPostLate	Attention	TalkingHeads	quality	两流末两层只含 softmax 后可训练混合，单位起点	删去 P90 softmax 前混合，预注册为后混合单独贡献

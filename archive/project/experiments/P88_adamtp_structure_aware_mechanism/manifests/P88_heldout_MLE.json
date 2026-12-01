@@ -1,0 +1,55 @@
+{
+  "arm": "MLE",
+  "case": "MLE-s1500",
+  "step": 1500,
+  "sha256": "e9d8364f53a48a86a3c2a26aaf258596fe592aa160916be6adc50c2f88407a6b",
+  "structures": 238,
+  "training_seed": 8801,
+  "ntp": {
+    "ALL": {
+      "n": 34152,
+      "nll": 0.8178978505945811,
+      "accuracy": 0.7208948231435933
+    },
+    "HEADER": {
+      "n": 2258,
+      "nll": 0.23377355765582328,
+      "accuracy": 0.8981399468556245
+    },
+    "NODE": {
+      "n": 2577,
+      "nll": 1.0670654581699637,
+      "accuracy": 0.7369033760186263
+    },
+    "U": {
+      "n": 9693,
+      "nll": 0.1589961215414115,
+      "accuracy": 0.9386154957185597
+    },
+    "V": {
+      "n": 9693,
+      "nll": 1.3274625664380868,
+      "accuracy": 0.5181058495821727
+    },
+    "PERIOD": {
+      "n": 9693,
+      "nll": 1.0462927364359567,
+      "accuracy": 0.658103786237491
+    },
+    "EOS": {
+      "n": 238,
+      "nll": 0.44201452838774646,
+      "accuracy": 0.8151260504201681
+    },
+    "UNKNOWN_ROLE": {
+      "n": 0,
+      "nll": null,
+      "accuracy": null
+    }
+  },
+  "auxiliary": {},
+  "complete_teacher_forced_ntp_edges": 3816,
+  "n_edges": 9693,
+  "complete_auxiliary_edges": null,
+  "auxiliary_edges": 0
+}

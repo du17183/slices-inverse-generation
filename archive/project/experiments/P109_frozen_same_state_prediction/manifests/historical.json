@@ -1,0 +1,197 @@
+{
+  "p104_pairs_group_count": 5201,
+  "p104_group_members": 10427,
+  "p104_present_full_logits": 0,
+  "p38_vectors": 62529,
+  "p38_requests": 300,
+  "p38_blocks": 27,
+  "p38_identity_counts": [
+    {
+      "weight": "006e8c3d9bd48c9f2415039aa44a4a5af54c3f71e215481b6aa65c1a54254ee7",
+      "task": "joint",
+      "requests": 34
+    },
+    {
+      "weight": "0dab3a2be95145ef62619c00c0af12a51b2f06a9859c75b477254a1b771b68dc",
+      "task": "eform",
+      "requests": 33
+    },
+    {
+      "weight": "0e754948f630b655ecb002632c8cb2c7b702cbfe0e5c3782b5f5bbb2b92ff0b2",
+      "task": "joint",
+      "requests": 33
+    },
+    {
+      "weight": "7815977f1dd78358bca83232c4e33a28913f6149cbc5a8ef2638ff1e6d0f0b87",
+      "task": "bandgap",
+      "requests": 33
+    },
+    {
+      "weight": "7abb4be41104364ba40ada156f6c6ca4b167d407b34ebfe8003083ca16785a1d",
+      "task": "bandgap",
+      "requests": 34
+    },
+    {
+      "weight": "9ad96e171646421ddf61bed23ec85a90f61217054cc565aa5773df33901858ab",
+      "task": "eform",
+      "requests": 34
+    },
+    {
+      "weight": "a59aff4646239c4a903ced93a7da4e9904de180537ac186208a739f035015fc8",
+      "task": "eform",
+      "requests": 33
+    },
+    {
+      "weight": "ad409397ef4f64398c3563f45a7c92fb57647d6140e114232e1e59336f1754b3",
+      "task": "bandgap",
+      "requests": 33
+    },
+    {
+      "weight": "e674bde478800ae2d7b3e759826c60aa148763f72ddf32f6d1cd2ffdd98aa29e",
+      "task": "joint",
+      "requests": 33
+    }
+  ],
+  "p38_same_weight_requests": 0,
+  "p38_prefix_hash_position_intersection": 1,
+  "p104_current_model_sha256": "6c63a6ca5ca79043bb4ef16e9a5c6be8849dd4d18016fbe3450fb3cb2057bfa6",
+  "strict_reusable_pairs": 0,
+  "p38_files": [
+    {
+      "path": "@PROJECT_ROOT@/experiments/P38_token_level_diversity_attribution/runs/replay/C2/eform_42_0.npz",
+      "sha256": "59a67b93fac4fdbeb6aae2b0cbe6000fede7a547589c126d435afb8f96d55ef2",
+      "vectors": 3226
+    },
+    {
+      "path": "@PROJECT_ROOT@/experiments/P38_token_level_diversity_attribution/runs/replay/C2/eform_42_1.npz",
+      "sha256": "9faec3a7d4d65d2f5a1f1066b9e4a9eec9f767c72437a72bf74428ae21225080",
+      "vectors": 2315
+    },
+    {
+      "path": "@PROJECT_ROOT@/experiments/P38_token_level_diversity_attribution/runs/replay/C2/eform_42_2.npz",
+      "sha256": "0e5f5e08763f380e240a995b9d560b1c2777621e06c06e43c7555dbea777ceda",
+      "vectors": 2730
+    },
+    {
+      "path": "@PROJECT_ROOT@/experiments/P38_token_level_diversity_attribution/runs/replay/C2/eform_43_0.npz",
+      "sha256": "a001dcfca5ca3cf4d06d183c6579927396379cca420930bbebf43ff4b4a76ffd",
+      "vectors": 1793
+    },
+    {
+      "path": "@PROJECT_ROOT@/experiments/P38_token_level_diversity_attribution/runs/replay/C2/eform_43_1.npz",
+      "sha256": "5ace46237aa5b3520922a4ecdfd5cfd0d34d2b9e37c7fa8bb93e70b814fafe81",
+      "vectors": 2335
+    },
+    {
+      "path": "@PROJECT_ROOT@/experiments/P38_token_level_diversity_attribution/runs/replay/C2/eform_43_2.npz",
+      "sha256": "811181fb463997489ec8da79c2446b94966e239b24ad0d8e380246859ba232da",
+      "vectors": 2326
+    },
+    {
+      "path": "@PROJECT_ROOT@/experiments/P38_token_level_diversity_attribution/runs/replay/C2/eform_44_0.npz",
+      "sha256": "d19b7209cc02f894d0a692de56690684b11bf5ab0fc0add524566daf7f3a6a9d",
+      "vectors": 1477
+    },
+    {
+      "path": "@PROJECT_ROOT@/experiments/P38_token_level_diversity_attribution/runs/replay/C2/eform_44_1.npz",
+      "sha256": "4179e184421f713d7c1a1702b18813cea582eaf5fa1fce9a4d9be9c4f7fadfc8",
+      "vectors": 1902
+    },
+    {
+      "path": "@PROJECT_ROOT@/experiments/P38_token_level_diversity_attribution/runs/replay/C2/eform_44_2.npz",
+      "sha256": "f25ea45bdc3bdb3d4842c511ee68bfb2b3c8a18f4dbbcfb5111feae67aec1223",
+      "vectors": 2582
+    },
+    {
+      "path": "@PROJECT_ROOT@/experiments/P38_token_level_diversity_attribution/runs/replay/C2/bandgap_42_0.npz",
+      "sha256": "c18fd419f91b51dd1c1d6baea168740fafffc6dd60bb29b013c8b83ea544b1e1",
+      "vectors": 2040
+    },
+    {
+      "path": "@PROJECT_ROOT@/experiments/P38_token_level_diversity_attribution/runs/replay/C2/bandgap_42_1.npz",
+      "sha256": "75aa32e90e6b39da57982b962aa30d50df657761b4bdff5a62e17efb74b093b0",
+      "vectors": 2210
+    },
+    {
+      "path": "@PROJECT_ROOT@/experiments/P38_token_level_diversity_attribution/runs/replay/C2/bandgap_42_2.npz",
+      "sha256": "dc3992a9d0be364803498e7617b9d5c1cc2172cdc2b3adca124263f775b50f9b",
+      "vectors": 2010
+    },
+    {
+      "path": "@PROJECT_ROOT@/experiments/P38_token_level_diversity_attribution/runs/replay/C2/bandgap_43_0.npz",
+      "sha256": "5cbbfb3b56d2252f3b00e44190e57683786d58800447870e822803d315001e95",
+      "vectors": 2157
+    },
+    {
+      "path": "@PROJECT_ROOT@/experiments/P38_token_level_diversity_attribution/runs/replay/C2/bandgap_43_1.npz",
+      "sha256": "63411a7c96e12c281e151f2019d49c5b1e773c6cd54253bfb014fbba44362ee7",
+      "vectors": 2179
+    },
+    {
+      "path": "@PROJECT_ROOT@/experiments/P38_token_level_diversity_attribution/runs/replay/C2/bandgap_43_2.npz",
+      "sha256": "3be801bf615e2f8d9fd11129a905e32f7311da23c74fc542b60f2ca350e7065a",
+      "vectors": 2602
+    },
+    {
+      "path": "@PROJECT_ROOT@/experiments/P38_token_level_diversity_attribution/runs/replay/C2/bandgap_44_0.npz",
+      "sha256": "596a67a32f064e418bf867e353fb227321a9f5db7d4b0375df4ed1b7b59cd64a",
+      "vectors": 2499
+    },
+    {
+      "path": "@PROJECT_ROOT@/experiments/P38_token_level_diversity_attribution/runs/replay/C2/bandgap_44_1.npz",
+      "sha256": "dfcf7baf5c2af9c220821ab59b0fc7e72024fc9217e3e89069f1a69801136d92",
+      "vectors": 2777
+    },
+    {
+      "path": "@PROJECT_ROOT@/experiments/P38_token_level_diversity_attribution/runs/replay/C2/bandgap_44_2.npz",
+      "sha256": "4e968d4fbc7f641ec14c47d4b40ce4feb44a607778be57ba6d89cb4c58392a17",
+      "vectors": 2534
+    },
+    {
+      "path": "@PROJECT_ROOT@/experiments/P38_token_level_diversity_attribution/runs/replay/C2/joint_42_0.npz",
+      "sha256": "4e5515d05aa7886023741578de9be61bac66905d865e0d34680f90b16793dddc",
+      "vectors": 2340
+    },
+    {
+      "path": "@PROJECT_ROOT@/experiments/P38_token_level_diversity_attribution/runs/replay/C2/joint_42_1.npz",
+      "sha256": "19e04dd754b6d18620e47a8d51f648d5628ef11befef06919a6fcaa7d95c6b90",
+      "vectors": 2237
+    },
+    {
+      "path": "@PROJECT_ROOT@/experiments/P38_token_level_diversity_attribution/runs/replay/C2/joint_42_2.npz",
+      "sha256": "97a2884e470f3af36bd73e6439a6b283507357af7180f1ba67cdbc47b5cb191e",
+      "vectors": 3226
+    },
+    {
+      "path": "@PROJECT_ROOT@/experiments/P38_token_level_diversity_attribution/runs/replay/C2/joint_43_0.npz",
+      "sha256": "4df26d8613477b6a18facf81dd8b4f174b82da3bdd0a6620f473ee918d970602",
+      "vectors": 1896
+    },
+    {
+      "path": "@PROJECT_ROOT@/experiments/P38_token_level_diversity_attribution/runs/replay/C2/joint_43_1.npz",
+      "sha256": "ea0653db4366c1b1e162a06876d222ac62ec71417aaf27615903795db185d582",
+      "vectors": 2883
+    },
+    {
+      "path": "@PROJECT_ROOT@/experiments/P38_token_level_diversity_attribution/runs/replay/C2/joint_43_2.npz",
+      "sha256": "b313abfc4496c32a76eb54daa485f462640c56b3f5d581973ef7db8908c03270",
+      "vectors": 1860
+    },
+    {
+      "path": "@PROJECT_ROOT@/experiments/P38_token_level_diversity_attribution/runs/replay/C2/joint_44_0.npz",
+      "sha256": "c301fcee0a8a0ae73090fb5b8e07dcc9ba787b885202d44c1dbcf791a159761b",
+      "vectors": 2444
+    },
+    {
+      "path": "@PROJECT_ROOT@/experiments/P38_token_level_diversity_attribution/runs/replay/C2/joint_44_1.npz",
+      "sha256": "5eefcc754b4c53c7777ee572a8aa0a1c3bb71a3ff51619e3313ba3579181e225",
+      "vectors": 1955
+    },
+    {
+      "path": "@PROJECT_ROOT@/experiments/P38_token_level_diversity_attribution/runs/replay/C2/joint_44_2.npz",
+      "sha256": "e4b8eeb7ea550ee416682dfc414b76896eff26d5516e010d944c9992e0c857d8",
+      "vectors": 1994
+    }
+  ],
+  "constraint": "An exact matching model, graph, prefix, condition, tokenizer and position must all hold."
+}

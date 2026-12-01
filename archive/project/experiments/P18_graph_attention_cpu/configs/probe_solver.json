@@ -1,0 +1,11 @@
+{
+  "classification": {"loss": "log_loss", "penalty": "l2", "alpha": 0.00003, "max_iter": 35, "tol": null, "average": true, "random_state": 18180042},
+  "ridge": {"alpha": 12.0, "solver":"lsqr","tol":0.0001,"max_iter":250},
+  "local_window":16,
+  "shards":24,
+  "parallel_workers":12,
+  "bootstrap_repetitions":10000,
+  "bootstrap_seed":18112239,
+  "main_min_CE_nats":0.02,
+  "min_each_endpoint_top1_pp":-1.0
+}

@@ -1,0 +1,1838 @@
+[
+  {
+    "key": "Hourglass",
+    "title": "Hierarchical Transformers Are More Efficient Language Models",
+    "authors": "Nawrot, Tworkowski, Tyrolski, Kaiser, Wu, Szegedy, Michalewski",
+    "venue": "Findings of NAACL 2022",
+    "method": "Shortening with pooling and upsampling, shifted in the autoregressive model",
+    "formula": "z_j=Pool(x_{j k:(j+1)k}); read only shifted support",
+    "objective_scale": "Byte/image AR CE, enwik8 comparison includes 48M and 277M",
+    "result_and_ablation": "§4 and Tables 1–3 compare shortening schedules and operators with FLOP controls; enwik8 near 0.99 bpc",
+    "transfer": "Reuse causal shift contract only; HET adds a separate semantic event scale to the pretrained dual stream",
+    "relevant_limit": "Fixed blocks do not identify SLICES edge boundaries",
+    "source": {
+      "file": "sources/Hourglass.pdf",
+      "url": "https://aclanthology.org/2022.findings-naacl.117.pdf",
+      "sha256": "6d8f3727a260d884c8f54e03d9d60392ebc45643d7c1f74a035bb8e07e08e514"
+    },
+    "available_repository": {
+      "key": "Hourglass",
+      "arxiv": "",
+      "repo": "google/trax",
+      "paper_override": "https://aclanthology.org/2022.findings-naacl.117.pdf",
+      "pdf_failures": [],
+      "pdf_url": "https://aclanthology.org/2022.findings-naacl.117.pdf",
+      "pdf_sha256": "6d8f3727a260d884c8f54e03d9d60392ebc45643d7c1f74a035bb8e07e08e514",
+      "commit": "31022d6cd7dd525ed11a04d84cd3936228499173",
+      "source": {
+        "README.md": {
+          "url": "https://raw.githubusercontent.com/google/trax/31022d6cd7dd525ed11a04d84cd3936228499173/README.md",
+          "sha256": "b97e2d47ed0f47d9eae06b040f83feac273fddca1a2e2c6a853dd68cd7a96399"
+        }
+      }
+    },
+    "body_status": "已核查方法与实验正文",
+    "body_anchor_lines": [
+      20,
+      52,
+      73,
+      79,
+      87,
+      89,
+      91,
+      132,
+      133,
+      135,
+      139,
+      144,
+      149,
+      171,
+      173,
+      196,
+      209,
+      210,
+      217,
+      221,
+      227,
+      233,
+      253,
+      306,
+      311,
+      315,
+      328,
+      331
+    ]
+  },
+  {
+    "key": "MegaByte",
+    "title": "MEGABYTE: Predicting Million-byte Sequences with Multiscale Transformers",
+    "authors": "Yu, Simig, Flaherty, Aghajanyan, Zettlemoyer, Lewis",
+    "venue": "arXiv 2023 edition",
+    "method": "Local byte decoder with fixed patches and global Transformer",
+    "formula": "p(x)=product_j product_i p(x_ji given x_<j,x_j,<i)",
+    "objective_scale": "Autoregressive CE from scratch; 1.3B global/218M local in scaling comparison",
+    "result_and_ablation": "Table 5 enwik8 context-efficient 0.991 bpb for reported configuration; §§8.2–8.4 global/local ablation and stride",
+    "transfer": "Patch causality and transfer of readout idea; not checkpoint-compatible",
+    "relevant_limit": "SLICES context 415 and fixed token backbone limit hierarchy speedup",
+    "source": {
+      "file": "sources/MegaByte.pdf",
+      "url": "https://arxiv.org/pdf/2305.07185",
+      "sha256": "94e38949305f642ea0f008850869c8902138bb44d44b3abf8da1c5113fb329c0"
+    },
+    "available_repository": null,
+    "body_status": "已核查方法与实验正文",
+    "body_anchor_lines": [
+      15,
+      24,
+      42,
+      95,
+      99,
+      176,
+      184,
+      208,
+      215,
+      221,
+      225,
+      249,
+      260,
+      262,
+      267,
+      274,
+      282,
+      283,
+      286,
+      290,
+      291,
+      293,
+      295,
+      300,
+      314,
+      330,
+      331,
+      334
+    ]
+  },
+  {
+    "key": "BLT",
+    "title": "Byte Latent Transformer: Patches Scale Better Than Tokens",
+    "authors": "Pagnoni, Pasunuru, Rodriguez, Nguyen, Muller, Li, Zhou, Yu, Weston, Zettlemoyer, Ghosh, Lewis, Holtzman, Iyer",
+    "venue": "ACL 2025",
+    "method": "Entropy-boundary patches and latent/global transformer with local encoder/decoder crossing attention",
+    "formula": "z_j=CrossAttn(pool_query_j,bytes_in_patch_j)",
+    "objective_scale": "Byte CE; 8B comparison, matched 4T bytes in Table 2",
+    "result_and_ablation": "§7/Table 4 test patch type and crossing attention; Table 2 HellaSwagOriginal 79.1/80.7/80.6 across reported models",
+    "transfer": "P91/P88 entropy is not HET event definition; no BLT weights used",
+    "relevant_limit": "Cost of learned patching and changes to tokenizer obstruct exact replication",
+    "source": {
+      "file": "sources/BLT.pdf",
+      "url": "https://aclanthology.org/2025.acl-long.453.pdf",
+      "sha256": "69fdaab9d6b4d8b7dbbc81892029b9f568dbb75c93413b6b4cb09dc84392cfbb"
+    },
+    "available_repository": {
+      "key": "BLT",
+      "arxiv": "",
+      "repo": "facebookresearch/blt",
+      "paper_override": "https://aclanthology.org/2025.acl-long.453.pdf",
+      "pdf_failures": [],
+      "pdf_url": "https://aclanthology.org/2025.acl-long.453.pdf",
+      "pdf_sha256": "69fdaab9d6b4d8b7dbbc81892029b9f568dbb75c93413b6b4cb09dc84392cfbb",
+      "commit": "9774ed4fcc78313f9f218295f3d7e4decdadf2ae",
+      "source": {
+        "bytelatent/model/blt.py": {
+          "url": "https://raw.githubusercontent.com/facebookresearch/blt/9774ed4fcc78313f9f218295f3d7e4decdadf2ae/bytelatent/model/blt.py",
+          "sha256": "1604981b9218e81f3b4f04d02d3d7d8431184d1af94d28baa41867a76c0ecf27"
+        },
+        "README.md": {
+          "url": "https://raw.githubusercontent.com/facebookresearch/blt/9774ed4fcc78313f9f218295f3d7e4decdadf2ae/README.md",
+          "sha256": "c9bc4017ff5c067fd6765b16517a68c8f2f876b43437307dcdaba1220549a1b1"
+        }
+      }
+    },
+    "body_status": "已核查方法与实验正文",
+    "body_anchor_lines": [
+      16,
+      31,
+      39,
+      45,
+      53,
+      54,
+      93,
+      95,
+      112,
+      157,
+      178,
+      179,
+      277,
+      278,
+      280,
+      281,
+      283,
+      293,
+      301,
+      302,
+      305,
+      335,
+      347,
+      356,
+      359,
+      378,
+      384,
+      397
+    ]
+  },
+  {
+    "key": "HNet",
+    "title": "Dynamic Chunking for End-to-End Hierarchical Sequence Modeling",
+    "authors": "Hwang, Wang, Gu",
+    "venue": "arXiv 2025 inspected",
+    "method": "Adjacent token routing, U-shaped dynamic encoder/main/decoder, progressive smoothing",
+    "formula": "p_i=(1−cos(q_i,k_{i−1}))/2",
+    "objective_scale": "From-scratch byte modeling with compression loss; base and XL Table 1",
+    "result_and_ablation": "§3.3 remove smoothing/norm balance and change layer composition, §3.1 reports matched byte-level improvements",
+    "transfer": "Borrow causal visibility and stage bookkeeping only",
+    "relevant_limit": "HET has known boundaries, no learned chunk ratio or speed claim",
+    "source": {
+      "file": "sources/HNet.pdf",
+      "url": "https://arxiv.org/pdf/2507.07955",
+      "sha256": "04a2b32e6e82853cfc23c5db132750874a86cde99219ec6f664128f4aa83122f"
+    },
+    "available_repository": {
+      "family": "hierarchy",
+      "key": "HNet",
+      "arxiv": "2507.07955",
+      "repo": "goombalab/hnet",
+      "paper_override": "",
+      "pdf_failures": [],
+      "pdf_url": "https://arxiv.org/pdf/2507.07955",
+      "pdf_sha256": "04a2b32e6e82853cfc23c5db132750874a86cde99219ec6f664128f4aa83122f",
+      "commit": "3673fe1217ebeb0d1438c7c71d58d32bdd190ec2",
+      "source": {
+        "hnet/models/hnet.py": {
+          "url": "https://raw.githubusercontent.com/goombalab/hnet/3673fe1217ebeb0d1438c7c71d58d32bdd190ec2/hnet/models/hnet.py",
+          "sha256": "237b0295cf8270e1902aba5761f6ffe7ba137a5770f2d63a9f04209816f10433"
+        },
+        "README.md": {
+          "url": "https://raw.githubusercontent.com/goombalab/hnet/3673fe1217ebeb0d1438c7c71d58d32bdd190ec2/README.md",
+          "sha256": "dc2d3802a343cd1ae1f91b7440c29c1931e54a17d9d6eb29206f2096a5e1cd1e"
+        }
+      }
+    },
+    "body_status": "已核查方法与实验正文",
+    "body_anchor_lines": [
+      10,
+      40,
+      43,
+      46,
+      58,
+      65,
+      71,
+      131,
+      148,
+      150,
+      157,
+      160,
+      171,
+      199,
+      207,
+      210,
+      211,
+      217,
+      221,
+      254,
+      358,
+      364,
+      366,
+      372,
+      374,
+      380,
+      440,
+      441
+    ]
+  },
+  {
+    "key": "SpaceByte",
+    "title": "SpaceByte: Towards Deleting Tokenization from Large Language Modeling",
+    "authors": "Slagle",
+    "venue": "arXiv 2024 inspected",
+    "method": "Large blocks at a subset of byte positions, shallow local blocks everywhere",
+    "formula": "h_t=Global(h_t,past selected) for boundary positions",
+    "objective_scale": "Autoregressive CE; multiple compute scales in Tables 1–3",
+    "result_and_ablation": "Table 1 BpB under equal training budget and discussion of boundary selection",
+    "transfer": "Deterministic structural event scheduling is a related inductive bias",
+    "relevant_limit": "Space heuristics do not transfer to element/index/period typed grammar",
+    "source": {
+      "file": "sources/SpaceByte.pdf",
+      "url": "https://arxiv.org/pdf/2404.14408",
+      "sha256": "19914f0da857986df3c3c0e7e23bd8a0e4c268425a9645b444e9febd4589605c"
+    },
+    "available_repository": {
+      "family": "hierarchy",
+      "key": "SpaceByte",
+      "arxiv": "2404.14408",
+      "repo": "kjslag/spacebyte",
+      "paper_override": "",
+      "pdf_failures": [],
+      "pdf_url": "https://arxiv.org/pdf/2404.14408",
+      "pdf_sha256": "19914f0da857986df3c3c0e7e23bd8a0e4c268425a9645b444e9febd4589605c",
+      "commit": "321111315c92bce0bc2f9f1630cb0bc82b897c57",
+      "source": {
+        "README.md": {
+          "url": "https://raw.githubusercontent.com/kjslag/spacebyte/321111315c92bce0bc2f9f1630cb0bc82b897c57/README.md",
+          "sha256": "0b521b5885f6cab70a24f2ed62a372a4d5ea8d69dc84edcf45f90d5386e917d0"
+        }
+      }
+    },
+    "body_status": "已核查方法与实验正文",
+    "body_anchor_lines": [
+      12,
+      17,
+      18,
+      19,
+      33,
+      56,
+      63,
+      67,
+      68,
+      70,
+      74,
+      77,
+      119,
+      125,
+      132,
+      144,
+      152,
+      155,
+      158,
+      159,
+      170,
+      172,
+      176,
+      177,
+      178,
+      203,
+      219,
+      258
+    ]
+  },
+  {
+    "key": "PerceiverAR",
+    "title": "General-purpose, long-context autoregressive modeling with Perceiver AR",
+    "authors": "Hawthorne, Jaegle, Cangea, Borgeaud, Nash, Malinowski, Dieleman, Vinyals, Botvinick, Simon, Sheahan, Zeghidour, Alayrac, Carreira, Engel",
+    "venue": "ICML 2022",
+    "method": "Causal cross-attention from fewer output latents to long input followed by latent causal stack",
+    "formula": "z=CrossAttn(q_suffix,K(x),V(x); causal mask)",
+    "objective_scale": "AR next-token objective, long-context PG-19 and media models in §4",
+    "result_and_ablation": "§4/context scaling and appendix compare related baselines; fewer latents decouple depth cost",
+    "transfer": "Reparameterize event prefix readout, which is an additive stream",
+    "relevant_limit": "No token compression in HET native path and no arbitrary 100k window",
+    "source": {
+      "key": "PerceiverAR",
+      "url": "https://proceedings.mlr.press/v162/hawthorne22a/hawthorne22a.pdf?pdf=1",
+      "sha256": "f676a01acf5da1cbbd04e2c067f9dfb9c812b6d1c67b5c6fc7492a1af6cca529",
+      "file": "sources/venue/PerceiverAR_1.pdf"
+    },
+    "available_repository": {
+      "key": "PerceiverAR",
+      "arxiv": "",
+      "repo": "google-research/perceiver-ar",
+      "paper_override": "https://proceedings.mlr.press/v162/hawthorne22a/hawthorne22a.pdf",
+      "pdf_failures": [
+        [
+          "https://proceedings.mlr.press/v162/hawthorne22a/hawthorne22a.pdf",
+          "TimeoutError('The read operation timed out')"
+        ]
+      ],
+      "commit": "cc756f5e43f3863733d58e41f701716558184d62",
+      "source": {
+        "perceiver_ar/perceiver_ar_model.py": {
+          "url": "https://raw.githubusercontent.com/google-research/perceiver-ar/cc756f5e43f3863733d58e41f701716558184d62/perceiver_ar/perceiver_ar_model.py",
+          "sha256": "66c0e0510e1c4f8b443ea81cd8b332add4823b0b4bcf95baf48b3b2adbec220c"
+        },
+        "README.md": {
+          "url": "https://raw.githubusercontent.com/google-research/perceiver-ar/cc756f5e43f3863733d58e41f701716558184d62/README.md",
+          "sha256": "d1b605faaeb467ceaa76de5fb54cbe429bc3ed6d098f65b55b2b404e060ee440"
+        }
+      }
+    },
+    "body_status": "已核查方法与实验正文",
+    "body_anchor_lines": [
+      16,
+      26,
+      36,
+      42,
+      46,
+      65,
+      66,
+      68,
+      72,
+      99,
+      112,
+      136,
+      186,
+      198,
+      202,
+      207,
+      209,
+      210,
+      213,
+      215,
+      219,
+      228,
+      236,
+      252,
+      254,
+      260,
+      266,
+      272
+    ]
+  },
+  {
+    "key": "Funnel",
+    "title": "Funnel-Transformer: Filtering out Sequential Redundancy for Efficient Language Processing",
+    "authors": "Dai, Lai, Yang, Le",
+    "venue": "NeurIPS 2020",
+    "method": "Pooling queries stages, sequence-level encoder then token decoder",
+    "formula": "h'=MHA(Pool(h),h,h)",
+    "objective_scale": "Encoder pretraining and task fine-tuning; 12/24-layer comparisons",
+    "result_and_ablation": "Tables 4–5 compare downstream quality, compute and operator settings",
+    "transfer": "Pool-first design is relevant; original symmetric visibility cannot be reused",
+    "relevant_limit": "Masking future is essential for an AR SLICES stream",
+    "source": {
+      "file": "sources/Funnel.pdf",
+      "url": "https://arxiv.org/pdf/2006.03236v1",
+      "sha256": "da12e62cf705c8b9f975e983acd5aa2c261f050975e477f15abac7825d5cc9ab"
+    },
+    "available_repository": {
+      "family": "hierarchy",
+      "key": "Funnel",
+      "arxiv": "2006.03236",
+      "repo": "laiguokun/Funnel-Transformer",
+      "paper_override": "",
+      "pdf_failures": [
+        [
+          "https://arxiv.org/pdf/2006.03236",
+          "TimeoutError('The read operation timed out')"
+        ]
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2006.03236v1",
+      "pdf_sha256": "da12e62cf705c8b9f975e983acd5aa2c261f050975e477f15abac7825d5cc9ab",
+      "commit": "1085523bc768e499d8c55edf6af0d70cb1cd27d2",
+      "source": {
+        "README.md": {
+          "url": "https://raw.githubusercontent.com/laiguokun/Funnel-Transformer/1085523bc768e499d8c55edf6af0d70cb1cd27d2/README.md",
+          "sha256": "908f55ae7ad25c1dbbfb11b332b9ca7cba2918b6d3df382fed52b131252bbb92"
+        }
+      }
+    },
+    "body_status": "已核查方法与实验正文",
+    "body_anchor_lines": [
+      9,
+      37,
+      38,
+      72,
+      74,
+      103,
+      128,
+      129,
+      143,
+      170,
+      180,
+      228,
+      250,
+      252,
+      274,
+      285,
+      288,
+      293,
+      297,
+      305,
+      315,
+      337,
+      351,
+      375,
+      384,
+      385,
+      393,
+      399
+    ]
+  },
+  {
+    "key": "TransformerXL",
+    "title": "Transformer-XL: Attentive Language Models Beyond a Fixed-Length Context",
+    "authors": "Dai, Yang, Yang, Carbonell, Le, Salakhutdinov",
+    "venue": "ACL 2019",
+    "method": "Cache previous segment states with relative position attention",
+    "formula": "h'_t=Attn(h_t,[SG(h_prev);h])",
+    "objective_scale": "AR LM, 277M largest enwik8 row",
+    "result_and_ablation": "Table 2 enwik8 0.99 bpc, ablation distinguishes recurrence and relative position",
+    "transfer": "Only segment cache discipline transfers; HET addresses event order not more context",
+    "relevant_limit": "Same-token sectional cache is not event inference",
+    "source": {
+      "file": "sources/TransformerXL.pdf",
+      "url": "https://aclanthology.org/P19-1285.pdf",
+      "sha256": "2438bdcddc0db3328a78d108df6438c180f97ef6a12c555eb10a5d6e0e4d734b"
+    },
+    "available_repository": {
+      "key": "TransformerXL",
+      "arxiv": "",
+      "repo": "kimiyoung/transformer-xl",
+      "paper_override": "https://aclanthology.org/P19-1285.pdf",
+      "pdf_failures": [],
+      "pdf_url": "https://aclanthology.org/P19-1285.pdf",
+      "pdf_sha256": "2438bdcddc0db3328a78d108df6438c180f97ef6a12c555eb10a5d6e0e4d734b",
+      "commit": "44781ed21dbaec88b280f74d9ae2877f52b492a5",
+      "source": {
+        "pytorch/mem_transformer.py": {
+          "url": "https://raw.githubusercontent.com/kimiyoung/transformer-xl/44781ed21dbaec88b280f74d9ae2877f52b492a5/pytorch/mem_transformer.py",
+          "sha256": "38cbc93a8f7b06b85976e88e161349b34f2ac226b8a7796bd6d82c30dc592827"
+        },
+        "README.md": {
+          "url": "https://raw.githubusercontent.com/kimiyoung/transformer-xl/44781ed21dbaec88b280f74d9ae2877f52b492a5/README.md",
+          "sha256": "e858ccf15c8a39c6bbf36febb78c409b8891deac63c095cb2a9f9f01a30cb9a3"
+        }
+      }
+    },
+    "body_status": "已核查方法与实验正文",
+    "body_anchor_lines": [
+      19,
+      73,
+      76,
+      120,
+      182,
+      245,
+      280,
+      296,
+      298,
+      314,
+      315,
+      321,
+      329,
+      332,
+      334,
+      336,
+      339,
+      350,
+      356,
+      360,
+      364,
+      368,
+      373,
+      375,
+      378,
+      379,
+      386,
+      387
+    ]
+  },
+  {
+    "key": "PointerNet",
+    "title": "Pointer Networks",
+    "authors": "Vinyals, Fortunato, Jaitly",
+    "venue": "NeurIPS 2015",
+    "method": "Attention distribution indexes candidate input positions",
+    "formula": "p(j|i)=softmax_j(v^T tanh(W1 e_j+W2 d_i))",
+    "objective_scale": "Seq2seq RNN supervised on hull, triangulation and TSP; lengths varied",
+    "result_and_ablation": "§4 Tables 1–2 with fixed-vocabulary attention controls and held-out input lengths",
+    "transfer": "PRA reuses normalized address choice, while target first declares its own nodes",
+    "relevant_limit": "P35 indicates pure replacement can hurt strongly",
+    "source": {
+      "file": "sources/PointerNet.pdf",
+      "url": "https://arxiv.org/pdf/1506.03134",
+      "sha256": "640bb2150dbc2d711538daf127003e960a3432b0330e22a0131d472891f76353"
+    },
+    "available_repository": null,
+    "body_status": "已核查方法与实验正文",
+    "body_anchor_lines": [
+      5,
+      16,
+      27,
+      36,
+      40,
+      58,
+      136,
+      151,
+      171,
+      246,
+      251,
+      252,
+      253,
+      271,
+      284,
+      300,
+      302,
+      333,
+      334,
+      337,
+      365,
+      368,
+      372,
+      373,
+      377
+    ]
+  },
+  {
+    "key": "CopyNet",
+    "title": "Incorporating Copying Mechanism in Sequence-to-Sequence Learning",
+    "authors": "Gu, Lu, Li, Li",
+    "venue": "ACL 2016",
+    "method": "Generation and copying compete in shared normalization with selective read",
+    "formula": "p(y)=p_gen(y)+sum_{j:x_j=y}p_copy(j)",
+    "objective_scale": "Encoder-decoder MLE; synthetic sequence and summarization models",
+    "result_and_ablation": "§4 tests family and copy rate, Table 1 synthetic with variable copy loads",
+    "transfer": "PRA uses a first-to-later within-sequence target reference, not source-encoder copy",
+    "relevant_limit": "No external source sequence at inference",
+    "source": {
+      "file": "sources/CopyNet.pdf",
+      "url": "https://arxiv.org/pdf/1603.06393",
+      "sha256": "37e1c0466dacf3fd2ec5f50c1c28daa1c7e989d9d1e1c0b6131541577d9ffab4"
+    },
+    "available_repository": null,
+    "body_status": "已核查方法与实验正文",
+    "body_anchor_lines": [
+      18,
+      228,
+      245,
+      270,
+      309,
+      329,
+      333,
+      334,
+      343,
+      344,
+      385,
+      388,
+      488,
+      503,
+      508,
+      513,
+      514,
+      567
+    ]
+  },
+  {
+    "key": "PointerGenerator",
+    "title": "Get To The Point: Summarization with Pointer-Generator Networks",
+    "authors": "See, Liu, Manning",
+    "venue": "ACL 2017",
+    "method": "Pointer mixture plus optional cumulative coverage",
+    "formula": "p(w)=p_gen p_vocab(w)+(1−p_gen) Σ_{pos:wpos=w}a_pos",
+    "objective_scale": "128-d embeddings and 256-d hidden seq2seq MLE; coverage variant",
+    "result_and_ablation": "Table 1 pointer+coverage ROUGE-1/2/L 39.53/17.28/36.38, with plain pointer row",
+    "transfer": "Mixture math supports PRA transfer while grammar is held fixed",
+    "relevant_limit": "Summarization coverage loss not imported; repeated nodes can be valid",
+    "source": {
+      "file": "sources/PointerGenerator.pdf",
+      "url": "https://arxiv.org/pdf/1704.04368",
+      "sha256": "c3c0b947598c27e21181e8f26510ea493f12acb67d6ff43e616bd96497fc2d9f"
+    },
+    "available_repository": {
+      "family": "pointer",
+      "key": "PointerGenerator",
+      "arxiv": "1704.04368",
+      "repo": "abisee/pointer-generator",
+      "paper_override": "",
+      "pdf_failures": [],
+      "pdf_url": "https://arxiv.org/pdf/1704.04368",
+      "pdf_sha256": "c3c0b947598c27e21181e8f26510ea493f12acb67d6ff43e616bd96497fc2d9f",
+      "commit": "b29e986f24fdd01a6b6d6008187c5c887f0be282",
+      "source": {
+        "model.py": {
+          "url": "https://raw.githubusercontent.com/abisee/pointer-generator/b29e986f24fdd01a6b6d6008187c5c887f0be282/model.py",
+          "sha256": "143ab9ce50ac9f5436cd493a3025f254cb5e7040c109fc5692934c057edde305"
+        },
+        "README.md": {
+          "url": "https://raw.githubusercontent.com/abisee/pointer-generator/b29e986f24fdd01a6b6d6008187c5c887f0be282/README.md",
+          "sha256": "e327b43a6891abde1f101ab42dcef2f2eea48776f22ec7b357f7365ed2e5ed13"
+        }
+      }
+    },
+    "body_status": "已核查方法与实验正文",
+    "body_anchor_lines": [
+      22,
+      44,
+      47,
+      77,
+      230,
+      255,
+      258,
+      259,
+      264,
+      287,
+      288,
+      295,
+      306,
+      357,
+      435,
+      497,
+      525,
+      526,
+      530,
+      539,
+      553,
+      574
+    ]
+  },
+  {
+    "key": "PointerSentinel",
+    "title": "Pointer Sentinel Mixture Models",
+    "authors": "Merity, Xiong, Bradbury, Socher",
+    "venue": "ICLR 2017",
+    "method": "Pointer to recent context with learned sentinel as switch",
+    "formula": "p(w)=g p_vocab(w)+(1−g)p_ptr(w)",
+    "objective_scale": "Penn Treebank/WikiText-2 LM, recurrent mixture with parameter table",
+    "result_and_ablation": "Table 2 compares recurrent controls and mixture, with region dependent gains",
+    "transfer": "PRA uses typed declaration bank rather than copying any recent word",
+    "relevant_limit": "PTB vocabulary repeats differ from element to index references",
+    "source": {
+      "file": "sources/PointerSentinel.pdf",
+      "url": "https://arxiv.org/pdf/1609.07843",
+      "sha256": "12e43c9ed8fa25ef9ad16bb818270c24fa32ca4d74fd46277b5932a3b82043c8"
+    },
+    "available_repository": {
+      "family": "pointer",
+      "key": "PointerSentinel",
+      "arxiv": "1609.07843",
+      "repo": "salesforce/awd-lstm-lm",
+      "paper_override": "",
+      "pdf_failures": [],
+      "pdf_url": "https://arxiv.org/pdf/1609.07843",
+      "pdf_sha256": "12e43c9ed8fa25ef9ad16bb818270c24fa32ca4d74fd46277b5932a3b82043c8",
+      "commit": "1d466ec5875675ca6b6f0caacbb741240a29da9e",
+      "source": {
+        "README.md": {
+          "url": "https://raw.githubusercontent.com/salesforce/awd-lstm-lm/1d466ec5875675ca6b6f0caacbb741240a29da9e/README.md",
+          "sha256": "2bcd551d1e2685df0a469b3fbd4e7ac57080757458caaa0452622e873a1348aa"
+        }
+      }
+    },
+    "body_status": "已核查方法与实验正文",
+    "body_anchor_lines": [
+      16,
+      103,
+      106,
+      213,
+      217,
+      229,
+      277,
+      305,
+      307,
+      351,
+      354,
+      388,
+      389,
+      392,
+      448,
+      457
+    ]
+  },
+  {
+    "key": "Copycat",
+    "title": "Deep Copycat Networks for Text-to-Text Generation",
+    "authors": "Ive, Madhyastha, Specia",
+    "venue": "EMNLP-IJCNLP 2019",
+    "method": "Transformer encoder-decoder attention reused for copying with a learned selector",
+    "formula": "p(y)=mixture(word head, source1 pointer, optional source2 pointer)",
+    "objective_scale": "Transformer MLE for automated post-editing and summarization",
+    "result_and_ablation": "Tables 1/4 compare ROUGE and HTER/BLEU, source copying and vocabulary choices",
+    "transfer": "PRA shares probability semantics but declares online keys and emits numeric references",
+    "relevant_limit": "Sometimes copy helps only source-overlap cases",
+    "source": {
+      "file": "sources/Copycat.pdf",
+      "url": "https://aclanthology.org/D19-1318.pdf",
+      "sha256": "75796b4dce54235ac7c40b456ea1c2153428dc1746a6bca0a6848210eaeee9c4"
+    },
+    "available_repository": null,
+    "body_status": "已核查方法与实验正文",
+    "body_anchor_lines": [
+      9,
+      17,
+      22,
+      40,
+      51,
+      56,
+      64,
+      68,
+      90,
+      118,
+      123,
+      143,
+      163,
+      176,
+      243,
+      246,
+      261,
+      268,
+      274,
+      292,
+      317,
+      328,
+      342,
+      344,
+      367,
+      400,
+      406,
+      450
+    ]
+  },
+  {
+    "key": "CopyReference",
+    "title": "Pointer: Linear-Complexity Long-Range Modeling without Pre-training",
+    "authors": "Li",
+    "venue": "arXiv 2025 inspected",
+    "method": "Layerwise pointer chaining over sparse relationships",
+    "formula": "z_t=Σ_{j in selected pointers} a_tj v_j",
+    "objective_scale": "Copy synthetic sequences and efficiency benchmarks; no MatterGPT weights",
+    "result_and_ablation": "§5 Tables 1–2 state >95% copy accuracy up to distance 2,048, with comparisons to full attention",
+    "transfer": "Sparse routing displays a different role from PRA output copying",
+    "relevant_limit": "Preprint evidence and sequence lengths are not MatterGPT treatment effects",
+    "source": {
+      "file": "sources/CopyReference.pdf",
+      "url": "https://arxiv.org/pdf/2508.02631",
+      "sha256": "8653cbd81229fd925a5ecd95e68be5cd2d8dcbdb728c9bdeeb411c6754aa23a8"
+    },
+    "available_repository": null,
+    "body_status": "已核查方法与实验正文",
+    "body_anchor_lines": [
+      9,
+      13,
+      16,
+      23,
+      25,
+      32,
+      43,
+      51,
+      52,
+      53,
+      102,
+      103,
+      105,
+      108,
+      111,
+      124,
+      135,
+      140,
+      162,
+      171,
+      184,
+      206,
+      220,
+      222,
+      236
+    ]
+  },
+  {
+    "key": "GraphRNN",
+    "title": "GraphRNN: Generating Realistic Graphs with Deep Auto-regressive Models",
+    "authors": "You, Ying, Ren, Hamilton, Leskovec",
+    "venue": "ICML 2018",
+    "method": "Outer node recurrent state and inner adjacent-edge sequence",
+    "formula": "p(S^pi)=Π_i p(S_i|S_<i); p(S_i)=Π_j p(edge_ij|prefix)",
+    "objective_scale": "Supervised edge likelihood across graph datasets, RNN and MLP variants",
+    "result_and_ablation": "§5 Tables compare MMD in degrees, clustering, orbits and BFS ordering",
+    "transfer": "PRA compares explicit references, FEPT preserves the existing lexical stream",
+    "relevant_limit": "Graph order and no periodic labels prevent direct weight reuse",
+    "source": {
+      "file": "sources/GraphRNN.pdf",
+      "url": "https://proceedings.mlr.press/v80/you18a/you18a.pdf",
+      "sha256": "ecc7e212eae0550933d90a79af27f225fa76315e32c9281bfcc154d5a9d8992c"
+    },
+    "available_repository": {
+      "key": "GraphRNN",
+      "arxiv": "",
+      "repo": "JiaxuanYou/graph-generation",
+      "paper_override": "https://proceedings.mlr.press/v80/you18a/you18a.pdf",
+      "pdf_failures": [],
+      "pdf_url": "https://proceedings.mlr.press/v80/you18a/you18a.pdf",
+      "pdf_sha256": "ecc7e212eae0550933d90a79af27f225fa76315e32c9281bfcc154d5a9d8992c",
+      "commit": "3444b8ad2fd7ecb6ade45086b4c75f8e2e9f29d1",
+      "source": {
+        "model.py": {
+          "url": "https://raw.githubusercontent.com/JiaxuanYou/graph-generation/3444b8ad2fd7ecb6ade45086b4c75f8e2e9f29d1/model.py",
+          "sha256": "4367b992e91fde28a86095dc35f121ebc1b3f08326c0233e197b9286db731d9d"
+        },
+        "README.md": {
+          "url": "https://raw.githubusercontent.com/JiaxuanYou/graph-generation/3444b8ad2fd7ecb6ade45086b4c75f8e2e9f29d1/README.md",
+          "sha256": "aee52e442013db2c080846ad2a58b9ab2b1aff8b8ab43c27bbf693bd6a24e5e2"
+        }
+      }
+    },
+    "body_status": "已核查方法与实验正文",
+    "body_anchor_lines": [
+      5,
+      29,
+      42,
+      65,
+      140,
+      344,
+      351,
+      352,
+      353,
+      357,
+      360,
+      387,
+      404,
+      409,
+      428,
+      439,
+      452,
+      453,
+      463,
+      467,
+      484,
+      493,
+      549
+    ]
+  },
+  {
+    "key": "GRAN",
+    "title": "Efficient Graph Generation with Graph Recurrent Attention Networks",
+    "authors": "Liao, Li, Song, Wang, Hamilton, Duvenaud, Urtasun, Zemel",
+    "venue": "NeurIPS 2019",
+    "method": "Blockwise graph generator, attention message passing and mixture of Bernoullis",
+    "formula": "p(block)=Σ_k π_k Π_e Bern(A_e;θ_ke)",
+    "objective_scale": "Graph likelihood over canonical orderings and block configurations",
+    "result_and_ablation": "Paper §4 evaluates graph MMD and blocks/stride trade-offs, up to 5,000 nodes",
+    "transfer": "Motivates independent event prior; P63 already studies representation likelihood",
+    "relevant_limit": "Independent block emission is outside frozen SLICES decode transitions",
+    "source": {
+      "key": "GRAN",
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2019/file/d0921d442ee91b896ad95059d13df618-Paper.pdf",
+      "sha256": "8aaad3417e7466a4be90fc84640909b19a148f1f72587bb7088da244694d74ab",
+      "file": "sources/venue/GRAN_0.pdf"
+    },
+    "available_repository": {
+      "key": "GRAN",
+      "arxiv": "",
+      "repo": "lrjconan/GRAN",
+      "paper_override": "https://papers.neurips.cc/paper_files/paper/2019/file/d0921d442ee91b896ad95059d13df618-Paper.pdf",
+      "pdf_failures": [
+        [
+          "https://papers.neurips.cc/paper_files/paper/2019/file/d0921d442ee91b896ad95059d13df618-Paper.pdf",
+          "TimeoutError('The read operation timed out')"
+        ]
+      ],
+      "commit": "fc9c04a3f002c55acf892f864c03c6040947bc6b",
+      "source": {
+        "model/gran_mixture_bernoulli.py": {
+          "url": "https://raw.githubusercontent.com/lrjconan/GRAN/fc9c04a3f002c55acf892f864c03c6040947bc6b/model/gran_mixture_bernoulli.py",
+          "sha256": "c13bfafc0d2d1513e9030935bce5b2eb7ac52ffc9ea371a116a53aa75c0eae91"
+        },
+        "README.md": {
+          "url": "https://raw.githubusercontent.com/lrjconan/GRAN/fc9c04a3f002c55acf892f864c03c6040947bc6b/README.md",
+          "sha256": "36dcf459d0c09c795db460d082ea7b1805074f5b7ec919bfb8e26efe8a2b018a"
+        }
+      }
+    },
+    "body_status": "已核查方法与实验正文",
+    "body_anchor_lines": [
+      37,
+      84,
+      172,
+      315,
+      351,
+      357,
+      385,
+      388,
+      395,
+      397,
+      428,
+      432,
+      442,
+      443,
+      445,
+      469,
+      475,
+      537
+    ]
+  },
+  {
+    "key": "DeepGMG",
+    "title": "Learning Deep Generative Models of Graphs",
+    "authors": "Li, Vinyals, Dyer, Pascanu, Battaglia",
+    "venue": "arXiv 2018 inspected",
+    "method": "AddNode/AddEdge/AddSelect through graph propagation",
+    "formula": "p(a)=Π_t p(a_t|G_t)",
+    "objective_scale": "Autoregressive action NLL on molecular and graph datasets",
+    "result_and_ablation": "Tables on molecular validity/action order and propagation grouped competitors",
+    "transfer": "Typed structured prediction relates to FEPT; no graph network added here",
+    "relevant_limit": "Routine generation order can shape metrics and validity",
+    "source": {
+      "file": "sources/DeepGMG.pdf",
+      "url": "https://arxiv.org/pdf/1803.03324",
+      "sha256": "068ae0a53aa029fa80044497e73265d81d9c27027c2d2597632eaac55c18cfaf"
+    },
+    "available_repository": null,
+    "body_status": "已核查方法与实验正文",
+    "body_anchor_lines": [
+      15,
+      69,
+      140,
+      149,
+      168,
+      179,
+      219,
+      251,
+      259,
+      268,
+      272,
+      284,
+      286,
+      292,
+      316,
+      334,
+      338,
+      357,
+      364,
+      419,
+      427,
+      430,
+      442,
+      464,
+      465,
+      483,
+      507,
+      589
+    ]
+  },
+  {
+    "key": "GraphGen",
+    "title": "GraphGen: A Scalable Approach to Domain-agnostic Labeled Graph Generation",
+    "authors": "Goyal, Jain, Ranu",
+    "venue": "WWW 2020",
+    "method": "Minimum DFS code linearization and autoregressive tuple prediction",
+    "formula": "p(DFS)=Π_t p(tuple_t|history)",
+    "objective_scale": "Labeled node/edge recurrent prediction on graph corpora",
+    "result_and_ablation": "§5 includes validity/label statistics and comparison to GraphRNN; DFS avoids some order redundancies",
+    "transfer": "FEPT does not change the sequence or assume globally canonical graph",
+    "relevant_limit": "Reference vocab, periodic shifts, and inequivalent representations differ from DFS data",
+    "source": {
+      "file": "sources/GraphGen.pdf",
+      "url": "https://arxiv.org/pdf/2001.08184",
+      "sha256": "09175b526d8be893079cb6282157b6ccb19dbe296e8a095635d7e0f7426e33cb"
+    },
+    "available_repository": {
+      "key": "GraphGen",
+      "arxiv": "",
+      "repo": "idea-iitd/graphgen",
+      "paper_override": "https://arxiv.org/pdf/2001.08184",
+      "pdf_failures": [
+        [
+          "https://arxiv.org/pdf/2001.08184",
+          "TimeoutError('The read operation timed out')"
+        ]
+      ],
+      "commit": "626ab73a1a4ecf2b2c1863c0f4d63eeee3023240",
+      "source": {
+        "README.md": {
+          "url": "https://raw.githubusercontent.com/idea-iitd/graphgen/626ab73a1a4ecf2b2c1863c0f4d63eeee3023240/README.md",
+          "sha256": "27a324615d0e769ccc5f03e7dd82df13972dd1adbd0558d0375b6dbd20d922eb"
+        }
+      }
+    },
+    "body_status": "已核查方法与实验正文",
+    "body_anchor_lines": [
+      7,
+      23,
+      32,
+      48,
+      80,
+      93,
+      176,
+      195,
+      240,
+      241,
+      244,
+      266,
+      285,
+      322,
+      338,
+      350,
+      351,
+      355,
+      356,
+      382,
+      432,
+      434,
+      441,
+      453,
+      477,
+      495,
+      497,
+      510
+    ]
+  },
+  {
+    "key": "AdaptiveSoftmax",
+    "title": "Efficient softmax approximation for GPUs",
+    "authors": "Grave, Joulin, Cissé, Grangier, Jégou",
+    "venue": "ICML 2017",
+    "method": "Learn frequent classes and broader cluster distributions with independent tails",
+    "formula": "p(w)=p(cluster(w))p(w|cluster(w))",
+    "objective_scale": "LM likelihood on One Billion Word and Penn Treebank, RNN/large vocabulary",
+    "result_and_ablation": "§4 timing and perplexity against hierarchical and sampled alternatives",
+    "transfer": "Exact probability factorization corresponds to FEPT, groups fixed by materials type",
+    "relevant_limit": "183 words means vocabulary scaling benefit unlikely",
+    "source": {
+      "file": "sources/AdaptiveSoftmax.pdf",
+      "url": "https://arxiv.org/pdf/1609.04309",
+      "sha256": "20fb0556e11f9417edd4eb85f565d6bfb9995e216fa4e622e24f225a1a525f58"
+    },
+    "available_repository": {
+      "family": "structured",
+      "key": "AdaptiveSoftmax",
+      "arxiv": "1609.04309",
+      "repo": "facebookresearch/adaptive-softmax",
+      "paper_override": "",
+      "pdf_failures": [],
+      "pdf_url": "https://arxiv.org/pdf/1609.04309",
+      "pdf_sha256": "20fb0556e11f9417edd4eb85f565d6bfb9995e216fa4e622e24f225a1a525f58",
+      "commit": "2794322710643eabfa6ac9456c4928c771a1c08f",
+      "source": {
+        "README.md": {
+          "url": "https://raw.githubusercontent.com/facebookresearch/adaptive-softmax/2794322710643eabfa6ac9456c4928c771a1c08f/README.md",
+          "sha256": "8faf5fae4b98f76c148fd733c68b782664d1b5529ecec88d7b9fecc74c330ceb"
+        }
+      }
+    },
+    "body_status": "已核查方法与实验正文",
+    "body_anchor_lines": [
+      14,
+      17,
+      23,
+      35,
+      57,
+      62,
+      79,
+      114,
+      162,
+      167,
+      314,
+      320,
+      322,
+      331,
+      355,
+      357,
+      372,
+      375,
+      383,
+      394,
+      395,
+      396,
+      397,
+      408,
+      414,
+      430,
+      431,
+      439
+    ]
+  },
+  {
+    "key": "SyntaxNet",
+    "title": "Globally Normalized Transition-Based Neural Networks",
+    "authors": "Andor, Alberti, Weiss, Severyn, Presta, Ganchev, Petrov, Collins",
+    "venue": "ACL 2016",
+    "method": "Action transition network and beam-approximated globally normalized likelihood",
+    "formula": "p(a_1:T)∝exp(Σ_t score(a_t,s_t))",
+    "objective_scale": "POS tagging and parsing with local/global normalization",
+    "result_and_ablation": "§4 Tables 1–3 compare local, global and beam settings",
+    "transfer": "P92 stays locally normalized and uses state as input, not reranking",
+    "relevant_limit": "Teacher parsing has external sentence; full normalization would change objectives and cost",
+    "source": {
+      "file": "sources/SyntaxNet.pdf",
+      "url": "https://arxiv.org/pdf/1603.06042",
+      "sha256": "b46622915f50a6c69bc6174d6525d3c3a9a723321fce22ef4002ebe1e30e3e60"
+    },
+    "available_repository": {
+      "family": "structured",
+      "key": "SyntaxNet",
+      "arxiv": "1603.06042",
+      "repo": "tensorflow/models",
+      "paper_override": "",
+      "pdf_failures": [],
+      "pdf_url": "https://arxiv.org/pdf/1603.06042",
+      "pdf_sha256": "b46622915f50a6c69bc6174d6525d3c3a9a723321fce22ef4002ebe1e30e3e60",
+      "commit": "8f3b2e48fff92a7fa8d504908b51a6eb51e868a0",
+      "source": {
+        "README.md": {
+          "url": "https://raw.githubusercontent.com/tensorflow/models/8f3b2e48fff92a7fa8d504908b51a6eb51e868a0/README.md",
+          "sha256": "b8c9966310fe398787032bf0d1497bdd4e925db6aa1fcc230398ca8c9d2d01cb"
+        }
+      }
+    },
+    "body_status": "已核查方法与实验正文",
+    "body_anchor_lines": [
+      42,
+      65,
+      326,
+      328,
+      331,
+      333,
+      340,
+      342,
+      345,
+      355,
+      372,
+      383,
+      394,
+      397,
+      407,
+      409,
+      416,
+      423,
+      435,
+      444,
+      476,
+      482,
+      487,
+      492,
+      522,
+      524,
+      534,
+      540
+    ]
+  },
+  {
+    "key": "RNNG",
+    "title": "Recurrent Neural Network Grammars",
+    "authors": "Dyer, Kuncoro, Ballesteros, Smith",
+    "venue": "NAACL 2016",
+    "method": "Stack state, explicit parse/open/reduce/emit actions",
+    "formula": "p(x,y)=Π_t p(action_t|stack,buffer,action history)",
+    "objective_scale": "Generative/joint MLE or discriminative transition modeling on PTB and CTB",
+    "result_and_ablation": "§5 Tables 2–4 distinguish discriminative/generative parsing/perplexity",
+    "transfer": "Prefix parser can encode model state, but no explicit action tokens inserted into SLICES",
+    "relevant_limit": "Hidden syntax trees need construction, and cross event geometry absent",
+    "source": {
+      "file": "sources/RNNG.pdf",
+      "url": "https://arxiv.org/pdf/1602.07776v1",
+      "sha256": "9510d4ace282e78d662de87b6a58b8eb78446ec7c0845354aa22aa09595e59a6"
+    },
+    "available_repository": {
+      "family": "parser",
+      "key": "RNNG",
+      "arxiv": "1602.07776",
+      "repo": "clab/rnng",
+      "paper_override": "",
+      "pdf_failures": [
+        [
+          "https://arxiv.org/pdf/1602.07776",
+          "TimeoutError('The read operation timed out')"
+        ]
+      ],
+      "pdf_url": "https://arxiv.org/pdf/1602.07776v1",
+      "pdf_sha256": "9510d4ace282e78d662de87b6a58b8eb78446ec7c0845354aa22aa09595e59a6",
+      "commit": "439950aa30ce1190f948c74ae4ef2fd17ae7a8d3",
+      "source": {
+        "README.md": {
+          "url": "https://raw.githubusercontent.com/clab/rnng/439950aa30ce1190f948c74ae4ef2fd17ae7a8d3/README.md",
+          "sha256": "6566fefd636904202af5fa9fe91cdb8a8177595070f71f18df635ef193ace368"
+        }
+      }
+    },
+    "body_status": "已核查方法与实验正文",
+    "body_anchor_lines": [
+      49,
+      226,
+      235,
+      254,
+      256,
+      257,
+      307,
+      310,
+      320,
+      328,
+      330,
+      332,
+      340,
+      341,
+      349,
+      354,
+      371,
+      378,
+      379,
+      395,
+      400,
+      404
+    ]
+  },
+  {
+    "key": "TransformerGrammars",
+    "title": "Transformer Grammars: Augmenting Transformer Language Models with Syntactic Inductive Biases at Scale",
+    "authors": "Sartran, Barrett, Kuncoro, Stanojević, Blunsom, Dyer",
+    "venue": "TACL 2022",
+    "method": "Recursive composition and causal action-dependent mask",
+    "formula": "p(y)=Π_t p(y_t|restricted past and composed states)",
+    "objective_scale": "Autoregressive actions for syntax and document LM; model tables by regime",
+    "result_and_ablation": "§4–5 compare recursive constraints against ordinary attention and note harm for long document context",
+    "transfer": "HET places a projected event lens alongside full Token stream; PSCT preserves prior masks",
+    "relevant_limit": "P18 pairwise bias and P57 memory remain explicit negative histories",
+    "source": {
+      "file": "sources/TransformerGrammars.pdf",
+      "url": "https://aclanthology.org/2022.tacl-1.81.pdf",
+      "sha256": "9d57a6fa6d622430276499cea677a1a84c8ce13c6bb5bf737d74128785da7d4b"
+    },
+    "available_repository": {
+      "key": "TransformerGrammars",
+      "arxiv": "",
+      "repo": "google-deepmind/transformer_grammars",
+      "paper_override": "https://aclanthology.org/2022.tacl-1.81.pdf",
+      "pdf_failures": [],
+      "pdf_url": "https://aclanthology.org/2022.tacl-1.81.pdf",
+      "pdf_sha256": "9d57a6fa6d622430276499cea677a1a84c8ce13c6bb5bf737d74128785da7d4b",
+      "commit": "0f546f025121b77fc3514c49d36c0a30944ca078",
+      "source": {
+        "README.md": {
+          "url": "https://raw.githubusercontent.com/google-deepmind/transformer_grammars/0f546f025121b77fc3514c49d36c0a30944ca078/README.md",
+          "sha256": "9c69ae9cc99a72372f48879cfc78a976a4d0763ff8a3564a95df9ab4491a4707"
+        }
+      }
+    },
+    "body_status": "已核查方法与实验正文",
+    "body_anchor_lines": [
+      83,
+      127,
+      289,
+      311,
+      333,
+      342,
+      346,
+      406,
+      414,
+      418,
+      426,
+      446,
+      477,
+      481,
+      484,
+      486,
+      527,
+      551,
+      619,
+      664,
+      680,
+      761,
+      783,
+      873,
+      879,
+      903,
+      906
+    ]
+  },
+  {
+    "key": "StructuralGuidance",
+    "title": "Structural Guidance for Transformer Language Models",
+    "authors": "Qian, Naseem, Levy, Astudillo",
+    "venue": "ACL-IJCNLP 2021",
+    "method": "Joint generation of grammar actions or scaffolding loss for prefix parser state",
+    "formula": "L=L_word+λ L_parse",
+    "objective_scale": "From-scratch language modeling with syntactic supervision on corpus subsets",
+    "result_and_ablation": "§3–4 and Figures compare structurally guided with small and larger unmodified LMs",
+    "transfer": "PSCT conditions causal representation and does not use gold future structure targets",
+    "relevant_limit": "Teacher forcing outcomes need C0 and C2 validation",
+    "source": {
+      "file": "sources/StructuralGuidance.pdf",
+      "url": "https://aclanthology.org/2021.acl-long.289.pdf",
+      "sha256": "e17ceb9b103e792ae9a2bb3a44a4d184a2bd023bd2ec975c583bd70f56c80a3e"
+    },
+    "available_repository": null,
+    "body_status": "已核查方法与实验正文",
+    "body_anchor_lines": [
+      9,
+      10,
+      30,
+      39,
+      78,
+      163,
+      219,
+      244,
+      250,
+      256,
+      264,
+      274,
+      320,
+      384,
+      443,
+      465,
+      469,
+      474,
+      483,
+      528,
+      536,
+      576,
+      584,
+      591,
+      601,
+      614,
+      623,
+      624
+    ]
+  },
+  {
+    "key": "PICARD",
+    "title": "PICARD: Parsing Incrementally for Constrained Auto-Regressive Decoding from Language Models",
+    "authors": "Scholak, Schucher, Bahdanau",
+    "venue": "EMNLP 2021",
+    "method": "Incremental parser checks function over partially emitted SQL",
+    "formula": "p'(token)∝p(token) I[ parser accepts token extension ]",
+    "objective_scale": "Pretrained T5 variants and fine-tuning, Spider/CoSQL including T5-3B",
+    "result_and_ablation": "§4 Tables 1–2 compare filtering modes and execution/EM",
+    "transfer": "Preserves architecture. Proper analogy for C2 alone, not FEPT or HET",
+    "relevant_limit": "End-to-end graph/geometric success cannot be certified by surface grammar",
+    "source": {
+      "file": "sources/PICARD.pdf",
+      "url": "https://arxiv.org/pdf/2109.05093",
+      "sha256": "3621f5c372562ce2dc264578ee9fb4bc1b75671d266bfd9ef1e79fa548b0ffd4"
+    },
+    "available_repository": {
+      "family": "parser",
+      "key": "PICARD",
+      "arxiv": "2109.05093",
+      "repo": "ServiceNow/picard",
+      "paper_override": "",
+      "pdf_failures": [],
+      "pdf_url": "https://arxiv.org/pdf/2109.05093",
+      "pdf_sha256": "3621f5c372562ce2dc264578ee9fb4bc1b75671d266bfd9ef1e79fa548b0ffd4",
+      "commit": "6a252386bed6d4233f0f13f4562d8ae8608e7445",
+      "source": {
+        "picard/src/Language/SQL/SpiderSQL/Parse.hs": {
+          "url": "https://raw.githubusercontent.com/ServiceNow/picard/6a252386bed6d4233f0f13f4562d8ae8608e7445/picard/src/Language/SQL/SpiderSQL/Parse.hs",
+          "sha256": "de8b8e456b25c039bd0c22b5f8de2b200fb790b1a97b97fac081766af7cfa485"
+        },
+        "README.md": {
+          "url": "https://raw.githubusercontent.com/ServiceNow/picard/6a252386bed6d4233f0f13f4562d8ae8608e7445/README.md",
+          "sha256": "b9ce9f6b8b91bf6a98553366938b7e7e4416d7d664fd365010a07b482877593e"
+        }
+      }
+    },
+    "body_status": "已核查方法与实验正文",
+    "body_anchor_lines": [
+      15,
+      36,
+      45,
+      79,
+      91,
+      145,
+      147,
+      150,
+      167,
+      188,
+      190,
+      191,
+      192,
+      225,
+      234,
+      238,
+      250,
+      251,
+      296,
+      308,
+      324,
+      328
+    ]
+  },
+  {
+    "key": "GCD",
+    "title": "Grammar-Constrained Decoding for Structured NLP Tasks without Finetuning",
+    "authors": "Geng, Josifoski, Peyrard, West",
+    "venue": "EMNLP 2023",
+    "method": "Input-dependent allowed vocabulary from incremental parser",
+    "formula": "p'(id|x)=p(id|x)I[id∈A(x,input)]/mass",
+    "objective_scale": "No fine-tuning in the constraint method; intervention on several model sizes",
+    "result_and_ablation": "§4–5/Tables 1–4 include benchmarks and latency by max token candidates",
+    "transfer": "Baseline mechanism analogy for C2; PSCT reads observed-state features to change probabilities",
+    "relevant_limit": "Results depend on expressive grammar, coverage and tokenization",
+    "source": {
+      "file": "sources/GCD.pdf",
+      "url": "https://aclanthology.org/2023.emnlp-main.674.pdf",
+      "sha256": "38372e463f8b7142390bd15bcf57dbbac65fc330c693b125d250153e585a1b61"
+    },
+    "available_repository": {
+      "key": "GCD",
+      "arxiv": "",
+      "repo": "epfl-dlab/GCD",
+      "paper_override": "https://aclanthology.org/2023.emnlp-main.674.pdf",
+      "pdf_failures": [],
+      "pdf_url": "https://aclanthology.org/2023.emnlp-main.674.pdf",
+      "pdf_sha256": "38372e463f8b7142390bd15bcf57dbbac65fc330c693b125d250153e585a1b61",
+      "commit": "d45378338131a7fc08fc06aeec5eee26238cb25d",
+      "source": {
+        "README.md": {
+          "url": "https://raw.githubusercontent.com/epfl-dlab/GCD/d45378338131a7fc08fc06aeec5eee26238cb25d/README.md",
+          "sha256": "0166d59ffde89da7ba462ee62f0a3771f738541f46fce37830c0f29a7121215f"
+        }
+      }
+    },
+    "body_status": "已核查方法与实验正文",
+    "body_anchor_lines": [
+      24,
+      67,
+      104,
+      107,
+      110,
+      173,
+      230,
+      275,
+      281,
+      317,
+      318,
+      332,
+      334,
+      340,
+      357,
+      371,
+      392,
+      397,
+      401,
+      402,
+      420,
+      425,
+      426,
+      434,
+      443,
+      448,
+      458,
+      461
+    ]
+  },
+  {
+    "key": "MatterGPT",
+    "title": "MatterGPT: A Generative Transformer for Multi-Property Inverse Design of Solid-State Materials",
+    "authors": "Chen, Wang, Deng, Liu, Chen, Zhang, Wang, Xiao",
+    "venue": "arXiv 2024 edition",
+    "method": "SLICES token generation with condition and structural reconstruction",
+    "formula": "p(x|c)=Π_t p(x_t|x_<t,c)",
+    "objective_scale": "Conditional transformer; local reproducibility depends on exact checkpoint bundle",
+    "result_and_ablation": "Results §3 separate formation energy and band gap with DFT analyses; different task-specific success and broad tail",
+    "transfer": "Local v4.0.2 checkpoint/SHA is exact anchor, not an external checkpoint migration",
+    "relevant_limit": "P92 energy windows and independent proxy horizons differ from original DFT experiment",
+    "source": {
+      "file": "sources/MatterGPT.pdf",
+      "url": "https://arxiv.org/pdf/2408.07608",
+      "sha256": "393ecffc9b1af637811a872a107411412b306eddad637b4451ad9367a34a8c2f"
+    },
+    "available_repository": {
+      "key": "MatterGPT",
+      "arxiv": "",
+      "repo": "xiaohang007/SLICES",
+      "paper_override": "https://arxiv.org/pdf/2408.07608",
+      "pdf_failures": [],
+      "pdf_url": "https://arxiv.org/pdf/2408.07608",
+      "pdf_sha256": "393ecffc9b1af637811a872a107411412b306eddad637b4451ad9367a34a8c2f",
+      "commit": "94ef8e079b69c37138159805e3c701b8df87a5d7",
+      "source": {
+        "MatterGPT/1_train_generate/model.py": {
+          "url": "https://raw.githubusercontent.com/xiaohang007/SLICES/94ef8e079b69c37138159805e3c701b8df87a5d7/MatterGPT/1_train_generate/model.py",
+          "sha256": "706e9651c0bf704d001d508593deec5cb0b85416605f2553738e3bf7745464cc"
+        },
+        "README.md": {
+          "url": "https://raw.githubusercontent.com/xiaohang007/SLICES/94ef8e079b69c37138159805e3c701b8df87a5d7/README.md",
+          "sha256": "db7948d864b6b602875542b551c0e20eb72e7d221d86c90820f3d78197d877f5"
+        }
+      }
+    },
+    "body_status": "已核查方法与实验正文",
+    "body_anchor_lines": [
+      47,
+      54,
+      61,
+      89,
+      111,
+      139,
+      141,
+      153,
+      160,
+      167,
+      170,
+      209,
+      226,
+      232,
+      233,
+      285,
+      290,
+      367,
+      382,
+      408,
+      417,
+      421,
+      433,
+      446,
+      453,
+      458,
+      460,
+      490
+    ]
+  },
+  {
+    "key": "InCoder",
+    "title": "InCoder: A Generative Model for Code Infilling and Synthesis",
+    "authors": "Fried, Aghajanyan, Lin, Wang, Wallace, Shi, Zhong, Yih, Zettlemoyer, Lewis",
+    "venue": "ICLR 2023",
+    "method": "Causal infilling with moved masked spans",
+    "formula": "p(original visible, then sentinel-delimited target spans)=Π p(next|prefix)",
+    "objective_scale": "Decoder transformers 1.3B and 6.7B with code/English autoregressive training",
+    "result_and_ablation": "§4–5/Tables code completion, infilling compared with left-to-right model; visible suffix helps masked-span tasks",
+    "transfer": "P43/P44 prior, not HET online event stream",
+    "relevant_limit": "Observed suffix available for editing is disallowed at SLICES generation time",
+    "source": {
+      "key": "InCoder",
+      "url": "https://arxiv.org/pdf/2204.05999v3",
+      "sha256": "6e926c91f6fe0d275888ffcc354467384b22615a018238dbda51494fce17def3",
+      "file": "sources/venue/InCoder_1.pdf"
+    },
+    "available_repository": {
+      "family": "related",
+      "key": "InCoder",
+      "arxiv": "2204.05999",
+      "repo": "dpfried/incoder",
+      "paper_override": "",
+      "pdf_failures": [
+        [
+          "https://arxiv.org/pdf/2204.05999",
+          "TimeoutError('The read operation timed out')"
+        ],
+        [
+          "https://arxiv.org/pdf/2204.05999v1",
+          "TimeoutError('The read operation timed out')"
+        ]
+      ],
+      "commit": "428012b761516bc9e8d9b5db9021914aab1f07b0",
+      "source": {
+        "README.md": {
+          "url": "https://raw.githubusercontent.com/dpfried/incoder/428012b761516bc9e8d9b5db9021914aab1f07b0/README.md",
+          "sha256": "331bb6e712108f81012c57c54e621c625a60258d56741ad6954574128f9df98c"
+        }
+      }
+    },
+    "body_status": "已核查方法与实验正文",
+    "body_anchor_lines": [
+      50,
+      233,
+      234,
+      240,
+      243,
+      247,
+      252,
+      255,
+      256,
+      258,
+      271,
+      294,
+      298,
+      306,
+      324,
+      326,
+      328,
+      329,
+      330,
+      332,
+      338,
+      341,
+      349,
+      357,
+      362,
+      363,
+      376,
+      377
+    ]
+  },
+  {
+    "key": "StructCoder",
+    "title": "StructCoder: Structure-Aware Transformer for Code Generation",
+    "authors": "Tipirneni, Zhu, Reddy",
+    "venue": "ACM TOSEM 2024",
+    "method": "T5-style encoder with AST/DFG structure, decoder predicts paths and flow",
+    "formula": "L=L_token+λ1 L_AST+λ2 L_DFG",
+    "objective_scale": "Pretrained CodeT5 base, structure-aware denoising and downstream tasks",
+    "result_and_ablation": "§4.3.1 and Tables 5/8 component ablations, Table code-translation StructCoder BLEU 84.43 Java→C#",
+    "transfer": "Closest to P54 auxiliary structure prediction; FEPT directly changes likelihood",
+    "relevant_limit": "Full target AST for supervision cannot serve as an inference feature",
+    "source": {
+      "file": "sources/StructCoder.pdf",
+      "url": "https://arxiv.org/pdf/2206.05239",
+      "sha256": "cb78a635a70849518f653fa9aa60c8c95b8dc54d8cef64ede7342fe085c8e246"
+    },
+    "available_repository": {
+      "key": "StructCoder",
+      "arxiv": "",
+      "repo": "reddy-lab-code-research/StructCoder",
+      "paper_override": "https://arxiv.org/pdf/2206.05239v3",
+      "pdf_failures": [
+        [
+          "https://arxiv.org/pdf/2206.05239v3",
+          "TimeoutError('The read operation timed out')"
+        ]
+      ],
+      "commit": "b3e5325cf9ae5a94b669a35f5b065ae1b2fa09c5",
+      "source": {
+        "README.md": {
+          "url": "https://raw.githubusercontent.com/reddy-lab-code-research/StructCoder/b3e5325cf9ae5a94b669a35f5b065ae1b2fa09c5/README.md",
+          "sha256": "11af02d78f8fc0cf51c42f3159fe8b1d307de2012fb792190659095e7e0a5355"
+        }
+      }
+    },
+    "body_status": "已核查方法与实验正文",
+    "body_anchor_lines": [
+      21,
+      33,
+      98,
+      102,
+      103,
+      105,
+      121,
+      122,
+      125,
+      134,
+      142,
+      169,
+      172,
+      173,
+      176,
+      181,
+      191,
+      291,
+      441,
+      455,
+      457,
+      475,
+      480,
+      484,
+      486,
+      502,
+      504,
+      515
+    ]
+  },
+  {
+    "key": "Transformer",
+    "title": "Attention Is All You Need",
+    "authors": "Vaswani, Shazeer, Parmar, Uszkoreit, Jones, Gomez, Kaiser, Polosukhin",
+    "venue": "NeurIPS 2017",
+    "method": "Multi-head attention, masked decoder, encoder-decoder",
+    "formula": "Attn=softmax(QKᵀ/√d_k+mask)V",
+    "objective_scale": "Encoder-decoder CE; 65M base/213M big",
+    "result_and_ablation": "§6 Table 2 big 28.4 en-de/41.0 en-fr; Table 3 varies attention heads and dimensions",
+    "transfer": "Unmodified local Causal SDPA and training path retained",
+    "relevant_limit": "Translation model performance is not crystal reconstruction evidence",
+    "source": {
+      "file": "sources/Transformer.pdf",
+      "url": "https://papers.nips.cc/paper_files/paper/2017/file/3f5ee243547dee91fbd053c1c4a845aa-Paper.pdf",
+      "sha256": "d87d482d5ae7960e2e43d7dd6d21377e60e73e8fce1bf2a01aff7aca8a08c537"
+    },
+    "available_repository": {
+      "key": "Transformer",
+      "arxiv": "",
+      "repo": "tensorflow/tensor2tensor",
+      "paper_override": "https://papers.nips.cc/paper_files/paper/2017/file/3f5ee243547dee91fbd053c1c4a845aa-Paper.pdf",
+      "pdf_failures": [],
+      "pdf_url": "https://papers.nips.cc/paper_files/paper/2017/file/3f5ee243547dee91fbd053c1c4a845aa-Paper.pdf",
+      "pdf_sha256": "d87d482d5ae7960e2e43d7dd6d21377e60e73e8fce1bf2a01aff7aca8a08c537",
+      "commit": "bafdc1b67730430d38d6ab802cbd51f9d053ba2e",
+      "source": {
+        "README.md": {
+          "url": "https://raw.githubusercontent.com/tensorflow/tensor2tensor/bafdc1b67730430d38d6ab802cbd51f9d053ba2e/README.md",
+          "sha256": "f5c84772c4f81e941cea69c0f493cbad6eb86024d16573f550ad457bf87898ec"
+        }
+      }
+    },
+    "body_status": "已核查方法与实验正文",
+    "body_anchor_lines": [
+      17,
+      19,
+      32,
+      38,
+      58,
+      83,
+      90,
+      97,
+      218,
+      246,
+      247,
+      266,
+      303,
+      323,
+      349,
+      351,
+      362,
+      364,
+      365,
+      372,
+      373,
+      378,
+      405,
+      414,
+      416,
+      435,
+      465,
+      477
+    ]
+  },
+  {
+    "key": "Graphormer",
+    "title": "Do Transformers Really Perform Bad for Graph Representation?",
+    "authors": "Ying, Cai, Luo, Zheng, Ke, He, Shen, Liu",
+    "venue": "NeurIPS 2021",
+    "method": "Graph structural encoding adds centrality, distance and edge information",
+    "formula": "a_ij=q_i k_j/√d+b_spatial+b_edge",
+    "objective_scale": "Graph-level regression/classification. PCQM4M-LSC model tables",
+    "result_and_ablation": "§4.3/Table 5 ablate encodings, §§4.1–4.2 report task metrics",
+    "transfer": "P18 directly related; no re-use of post-completion graph distances in P92",
+    "relevant_limit": "Bidirectional input graph exists before readout, unlike generation",
+    "source": {
+      "file": "sources/Graphormer.pdf",
+      "url": "https://arxiv.org/pdf/2106.05234",
+      "sha256": "b7834da323d61c175546b5309fa132879a43aa162012e76e7d3d81d6ee86e17e"
+    },
+    "available_repository": {
+      "family": "related",
+      "key": "Graphormer",
+      "arxiv": "2106.05234",
+      "repo": "microsoft/Graphormer",
+      "paper_override": "",
+      "pdf_failures": [],
+      "pdf_url": "https://arxiv.org/pdf/2106.05234",
+      "pdf_sha256": "b7834da323d61c175546b5309fa132879a43aa162012e76e7d3d81d6ee86e17e",
+      "commit": "c55f56923c2d7cd654161a6c84b28a2db65b5f3d",
+      "source": {
+        "graphormer/modules/graphormer_graph_encoder_layer.py": {
+          "url": "https://raw.githubusercontent.com/microsoft/Graphormer/c55f56923c2d7cd654161a6c84b28a2db65b5f3d/graphormer/modules/graphormer_graph_encoder_layer.py",
+          "sha256": "5eac6eb09f2fba7ea8008306f560476cd05beeab85c9a1940874bd3d307afa2e"
+        },
+        "README.md": {
+          "url": "https://raw.githubusercontent.com/microsoft/Graphormer/c55f56923c2d7cd654161a6c84b28a2db65b5f3d/README.md",
+          "sha256": "3c6ab4a63630343099dd8b440985656df8f477cb08169d9981c16f5f3bac0593"
+        }
+      }
+    },
+    "body_status": "已核查方法与实验正文",
+    "body_anchor_lines": [
+      13,
+      19,
+      23,
+      37,
+      50,
+      71,
+      84,
+      103,
+      159,
+      237,
+      252,
+      253,
+      257,
+      304,
+      339,
+      340,
+      364,
+      365,
+      376,
+      383,
+      409,
+      410,
+      417,
+      418,
+      426,
+      427,
+      441,
+      442
+    ]
+  }
+]

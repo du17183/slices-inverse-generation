@@ -1,0 +1,10 @@
+parent=@DIAGNOSTIC_ROOT@
+source "$parent/p15_20261120/configs/env.sh"
+p16="$parent/p16_20261120"
+export PYTHONPATH="$p16/src:$PYTHONPATH"
+export TMPDIR="$p16/runtime/tmp" XDG_CACHE_HOME="$p16/runtime/cache" MPLCONFIGDIR="$p16/runtime/mpl"
+export SLICES_MODEL_CACHE="$p16/runtime/cache/slices" NEQUIP_CACHE_DIR="$p16/runtime/cache/nequip"
+export TORCH_HOME="$p16/runtime/cache/torch" CUDA_CACHE_PATH="$p16/runtime/cache/cuda"
+export TORCHINDUCTOR_CACHE_DIR="$p16/runtime/cache/inductor" TORCH_EXTENSIONS_DIR="$p16/runtime/cache/extensions"
+export TRITON_CACHE_DIR="$p16/runtime/cache/triton"
+mkdir -p "$MPLCONFIGDIR"

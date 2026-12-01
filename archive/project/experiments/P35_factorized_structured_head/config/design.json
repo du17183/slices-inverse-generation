@@ -1,0 +1,24 @@
+{
+  "task": "eform",
+  "checkpoint_seeds": [42, 43, 44],
+  "train_groups": 512,
+  "train_selection": "first by SHA256(P35-train-v1:Group_ID)",
+  "validation": "all frozen eligible P27 A val groups",
+  "optimization_seed": 351126,
+  "bootstrap_seed": 350001,
+  "bootstrap_draws": 10000,
+  "training_updates": 200,
+  "batch_size": 8,
+  "learning_rate": 0.0006,
+  "optimizer": "AdamW, weight decay 0.01",
+  "key_width": 32,
+  "causal_atol": 0.00002,
+  "gate": {
+    "pointer_U_and_V": "H2 minus H1 pooled paired 95% lower bound > 0 and positive at least 2 of 3 seeds, for both roles",
+    "structured_U_V_and_edge": "H3 minus H0 and H4 pooled paired 95% lower bound > 0, positive at least 2 of 3 seeds, for U, V and teacher-forced exact edge",
+    "structured_nll": "H3 edge NLL reduction versus H0 and H4 has paired 95% lower bound > 0 and positive at least 2 of 3 seeds",
+    "tau_harm": "H3 minus H0 pooled tau accuracy lower bound > -0.01; no individual seed drops by > 0.01",
+    "support": "Top1 pointer differences for U and V positive in at least two of three support bins (2–4, 5–8, 9+) and no negative pooled 95% upper bound in any such bin",
+    "decision": "All gates and engineering tests must pass. Flat full-token NLL improvement not required for conditional GPU pilot when all structural gates pass."
+  }
+}

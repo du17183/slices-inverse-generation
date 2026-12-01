@@ -1,0 +1,9 @@
+{
+  "scope": "MatterGPT v4.0.2 engineering baseline on frozen 1903/238/238 split",
+  "stages": {"pilot": ["joint:42:M1","joint:42:M2","joint:42:M3"], "full_tasks":["eform","bandgap","joint"], "train_seeds":[42,43,44], "main_arms":["M0","M1","M2","M3"], "matched_joint_arm":"M4"},
+  "updates": 500, "batch": 16, "precision": "amp_bfloat16_fp32_weights",
+  "optimizer": {"lr": 0.00005, "warmup": 25, "lr_floor": 0.00001, "betas": [0.9,0.95], "decay":0.1, "clip":1.0},
+  "sites": [3,6,8], "sample_count":100, "sample_batch":20, "temperature":0.9,"top_k":50,"top_p":0.9,
+  "horizon":415, "decoders":["C0","C2"], "reference_cpu_workers":24,
+  "sampling_seed_base":2711221000, "bootstrap_seed":2711221990,"bootstrap_reps":20000
+}

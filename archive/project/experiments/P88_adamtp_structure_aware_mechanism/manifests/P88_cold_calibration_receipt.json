@@ -1,0 +1,19 @@
+{
+  "n": 20000,
+  "joint_forwards": 313,
+  "threshold": 0.18733887374401093,
+  "historical_threshold": 0.18733887374401093,
+  "average_group_length": 3.0,
+  "depth_differences": 0,
+  "original_depth_sha256": "4f642151776a4381bb678b8e1a5d3e3958e1bcd3e84af3a733da8b2090d401bd",
+  "output_sha256": "9a96669d834d3bacf0dc91a6221097c9ec79f441a409cbf18e157463913e89ee",
+  "cuda_forward_entropy_and_h2d_s": 36.718045017242424,
+  "cpu_pack_s": 1.676377959549427,
+  "cpu_assign_s": 2.4523751442320645,
+  "host_transfer_wait_s": 34.81031171930954,
+  "write_s": 0.724763581994921,
+  "loop_and_save_s": 41.71940295677632,
+  "cuda_clocks_overlap_with_host_wait": true,
+  "train_only": true,
+  "authoritative_mask": "historical"
+}

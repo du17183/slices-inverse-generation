@@ -1,0 +1,483 @@
+{
+  "choices": {
+    "MLE": {
+      "candidates": [
+        {
+          "key": "F0",
+          "step": 0,
+          "joint": 43.0,
+          "novel": 83.0,
+          "allowed": true
+        },
+        {
+          "key": "MLE-s250",
+          "step": 250,
+          "joint": 38.0,
+          "novel": 76.5,
+          "allowed": false
+        },
+        {
+          "key": "MLE-s500",
+          "step": 500,
+          "joint": 43.0,
+          "novel": 86.5,
+          "allowed": true
+        },
+        {
+          "key": "MLE-s1000",
+          "step": 1000,
+          "joint": 39.5,
+          "novel": 80.0,
+          "allowed": true
+        },
+        {
+          "key": "MLE-s1500",
+          "step": 1500,
+          "joint": 49.5,
+          "novel": 85.0,
+          "allowed": true
+        },
+        {
+          "key": "MLE-s2000",
+          "step": 2000,
+          "joint": 45.5,
+          "novel": 86.0,
+          "allowed": true
+        }
+      ],
+      "selected": {
+        "key": "MLE-s1500",
+        "step": 1500,
+        "joint": 49.5,
+        "novel": 85.0,
+        "allowed": true
+      }
+    },
+    "K2": {
+      "candidates": [
+        {
+          "key": "F0",
+          "step": 0,
+          "joint": 43.0,
+          "novel": 83.0,
+          "allowed": true
+        },
+        {
+          "key": "K2-s250",
+          "step": 250,
+          "joint": 42.0,
+          "novel": 80.0,
+          "allowed": true
+        },
+        {
+          "key": "K2-s500",
+          "step": 500,
+          "joint": 45.0,
+          "novel": 88.5,
+          "allowed": true
+        },
+        {
+          "key": "K2-s1000",
+          "step": 1000,
+          "joint": 38.5,
+          "novel": 81.0,
+          "allowed": true
+        },
+        {
+          "key": "K2-s1500",
+          "step": 1500,
+          "joint": 52.0,
+          "novel": 89.0,
+          "allowed": true
+        },
+        {
+          "key": "K2-s2000",
+          "step": 2000,
+          "joint": 48.0,
+          "novel": 87.0,
+          "allowed": true
+        }
+      ],
+      "selected": {
+        "key": "K2-s1500",
+        "step": 1500,
+        "joint": 52.0,
+        "novel": 89.0,
+        "allowed": true
+      }
+    },
+    "DenseExperts": {
+      "candidates": [
+        {
+          "key": "F0",
+          "step": 0,
+          "joint": 43.0,
+          "novel": 83.0,
+          "allowed": true
+        },
+        {
+          "key": "DenseExperts-s250",
+          "step": 250,
+          "joint": 37.5,
+          "novel": 77.5,
+          "allowed": false
+        },
+        {
+          "key": "DenseExperts-s500",
+          "step": 500,
+          "joint": 41.5,
+          "novel": 86.5,
+          "allowed": true
+        },
+        {
+          "key": "DenseExperts-s1000",
+          "step": 1000,
+          "joint": 41.5,
+          "novel": 81.0,
+          "allowed": true
+        },
+        {
+          "key": "DenseExperts-s1500",
+          "step": 1500,
+          "joint": 52.5,
+          "novel": 84.5,
+          "allowed": true
+        },
+        {
+          "key": "DenseExperts-s2000",
+          "step": 2000,
+          "joint": 52.0,
+          "novel": 83.0,
+          "allowed": true
+        }
+      ],
+      "selected": {
+        "key": "DenseExperts-s1500",
+        "step": 1500,
+        "joint": 52.5,
+        "novel": 84.5,
+        "allowed": true
+      }
+    },
+    "DenseWide": {
+      "candidates": [
+        {
+          "key": "F0",
+          "step": 0,
+          "joint": 43.0,
+          "novel": 83.0,
+          "allowed": true
+        },
+        {
+          "key": "DenseWide-s250",
+          "step": 250,
+          "joint": 34.0,
+          "novel": 75.5,
+          "allowed": false
+        },
+        {
+          "key": "DenseWide-s500",
+          "step": 500,
+          "joint": 41.5,
+          "novel": 84.5,
+          "allowed": true
+        },
+        {
+          "key": "DenseWide-s1000",
+          "step": 1000,
+          "joint": 41.5,
+          "novel": 79.5,
+          "allowed": true
+        },
+        {
+          "key": "DenseWide-s1500",
+          "step": 1500,
+          "joint": 49.0,
+          "novel": 82.0,
+          "allowed": true
+        },
+        {
+          "key": "DenseWide-s2000",
+          "step": 2000,
+          "joint": 51.5,
+          "novel": 85.0,
+          "allowed": true
+        }
+      ],
+      "selected": {
+        "key": "DenseWide-s2000",
+        "step": 2000,
+        "joint": 51.5,
+        "novel": 85.0,
+        "allowed": true
+      }
+    },
+    "SwitchMass": {
+      "candidates": [
+        {
+          "key": "F0",
+          "step": 0,
+          "joint": 43.0,
+          "novel": 83.0,
+          "allowed": true
+        },
+        {
+          "key": "SwitchMass-s250",
+          "step": 250,
+          "joint": 37.0,
+          "novel": 78.0,
+          "allowed": true
+        },
+        {
+          "key": "SwitchMass-s500",
+          "step": 500,
+          "joint": 38.5,
+          "novel": 88.5,
+          "allowed": true
+        },
+        {
+          "key": "SwitchMass-s1000",
+          "step": 1000,
+          "joint": 43.0,
+          "novel": 84.5,
+          "allowed": true
+        },
+        {
+          "key": "SwitchMass-s1500",
+          "step": 1500,
+          "joint": 48.0,
+          "novel": 82.5,
+          "allowed": true
+        },
+        {
+          "key": "SwitchMass-s2000",
+          "step": 2000,
+          "joint": 55.5,
+          "novel": 85.5,
+          "allowed": true
+        }
+      ],
+      "selected": {
+        "key": "SwitchMass-s2000",
+        "step": 2000,
+        "joint": 55.5,
+        "novel": 85.5,
+        "allowed": true
+      }
+    },
+    "SharedResidual": {
+      "candidates": [
+        {
+          "key": "F0",
+          "step": 0,
+          "joint": 43.0,
+          "novel": 83.0,
+          "allowed": true
+        },
+        {
+          "key": "SharedResidual-s250",
+          "step": 250,
+          "joint": 34.5,
+          "novel": 75.5,
+          "allowed": false
+        },
+        {
+          "key": "SharedResidual-s500",
+          "step": 500,
+          "joint": 40.0,
+          "novel": 85.0,
+          "allowed": true
+        },
+        {
+          "key": "SharedResidual-s1000",
+          "step": 1000,
+          "joint": 42.5,
+          "novel": 84.5,
+          "allowed": true
+        },
+        {
+          "key": "SharedResidual-s1500",
+          "step": 1500,
+          "joint": 46.5,
+          "novel": 79.5,
+          "allowed": true
+        },
+        {
+          "key": "SharedResidual-s2000",
+          "step": 2000,
+          "joint": 56.0,
+          "novel": 86.0,
+          "allowed": true
+        }
+      ],
+      "selected": {
+        "key": "SharedResidual-s2000",
+        "step": 2000,
+        "joint": 56.0,
+        "novel": 86.0,
+        "allowed": true
+      }
+    },
+    "CausalSoft": {
+      "candidates": [
+        {
+          "key": "F0",
+          "step": 0,
+          "joint": 43.0,
+          "novel": 83.0,
+          "allowed": true
+        },
+        {
+          "key": "CausalSoft-s250",
+          "step": 250,
+          "joint": 37.5,
+          "novel": 76.0,
+          "allowed": false
+        },
+        {
+          "key": "CausalSoft-s500",
+          "step": 500,
+          "joint": 39.0,
+          "novel": 86.5,
+          "allowed": true
+        },
+        {
+          "key": "CausalSoft-s1000",
+          "step": 1000,
+          "joint": 39.5,
+          "novel": 78.5,
+          "allowed": true
+        },
+        {
+          "key": "CausalSoft-s1500",
+          "step": 1500,
+          "joint": 49.0,
+          "novel": 80.5,
+          "allowed": true
+        },
+        {
+          "key": "CausalSoft-s2000",
+          "step": 2000,
+          "joint": 49.5,
+          "novel": 84.0,
+          "allowed": true
+        }
+      ],
+      "selected": {
+        "key": "CausalSoft-s1500",
+        "step": 1500,
+        "joint": 49.0,
+        "novel": 80.5,
+        "allowed": true
+      }
+    },
+    "QKNormLate": {
+      "candidates": [
+        {
+          "key": "F0",
+          "step": 0,
+          "joint": 43.0,
+          "novel": 83.0,
+          "allowed": true
+        },
+        {
+          "key": "QKNormLate-s250",
+          "step": 250,
+          "joint": 38.5,
+          "novel": 77.5,
+          "allowed": false
+        },
+        {
+          "key": "QKNormLate-s500",
+          "step": 500,
+          "joint": 43.5,
+          "novel": 86.5,
+          "allowed": true
+        },
+        {
+          "key": "QKNormLate-s1000",
+          "step": 1000,
+          "joint": 38.5,
+          "novel": 79.0,
+          "allowed": true
+        },
+        {
+          "key": "QKNormLate-s1500",
+          "step": 1500,
+          "joint": 51.0,
+          "novel": 83.5,
+          "allowed": true
+        },
+        {
+          "key": "QKNormLate-s2000",
+          "step": 2000,
+          "joint": 47.5,
+          "novel": 85.5,
+          "allowed": true
+        }
+      ],
+      "selected": {
+        "key": "QKNormLate-s1500",
+        "step": 1500,
+        "joint": 51.0,
+        "novel": 83.5,
+        "allowed": true
+      }
+    },
+    "TalkPostLate": {
+      "candidates": [
+        {
+          "key": "F0",
+          "step": 0,
+          "joint": 43.0,
+          "novel": 83.0,
+          "allowed": true
+        },
+        {
+          "key": "TalkPostLate-s250",
+          "step": 250,
+          "joint": 37.0,
+          "novel": 78.0,
+          "allowed": true
+        },
+        {
+          "key": "TalkPostLate-s500",
+          "step": 500,
+          "joint": 44.5,
+          "novel": 87.0,
+          "allowed": true
+        },
+        {
+          "key": "TalkPostLate-s1000",
+          "step": 1000,
+          "joint": 42.0,
+          "novel": 83.5,
+          "allowed": true
+        },
+        {
+          "key": "TalkPostLate-s1500",
+          "step": 1500,
+          "joint": 44.5,
+          "novel": 78.0,
+          "allowed": true
+        },
+        {
+          "key": "TalkPostLate-s2000",
+          "step": 2000,
+          "joint": 51.0,
+          "novel": 88.5,
+          "allowed": true
+        }
+      ],
+      "selected": {
+        "key": "TalkPostLate-s2000",
+        "step": 2000,
+        "joint": 51.0,
+        "novel": 88.5,
+        "allowed": true
+      }
+    }
+  },
+  "novel_cutoff": 78.0,
+  "dev_metrics_sha256": "c8c3d4182563c56f998062d7b881364b2c2418fd4b4b8935b7fec2f204b27303"
+}

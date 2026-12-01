@@ -1,0 +1,378 @@
+{
+  "data": {
+    "eligible": 24522,
+    "dual_fields": 24668,
+    "blocked_protected_ids": [
+      "M:train:11859",
+      "M:train:20475",
+      "M:train:2801"
+    ],
+    "scales": [
+      1847,
+      5000,
+      10000,
+      20000
+    ]
+  },
+  "training": {
+    "A1": [
+      [
+        "clock.pt",
+        216642115
+      ],
+      [
+        "resume.pt",
+        627851853
+      ],
+      [
+        "step_0.pt",
+        216654117
+      ],
+      [
+        "step_1000.pt",
+        216661451
+      ],
+      [
+        "step_2000.pt",
+        216661451
+      ],
+      [
+        "step_250.pt",
+        216661161
+      ],
+      [
+        "step_500.pt",
+        216661161
+      ],
+      [
+        "tokens.pt",
+        216654181
+      ]
+    ],
+    "A2": [
+      [
+        "clock.pt",
+        229948607
+      ],
+      [
+        "resume.pt",
+        666392267
+      ],
+      [
+        "step_0.pt",
+        229961778
+      ],
+      [
+        "step_1000.pt",
+        229969099
+      ],
+      [
+        "step_2000.pt",
+        229969099
+      ],
+      [
+        "step_250.pt",
+        229968792
+      ],
+      [
+        "step_500.pt",
+        229968792
+      ],
+      [
+        "tokens.pt",
+        229961778
+      ]
+    ],
+    "B1": [
+      [
+        "clock.pt",
+        216642115
+      ],
+      [
+        "resume.pt",
+        627851853
+      ],
+      [
+        "step_0.pt",
+        216654117
+      ],
+      [
+        "step_1000.pt",
+        216661451
+      ],
+      [
+        "step_2000.pt",
+        216661451
+      ],
+      [
+        "step_250.pt",
+        216661161
+      ],
+      [
+        "step_500.pt",
+        216661161
+      ],
+      [
+        "tokens.pt",
+        216654181
+      ]
+    ],
+    "B2": [
+      [
+        "clock.pt",
+        229948607
+      ],
+      [
+        "resume.pt",
+        666392267
+      ],
+      [
+        "step_0.pt",
+        229961778
+      ],
+      [
+        "step_1000.pt",
+        229969099
+      ],
+      [
+        "step_2000.pt",
+        229969099
+      ],
+      [
+        "step_250.pt",
+        229968792
+      ],
+      [
+        "step_500.pt",
+        229968792
+      ],
+      [
+        "tokens.pt",
+        229961778
+      ]
+    ],
+    "C1": [
+      [
+        "clock.pt",
+        216642115
+      ],
+      [
+        "resume.pt",
+        627851853
+      ],
+      [
+        "step_0.pt",
+        216654117
+      ],
+      [
+        "step_1000.pt",
+        216661451
+      ],
+      [
+        "step_2000.pt",
+        216661451
+      ],
+      [
+        "step_250.pt",
+        216661161
+      ],
+      [
+        "step_500.pt",
+        216661161
+      ],
+      [
+        "tokens.pt",
+        216654181
+      ]
+    ],
+    "C2": [
+      [
+        "clock.pt",
+        229948607
+      ],
+      [
+        "resume.pt",
+        666392267
+      ],
+      [
+        "step_0.pt",
+        229961778
+      ],
+      [
+        "step_1000.pt",
+        229969099
+      ],
+      [
+        "step_2000.pt",
+        229969099
+      ],
+      [
+        "step_250.pt",
+        229968792
+      ],
+      [
+        "step_500.pt",
+        229968792
+      ],
+      [
+        "tokens.pt",
+        229961778
+      ]
+    ],
+    "D1": [
+      [
+        "clock.pt",
+        216642115
+      ],
+      [
+        "resume.pt",
+        627851853
+      ],
+      [
+        "step_0.pt",
+        216654117
+      ],
+      [
+        "step_1000.pt",
+        216661451
+      ],
+      [
+        "step_2000.pt",
+        216661451
+      ],
+      [
+        "step_250.pt",
+        216661161
+      ],
+      [
+        "step_500.pt",
+        216661161
+      ],
+      [
+        "tokens.pt",
+        216654181
+      ]
+    ],
+    "D2": [
+      [
+        "clock.pt",
+        229948607
+      ],
+      [
+        "resume.pt",
+        666392267
+      ],
+      [
+        "step_0.pt",
+        229961778
+      ],
+      [
+        "step_1000.pt",
+        229969099
+      ],
+      [
+        "step_2000.pt",
+        229969099
+      ],
+      [
+        "step_250.pt",
+        229968792
+      ],
+      [
+        "step_500.pt",
+        229968792
+      ],
+      [
+        "tokens.pt",
+        229961778
+      ]
+    ]
+  },
+  "evaluation": {
+    "dev": {
+      "cases": 33,
+      "n_per_case": 100,
+      "counts": {
+        "requests": 3300,
+        "reconstruct_RECONSTRUCTION_FAIL": 191,
+        "reasonable_structure_files": 3007,
+        "ALIGNN_success": 3007,
+        "P0_success": 3015,
+        "reconstruct_FULL_ENDPOINT": 3015,
+        "reconstruct_SYNTAX_FAIL": 54,
+        "reconstruct_NATIVE_GRAPH_REJECTED": 37,
+        "reconstruct_NO_REFINED_ENDPOINT": 3
+      }
+    },
+    "test": {
+      "cases": 9,
+      "n_per_case": 500,
+      "counts": {
+        "reasonable_structure_files": 4108,
+        "requests": 4500,
+        "ALIGNN_success": 4108,
+        "P0_success": 4117,
+        "reconstruct_FULL_ENDPOINT": 4117,
+        "reconstruct_RECONSTRUCTION_FAIL": 242,
+        "reconstruct_NATIVE_GRAPH_REJECTED": 88,
+        "reconstruct_SYNTAX_FAIL": 51,
+        "reconstruct_WATCHDOG_TIMEOUT": 1,
+        "reconstruct_NO_REFINED_ENDPOINT": 1
+      }
+    },
+    "matched": {
+      "cases": 16,
+      "n_per_case": 100,
+      "counts": {
+        "requests": 1600,
+        "reconstruct_RECONSTRUCTION_FAIL": 79,
+        "reasonable_structure_files": 1474,
+        "ALIGNN_success": 1474,
+        "P0_success": 1477,
+        "reconstruct_FULL_ENDPOINT": 1477,
+        "reconstruct_NATIVE_GRAPH_REJECTED": 22,
+        "reconstruct_SYNTAX_FAIL": 21,
+        "reconstruct_NO_REFINED_ENDPOINT": 1
+      }
+    },
+    "response": {
+      "cases": 9,
+      "n_per_case": 200,
+      "counts": {
+        "reasonable_structure_files": 1662,
+        "requests": 1800,
+        "ALIGNN_success": 1662,
+        "P0_success": 1665,
+        "reconstruct_FULL_ENDPOINT": 1665,
+        "reconstruct_RECONSTRUCTION_FAIL": 80,
+        "reconstruct_NATIVE_GRAPH_REJECTED": 33,
+        "reconstruct_SYNTAX_FAIL": 21,
+        "reconstruct_WATCHDOG_TIMEOUT": 1
+      }
+    }
+  },
+  "cards": [
+    0,
+    5,
+    7
+  ],
+  "phases_and_devices": {
+    "benchmark": 0,
+    "B1": 0,
+    "B2": 0,
+    "A1": 0,
+    "A2": 0,
+    "C1": 0,
+    "C2": 0,
+    "D1": 0,
+    "D2": 0,
+    "dev": 0,
+    "test": 0,
+    "matched": 5,
+    "response": 7
+  },
+  "host": "compute-2",
+  "gpu_h": 0.8752537597550286,
+  "training_seed": 45042,
+  "status": "PASS"
+}

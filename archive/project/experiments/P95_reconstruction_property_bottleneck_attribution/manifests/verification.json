@@ -1,0 +1,22 @@
+{
+  "status": "PASS",
+  "reports": 11,
+  "csvs": 7,
+  "historical_requests": 8100,
+  "replay_calls": 96,
+  "matched_replay_inputs": 48,
+  "exact_historic_CIF_inputs": 24,
+  "p93_verified_P74_exceptions": 194,
+  "gpu_hours": 0,
+  "final_questions": 20,
+  "source_manifest_sha256": {
+    "P92": "dbc4f215a614e53e1490eecbd7359706178cbdd2c47313940bca94c4fce66587",
+    "P93": "bcad1dd2fc7c101933b06bf95dd8389f838546c11808e41ed81919e6fd6484f4",
+    "P94": "ecd2546f89c496cf5919279463572aa42fa3a07bfc0d1cdd0869884edc3e9f1b"
+  },
+  "prior_seals": [
+    "prereg",
+    "replay_roster",
+    "replay_energy_boundary"
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "status": "GO",
+  "selected": "Fixed coverage",
+  "decisions": {
+    "Entropy selection": {
+      "status": "STOP",
+      "arm": "AdaMTP",
+      "comparators": [
+        "RandomMatched",
+        "TypeMatchedRandom"
+      ],
+      "weakest_gain": 3.3333333333333357,
+      "gates": {
+        "matched": true,
+        "learned": true,
+        "request_gain": true,
+        "structure": true,
+        "P0": true,
+        "K2_point": false,
+        "MLE_point": true
+      },
+      "next_method": "Structure-Calibrated Adaptive MTP"
+    },
+    "Role profile": {
+      "status": "STOP",
+      "arm": "TypeMatchedRandom",
+      "comparators": [
+        "RandomMatched"
+      ],
+      "weakest_gain": 0.3333333333333357,
+      "gates": {
+        "matched": true,
+        "learned": true,
+        "request_gain": false,
+        "structure": true,
+        "P0": false,
+        "K2_point": false,
+        "MLE_point": true
+      },
+      "next_method": "Structure-Role Balanced MTP"
+    },
+    "Fixed coverage": {
+      "status": "GO",
+      "arm": "FixedCoverage",
+      "comparators": [
+        "TypeMatchedRandom"
+      ],
+      "weakest_gain": 7.666666666666664,
+      "gates": {
+        "matched": true,
+        "learned": true,
+        "request_gain": true,
+        "structure": true,
+        "P0": true,
+        "K2_point": true,
+        "MLE_point": true
+      },
+      "next_method": "Structure-Role Balanced MTP"
+    },
+    "Events and prefix state": {
+      "status": "STOP",
+      "arm": "StructureAware",
+      "comparators": [
+        "TypeMatchedRandom",
+        "FixedCoverage",
+        "AdaMTP"
+      ],
+      "weakest_gain": -4.666666666666664,
+      "gates": {
+        "matched": true,
+        "learned": true,
+        "request_gain": false,
+        "structure": false,
+        "P0": true,
+        "K2_point": false,
+        "MLE_point": true
+      },
+      "next_method": "Event-Coherent Multi-Token Prediction"
+    }
+  },
+  "gpu_hours": 0.7004230744971169,
+  "actual_formal_cases": 7,
+  "formal_requests_per_arm": 300
+}

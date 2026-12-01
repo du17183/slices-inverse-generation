@@ -1,0 +1,21 @@
+{
+  "host": "compute-2",
+  "cards": {
+    "0": {
+      "uuid": "GPU-REDACTED",
+      "name": "NVIDIA H20",
+      "free_MiB": 93671,
+      "total_MiB": 97871
+    },
+    "6": {
+      "uuid": "GPU-REDACTED",
+      "name": "NVIDIA H20",
+      "free_MiB": 90831,
+      "total_MiB": 97871
+    }
+  },
+  "shared": true,
+  "phase": "smoke",
+  "GPU_total_sec": 7200,
+  "memory_free_guard_MiB": 18000
+}

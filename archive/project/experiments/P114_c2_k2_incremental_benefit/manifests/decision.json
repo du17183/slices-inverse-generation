@@ -1,0 +1,101 @@
+{
+  "status": "PASS",
+  "verdict": "CONDITIONAL GO",
+  "adopt_k2_as_default": false,
+  "default_base": "C2+MLE",
+  "default_d4": "C2+MLE+D4",
+  "additional_example": "C2+PRA-MLE+D4",
+  "k2_role": "training comparator",
+  "capability": "C2 main-head compatibility",
+  "c2_k2_interaction": "not identifiable with fixed C2",
+  "raw_reasonable_effect": {
+    "layer": "all-candidates",
+    "contrast": "All K, PRA off",
+    "metric": "valid",
+    "unit": "pp",
+    "effect": 0.023237179487179488,
+    "seed_sd": 0.008859512975759608,
+    "seed_ci95": [
+      0.001228929196626389,
+      0.04524542977773259
+    ],
+    "seed_values": [
+      0.030048076923076924,
+      0.026442307692307692,
+      0.013221153846153846
+    ],
+    "target_effect": 0.023237179487179484,
+    "target_ci95": [
+      0.007612179487179486,
+      0.039663461538461536
+    ],
+    "simultaneous_four_lcb_target_bootstrap": 0.005608974358974357,
+    "seed80_mde": 0.02891783618167316,
+    "seeds": 3,
+    "targets": 104,
+    "seed_target_pairs": 312,
+    "weighted_positive_mean": 0.9511217948717948,
+    "weighted_negative_mean": 0.9278846153846154
+  },
+  "final_d2_reasonable_effect": {
+    "layer": "selected",
+    "contrast": "D2 (G010−G000)",
+    "metric": "valid",
+    "unit": "pp",
+    "effect": 0.002136752136752137,
+    "seed_sd": 0.003700963264036063,
+    "seed_ci95": [
+      -0.007056950277128508,
+      0.011330454550632783
+    ],
+    "seed_values": [
+      0.0,
+      0.006410256410256411,
+      0.0
+    ],
+    "target_effect": 0.002136752136752137,
+    "target_ci95": [
+      0.0,
+      0.006410256410256411
+    ],
+    "simultaneous_four_lcb_target_bootstrap": 0.0,
+    "seed80_mde": 0.012080105269512188,
+    "seeds": 3,
+    "targets": 104,
+    "seed_target_pairs": 312,
+    "weighted_positive_mean": 1.0,
+    "weighted_negative_mean": 0.997863247863248
+  },
+  "final_d4_joint_effect": {
+    "layer": "selected",
+    "contrast": "D4 (G011−G001)",
+    "metric": "joint",
+    "unit": "pp",
+    "effect": -0.001068376068376068,
+    "seed_sd": 0.009791828408025297,
+    "seed_ci95": [
+      -0.02539262628343847,
+      0.023255874146686333
+    ],
+    "seed_values": [
+      -0.003205128205128201,
+      0.009615384615384612,
+      -0.009615384615384616
+    ],
+    "target_effect": -0.0010683760683760667,
+    "target_ci95": [
+      -0.024572649572649572,
+      0.022435897435897433
+    ],
+    "simultaneous_four_lcb_target_bootstrap": -0.027777777777777776,
+    "seed80_mde": 0.03196095435461013,
+    "seeds": 3,
+    "targets": 104,
+    "seed_target_pairs": 312,
+    "weighted_positive_mean": 0.7767094017094017,
+    "weighted_negative_mean": 0.7777777777777778
+  },
+  "additional_gpu_h": 0,
+  "training_cuda_overhead_pct": 6.6917540358564676,
+  "complete_source_coverage": true
+}

@@ -1,0 +1,30 @@
+{
+  "arms": [
+    "MLE",
+    "K2",
+    "ResFormer",
+    "Canon",
+    "DenseFormer",
+    "GatedAttention"
+  ],
+  "engineering_blocked": [],
+  "max_updates": 2000,
+  "train_caps_s": {
+    "MLE": 375,
+    "K2": 387,
+    "ResFormer": 381,
+    "Canon": 472,
+    "DenseFormer": 412,
+    "GatedAttention": 390
+  },
+  "clock_s": 60,
+  "main_tokens": 2000000,
+  "c2_batch_reserve_s": 4.5,
+  "c0_batch_reserve_s": 4.5,
+  "dev_n": 100,
+  "test_n": 500,
+  "c0_n": 160,
+  "max_gpu_seconds": 14400,
+  "forecast_gpu_s": 7411.75851225853,
+  "benchmark_spent_s": 111.25851225852966
+}

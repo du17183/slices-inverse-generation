@@ -1,0 +1,12 @@
+{
+  "scope": "read_only_cpu_statistics_and_primary_literature",
+  "historical_runs": ["P92","P93","P94","P95","P96","P97"],
+  "training_seeds_primary": [9301,9302,9303],
+  "interval": "paired Student t, two-sided 95%, df=2",
+  "primary": "reasonable_unique per request, P96 repaired backend on P93 cohort",
+  "secondary": "common-reference-library novel reasonable unique per request",
+  "pointer_distance_tokens": [[0,32],[33,64],[65,96],[97,128],[129,null]],
+  "time_unit": "sum archived batched inference wall, no CPU reconstruction/quality cost",
+  "decision_levels": {"L0":"reuse","L1":"direct transfer","L2":"domain support or probability mapping change","L3":"independent identity or reference mechanism","L4":"independent architecture with theory and experiment"},
+  "resource_constraint": "0 GPU hours; no forward, generation, training or evaluators"
+}

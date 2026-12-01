@@ -1,0 +1,84 @@
+{
+  "status": "STOP",
+  "gate": true,
+  "primary": [
+    {
+      "outcome": "valid",
+      "pilot_delta": 0.0,
+      "test": {
+        "stage": "test",
+        "decode": "C2",
+        "seed": "greedy",
+        "stratum": "all",
+        "outcome": "valid",
+        "n": 237,
+        "mean_a": 0.9957805907172996,
+        "mean_b": 1.0,
+        "delta": 0.004219409282700422,
+        "relative": 0.004237288135593168,
+        "ci95": [
+          0.0,
+          0.012658227848101266
+        ],
+        "neither": 0,
+        "only_a": 0,
+        "only_b": 1,
+        "both": 236,
+        "mcnemar_p": 1.0,
+        "discordance": 0.004219409282700422,
+        "holm": 1.0,
+        "observed_mde_80": 0.013008539920581692
+      },
+      "seed_deltas": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "prior_direction": false,
+      "reverse_sampling": false,
+      "meets_go": false
+    },
+    {
+      "outcome": "eform_hit",
+      "pilot_delta": -0.03125,
+      "test": {
+        "stage": "test",
+        "decode": "C2",
+        "seed": "greedy",
+        "stratum": "all",
+        "outcome": "eform_hit",
+        "n": 237,
+        "mean_a": 0.9662447257383966,
+        "mean_b": 0.9620253164556962,
+        "delta": -0.004219409282700422,
+        "relative": -0.004366812227074183,
+        "ci95": [
+          -0.02531645569620253,
+          0.012658227848101266
+        ],
+        "neither": 6,
+        "only_a": 3,
+        "only_b": 2,
+        "both": 226,
+        "mcnemar_p": 1.0,
+        "discordance": 0.02109704641350211,
+        "holm": 1.0,
+        "observed_mde_80": 0.02908797955044038
+      },
+      "seed_deltas": [
+        -0.02109704641350211,
+        -0.046413502109704644,
+        -0.02109704641350211
+      ],
+      "prior_direction": true,
+      "reverse_sampling": false,
+      "meets_go": false
+    }
+  ],
+  "maximum_test_used": 237,
+  "both_primary_CI_inside_practical_band": true,
+  "sampling_stable_practical_signal": false,
+  "scientific_training": 0,
+  "gpu_hours": 0.06233163543847493,
+  "protocol_sha256": "8d3c1ea8d136d41516807a1bc63b66556f57490bae5b09bde81e73c5bfdfcdff"
+}

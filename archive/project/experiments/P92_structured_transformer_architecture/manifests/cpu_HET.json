@@ -1,0 +1,32 @@
+{
+  "status": "PASS",
+  "device": "cpu",
+  "original_weights_exact": true,
+  "disabled_logits_exact": true,
+  "full_parameters": 51558272,
+  "new_parameters": 187776,
+  "step0_max_prob_diff": 0.0,
+  "initial_kv_max_abs": 5.7220458984375e-06,
+  "nonzero_kv_max_abs": 5.7220458984375e-06,
+  "compact_415_kv_max_abs": 5.960464477539062e-07,
+  "causal_max_abs": 0.0,
+  "trimmed_prefix_difference": 2.86102294921875e-06,
+  "mixed_precision_backward": true,
+  "gradients": {
+    "down.weight": 0.004154088441282511,
+    "position.weight": 0.00024003820726647973,
+    "norm.weight": 4.273158629075624e-05,
+    "norm.bias": 6.962064071558416e-05,
+    "qkv.weight": 0.0007678123656660318,
+    "combine.weight": 0.0005948906764388084,
+    "ff.0.weight": 5.213813346927054e-05,
+    "ff.0.bias": 4.189756509731524e-05,
+    "ff.1.weight": 0.0007788072107359767,
+    "ff.3.weight": 0.0010369621450081468,
+    "up.weight": 0.4007375240325928
+  },
+  "eos_padding_inputs": true,
+  "strict_roundtrip_sha256": "8c9e5f6ce2a0eeb9194d52eff568c6236bb71ac8092e48001e7ff2cf7eadcd61",
+  "parser_positions": 619,
+  "c2_positions": 613
+}

@@ -1,0 +1,48 @@
+{
+  "count": 90,
+  "requests": 1800,
+  "terminal_states": {
+    "EOS_FINISHED": 1777,
+    "TOKEN_LIMIT": 23
+  },
+  "sums": {
+    "executed_rows": 747000,
+    "active_rows": 375824,
+    "wasted_rows": 371176,
+    "stop_last_wasted_rows": 33320,
+    "gpu_events_s": 237.55947937011712,
+    "cpu_mask_s": 10.785441207999998,
+    "cpu_state_s": 1.2493757389999998,
+    "batch_wall_s": 237.1034297607839,
+    "gpu_accounted_segment_s": 237.95883506257087,
+    "prefill_rows": 1800
+  },
+  "wasted_fraction": 0.4968888888888889,
+  "unavailable_but_distinct": [
+    "per request/iteration timestamps",
+    "kernel execution-only time",
+    "cache movement cost",
+    "saved compute and wall time for alternative hardware schedules"
+  ],
+  "per_system_median_steps": {
+    "triclinic": 188.5,
+    "monoclinic": 202,
+    "orthorhombic": 214.5,
+    "tetragonal": 195,
+    "trigonal": 191,
+    "hexagonal": 192.0,
+    "cubic": 104.0
+  },
+  "downstream_archived_p96_states": {
+    "UNIQUE_CIF": 1558,
+    "PARAMETERIZED_FAMILY": 160,
+    "INVALID_STRUCTURE": 62,
+    "NUMERIC_FAILURE": 19,
+    "GEOMETRY_REJECTED": 1
+  },
+  "parse_or_native_reject_after_valid_readout": 39,
+  "concurrent_pipeline_P96_s": 616.3274557506666,
+  "concurrent_pipeline_ALIGNN_s": 617.1625895281322,
+  "concurrent_pipeline_P0_s": 617.9388572280295,
+  "concurrent_pipeline_matching_s": 628.5307003129274
+}

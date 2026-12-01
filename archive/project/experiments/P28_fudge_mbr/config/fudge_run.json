@@ -1,0 +1,15 @@
+{
+  "sampling_seed": 28112042,
+  "group_size": 8,
+  "blocks": 2,
+  "primary_arm": "F1_a1",
+  "arms": {"F0": [0.0,"bayes"], "F1_a05": [0.5,"bayes"], "F1_a1": [1.0,"bayes"], "F1_a2": [2.0,"bayes"], "F3_logodds": [1.0,"raw_odds"], "P14_conditional": [0.0,"conditional"]},
+  "minimum_observed_body_tokens": 8,
+  "deadline_gpu_s": 600,
+  "minimum_increase_in_independent_hits": 2,
+  "allowed_other_decoder_hit_loss": 2,
+  "allowed_reasonable_loss": 2,
+  "min_diversity_retention_ratio": 0.8,
+  "cpu_smoke_requests_per_cell": 2,
+  "reference_selection": "F4 reorders scored F0 pool; guided generation's first k vs posthoc F4 top k, independently per mode"
+}

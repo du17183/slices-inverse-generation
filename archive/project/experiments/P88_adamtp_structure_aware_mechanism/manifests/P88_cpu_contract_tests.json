@@ -1,0 +1,16 @@
+{
+  "real_batches": 6,
+  "arms": [
+    "RandomMatched",
+    "TypeMatchedRandom",
+    "FixedCoverage",
+    "StructureAware"
+  ],
+  "deterministic": true,
+  "role_masks_exact": true,
+  "per_span_exact": true,
+  "native_objective_bitwise": true,
+  "gradients_bitwise": true,
+  "future_period_counterfactuals": 20,
+  "Cuda": false
+}

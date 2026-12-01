@@ -1,0 +1,477 @@
+{
+  "formal": {
+    "status": "PASS",
+    "repetitions": 3
+  },
+  "by_arm_median": {
+    "B0": {
+      "wall_s": 25.705230571795255,
+      "cuda_stream_interval_s": 25.705146484375,
+      "physical_rows": 99600.0,
+      "active_rows": 54118.0,
+      "post_terminal_rows": 45482.0,
+      "padded_attention_slots": 0.0,
+      "requests_s": 9.336621172475963,
+      "generated_tokens_s": 2105.3302692168927,
+      "active_tokens_s": 2105.3302692168927,
+      "scheduler_cpu_s": 0.16690526017919183,
+      "cache_copy_bytes": 0.0,
+      "peak_kv_bytes": 545259520.0,
+      "peak_allocated": 798082560.0,
+      "queue_wait_p50_s": 11.804644824471325,
+      "ttft_p50_s": 11.814537812722847,
+      "prefill_p50_s": 0.008492048131301999,
+      "decode_span_p50_s": 1.0230981286149472,
+      "p50_s": 13.063491028966382,
+      "p90_s": 23.060044728824867,
+      "p95_s": 24.34843317600898,
+      "p99_s": 25.594780247979795,
+      "p95_expected_long_s": 24.66461272211745,
+      "serial_e2e_s": 133.5612335796468,
+      "unique_per_wall_min": 89.8464298238457,
+      "novel_per_wall_min": 85.35410833265341,
+      "unique_per_device_h": 28009.86351742789,
+      "novel_per_device_h": 26609.370341556496,
+      "device_utilization_p50_pct": 50.5
+    },
+    "B1": {
+      "wall_s": 23.958793775178492,
+      "cuda_stream_interval_s": 23.958716796875,
+      "physical_rows": 54118.0,
+      "active_rows": 54118.0,
+      "post_terminal_rows": 0.0,
+      "padded_attention_slots": 0.0,
+      "requests_s": 10.017198789391559,
+      "generated_tokens_s": 2258.794850351218,
+      "active_tokens_s": 2258.794850351218,
+      "scheduler_cpu_s": 0.09991026995703578,
+      "cache_copy_bytes": 45123239936.0,
+      "peak_kv_bytes": 545259520.0,
+      "peak_allocated": 839046144.0,
+      "queue_wait_p50_s": 10.99141072272323,
+      "ttft_p50_s": 11.001209646230564,
+      "prefill_p50_s": 0.008455625968053937,
+      "decode_span_p50_s": 0.9874677280895412,
+      "p50_s": 12.188213858287781,
+      "p90_s": 21.483998118527232,
+      "p95_s": 22.732276158058085,
+      "p99_s": 23.856712434124198,
+      "p95_expected_long_s": 23.008039288595317,
+      "serial_e2e_s": 131.81479678303003,
+      "unique_per_wall_min": 91.03682054566497,
+      "novel_per_wall_min": 86.4849795183817,
+      "unique_per_device_h": 30051.596368174676,
+      "novel_per_device_h": 28549.016549765944,
+      "device_utilization_p50_pct": 45.5
+    },
+    "B2": {
+      "wall_s": 20.73897240124643,
+      "cuda_stream_interval_s": 20.73891015625,
+      "physical_rows": 54118.0,
+      "active_rows": 54118.0,
+      "post_terminal_rows": 0.0,
+      "padded_attention_slots": 10653352.0,
+      "requests_s": 11.572415226589328,
+      "generated_tokens_s": 2609.4831968023386,
+      "active_tokens_s": 2609.4831968023386,
+      "scheduler_cpu_s": 0.11618961161002517,
+      "cache_copy_bytes": 1191367081984.0,
+      "peak_kv_bytes": 545259520.0,
+      "peak_allocated": 832128512.0,
+      "queue_wait_p50_s": 8.582682437030599,
+      "ttft_p50_s": 8.593695583054796,
+      "prefill_p50_s": 0.004444467835128307,
+      "decode_span_p50_s": 1.3800958241336048,
+      "p50_s": 10.012433649040759,
+      "p90_s": 18.147605159599333,
+      "p95_s": 19.046961430413646,
+      "p99_s": 19.87863748684991,
+      "p95_expected_long_s": 19.075925473496316,
+      "serial_e2e_s": 128.59497540909797,
+      "unique_per_wall_min": 93.31624320331734,
+      "novel_per_wall_min": 88.65043104315149,
+      "unique_per_device_h": 34717.245679767984,
+      "novel_per_device_h": 32981.38339577959,
+      "device_utilization_p50_pct": 73.5
+    },
+    "B3": {
+      "wall_s": 21.944263517856598,
+      "cuda_stream_interval_s": 21.9441953125,
+      "physical_rows": 54118.0,
+      "active_rows": 54118.0,
+      "post_terminal_rows": 0.0,
+      "padded_attention_slots": 6018176.0,
+      "requests_s": 10.936799031997861,
+      "generated_tokens_s": 2466.1570417235844,
+      "active_tokens_s": 2466.1570417235844,
+      "scheduler_cpu_s": 1.3013281826861203,
+      "cache_copy_bytes": 891225112576.0,
+      "peak_kv_bytes": 872415232.0,
+      "peak_allocated": 1159284224.0,
+      "queue_wait_p50_s": 8.65558925201185,
+      "ttft_p50_s": 8.681959301931784,
+      "prefill_p50_s": 0.004477559356018901,
+      "decode_span_p50_s": 2.1144802100025117,
+      "p50_s": 11.163822772912681,
+      "p90_s": 19.664525712048636,
+      "p95_s": 20.41800066230353,
+      "p99_s": 20.960211938899008,
+      "p95_expected_long_s": 20.35543141197413,
+      "serial_e2e_s": 129.80026652570814,
+      "unique_per_wall_min": 92.44973312611256,
+      "novel_per_wall_min": 87.82724646980694,
+      "unique_per_device_h": 32810.39709599358,
+      "novel_per_device_h": 31169.877241193903,
+      "device_utilization_p50_pct": 62.5
+    },
+    "B2-resident": {
+      "wall_s": 20.62072035204619,
+      "cuda_stream_interval_s": 20.62065625,
+      "physical_rows": 54118.0,
+      "active_rows": 54118.0,
+      "post_terminal_rows": 0.0,
+      "padded_attention_slots": 10957821.0,
+      "requests_s": 11.638778660619623,
+      "generated_tokens_s": 2624.4475981475534,
+      "active_tokens_s": 2624.4475981475534,
+      "scheduler_cpu_s": 0.13494845340028405,
+      "cache_copy_bytes": 1214953488384.0,
+      "peak_kv_bytes": 872415232.0,
+      "peak_allocated": 1159284224.0,
+      "queue_wait_p50_s": 7.9702418856322765,
+      "ttft_p50_s": 7.988338703522459,
+      "prefill_p50_s": 0.004470468498766422,
+      "decode_span_p50_s": 2.429918732494116,
+      "p50_s": 10.355158375576138,
+      "p90_s": 18.467716039018704,
+      "p95_s": 19.180175020336172,
+      "p99_s": 20.02802678461652,
+      "p95_expected_long_s": 19.141728035360572,
+      "serial_e2e_s": 128.47672335989773,
+      "unique_per_wall_min": 93.40213297925402,
+      "novel_per_wall_min": 88.73202633029132,
+      "unique_per_device_h": 34916.33598185887,
+      "novel_per_device_h": 33170.51918276593,
+      "device_utilization_p50_pct": 59.5
+    },
+    "B3-noC2": {
+      "wall_s": 22.059759388677776,
+      "cuda_stream_interval_s": 22.059689453125,
+      "physical_rows": 54118.0,
+      "active_rows": 54118.0,
+      "post_terminal_rows": 0.0,
+      "padded_attention_slots": 6090809.0,
+      "requests_s": 10.879538428836199,
+      "generated_tokens_s": 2453.245252882323,
+      "active_tokens_s": 2453.245252882323,
+      "scheduler_cpu_s": 1.2461815690621734,
+      "cache_copy_bytes": 895985254400.0,
+      "peak_kv_bytes": 872415232.0,
+      "peak_allocated": 1159284224.0,
+      "queue_wait_p50_s": 8.734032450011,
+      "ttft_p50_s": 8.758765402715653,
+      "prefill_p50_s": 0.004473217064514756,
+      "decode_span_p50_s": 2.11040715361014,
+      "p50_s": 11.263098672498018,
+      "p90_s": 19.78930108975619,
+      "p95_s": 20.46029404643923,
+      "p99_s": 21.074756849156692,
+      "p95_expected_long_s": 20.384925712086257,
+      "serial_e2e_s": 129.91576239652932,
+      "unique_per_wall_min": 92.36754477392482,
+      "novel_per_wall_min": 87.74916753522858,
+      "unique_per_device_h": 32638.615286508597,
+      "novel_per_device_h": 31006.684522183168,
+      "device_utilization_p50_pct": 56.0
+    }
+  },
+  "ratios": [
+    {
+      "arm": "B1",
+      "base": "B0",
+      "wall_ratios": [
+        1.071944957654109,
+        0.9315085172991423,
+        0.9320590884513201
+      ],
+      "wall_median": 0.9320590884513201,
+      "cuda_ratios": [
+        1.071944594790828,
+        0.9315085577822158,
+        0.9320591427649877
+      ],
+      "long_p95_ratios": [
+        1.072568912824116,
+        0.9323022898045662,
+        0.9328360249485435
+      ],
+      "e2e_ratios": [
+        1.0169105362467088,
+        0.9868208317244938,
+        0.9869240740759159
+      ],
+      "repeated_wall_gate": false,
+      "repeated_cuda_gate": false,
+      "long_p95_gate": true,
+      "repeated_end_to_end_gate": false
+    },
+    {
+      "arm": "B2",
+      "base": "B0",
+      "wall_ratios": [
+        0.6271599889806733,
+        0.8070059551012878,
+        0.8064203413508312
+      ],
+      "wall_median": 0.8064203413508312,
+      "cuda_ratios": [
+        0.6271596249554462,
+        0.8070060716663197,
+        0.8064203917093146
+      ],
+      "long_p95_ratios": [
+        0.596647945099416,
+        0.7735771709841931,
+        0.7728971077172372
+      ],
+      "e2e_ratios": [
+        0.9123646086376483,
+        0.96286398113179,
+        0.9627436073610465
+      ],
+      "repeated_wall_gate": true,
+      "repeated_cuda_gate": true,
+      "long_p95_gate": true,
+      "repeated_end_to_end_gate": false
+    },
+    {
+      "arm": "B3",
+      "base": "B0",
+      "wall_ratios": [
+        0.6600995340586988,
+        0.8539068858666246,
+        0.8549145070129074
+      ],
+      "wall_median": 0.8539068858666246,
+      "cuda_ratios": [
+        0.6600989590896491,
+        0.8539069180393828,
+        0.8549143741354689
+      ],
+      "long_p95_ratios": [
+        0.6332771909282782,
+        0.8254643827223783,
+        0.826398208563894
+      ],
+      "e2e_ratios": [
+        0.9201069909970914,
+        0.9718886836854478,
+        0.9720768073946262
+      ],
+      "repeated_wall_gate": true,
+      "repeated_cuda_gate": true,
+      "long_p95_gate": true,
+      "repeated_end_to_end_gate": false
+    },
+    {
+      "arm": "B2-resident",
+      "base": "B0",
+      "wall_ratios": [
+        0.817262279674068,
+        0.7984422895421203,
+        0.8021993926275853
+      ],
+      "wall_median": 0.8021993926275853,
+      "cuda_ratios": [
+        0.817262077634053,
+        0.7984424753525946,
+        0.8021995230618261
+      ],
+      "long_p95_ratios": [
+        0.7870293078161671,
+        0.7721675123438276,
+        0.7760806241322268
+      ],
+      "e2e_ratios": [
+        0.9570478189997776,
+        0.9612161559569086,
+        0.9619312424460574
+      ],
+      "repeated_wall_gate": true,
+      "repeated_cuda_gate": true,
+      "long_p95_gate": true,
+      "repeated_end_to_end_gate": false
+    },
+    {
+      "arm": "B3-noC2",
+      "base": "B0",
+      "wall_ratios": [
+        0.6609159005858061,
+        0.8584011227911453,
+        0.9423241802562388
+      ],
+      "wall_median": 0.8584011227911453,
+      "cuda_ratios": [
+        0.6609154263875819,
+        0.8584011017753671,
+        0.9423242928842602
+      ],
+      "long_p95_ratios": [
+        0.6318962215413134,
+        0.8266604514149614,
+        0.9131109403156332
+      ],
+      "e2e_ratios": [
+        0.9202988765189875,
+        0.972753467193741,
+        0.9888996963774928
+      ],
+      "repeated_wall_gate": true,
+      "repeated_cuda_gate": true,
+      "long_p95_gate": true,
+      "repeated_end_to_end_gate": false
+    },
+    {
+      "arm": "B3",
+      "base": "B1",
+      "wall_ratios": [
+        0.6157961090682206,
+        0.9166925154291455,
+        0.9172320914046408
+      ],
+      "wall_median": 0.9166925154291455,
+      "cuda_ratios": [
+        0.615795781141521,
+        0.9166925101283117,
+        0.9172318953916744
+      ],
+      "long_p95_ratios": [
+        0.590430305555691,
+        0.8854042210873645,
+        0.8858986857947293
+      ],
+      "e2e_ratios": [
+        0.9048062324077127,
+        0.98486843045971,
+        0.9849560193420233
+      ],
+      "repeated_wall_gate": true,
+      "repeated_cuda_gate": true,
+      "long_p95_gate": true,
+      "repeated_end_to_end_gate": false
+    },
+    {
+      "arm": "B3",
+      "base": "B2",
+      "wall_ratios": [
+        1.0525217578556987,
+        1.0581172052930516,
+        1.060135097263102
+      ],
+      "wall_median": 1.0581172052930516,
+      "cuda_ratios": [
+        1.052521451993251,
+        1.0581170923240037,
+        1.0601348662865095
+      ],
+      "long_p95_ratios": [
+        1.061391723762258,
+        1.0670743833768659,
+        1.069221504793404
+      ],
+      "e2e_ratios": [
+        1.0084860616974216,
+        1.0093727699140327,
+        1.0096943775707456
+      ],
+      "repeated_wall_gate": false,
+      "repeated_cuda_gate": false,
+      "long_p95_gate": true,
+      "repeated_end_to_end_gate": false
+    },
+    {
+      "arm": "B3",
+      "base": "B2-resident",
+      "wall_ratios": [
+        0.8076960731895675,
+        1.0694660053093021,
+        1.0657132314855724
+      ],
+      "wall_median": 1.0657132314855724,
+      "cuda_ratios": [
+        0.8076955693339081,
+        1.0694657967216672,
+        1.065712892563737
+      ],
+      "long_p95_ratios": [
+        0.8046424505911767,
+        1.0690224200404055,
+        1.0648355117587553
+      ],
+      "e2e_ratios": [
+        0.9614012724658905,
+        1.0111031505893848,
+        1.0105470791475386
+      ],
+      "repeated_wall_gate": false,
+      "repeated_cuda_gate": false,
+      "long_p95_gate": true,
+      "repeated_end_to_end_gate": false
+    },
+    {
+      "arm": "B3",
+      "base": "B3-noC2",
+      "wall_ratios": [
+        0.9987647951480912,
+        0.9947644093126212,
+        0.9072403371634137
+      ],
+      "wall_median": 0.9947644093126212,
+      "cuda_ratios": [
+        0.9987646417902583,
+        0.9947644711467759,
+        0.9072400877183717
+      ],
+      "long_p95_ratios": [
+        1.002185437006723,
+        0.9985531318323795,
+        0.9050359294547874
+      ],
+      "e2e_ratios": [
+        0.999791496516195,
+        0.9991109941650601,
+        0.9829882757123987
+      ],
+      "repeated_wall_gate": false,
+      "repeated_cuda_gate": false,
+      "long_p95_gate": true,
+      "repeated_end_to_end_gate": false
+    }
+  ],
+  "structural": {
+    "requests": 240,
+    "workers": 16,
+    "reconstruction_wall_s": 103.01275134179741,
+    "matching_wall_s": 2.580401015933603,
+    "serial_total_cpu_wall_s": 107.85600300785154,
+    "p96_states": {
+      "UNIQUE_CIF": 200,
+      "PARAMETERIZED_FAMILY": 28,
+      "INVALID_STRUCTURE": 10,
+      "NUMERIC_FAILURE": 1,
+      "GEOMETRY_REJECTED": 1
+    },
+    "e2_classes": 200,
+    "novel": 190,
+    "unique": 200,
+    "reasonable": 200,
+    "ALIGNN": "NOT AVAILABLE: same request/endpoint evidence absent",
+    "P0": "NOT AVAILABLE: same request/endpoint evidence absent"
+  },
+  "resources": {
+    "measured_gpu_h": 0.16615033233525334,
+    "device": "GPU-REDACTED",
+    "card": 6
+  },
+  "interpretation": "No pooled model seeds. Three same-card repeated timings only."
+}

@@ -1,0 +1,13 @@
+{
+  "phase": "P93",
+  "host": "compute-2",
+  "gpu_mode": "shared",
+  "physical_cards": {
+    "0": "GPU-REDACTED",
+    "6": "GPU-REDACTED"
+  },
+  "gpu_seconds_limit": 21600,
+  "written_user_evidence": "manifests/user_protocol.md sections XV and XX, followed by the user's compute-2 0 6 card confirmation",
+  "meter": "sum of own held lease wall seconds; overlapping leases are charged separately",
+  "other_jobs": "shared workloads may continue; no administration of unrelated processes"
+}

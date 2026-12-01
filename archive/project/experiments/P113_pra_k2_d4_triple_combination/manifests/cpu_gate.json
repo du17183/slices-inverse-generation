@@ -1,0 +1,22 @@
+{
+  "status": "PASS",
+  "generation": {
+    "status": "PASS",
+    "requests": 96,
+    "max_abs": 5.7220458984375e-06,
+    "models": [
+      "MLE",
+      "K2",
+      "PRA",
+      "PRA-K2"
+    ]
+  },
+  "rules": [
+    "D2 quality rank",
+    "D4 anchor/MaxMin",
+    "inclusive quality cutoff",
+    "D2 fallback when eligible quota exhausted",
+    "all invalid retained as failed output slots",
+    "eight cells"
+  ]
+}

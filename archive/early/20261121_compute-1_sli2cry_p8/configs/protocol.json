@@ -1,0 +1,22 @@
+{
+ "seed":2026112108,
+ "regression":["P6 48","P7 40"],
+ "novel_hard":40,
+ "selection":"exclude every P7 cohort by reduced composition. Round robin historical max degree, cell condition, high residual, iterations, failure/status, Stage1 cutoff risk. Include missing native context, never replace selected failures.",
+ "bounds":{"same_native":"same input, GFN-FF, bounds, factr, pgtol, maxiters and epsilon. B1 initializes all escape arms. At most one additional analytic restart with aggregate caps, B5 can additionally start one full native rerun (in cost)."},
+ "direction":{"free_eps_normalized":4.76837158203125e-7,"hvp_step_normalized":0.00003,"hvp_min_h":1e-8,"lanczos_max":16,"B3_directions":3,"noise_abs_min":1e-6,"hvp_relative_gate":0.0002,"hvp_cosine_gate":0.999999,"scaled_clip_no_projection":true},
+ "search":{"fixed_radius":0.0625,"backtrack_max":4,"armijo_negative_fraction":0.00005,"budget_candidate_F":8,"min_improvement":1e-8,"random_jitter_may_raise_local_value":true,
+    "max_optim_restarts":1,"repetitions_root":32,"random_control":"B2 one seeded isotropic direction plus independent gradient-direction control; both signs. Also HVP-cost-matched up to 16 seeded directions with 1 restart."},
+ "quality":{"native_objective_regression":"greater than max(1e-6, 0.01*abs(native))",
+    "min_distance_regression":"loss greater than max(0.03 Angstrom, 0.05*base)",
+    "contact_floor":"0.60 times P7 independent 32-case native calibrated contact ratio, within [0.25, 0.55]. Monotone recovery only relative to a collision parent. Rechecked at terminal.",
+    "residual_guard":"P7 independently calibrated bond and angle norm upper bounds with baseline-persistence allowance for escape, no new cross-branch escape segment for B5, original objective test for all arms.",
+    "native_geometry":"record collision/singular/unconverged even for native fallback, use pre-specified native and CIF matcher",
+    "success_vs_analytic":"terminal native scalar decreases by at least max(1e-6,1% abs analytic), native+geometry non-worse and original solver termination acceptable"},
+ "triggers":{"calibration":"P7 32 and 24 frozen calibration/validation groups subsampled 12+12 by hash; zero heldout labels",
+    "primary":"at native analytic stop, with usable strict-free coordinates. Terminal-only preselected conservatively if calibration does not give stable sensitivity.",
+    "diagnostics":["every 10 accepted steps (max4)","first small physical projected gradient <=50*pgtol","three decreases <=50*factr*eps","analytic terminal state"]},
+ "decision":{"bootstrap":20000,"stop_equal_simple":"B2 comparable to B4 without firm independent advantage or B4/NCAO improvement only on known case",
+    "stop_safety_or_speed":"any repeatable geometry/quality loss, median integrated speed CI not clearing 1, or excessive fallback; no Stage3 or expansion",
+    "minimum_practical_advance":"B4 over B2 independent quality-approved success with lower 95% paired CI > 0 and reasonable compared costs; B5 preserve quality and end-to-end speed, fallback less than P7"}
+}

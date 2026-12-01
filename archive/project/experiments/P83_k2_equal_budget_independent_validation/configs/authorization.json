@@ -1,0 +1,26 @@
+{
+  "host": "compute-2",
+  "cards": {
+    "0": "GPU-REDACTED",
+    "6": "GPU-REDACTED"
+  },
+  "max_gpu_seconds": 5400,
+  "shared": true,
+  "training": false,
+  "source": "manifests/user_protocol.md",
+  "decision": {
+    "primary": "B3",
+    "go_delta_pp": 3,
+    "negative_seed_pp": -3,
+    "nominal_novelty_floor_pp": -5
+  },
+  "inference": {
+    "temperature": 0.9,
+    "top_k": 50,
+    "top_p": 0.9,
+    "max_length": 415,
+    "batch": 20,
+    "target": -1.0,
+    "window": 0.35
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "common_event_s": 60.2362468585968,
+  "endpoint": "first completed update at or above budget; historic B1/B2 step 500",
+  "historical_event_s": {
+    "B1": 57.631915214538544,
+    "B2": 62.84057850265505
+  },
+  "historic_reuse_sha256": "1fa59d43a2e793cb1fef1c3417a669857cd4068b3d37d98eda9918ac82d1c869",
+  "relative_clock_tolerance": 0.05,
+  "paired_exposure_step": 500,
+  "n": 100,
+  "updates": 2000,
+  "training_dispatch": {
+    "5": [
+      "A2",
+      "A3",
+      "B4"
+    ],
+    "6": [
+      "A4",
+      "B3",
+      "A1"
+    ]
+  },
+  "per_card_lease_s": {
+    "5": 1453,
+    "6": 1291
+  },
+  "bench_active_step_s": {
+    "5": {
+      "A1": 0.11332788162231446,
+      "A2": 0.10547457885742187,
+      "A3": 0.12368170928955079,
+      "A4": 0.1243804458618164
+    },
+    "6": {
+      "A1": 0.09553974800109863,
+      "A2": 0.10626243209838868,
+      "A3": 0.105773970413208,
+      "A4": 0.10473089561462402
+    }
+  },
+  "benchmark_generation_batch20_s": 3.4749264498241246
+}

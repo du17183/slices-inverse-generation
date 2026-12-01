@@ -1,0 +1,91 @@
+{
+  "assets": {
+    "arch46": {
+      "path": "@PROJECT_ROOT@/experiments/P46_mtp_k2_replication/src/arch46.py",
+      "sha256": "af9a5c41f3ade68490dd5a549e756fa16ecb897200caa3e569a50c4ac28b41a9"
+    },
+    "mtp45": {
+      "path": "@PROJECT_ROOT@/experiments/P45_advanced_sequence_architecture/src/mtp45.py",
+      "sha256": "b673b0e380f032e615f124ff42103af63212f53a05b821eefa39c8cd1cda2b9e"
+    },
+    "data45": {
+      "path": "@PROJECT_ROOT@/experiments/P45_advanced_sequence_architecture/src/data45.py",
+      "sha256": "4892a87cfd355f534f80e9986ec69841fc98fe61e104b53d6574c39af0de9245"
+    },
+    "trainx": {
+      "path": "@PROJECT_ROOT@/experiments/P76X_bsp_exploratory_pilot/src/trainx.py",
+      "sha256": "816734f557f3979085333e3cbe322dab3c6d12c7765f275aea3320cf41974683"
+    },
+    "genx": {
+      "path": "@PROJECT_ROOT@/experiments/P76X_bsp_exploratory_pilot/src/genx.py",
+      "sha256": "3859488ad22814cdc47a8aca5f097f274effa8d06c56ec95ff0664d607bd61f3"
+    },
+    "sample30": {
+      "path": "@PROJECT_ROOT@/experiments/P30_constrained_curriculum/src/sample30.py",
+      "sha256": "1fa3c591cf5a25f61750b8a29cd1355edb8c49e0949ed11589db7d94c790b824"
+    },
+    "kv": {
+      "path": "@PROJECT_ROOT@/experiments/P17_cross_attention/src/kv.py",
+      "sha256": "b6df669c284c3423acbd2cb0d71943fb6d3c43c995005be8a1b58ea310be1903"
+    },
+    "constraints": {
+      "path": "@PROJECT_ROOT@/p15_20261122/src/constraints.py",
+      "sha256": "693fdfac638fea279b60f8d90c558d20a54cf6fd817f2458e080cee3f42e301f"
+    },
+    "mask30": {
+      "path": "@PROJECT_ROOT@/experiments/P30_constrained_curriculum/src/mask30.py",
+      "sha256": "a5427f8aa303644e694ae98060387914dbd983a3689d2e793252608cd82b3e2f"
+    },
+    "reconx": {
+      "path": "@PROJECT_ROOT@/experiments/P76X_bsp_exploratory_pilot/src/reconx.py",
+      "sha256": "7aae1d209a8f1a1bcd2b52833a76f8ba42a1b54b81e5e1dd6c2e8632e7bc99e9"
+    },
+    "reconstruct62": {
+      "path": "@PROJECT_ROOT@/experiments/P62_serialization_marginal_likelihood/src/reconstruct62.py",
+      "sha256": "a6005d75370711e0e43510c3c7df4f7ca54ad3c117565769b69257ce8d7ace9e"
+    },
+    "watch62": {
+      "path": "@PROJECT_ROOT@/experiments/P62_serialization_marginal_likelihood/src/watch62.py",
+      "sha256": "b3444ba4b326c1f27d762f2494e574a731aa2a6c87b9b4dfeee3848494b03805"
+    },
+    "reference65": {
+      "path": "@PROJECT_ROOT@/experiments/P65_evaluation_reliability_audit/src/reference65.py",
+      "sha256": "d9e4f29863ef4ae3c2935e1b54b593462c3d86f808a8cac44e5def2f00f20057"
+    },
+    "analyze77": {
+      "path": "@PROJECT_ROOT@/experiments/P77_finetuning_capability_retention/src/analyze77.py",
+      "sha256": "aa6f41824c38ee3ed2ef0fca152d34cfce43b6602f659ae8be9588aeb6ba2e9c"
+    },
+    "resample65": {
+      "path": "@PROJECT_ROOT@/experiments/P65_evaluation_reliability_audit/src/resample65.py",
+      "sha256": "5071f6acb53f2c30b7113bfe08565d40dd95403c1a35a4cb9086f5c4b0ff38dd"
+    },
+    "p16": {
+      "path": "@PROJECT_ROOT@/experiments/P16_constraint_validation/src/generate.py",
+      "sha256": "33c05815629a621d91fbf9038d8d73bd465f754e02208052d842887b69aa5d95"
+    },
+    "p15": {
+      "path": "@PROJECT_ROOT@/p15_20261122/src/infer.py",
+      "sha256": "9c3a0c648d20f72714664f19989e7727fc8c3e6e4251a70f69bad844beadbef3"
+    },
+    "canonical-evaluator": {
+      "path": "@PROJECT_ROOT@/experiments/P76R_bsp_evaluation_and_training/src/predict76r.py",
+      "sha256": "222da5e32ea9b2db7f45a930cff611b3dc91a41ae9e83db8a38bf486bf4a6344"
+    },
+    "ALIGNN-runtime-identity": {
+      "path": "@PROJECT_ROOT@/experiments/P76_bidirectional_structure_property_mattergpt/evaluators/alignn_runtime_identity.json",
+      "sha256": "69dd313b7c625737b7fcd256b0bbc953a69646abe1f56b84abb20bdeb56c95d7"
+    },
+    "legacy-reconstruction-code": {
+      "path": "@PROJECT_ROOT@/repositories/SLICES-v4.0.2/src/slices/core.py",
+      "sha256": "62355c448989d174af7075ce867aadeeb4089edd0395597946b1831c67a52cd3"
+    },
+    "MatterGPT-start": {
+      "path": "@PROJECT_ROOT@/experiments/P17_cross_attention/runs/eform/42/M1/model.pt",
+      "sha256": "ec952a4de9e207b4686e3ae16f195243f64dc3b0f88ebe1108aa63aaa8f5230e"
+    }
+  },
+  "python": "3.10.12",
+  "torch": "2.9.0+cu128",
+  "cuda_build": "12.8"
+}

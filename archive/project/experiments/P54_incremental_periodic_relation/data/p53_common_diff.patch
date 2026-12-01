@@ -1,0 +1,11 @@
+--- ../P53_periodic_graph_relation_prediction/src/common53.py	2026-11-25 13:27:27.313079987 +0800
++++ p53_copy/src/common53.py	2026-11-25 14:28:25.020235749 +0800
+@@ -5,7 +5,7 @@
+ from pathlib import Path
+ 
+ HERE=Path(__file__).resolve().parents[1]
+-EXP=HERE.parent
++EXP=HERE.parents[1]
+ ROOT=EXP.parent
+ DATA=HERE/"data"
+ REPORT=HERE/"reports"

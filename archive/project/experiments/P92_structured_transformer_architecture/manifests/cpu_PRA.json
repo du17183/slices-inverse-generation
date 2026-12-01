@@ -1,0 +1,25 @@
+{
+  "status": "PASS",
+  "device": "cpu",
+  "original_weights_exact": true,
+  "disabled_logits_exact": true,
+  "full_parameters": 51469313,
+  "new_parameters": 98817,
+  "step0_max_prob_diff": 4.539579094853252e-05,
+  "initial_kv_max_abs": 5.7220458984375e-06,
+  "nonzero_kv_max_abs": 1.1444091796875e-05,
+  "compact_415_kv_max_abs": 4.470348358154297e-07,
+  "causal_max_abs": 0.0,
+  "trimmed_prefix_difference": 2.86102294921875e-06,
+  "mixed_precision_backward": true,
+  "gradients": {
+    "key.weight": 4.672902650781907e-05,
+    "query.weight": 5.4159496357897297e-05,
+    "gate.weight": 9.708639117889106e-05,
+    "gate.bias": 2.905726432800293e-06
+  },
+  "eos_padding_inputs": true,
+  "strict_roundtrip_sha256": "ed9f78ab7cc9fff58758445147dfa56eaca29fe319f1101545d96109237f6ca4",
+  "parser_positions": 619,
+  "c2_positions": 613
+}

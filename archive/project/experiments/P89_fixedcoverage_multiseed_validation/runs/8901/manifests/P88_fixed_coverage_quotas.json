@@ -1,0 +1,44 @@
+{
+  "roles": [
+    "HEADER",
+    "NODE",
+    "U",
+    "V",
+    "PERIOD",
+    "EOS",
+    "UNKNOWN_ROLE"
+  ],
+  "available_D20000_by_actual_target": {
+    "2": {
+      "HEADER": 173254,
+      "NODE": 205000,
+      "U": 819249,
+      "V": 819249,
+      "PERIOD": 819249,
+      "EOS": 20000,
+      "UNKNOWN_ROLE": 0
+    },
+    "3": {
+      "HEADER": 153254,
+      "NODE": 205000,
+      "U": 819249,
+      "V": 819249,
+      "PERIOD": 819249,
+      "EOS": 20000,
+      "UNKNOWN_ROLE": 0
+    }
+  },
+  "policy": "integer equal counts over capped structural roles; treat HEADER as overflow only",
+  "overflow_priority": [
+    "PERIOD",
+    "U",
+    "V",
+    "NODE",
+    "EOS"
+  ],
+  "strict_equal_counts_per_span": true,
+  "shared_by": [
+    "FixedCoverage",
+    "StructureAware"
+  ]
+}
