@@ -1,0 +1,451 @@
+# Alex-20 数据恢复与 MatterGPT Checkpoint 训练分布审计
+
+## 一、任务目标
+
+当前 MatterGPT P1 动态约束解码实验状态：
+
+CONDITIONAL GO。
+
+目前已经完成：
+- 原始 MatterGPT 基线实验。
+- FSM 动态约束解码。
+- 语法正确性验证。
+- 采样顺序四臂对照。
+- P1 初步收益归因。
+
+当前唯一阻塞是：无法取得能够确认与当前 MatterGPT checkpoint 对应的原始 Alex-20 训练标签表及数据划分信息。
+
+本次任务目标：
+
+1. 获取 Alex-20 原始或衍生训练数据。
+2. 恢复形成能、带隙和 SLICES 对应关系。
+3. 确认数据集版本和来源。
+4. 尽可能恢复 MatterGPT 原始训练集、验证集和测试集划分。
+5. 核对数据与当前 checkpoint 的关系。
+6. 重新统计 C2、C3 在真实训练分布中的支持程度。
+7. 判断是否可以启动 P1 跨条件泛化实验。
+
+本次不进行模型训练或生成。
+
+## 二、执行环境和资源限制
+
+服务器：优先检查当前项目所在环境。
+
+项目根目录：
+
+```text
+@WORKSPACE@/SLICES_mattergpt_fsm/
+```
+
+本次资源限制：
+
+- GPU 使用量必须为 0。
+- 不允许 CUDA 模型推理。
+- 不允许训练 MatterGPT。
+- 不允许生成材料。
+- 不允许启动 MatterSim、CHGNet 或 NequIP 结构优化任务。
+- 不允许删除或覆盖已有数据。
+- 不允许修改现有模型权重。
+- 不允许修改原始实验报告。
+
+所有下载和数据处理使用 CPU。
+
+如果下载数据需要认证，不能绕过权限或访问控制。应记录 HTTP 状态和具体阻塞原因。
+
+## 三、优先级 P0：获取 MatGPT Figshare 数据
+
+优先尝试以下公开资源：
+
+GitHub：
+
+https://github.com/devalab/MatGPT
+
+Figshare：
+
+https://figshare.com/articles/dataset/MatGPT_training_data_and_trained_models/34330655
+
+重点查找：
+
+```text
+Training_dataset_alex20_with_encoding.csv
+```
+
+可能存在其他名称或压缩包，不能只依赖固定文件名。
+
+### 3.1 获取步骤
+
+1. 检查 Figshare 页面元数据。
+2. 获取公开文件列表。
+3. 记录每个文件的名称、大小、文件 ID、下载链接和版本。
+4. 优先下载 Alex-20 训练数据 CSV。
+5. 如果存在多个版本，全部记录，但不要覆盖。
+6. 对下载文件计算 SHA256。
+7. 检查文件是否完整。
+8. 记录下载时间和来源。
+
+建议使用 Figshare 官方公开 API 或页面提供的下载链接。
+
+不能猜测 API 文件 ID。
+
+不能将网页预览文件误认为完整数据文件。
+
+### 3.2 GitHub 交叉检查
+
+检查 MatGPT GitHub 仓库：
+
+- README 中的数据来源说明。
+- 数据下载脚本。
+- 数据预处理脚本。
+- 训练代码。
+- CSV 字段定义。
+- 是否有数据划分文件。
+- 是否有训练时过滤条件。
+- 是否有数据去重流程。
+
+重点确认：
+
+`Training_dataset_alex20_with_encoding.csv`
+
+究竟是：
+- 原始 MatterGPT 数据；
+- 原始数据的晶系编码扩展版本；
+- 经过筛选的训练子集；
+- 经过重新划分的数据集。
+
+不能仅凭文件名判断其与当前 checkpoint 一致。
+
+## 四、优先级 P1：追溯 MatterGPT 原始 Zenodo 数据
+
+原始数据集线索：
+
+https://zenodo.org/records/16879675
+
+重点文件：
+
+```text
+Training_dataset_alex20.csv
+```
+
+之前直接下载返回 HTTP 403。
+
+本次需要进一步检查：
+
+1. Zenodo 记录页面的公开元数据。
+2. 文件列表和文件大小。
+3. 是否有其他公开下载入口。
+4. 是否存在版本化数据文件。
+5. 是否存在公开镜像或作者提供的替代下载地址。
+6. 是否有数据集 DOI 和版本号。
+7. Figshare 数据是否引用该 Zenodo 数据。
+
+可以尝试：
+
+- Zenodo API。
+- Zenodo 页面提供的公开文件链接。
+- GitHub 中的公开下载脚本。
+- Figshare 中的关联数据。
+- 论文及补充材料中的数据引用。
+
+如果仍然返回 403，停止重复请求，记录原因。
+
+不能使用未经授权的方式绕过访问限制。
+
+## 五、优先级 P2：确认当前 MatterGPT checkpoint 的数据来源
+
+这是本次最重要的审计任务。
+
+当前使用的模型权重和 Tokenizer 已经在之前的 E0/E1 实验中固定。
+
+必须从已有实验清单中读取：
+
+- Checkpoint 文件路径。
+- Checkpoint SHA256。
+- 模型仓库名称。
+- 模型版本或 Revision。
+- Tokenizer 文件及 SHA256。
+- 模型配置。
+- 条件输入定义。
+- 训练数据来源说明。
+- 原始论文版本。
+- 公开模型卡中的训练数据描述。
+
+检查：
+
+1. 当前 checkpoint 是否确实基于 Alex-20 训练。
+2. 训练数据是否为 Zenodo 的原始 Alex-20。
+3. 是否经过筛选或去重。
+4. 是否改变了训练集划分。
+5. 是否采用了数据增强。
+6. 是否采用了不同的 SLICES 编码版本。
+7. 是否有额外的条件标签处理。
+
+需要区分：
+
+**数据来源一致，不代表数据版本和训练划分一致。**
+
+最终建立数据溯源关系：
+
+```text
+MatterGPT Checkpoint
+        |
+        v
+训练配置和数据说明
+        |
+        v
+Alex-20 数据版本
+        |
+        v
+数据预处理与过滤
+        |
+        v
+Train / Validation / Test Split
+```
+
+如果无法确认某个环节，标记为 UNKNOWN，不得推测。
+
+## 六、优先级 P3：恢复数据划分
+
+重点寻找以下文件：
+
+```text
+train.csv
+validation.csv
+val.csv
+test.csv
+split.json
+train_indices.npy
+val_indices.npy
+test_indices.npy
+```
+
+也要检查：
+
+- GitHub 训练脚本。
+- 数据预处理代码。
+- 随机种子。
+- train_test_split 参数。
+- 数据过滤规则。
+- 去重规则。
+- SLICES 数据增强流程。
+
+如果没有直接保存划分文件，尝试根据原始训练代码和数据恢复。
+
+但必须区分：
+
+A. 原始数据划分文件。
+
+B. 根据原始训练代码重建的划分。
+
+C. 根据当前数据自行重新划分。
+
+三者不能混为一谈。
+
+如果只能完成 C，必须明确说明这不是 checkpoint 的真实训练划分。
+
+## 七、优先级 P4：Alex-20 属性分布分析
+
+取得完整数据后，检查字段：
+
+```text
+SLICES
+e_form
+band_gap_ind
+CIF
+crystal_system_encoded
+```
+
+具体字段名称以真实 CSV 为准，不得假定全部存在。
+
+### 7.1 数据完整性
+
+统计：
+
+- 总行数。
+- 空值数量。
+- 重复 SLICES 数量。
+- 重复晶体结构数量。
+- 无法解析的 SLICES 数量。
+- 形成能缺失数量。
+- 带隙缺失数量。
+- 异常数值数量。
+- 不同元素数量。
+- 不同晶系数量。
+
+### 7.2 单属性分布
+
+形成能和带隙分别统计：
+
+- 最小值。
+- 最大值。
+- 均值。
+- 标准差。
+- 中位数。
+- 5%、25%、50%、75%、95% 分位数。
+- 直方图。
+- 分布密度图。
+
+### 7.3 联合属性分布
+
+重点绘制：
+
+Formation Energy × Band Gap 二维分布。
+
+统计以下三个目标附近的样本数量：
+
+| 条件 | Formation Energy | Band Gap |
+|---|---:|---:|
+| C1 | -1.0 | 2.0 |
+| C2 | -2.0 | 2.0 |
+| C3 | -1.0 | 3.0 |
+
+邻域统一定义：
+
+```text
+|e_form - target_e_form| <= 0.25
+AND
+|band_gap - target_band_gap| <= 0.25
+```
+
+同时统计：
+
+- 全部 Alex-20 中的样本数。
+- Train 中的样本数。
+- Validation 中的样本数。
+- Test 中的样本数。
+
+如果没有真实划分，后三项必须留空。
+
+不能用全部数据的样本数量冒充训练集支持数量。
+
+### 7.4 联合分布分析
+
+除邻域计数之外，还要分析：
+
+- C2、C3 所在区域的局部密度。
+- 周边样本分布。
+- 两种属性之间的相关性。
+- 是否存在稀疏区域。
+- 是否存在目标条件组合缺失。
+
+注意：数据中存在某个邻域样本，不代表模型一定学会了该区域的条件生成。
+
+## 八、优先级 P5：MP20 对照分析
+
+本地已经找到 MP20，约 12,871 条参考数据。
+
+保留 MP20 分析结果，但重新明确其定位：
+
+- 只能作为外部参考数据集。
+- 不能代替 Alex-20。
+- 不能代替 MatterGPT checkpoint 的训练集。
+- 不能用它证明 checkpoint 的训练分布支持。
+
+分别计算 C1、C2、C3 的邻域数量。
+
+如果数据清洗和属性定义不一致，应明确标记，不能直接比较绝对数量。
+
+## 九、数据版本和数目差异调查
+
+公开资料中存在 Alex-20 数据数量差异。
+
+目前线索：
+
+- Hugging Face 模型卡描述约 280,033 条。
+- Zenodo 记录和论文描述约 306,533 条。
+
+需要调查：
+
+1. 是否存在数据过滤。
+2. 是否存在重复结构去除。
+3. 是否存在 SLICES 编码失败样本剔除。
+4. 是否存在缺失属性样本剔除。
+5. 是否存在训练集和测试集筛选。
+6. 是否是不同版本的 Alex-20。
+
+最终形成版本对照表：
+
+| 来源 | 记录数 | 数据版本 | 字段 | 是否与当前 checkpoint 一致 |
+|---|---:|---|---|---|
+| Zenodo | 待确认 | 待确认 | 待确认 | 待确认 |
+| Figshare | 待确认 | 待确认 | 待确认 | 待确认 |
+| Hugging Face | 待确认 | 待确认 | 待确认 | 待确认 |
+| 当前本地模型 | 不适用 | 待确认 | 不适用 | 基准 |
+
+不能为了匹配公开记录数量而随意删除或补充样本。
+
+## 十、最终报告
+
+所有输出保存在：
+
+```text
+@WORKSPACE@/SLICES_mattergpt_fsm/reports/cross_condition/data_recovery/
+```
+
+需要交付：
+
+```text
+data_recovery_report.md
+download_manifest.csv
+dataset_version_comparison.csv
+dataset_schema.md
+checkpoint_provenance.md
+split_recovery_report.md
+alex20_property_distribution.csv
+alex20_joint_property_distribution.csv
+condition_support_comparison.csv
+mp20_reference_comparison.csv
+dataset_integrity_report.md
+environment_manifest.txt
+```
+
+如果取得数据文件：
+
+- 保存在独立的数据目录。
+- 保留原始文件。
+- 不覆盖原始 MP20。
+- 保存 SHA256。
+- 记录下载来源和版本。
+- 对衍生数据明确记录转换步骤。
+
+如果未取得完整数据：
+
+- 记录所有已经尝试的公开来源。
+- 记录 HTTP 状态。
+- 记录缺少的具体文件。
+- 给出最小阻塞清单。
+- 不得将部分数据报告为完整 Alex-20。
+
+## 十一、最终需要回答的科学问题
+
+1. 当前 MatterGPT checkpoint 是否可以确认使用 Alex-20？
+2. Figshare 的 MatGPT 数据是否与原始 MatterGPT 数据一致？
+3. 当前 checkpoint 的训练集是否可以准确恢复？
+4. C2 的训练数据支持数量是多少？
+5. C3 的训练数据支持数量是多少？
+6. C2、C3 是否位于训练分布稀疏区域？
+7. 两个条件是否适合开展跨条件泛化实验？
+8. 如果训练划分无法恢复，是否有合理的替代验证设计？
+
+最终明确给出：
+
+- C2：GO / CONDITIONAL GO / NO-GO。
+- C3：GO / CONDITIONAL GO / NO-GO。
+- 是否可以开始 GPU 实验。
+- 是否需要联系作者获取原始训练划分。
+
+## 十二、执行纪律
+
+1. 优先恢复真实数据，不重新生成数据集。
+2. 优先使用公开 API 和公开下载接口。
+3. 不绕过 HTTP 403 权限限制。
+4. 不修改原始数据。
+5. 不覆盖已有文件。
+6. 不使用 GPU。
+7. 不启动 MatterGPT 生成。
+8. 不运行 CHGNet、MatterSim 或 DFT。
+9. 不将 MP20 当作 Alex-20。
+10. 不将 Figshare 衍生数据直接认定为当前 checkpoint 的训练数据。
+11. 不将完整数据集分布冒充真实训练集分布。
+12. 每个结论都要有数据来源和文件哈希支撑。
+
+**现在开始执行：优先获取 Figshare 的 Training_dataset_alex20_with_encoding.csv，然后追溯原始 Zenodo 数据和当前 MatterGPT checkpoint 的训练来源，最后恢复真实训练划分并统计 C2/C3 的联合属性分布。本次全程 CPU，GPU 使用量必须为 0。**

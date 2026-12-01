@@ -1,0 +1,857 @@
+# P30：SLICES 增量式结构约束解码与 EOS 难度驱动课程学习研究
+
+## 一、研究目标
+
+项目目录：
+
+`@PROJECT_ROOT@`
+
+毕业论文：
+
+《基于深度学习的材料逆向生成》
+
+本阶段开展两个相互独立的计算机算法研究。
+
+### 方向 A：Incremental Structure-Constrained Decoding
+
+基于 P15、P16、P18 已验证的 SLICES 增量解析和 C2 结构约束解码，研究如何在保证生成结构有效性的同时，提高生成效率。
+
+核心研究问题：
+
+1. C2 的结构产出收益能否在并行 CPU 重构环境下稳定复现？
+2. 如何减少约束解码的 Token 检查和图状态更新开销？
+3. 如何提高单位计算预算下合理且唯一结构的产出？
+4. C2 与已有 Grammar-Constrained Decoding 的区别是什么？
+5. 当前 C2 是否具有独立的算法创新性，还是仅属于已有约束解码方法在 SLICES 上的工程应用？
+
+### 方向 B：Graph-aware EOS Difficulty Curriculum
+
+基于 P21、P22 的 EOS 难度研究，正式训练三个课程学习对照。
+
+核心研究问题：
+
+1. EOS 难度排序能否改善 Transformer 的训练过程？
+2. 是否优于随机训练？
+3. 是否优于普通序列长度课程？
+4. 是否能够改善提前 EOS 和完整序列生成？
+5. 能否提高 C0、C2 下合理且唯一结构的产出？
+
+两个方向必须分别完成实验、消融和 GO/STOP 判定。
+
+不能预先认定两者都属于论文创新。
+
+---
+
+# 二、P30-A：结构约束解码与并行吞吐优化
+
+## A1. 历史结果审计
+
+首先读取：
+
+P14：
+- `reports/baseline_report.md`
+- `reports/experiment_summary.csv`
+
+P15：
+- `experiments/p15_20261122/reports/P15_constraint_decoding_experiment.md`
+- `experiments/p15_20261122/reports/P15_decision.md`
+
+P16：
+- `experiments/P16_constraint_validation/reports/P16_independent_validation.md`
+- `experiments/P16_constraint_validation/reports/P16_component_ablation.md`
+- `experiments/P16_constraint_validation/reports/P16_diversity_analysis.md`
+- `experiments/P16_constraint_validation/reports/P16_decision.md`
+
+P18：
+- `experiments/P18_graph_attention_cpu/reports/P18_prefix_parser.md`
+- `experiments/P18_graph_attention_cpu/reports/P18_causality_audit.md`
+
+P27：
+- `experiments/P27_pretrain_transfer/reports/P27_C0_C2_generation_results.md`
+
+P28：
+- `experiments/P28_fudge_mbr/reports/P28_P27_C0_readout_reaudit.md`
+
+P29：
+- `experiments/P29_serialization_cfg/reports/P29_decision.md`
+
+确认：
+
+1. C0 原始解码实现。
+2. C1 EOS 约束实现。
+3. N1 节点数量限制。
+4. N2 节点上限和覆盖预算。
+5. C2 完整词法与覆盖预算。
+6. C3 原生图终止检查。
+7. P18 增量 Prefix Parser。
+8. P28 修复后的统一首 EOS 读出。
+9. SLICES 官方 Parser。
+10. CIF 结构重构接口。
+
+所有历史文件保持只读。
+
+新实验目录：
+
+`experiments/P30_constrained_decoding/`
+
+## A2. 重新审计 C2 的算法组成
+
+实际阅读 C2 的源代码，不能只根据历史报告推断。
+
+明确：
+
+- Token 合法性判断。
+- 节点编号约束。
+- 节点数量上限。
+- 节点覆盖预算。
+- 边端点引用约束。
+- EOS 合法性判断。
+- 未完成边处理。
+- Prefix Graph State 更新。
+- 失败前缀处理。
+- 最大生成长度处理。
+
+输出 C2 的完整状态机。
+
+必须说明每一种约束在生成过程中何时触发，以及如何改变 Token 候选集合。
+
+### 文献对照
+
+检索并核查：
+
+1. Grammar-Constrained Decoding。
+2. Incremental Parsing for Neural Generation。
+3. Neuro-Symbolic Constrained Generation。
+4. Dynamic Vocabulary Masking。
+5. Budget-aware Decoding。
+6. Structured Sequence Generation。
+
+重点区分：
+
+- 已有方法。
+- C2 已实现的方法。
+- SLICES 特有的适配。
+- 我们可能新增的算法机制。
+
+不能将普通 Token Masking、EOS 屏蔽或缓存 Parser 状态直接描述为原创算法。
+
+如果只是工程加速，应将其归类为系统优化。
+
+## A3. 重新验证六种解码方法
+
+保留历史六臂：
+
+| 编号 | 方法 |
+|---|---|
+| C0 | 原始 Sampling |
+| C1 | 仅 EOS 限制 |
+| N1 | 仅最大节点数限制 |
+| N2 | 节点上限 + 闭合与覆盖预算 |
+| C2 | 完整词法 + 覆盖预算 |
+| C3 | C2 + 原生图终止检查 |
+
+使用 P14 原始 Checkpoint 和相同的固定生成条件。
+
+三个历史训练 Seed 均应覆盖。
+
+每个实验臂建议至少 300 条请求。
+
+所有实验使用：
+
+- 相同目标条件。
+- 相同晶系条件。
+- 相同 Temperature。
+- 相同 Top-k。
+- 相同 Top-p。
+- 相同最大生成长度。
+- 相同采样 Seed 方案。
+
+每条请求具有唯一 Sample ID。
+
+如果需要扩大样本量，先完成 300 条独立验证，再根据预注册统计要求决定是否扩大。
+
+不得修改 C2 规则来获得更高成功率。
+
+## A4. GPU 与 CPU 解耦吞吐测试
+
+这是本阶段的重要工作。
+
+P16 曾发现：
+
+- C2 结构产出明显优于 C0。
+- 串行 CPU 重构导致吞吐门槛未通过。
+- P17 的工程测试证明 24 CPU Worker 可以明显缩短结构重构时间。
+
+本轮必须分别测量三个阶段。
+
+### 阶段一：GPU 自回归生成
+
+统计：
+
+- Samples/s。
+- Tokens/s。
+- 平均生成长度。
+- 平均约束检查次数。
+- 单样本生成时间。
+- GPU 利用率。
+- 显存占用。
+
+### 阶段二：CPU 增量解析
+
+统计：
+
+- Prefix Parser 更新耗时。
+- 单 Token 状态更新耗时。
+- 约束候选计算耗时。
+- Graph State 缓存开销。
+- Parser 失败比例。
+
+### 阶段三：CPU 结构重构
+
+使用：
+
+- 1 Worker。
+- 4 Workers。
+- 8 Workers。
+- 16 Workers。
+- 24 Workers。
+
+前提是实际 CPU 和内存资源允许。
+
+检查：
+
+- CPU 利用率。
+- 内存占用。
+- Worker 任务等待时间。
+- CIF 重构耗时。
+- StructureMatcher 耗时。
+- 失败重试数量。
+- 实际墙钟吞吐。
+
+### 统一端到端评价
+
+采用有界任务队列，分别报告：
+
+1. GPU 生成吞吐。
+2. CPU 解析吞吐。
+3. CPU 重构吞吐。
+4. 完整 Pipeline 墙钟吞吐。
+
+核心指标：
+
+\[
+Q_{\mathrm{valid}}
+=
+\frac{N_{\mathrm{reasonable}}}
+{T_{\mathrm{wall}}}
+\]
+
+\[
+Q_{\mathrm{unique}}
+=
+\frac{N_{\mathrm{unique,\ reasonable}}}
+{T_{\mathrm{wall}}}
+\]
+
+同时报告：
+
+\[
+Q_{\mathrm{cost}}
+=
+\frac{N_{\mathrm{unique,\ reasonable}}}
+{\mathrm{GPU\ Hours}+\mathrm{CPU\ Cost}}
+\]
+
+CPU Cost 必须统一换算口径，并报告 Worker 数量。
+
+不能只报告 GPU 吞吐。
+
+不能将并行 Worker 带来的工程提速全部归因于 C2 算法。
+
+## A5. 研究增量式解码优化
+
+在 C2 现有实现基础上，检查以下优化：
+
+1. Prefix Parser 增量缓存。
+2. Token 类型缓存。
+3. 合法候选集合缓存。
+4. EOS 合法性增量更新。
+5. 避免重复解析历史前缀。
+6. 避免重复构造相同候选集合。
+7. 减少 CPU/GPU 同步。
+8. 批量处理多个生成序列的约束状态。
+
+每项优化单独测试。
+
+必须保持：
+
+- 与原始 Parser 一致。
+- 与 C2 生成结果规则一致。
+- 不改变合法 Token 集合。
+- 不引入未来信息。
+- 不造成不同 Batch 内样本之间的状态污染。
+
+### 额外候选算法：Adaptive Constraint Evaluation
+
+研究能否根据生成状态决定约束检查的更新频率。
+
+但必须注意：
+
+不能因为减少检查次数而漏掉非法 Token。
+
+如果某些约束可以安全延迟检查，需要通过形式化条件或穷举测试证明延迟期间不会产生不可恢复的非法状态。
+
+不能用近似检查替代必须即时检查的语法约束。
+
+如果只是缓存和批处理，归类为工程优化。
+
+如果能够设计出具有明确正确性保证的自适应检查机制，再评估是否构成算法贡献。
+
+## A6. C2 的独立算法收益评价
+
+主要比较：
+
+- C0。
+- C2。
+- C3。
+
+分别报告：
+
+1. 合理结构率。
+2. 合理且唯一结构数。
+3. 结构多样性。
+4. Novelty。
+5. 生成长度。
+6. 约束触发率。
+7. 失败前缀比例。
+8. 每分钟有效且唯一结构产出。
+
+C2 已经能够保证节点覆盖，因此不能再把全节点覆盖率作为主要创新收益。
+
+重点检查：
+
+- 是否提高最终合理结构产出。
+- 是否减少无效结构生成成本。
+- 是否提高有效结构吞吐。
+- 是否存在多样性损失。
+
+## A7. P30-A 放行条件
+
+GO：
+
+1. C2 的结构产出收益在多个 Checkpoint 上继续成立。
+2. 端到端吞吐具有实际价值。
+3. 增量解析和约束状态更新正确。
+4. 不损害结构多样性。
+5. 相比已有 Grammar-Constrained Decoding 有明确的算法适配贡献。
+
+CONDITIONAL GO：
+
+结构有效率显著改善，但吞吐仍有优化空间，允许保留为约束解码方法，继续做独立性能优化。
+
+STOP：
+
+- 收益无法重复。
+- 结构约束造成明显模式坍缩。
+- 计算成本超过收益。
+- 与已有通用方法相比没有明确算法贡献。
+
+---
+
+# 三、P30-B：EOS 难度驱动的课程学习正式训练
+
+## B1. 读取 P21、P22 历史证据
+
+读取：
+
+- `experiments/P21_condition_curriculum/reports/P21_length_control_analysis.md`
+- `experiments/P21_condition_curriculum/reports/P21_curriculum_design.md`
+- `experiments/P22_rbf_eos_curriculum/reports/P22_node_count_control.md`
+- `experiments/P22_rbf_eos_curriculum/reports/P22_seed_stability.md`
+- `experiments/P22_rbf_eos_curriculum/reports/P22_decision.md`
+
+当前已知：
+
+- 控制节点数、序列长度、边数、元素种数和晶系后，图结构特征对 EOS NLL 的增量 Partial R² 为 0.0266。
+- 95% CI：[0.0149, 0.0364]。
+- 三个 Seed 排序相关性为 0.892—0.919。
+- 最难 20% 样本重合率为 81%—85%。
+- 通用 Graph Difficulty Curriculum 已 STOP。
+- EOS Difficulty Curriculum 保留 CONDITIONAL GO。
+
+本轮只研究 EOS 难度课程。
+
+不重新研究通用图复杂度课程。
+
+不增加 EOS 辅助预测 Loss。
+
+不修改 Transformer 网络结构。
+
+## B2. 难度分数冻结
+
+必须使用 P22 已验证的多变量 EOS 难度评分方案。
+
+首先检查：
+
+1. 难度模型具体输入。
+2. 难度回归目标。
+3. 训练数据。
+4. 验证数据。
+5. 三个 Seed 的排序稳定性。
+6. 特征标准化。
+7. Crystal Group ID。
+8. 是否存在训练样本自身预测自身造成的过拟合。
+
+### 重要：训练集难度分数必须使用 OOF 预测
+
+如果 P22 已经生成 Group K-fold Out-of-Fold 难度分数，直接复用。
+
+如果没有，必须重新在训练集内部执行 Crystal Group 级交叉拟合。
+
+每个训练晶体的难度分数只能来自没有训练过该晶体的难度预测器。
+
+不能使用模型对自己训练样本的拟合误差直接作为课程难度。
+
+难度分数定义：
+
+\[
+D_i=\hat{\mathrm{EOS\ NLL}}(G_i,X_i)
+\]
+
+其中：
+
+- \(G_i\)：训练晶体的完整图结构元数据。
+- \(X_i\)：节点数、序列长度等控制变量。
+
+完整图信息只允许用于离线计算训练样本难度。
+
+不得将完整图结构输入 MatterGPT。
+
+不得使用未来 Token 作为模型输入。
+
+将训练样本划分为：
+
+- Easy。
+- Medium。
+- Hard。
+
+分位数边界只使用训练集确定并冻结。
+
+## B3. 三种训练日程
+
+### S0：Random Shuffle
+
+普通随机训练。
+
+每个 Epoch 随机排列全部训练样本。
+
+### S1：Length Curriculum
+
+根据 SLICES 序列长度由短到长安排训练。
+
+这是必要的强对照。
+
+### S2：Graph-aware EOS Difficulty Curriculum
+
+根据冻结的 EOS 难度分数安排训练。
+
+从低 EOS 难度逐渐过渡到高 EOS 难度。
+
+课程采用三个阶段：
+
+- Stage 1：Easy 样本占比较高。
+- Stage 2：逐步增加 Medium 样本。
+- Stage 3：Easy、Medium、Hard 全部参与。
+
+必须在完整训练预算内让全部训练样本得到相同曝光。
+
+不能永久删除 Hard 样本。
+
+不能因为课程训练少看了困难样本而获得更低 Loss。
+
+## B4. 公平训练预算
+
+三种日程必须保证：
+
+1. 完全相同的训练晶体集合。
+2. 相同样本总曝光次数。
+3. 相同有效 Token 曝光量。
+4. 相同 Batch Size。
+5. 相同 Gradient Accumulation。
+6. 相同 Optimizer。
+7. 相同 Learning Rate Schedule。
+8. 相同训练更新数。
+9. 相同精度。
+10. 相同初始化权重。
+
+优先复用 P22 已经验证的公共 Batch Manifest。
+
+如果 Manifest 无法满足全部公平性条件，重新构建。
+
+每个 Seed 下：
+
+S0、S1、S2 必须从同一个对应的 M1 Checkpoint 初始化。
+
+例如：
+
+```text
+Seed 42 M1
+  ├── S0 Random
+  ├── S1 Length
+  └── S2 EOS Difficulty
+
+Seed 43 M1
+  ├── S0 Random
+  ├── S1 Length
+  └── S2 EOS Difficulty
+
+Seed 44 M1
+  ├── S0 Random
+  ├── S1 Length
+  └── S2 EOS Difficulty
+```
+
+总计 9 个训练运行。
+
+## B5. 训练预算与 Pilot
+
+首先进行统一的小规模训练检查。
+
+建议沿用 P23 设计的 357 更新作为首个共同训练预算。
+
+每个实验臂均完成相同更新数。
+
+检查：
+
+- Loss 是否正常下降。
+- EOS NLL 是否正常。
+- Gradient Norm。
+- Learning Rate。
+- GPU Memory。
+- Batch Manifest 是否一致。
+- 有效 Token 数是否一致。
+
+如果所有实验臂训练稳定，可以按照预先规定的统一规则将全部实验扩展至 714 更新。
+
+不得只扩展 S2。
+
+不得根据测试集生成结果决定是否延长训练。
+
+如果 357 更新不足以产生可判断的学习曲线，标记 INCONCLUSIVE，而不是选择性延长某个方案。
+
+## B6. 训练过程评价
+
+每隔固定更新间隔，在同一个验证集上进行 Teacher-forced Evaluation。
+
+主要指标：
+
+1. Validation NLL。
+2. EOS NLL。
+3. EOS Top-1 Accuracy。
+4. EOS Logit Margin。
+5. EOS Brier Score。
+6. EOS ECE。
+7. Full Sequence NLL。
+
+分组分析：
+
+- Easy。
+- Medium。
+- Hard。
+
+重点检查 S2 是否真正改善困难样本的 EOS 预测。
+
+同时观察简单样本是否发生退化。
+
+不能只看训练 Loss。
+
+## B7. 生成质量评价
+
+正式生成任务优先使用形成能单属性。
+
+带隙作为辅助任务，不作为本阶段主要验收条件。
+
+双属性任务由于目标窗口样本不足，不纳入主要评价。
+
+每个训练模型同时进行：
+
+- C0 原始采样。
+- C2 结构约束采样。
+
+每个 Seed、每种日程、每种解码先生成 100 条。
+
+所有实验使用相同目标形成能、晶系条件和 Sampling Seed 方案。
+
+C0 和 C2 均使用 P28 修复后的统一首 EOS 读取。
+
+### 结构指标
+
+- Syntax Validity。
+- Parse Success。
+- Reconstruction Success。
+- Reasonable Structure Rate。
+- Unique Valid Structures。
+- Novelty。
+- Structural Diversity。
+
+### EOS 指标
+
+- 首个 EOS 位置。
+- EOS 前缀是否满足合法终止条件。
+- C0 提前 EOS 比例。
+- C2 约束触发次数。
+- C2 约束拒绝次数。
+
+### 条件指标
+
+- Formation Energy MAE。
+- Target Hit Rate。
+- 全部请求中的属性命中率。
+- 合理结构中的属性命中率。
+
+代理模型结果必须标记为代理评价，不能表述为 DFT 验证。
+
+### 吞吐指标
+
+- GPU 生成时间。
+- CPU 解析时间。
+- CPU 重构时间。
+- 每分钟合理且唯一结构产出。
+
+CPU 重构使用固定 Worker 数量。
+
+优先采用经过 P17 验证的 24 Worker 配置，但必须先检查当前服务器 CPU、内存和并发任务情况。
+
+## B8. 统计分析
+
+主要比较：
+
+1. S2 vs S0。
+2. S2 vs S1。
+3. S1 vs S0。
+
+其中：
+
+**S2 vs S1 是最重要的比较。**
+
+只有 S2 优于 S1，才能证明图结构 EOS 难度提供了超过普通序列长度的额外课程学习价值。
+
+三个训练 Seed 分别报告。
+
+使用：
+
+- 95% Bootstrap CI。
+- Crystal Group 分组统计。
+- 分 Seed 分析。
+- 分难度区间分析。
+
+不能把同一个训练 Checkpoint 生成的几百条请求当作几百个独立训练 Seed。
+
+## B9. P30-B 放行标准
+
+GO：
+
+1. S2 的 EOS NLL 优于 S0。
+2. S2 的 EOS NLL 优于 S1。
+3. 三个 Seed 方向一致。
+4. Hard 组 EOS 预测能力改善。
+5. 完整序列 NLL 没有明显恶化。
+6. C0 提前 EOS 比例下降。
+7. C2 合理且唯一结构产出有改善或保持稳定。
+8. 多样性没有明显下降。
+9. 计算成本合理。
+
+CONDITIONAL GO：
+
+EOS NLL 改善明确，但生成结构收益尚不充分，允许补充独立生成评价，不得直接宣称生成质量提升。
+
+STOP：
+
+- S2 不优于 S1。
+- 改善只出现在某一个 Seed。
+- EOS NLL 改善但提前 EOS 增加。
+- C0 改善而 C2 明显退化。
+- 合理且唯一结构产出下降。
+- 多样性明显下降。
+
+---
+
+# 四、P30-C：两个方向的联合研究准备
+
+本阶段不直接联合训练。
+
+先分别完成：
+
+- P30-A 结构约束解码验证。
+- P30-B EOS 课程学习验证。
+
+如果两个方向都通过：
+
+再建立联合模型：
+
+\[
+\text{EOS Curriculum}
++
+\text{Structure-Constrained Decoding}
+\]
+
+其中：
+
+- Curriculum 负责训练阶段的样本顺序。
+- C2 负责推理阶段的合法生成。
+
+需要研究两者是否存在协同收益。
+
+联合实验至少比较：
+
+| 模型 | EOS Curriculum | C2 |
+|---|---|---|
+| J0 | × | × |
+| J1 | × | ✓ |
+| J2 | ✓ | × |
+| J3 | ✓ | ✓ |
+
+所有模型使用相同初始化、数据和评价条件。
+
+不能将两个模块分别带来的收益全部归因于联合方法。
+
+---
+
+# 五、P30-D：资源安排
+
+首先检查 compute-1 当前 GPU 状态：
+
+```bash
+nvidia-smi
+```
+
+检查 CPU：
+
+```bash
+lscpu
+free -h
+df -h
+```
+
+禁止终止其他运行任务。
+
+### P30-A
+
+优先使用已有 Checkpoint。
+
+结构重构以 CPU 为主。
+
+必要时使用 GPU 做固定规模生成。
+
+### P30-B
+
+正式训练总计 9 个运行。
+
+先完成一个 Seed 的三个日程 Pilot。
+
+确认代码、数据曝光和预算完全正确后，再完成另外两个 Seed。
+
+如果 GPU 资源允许，可并行安排，但不能导致显存不足或影响其他实验。
+
+不得覆盖任何历史 Checkpoint。
+
+---
+
+# 六、P30-E：交付报告
+
+建立：
+
+`experiments/P30_constrained_curriculum/`
+
+生成：
+
+### P30-A
+
+1. `reports/P30_C2_algorithm_audit.md`
+2. `reports/P30_constrained_decoding_comparison.md`
+3. `reports/P30_incremental_parser_performance.md`
+4. `reports/P30_parallel_throughput.md`
+5. `reports/P30_decoding_novelty_analysis.md`
+
+### P30-B
+
+6. `reports/P30_eos_difficulty_audit.md`
+7. `reports/P30_curriculum_training_results.md`
+8. `reports/P30_eos_prediction_analysis.md`
+9. `reports/P30_C0_C2_generation_results.md`
+10. `reports/P30_diversity_analysis.md`
+11. `reports/P30_seed_stability.md`
+
+### 总体
+
+12. `reports/P30_algorithm_comparison.md`
+13. `reports/P30_decision.md`
+14. `reports/P30_experiment_summary.csv`
+
+所有实验保存：
+
+- 配置文件。
+- Checkpoint。
+- Batch Manifest。
+- 训练日志。
+- 逐样本生成结果。
+- 逐样本解析结果。
+- 结构重构结果。
+- 统计分析脚本。
+- SHA256 文件清单。
+
+---
+
+# 七、最终必须回答的问题
+
+### 关于结构约束解码
+
+1. C2 在三个 Checkpoint 上是否继续保持结构收益？
+2. 24 Worker 下端到端吞吐是多少？
+3. 当前瓶颈究竟在 GPU、Parser 还是结构重构？
+4. 增量状态缓存能否降低计算成本？
+5. C2 是否区别于已有 Grammar-Constrained Decoding？
+6. 是否有真正的算法创新，而不只是工程优化？
+
+### 关于 EOS Curriculum
+
+1. S2 是否优于随机训练？
+2. S2 是否优于序列长度课程？
+3. 是否改善 Hard 组的 EOS 预测？
+4. 是否降低 C0 提前 EOS？
+5. 是否改善 C2 合理且唯一结构产出？
+6. 三个 Seed 是否一致？
+7. 是否值得成为毕业论文独立创新点？
+
+### 关于论文
+
+最终必须明确给出：
+
+- 哪些方向 GO。
+- 哪些方向 CONDITIONAL GO。
+- 哪些方向 STOP。
+- 哪两个算法最值得成为论文核心创新。
+- 是否需要继续寻找替代算法。
+
+---
+
+# 八、执行纪律
+
+1. P14—P29 历史数据只读。
+2. 不修改 C0/C2 原始评价规则。
+3. 所有 C0 结果必须截断首个 EOS。
+4. 不使用未经认证的旧 Alex 数据。
+5. 不使用测试集调整课程难度。
+6. 不改变训练预算制造优势。
+7. 不只报告最佳 Seed。
+8. 不将 CPU 并行加速误称为生成算法创新。
+9. 不将代理模型预测称为 DFT。
+10. 不把 C2 的结构覆盖保证当作材料合理性保证。
+11. 不在两个方向独立通过前进行联合训练。
+12. 所有 STOP 和失败结果完整保留。
+
+如果某一项实验没有达到预设条件，直接停止，不通过无限增加训练步数寻找有利结果。
+
+**本阶段最高优先级：一方面确认 C2 是否具有可发表的算法与效率贡献，另一方面正式验证 EOS 难度课程是否能够改善 Transformer 的完整序列生成。**
+
+现在开始执行 P30。

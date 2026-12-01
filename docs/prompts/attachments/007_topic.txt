@@ -1,0 +1,512 @@
+# MatterGPT Alex-20 数据溯源与训练集划分恢复任务
+
+## 一、任务目标
+
+当前毕设项目：
+
+基于 SLICES + MatterGPT 的晶体材料逆向生成。
+
+P1 创新点：FSM 动态语法约束解码。
+
+当前状态：CONDITIONAL GO。
+
+已经恢复部分 Alex-20 数据：
+
+- 280,033 行 SLICES–带隙数据。
+- 数据来源：MatterGPT 作者固定 Git 版本。
+- 130 个普通 Token 与当前冻结模型的词表规模相符，但仍需核对完整 Token ID 映射及特殊 Token。
+- 当前模型卡明确提及 Alex-20。
+- 原始形成能标签表尚未恢复。
+- 当前 checkpoint 对应的真实训练成员清单尚未恢复。
+- 原始训练集划分尚未恢复。
+
+本次唯一目标：
+
+**取得能够追溯到当前 MatterGPT checkpoint 的形成能、带隙、晶体结构 ID 和训练集划分信息，准确计算 C2、C3 在实际训练集中的联合属性支持度。**
+
+本次不开展模型生成实验。
+
+## 二、执行环境与资源限制
+
+项目根目录：
+
+```bash
+@WORKSPACE@/SLICES_mattergpt_fsm/
+```
+
+本次严格限制：
+
+- GPU 使用量为 0。
+- 不训练模型。
+- 不运行 MatterGPT 推理。
+- 不生成 SLICES。
+- 不运行 SLI2Cry。
+- 不运行 CHGNet、MatterSim、NequIP。
+- 不执行 DFT。
+- 不覆盖原始数据。
+- 不删除历史实验文件。
+- 不修改模型权重。
+
+全部工作使用 CPU。
+
+输出目录：
+
+```bash
+@WORKSPACE@/SLICES_mattergpt_fsm/reports/cross_condition/data_recovery/
+```
+
+## 三、第一阶段：冻结当前 checkpoint 身份
+
+先从已有 E0/E1 实验清单中读取当前模型的完整身份信息。
+
+必须记录：
+
+1. Checkpoint 文件路径。
+2. Checkpoint SHA256。
+3. 模型仓库名称。
+4. Hugging Face Revision 或 Git Commit。
+5. 模型配置文件 SHA256。
+6. Tokenizer 文件 SHA256。
+7. 完整词表及 Token ID 映射。
+8. BOS、EOS、PAD 等特殊 Token。
+9. 条件输入的顺序和归一化方式。
+10. 原始模型卡中的训练数据描述。
+
+特别核对：
+
+之前记录的 130 个普通 Token 和冻结词表 132 项之间的关系。
+
+必须逐项检查：
+
+- 130 个普通 Token 是否完全一致。
+- Token ID 是否完全一致。
+- 是否额外包含两个特殊 Token。
+- 特殊 Token 的具体定义。
+- Tokenizer 的编码和解码是否一致。
+
+不能仅根据词表大小认定兼容。
+
+输出：
+
+```text
+checkpoint_identity_audit.md
+tokenizer_exact_match.csv
+checkpoint_manifest.json
+```
+
+## 四、第二阶段：恢复 Alex-20 原始数据
+
+已经发现的资源：
+
+1. MatterGPT 官方 GitHub。
+2. MatterGPT 官方 Zenodo：
+   https://zenodo.org/records/16879675
+3. MatGPT GitHub：
+   https://github.com/devalab/MatGPT
+4. MatGPT Figshare：
+   https://figshare.com/articles/dataset/MatGPT_training_data_and_trained_models/34330655
+
+已经恢复的文件：
+
+```text
+280033 行 SLICES-Band Gap 数据
+```
+
+优先在已有下载记录中定位其实际文件路径和 SHA256。
+
+### 4.1 重点寻找以下数据
+
+```text
+Training_dataset_alex20.csv
+Training_dataset_alex20_with_encoding.csv
+```
+
+同时检查其他压缩包和关联文件。
+
+优先寻找包含以下字段的数据：
+
+```text
+material_id
+structure_id
+SLICES
+e_form
+band_gap_ind
+CIF
+split
+```
+
+字段名称可以不同，但必须确认字段含义。
+
+### 4.2 数据获取方式
+
+优先使用：
+
+- 官方 GitHub 固定版本。
+- Figshare 官方 API。
+- Zenodo 官方 API。
+- 公开补充材料。
+- 作者公开的训练代码和预处理脚本。
+
+对于之前 HTTP 403 的 Zenodo 文件：
+
+- 检查公开 API 和元数据。
+- 检查文件权限与公开状态。
+- 检查是否存在作者公开镜像。
+- 如果仍然无法获取，停止重复请求。
+- 不得绕过访问控制。
+
+### 4.3 数据版本核对
+
+目前存在：
+
+| 来源 | 记录数量 |
+|---|---:|
+| Hugging Face 模型卡 | 约 280,033 |
+| Zenodo / 原论文描述 | 约 306,533 |
+
+差异为：
+
+```text
+26,500 条
+```
+
+必须调查：
+
+- 是否过滤了无法编码的晶体。
+- 是否去除了重复结构。
+- 是否过滤了缺失带隙的记录。
+- 是否过滤了缺失形成能的记录。
+- 是否使用不同 SLICES 版本。
+- 是否使用了不同数据切分。
+- 是否存在其他预处理。
+
+必须以实际数据和代码为依据，不得猜测。
+
+输出：
+
+```text
+dataset_version_comparison.csv
+dataset_filtering_analysis.md
+```
+
+## 五、第三阶段：恢复形成能标签
+
+这是本次最重要的工作。
+
+当前已经恢复 SLICES–带隙数据，但形成能标签缺失。
+
+优先检查：
+
+1. MatterGPT 官方数据集中的形成能字段。
+2. Zenodo 原始数据。
+3. Figshare 衍生数据。
+4. MatGPT 训练代码。
+5. 数据预处理脚本。
+6. 作者论文和补充材料。
+7. 是否存在通过材料 ID 关联的其他公开数据表。
+
+如果形成能来自 Materials Project 或其他数据库：
+
+- 必须恢复原始 material_id。
+- 核对数据库版本。
+- 核对能量定义。
+- 核对是否经过计算或筛选。
+- 核对是否可以与现有 SLICES 数据逐行关联。
+
+不能只根据化学式关联，因为相同化学式可能对应不同晶体结构。
+
+优先使用：
+
+```text
+material_id
+structure_id
+结构哈希
+规范化晶体结构
+```
+
+进行可靠关联。
+
+最终形成一张完整表：
+
+```text
+material_id
+structure_id
+SLICES
+e_form
+band_gap_ind
+dataset_version
+```
+
+每条记录必须有明确来源。
+
+如果无法恢复形成能标签，不得用 MP20 的形成能直接填充并称为原始 MatterGPT 标签。
+
+可以建立外部关联表，但必须单独标记其来源。
+
+## 六、第四阶段：恢复真实训练集划分
+
+重点检查：
+
+- 原始 train / validation / test 文件。
+- 数据预处理代码。
+- 随机种子。
+- 数据划分比例。
+- 去重顺序。
+- SLICES 随机增强过程。
+- 训练数据过滤规则。
+- checkpoint 训练日志。
+
+特别注意：
+
+必须区分三种数据：
+
+A. 原始 Alex-20 全量数据。
+
+B. MatterGPT 实际使用的训练数据。
+
+C. 当前 checkpoint 实际见过的训练样本。
+
+不能因为数据来源相同，就认为三个集合完全相同。
+
+如果没有原始划分文件：
+
+尝试根据训练代码和数据恢复。
+
+但需要明确标注：
+
+- 原始划分：有文件证据。
+- 重建划分：依据原始代码复现。
+- 自行划分：新创建的实验划分。
+
+不能将自行划分冒充 checkpoint 的真实训练集。
+
+如果 checkpoint 的训练成员无法确定，最终报告必须保留 UNKNOWN。
+
+## 七、第五阶段：核对 C1、C2、C3 联合分布
+
+三个目标条件：
+
+| 条件 | Formation Energy | Band Gap |
+|---|---:|---:|
+| C1 | -1.0 eV/atom | 2.0 eV |
+| C2 | -2.0 eV/atom | 2.0 eV |
+| C3 | -1.0 eV/atom | 3.0 eV |
+
+统一邻域：
+
+```python
+abs(e_form - target_e_form) <= 0.25
+
+abs(band_gap - target_band_gap) <= 0.25
+```
+
+分别计算：
+
+1. Alex-20 全量数据中的数量。
+2. 原始训练集中的数量。
+3. 验证集中的数量。
+4. 测试集中的数量。
+
+同时统计：
+
+- 单属性分布。
+- 双属性联合分布。
+- 二维密度图。
+- 不同条件邻域样本数。
+- 不同条件邻域局部密度。
+- 条件之间的样本重叠情况。
+
+不能仅根据全量数据的邻域数量判断训练支持。
+
+### 额外要求：训练数据增强的处理
+
+如果原始训练时对 SLICES 做了随机增强：
+
+- 统计原始晶体结构数量。
+- 统计增强后训练序列数量。
+- 区分不同 SLICES 序列对应的同一晶体。
+- 不能把多个等价字符串误认为多个独立材料。
+
+训练分布支持应以独立晶体结构数量为主，增强序列数量作为补充。
+
+## 八、第六阶段：准备联系作者
+
+如果经过公开资源搜索，仍然无法取得原始形成能标签或训练划分：
+
+不要继续无效搜索。
+
+整理一份正式的数据请求材料。
+
+### 需要向作者索取的最小文件
+
+优先请求一个 CSV：
+
+```text
+material_id
+structure_id
+SLICES
+e_form
+band_gap_ind
+split
+checkpoint_revision
+```
+
+其中：
+
+- material_id：原始材料数据库 ID。
+- structure_id：晶体结构 ID 或结构哈希。
+- SLICES：训练使用的实际编码。
+- e_form：形成能。
+- band_gap_ind：带隙。
+- split：train / validation / test。
+- checkpoint_revision：对应模型版本。
+
+如果不方便提供完整 CIF，可以只提供 ID、结构哈希和标签。
+
+同时请求：
+
+1. 数据集版本。
+2. 预处理代码。
+3. 数据过滤规则。
+4. 去重方式。
+5. 训练集划分随机种子。
+6. checkpoint SHA256 或模型 Revision。
+
+### 联系作者的要求
+
+准备一份英文邮件草稿：
+
+- 简要介绍 MatterGPT 的复现和研究用途。
+- 说明当前使用的是作者公开 checkpoint。
+- 说明已恢复 280,033 条 SLICES–带隙数据。
+- 说明缺少形成能和真实训练划分。
+- 询问能否提供最小 CSV 或数据索引。
+- 明确仅用于学术研究。
+
+只生成邮件草稿，不自动发送。
+
+输出：
+
+```text
+author_data_request_email.md
+author_data_request_files.md
+```
+
+## 九、第七阶段：MP20 的定位
+
+保留已有 MP20 参考数据：
+
+```text
+12,871 条
+```
+
+当前统计：
+
+| 条件 | MP20 邻域样本 |
+|---|---:|
+| C1 | 重新核对 |
+| C2 | 296 |
+| C3 | 29 |
+
+MP20 只作为外部参考。
+
+不能：
+
+- 用 MP20 替代 Alex-20。
+- 用 MP20 证明当前 checkpoint 的训练覆盖。
+- 把 MP20 邻域数量直接当成训练集样本数量。
+- 混合不同数据版本的属性标签。
+
+重新核对形成能和带隙的定义、单位、参考能量体系。
+
+## 十、最终决策
+
+最终分别给出 C2 和 C3 的结论。
+
+### GO
+
+要求：
+
+- 有可追溯的完整标签。
+- 有 checkpoint 对应的数据版本。
+- 有真实训练集划分。
+- 联合属性分布得到核实。
+- 目标附近有合理的训练支持。
+
+### CONDITIONAL GO
+
+适用于：
+
+- 数据来源可信。
+- 全量数据可以恢复。
+- 但真实训练划分无法恢复。
+- 只能进行条件扰动或外部数据分布上的鲁棒性测试。
+
+### NO-GO
+
+适用于：
+
+- 属性标签来源不明。
+- 数据版本无法追溯。
+- 结构关联存在大量错误。
+- 目标条件明显超出模型有效输入范围。
+
+如果无法恢复训练划分，不必停止整个毕设。
+
+可以另行设计指定条件下的算法鲁棒性实验，但必须单独标注其科学结论边界。
+
+## 十一、交付文件
+
+全部放入：
+
+```text
+@WORKSPACE@/SLICES_mattergpt_fsm/reports/cross_condition/data_recovery/
+```
+
+最终输出：
+
+```text
+P1_Alex20_Recovery_Final_Report.md
+checkpoint_identity_audit.md
+tokenizer_exact_match.csv
+checkpoint_manifest.json
+dataset_version_comparison.csv
+dataset_filtering_analysis.md
+alex20_recovered_schema.md
+formation_energy_recovery_report.md
+split_recovery_report.md
+alex20_property_distribution.csv
+alex20_joint_property_distribution.csv
+condition_support_comparison.csv
+mp20_reference_comparison.csv
+author_data_request_email.md
+author_data_request_files.md
+SHA256SUMS
+```
+
+如果获取了新的数据文件：
+
+- 保存原始文件。
+- 计算 SHA256。
+- 记录来源、版本和下载时间。
+- 不覆盖旧数据。
+- 保留数据转换脚本。
+- 确保每一行可以追溯到来源。
+
+## 十二、执行纪律
+
+1. 必须实际检查现有文件。
+2. 不得只输出计划。
+3. 不得使用 GPU。
+4. 不得训练模型。
+5. 不得生成材料。
+6. 不得虚构形成能。
+7. 不得用化学式代替结构 ID 进行不可靠关联。
+8. 不得把 MP20 当作 Alex-20。
+9. 不得把衍生数据当成原始 checkpoint 训练数据。
+10. 不得把全量数据当成真实训练集。
+11. 不得绕过 HTTP 403。
+12. 不得修改原始实验结果。
+13. 所有结论必须有数据文件、代码或版本证据支持。
+
+**现在开始执行：先核验 280,033 条数据的准确来源和 Tokenizer 兼容性，再恢复形成能标签与真实训练划分。若无法恢复，准备联系作者的最小数据请求邮件。最终明确判断 C2、C3 是否可以开展跨条件实验。本次 GPU 使用量必须为 0。**

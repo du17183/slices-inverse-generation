@@ -1,0 +1,583 @@
+# P17：MatterGPT 多属性 Cross-Attention 与 Dynamic Gate 网络创新及小规模训练验证
+
+## 一、研究目标
+
+项目：
+
+`@PROJECT_ROOT@`
+
+本阶段正式开始第一个核心算法创新：
+
+**基于多属性交叉注意力与动态门控的条件融合 Transformer。**
+
+当前研究基础：
+
+- P14：MatterGPT v4.0.2，9 组工程基线。
+- P15：确认 396 条节点覆盖失败的直接原因。
+- P16：C2 结构约束解码在 9 个冻结 Checkpoint 上复现结构收益。
+- C2 尚未通过预注册的整体吞吐门槛。
+- C0 原始采样与 C2 约束采样均保留。
+- Cross-Attention 接口、梯度和因果测试已初步通过。
+- Graph Bias 尚未正式实现。
+
+本阶段只研究 Cross-Attention 和 Dynamic Gate。
+
+**暂时不实现 Graph Bias、MaskGIT、Diffusion、辅助属性预测、RL 或 DPO。**
+
+核心研究问题：
+
+1. 独立的多属性 Condition Memory 是否优于现有属性注入方式？
+2. Cross-Attention 是否能够提高模型对目标材料属性的控制能力？
+3. Dynamic Gate 是否能够进一步改善条件信息融合？
+4. 这些模块是否能够提高有效且唯一的 SLICES 结构产出？
+5. 性能提升是否来自网络结构，而不是额外训练、增加参数量或改变采样策略？
+
+---
+
+## 二、P17-A：读取历史实验与冻结基线
+
+必须先读取：
+
+P14：
+- `reports/baseline_report.md`
+- `reports/experiment_summary.csv`
+
+P15：
+- `reports/P15_decision.md`
+- `reports/P15_sampling_diagnosis.md`
+
+P16：
+- `reports/P16_independent_validation.md`
+- `reports/P16_component_ablation.md`
+- `reports/P16_diversity_analysis.md`
+- `reports/P16_cross_attention_interface_test.md`
+- `reports/P16_decision.md`
+
+确认：
+
+1. 原始 Checkpoint 路径。
+2. Seed 42、43、44 的对应关系。
+3. 三个生成任务的模型配置。
+4. 数据划分。
+5. 训练样本。
+6. 属性归一化参数。
+7. Tokenizer。
+8. 词表。
+9. 原始模型架构。
+10. C0 和 C2 解码代码。
+
+所有 P14—P16 历史文件只读。
+
+新实验目录：
+
+`experiments/P17_cross_attention/`
+
+不得覆盖旧实验。
+
+### 重要复现边界
+
+当前仍未完成作者完整 Alex-20 归档的获取与核验。
+
+因此本阶段所有结果均标记为：
+
+**MatterGPT v4.0.2 工程基线上的算法实验。**
+
+不能声称已经完成原论文完整 Alex-20 复现。
+
+---
+
+## 三、P17-B：设计网络结构
+
+### 1. 多属性 Condition Encoder
+
+输入：
+
+\[
+c=[c_1,c_2,\ldots,c_m]
+\]
+
+例如：
+
+- Formation Energy。
+- Band Gap。
+- 其他已经具备可靠数据标签的属性。
+
+首先使用训练集统计量标准化：
+
+\[
+\tilde c_j=\frac{c_j-\mu_j}{\sigma_j}
+\]
+
+其中均值和标准差只能从训练集计算。
+
+为每种属性建立独立的类型嵌入：
+
+\[
+E_j=f_j(\tilde c_j)+E_{\mathrm{type},j}
+\]
+
+得到条件 Memory：
+
+\[
+C=[E_1,E_2,\ldots,E_m]
+\]
+
+要求：
+
+- 支持单属性输入。
+- 支持多属性联合输入。
+- 支持属性缺失 Mask。
+- 不允许不同属性的数值尺度直接混合。
+- 不允许使用测试集统计量进行归一化。
+
+如果 P14 已经存在数值条件编码器，必须先审计其实际实现，再决定保留、替换还是并行使用。
+
+不要重复实现已有功能。
+
+### 2. Condition Cross-Attention
+
+对 Transformer 隐藏状态：
+
+\[
+H\in\mathbb R^{B\times L\times d}
+\]
+
+条件 Memory：
+
+\[
+C\in\mathbb R^{B\times m\times d}
+\]
+
+计算：
+
+\[
+Q=HW_Q
+\]
+
+\[
+K_c=CW_K,\quad V_c=CW_V
+\]
+
+\[
+A_c=
+\operatorname{softmax}
+\left(
+\frac{QK_c^T}{\sqrt d}
++M_c
+\right)V_c
+\]
+
+其中 \(M_c\) 是条件 Memory 的有效属性 Mask。
+
+将其加入 Transformer：
+
+\[
+H'=H+W_oA_c
+\]
+
+保留原始因果 Self-Attention。
+
+Cross-Attention 只读取外部属性 Memory，不允许读取未来 SLICES Token。
+
+### 3. Dynamic Gate
+
+在 Cross-Attention 输出后增加动态门控：
+
+\[
+G=\sigma(W_g[H;A_c]+b_g)
+\]
+
+最终：
+
+\[
+\boxed{
+H'=H+G\odot W_oA_c
+}
+\]
+
+Gate 可以采用逐 Token、逐通道的门控方式。
+
+第一版优先采用逐 Token、逐通道 Gate。
+
+要求：
+
+- Gate 输出在 0—1 之间。
+- 能够观察不同生成位置的 Gate 分布。
+- 能够观察不同属性对应的条件注意力。
+- 记录模块梯度。
+- 检查新增参数是否实际更新。
+
+为避免加载预训练权重后破坏原模型输出，新增 Cross-Attention 的输出投影应考虑零初始化或其他等价的残差初始化方案。
+
+初始化方法必须保证数值稳定，并验证新增模块是否能够正常学习。
+
+### 4. 插入位置
+
+先检查当前 MatterGPT v4.0.2 实际 Transformer 层数和 Block 结构。
+
+如果是 12 层模型，第一版优先在约 1/3、2/3 和最后一层插入 Cross-Attention。
+
+如果当前版本是双 Block 或其他结构，则按实际层数选择对应位置。
+
+不要直接假设网络一定是 12 层。
+
+暂时不要在全部 Transformer Block 中插入模块。
+
+---
+
+## 四、P17-C：建立公平的实验组
+
+这是本阶段最重要的实验设计。
+
+设置以下配置：
+
+| 编号 | 模型 | 目的 |
+|---|---|---|
+| M0 | 原始 P14 MatterGPT Checkpoint | 历史基线 |
+| M1 | MatterGPT 继续训练 | 排除额外训练收益 |
+| M2 | MatterGPT + Cross-Attention | 验证交叉注意力 |
+| M3 | MatterGPT + Cross-Attention + Gate | 验证动态门控的额外收益 |
+| M4 | 参数量匹配的普通残差 Adapter | 排除单纯增加参数量的影响 |
+
+M4 可以先在联合条件任务上开展三个 Seed 的补充实验。
+
+### 公平性要求
+
+M1、M2、M3 必须：
+
+- 从同一个 P14 Checkpoint 初始化。
+- 使用相同训练数据。
+- 使用相同训练预算。
+- 使用相同数据顺序。
+- 使用相同训练 Seed。
+- 使用相同验证集。
+- 使用相同训练精度。
+- 使用相同优化器设置。
+
+如果原始优化器状态已经保存，检查是否能够恢复。
+
+如果无法恢复，则所有比较组使用一致的优化器初始化和学习率计划，并在报告中说明。
+
+M1 必须接受与 M2、M3 相同的额外训练预算。
+
+不能将未经继续训练的 M0 与经过大量额外训练的 M3 直接比较，并把全部提升归因于新模块。
+
+---
+
+## 五、P17-D：小规模训练执行
+
+采用两阶段实验。
+
+### 第一阶段：单任务 Pilot
+
+优先选择：
+
+**形成能 + 带隙联合条件生成。**
+
+原因是它最直接检验多属性条件融合。
+
+使用 Seed 42 的 P14 Checkpoint。
+
+运行：
+
+- M1。
+- M2。
+- M3。
+
+先进行 500—1000 个更新的试验性训练。
+
+具体更新数应根据 P14 训练配置、数据量和实际收敛速度确定。
+
+检查：
+
+1. Loss 是否正常下降。
+2. Cross-Attention 是否产生梯度。
+3. Gate 是否发生变化。
+4. 输出投影是否更新。
+5. 原始权重是否正常保留。
+6. 是否存在 NaN。
+7. 是否出现训练不稳定。
+8. 是否存在条件信息泄漏。
+
+Pilot 通过后再进行正式小规模训练。
+
+### 第二阶段：三个任务 × 三个 Seed
+
+正式验证：
+
+- 形成能单属性。
+- 带隙单属性。
+- 形成能 + 带隙联合条件。
+
+使用：
+
+Seed 42、43、44。
+
+分别训练：
+
+M1、M2、M3。
+
+建议按实际 GPU 资源并行执行，避免同时启动过多任务导致显存不足。
+
+每组使用相同的额外更新预算。
+
+根据 Pilot 确定固定训练步数，不得根据测试结果为某个模型单独延长训练。
+
+如果计算资源允许，补充 M4 的联合条件对照。
+
+---
+
+## 六、P17-E：必须同时使用 C0 和 C2 评价
+
+这是 P16 之后必须执行的统一协议。
+
+每个模型都要进行两种解码：
+
+### C0：原始 Sampling
+
+不使用结构约束。
+
+### C2：完整词法与覆盖预算约束
+
+使用 P16 已验证的 C2 实现。
+
+禁止针对新模型重新调整 C2 的约束规则。
+
+所有模型使用相同的：
+
+- Temperature。
+- Top-k。
+- Top-p。
+- 最大长度。
+- 生成请求数量。
+- 目标属性。
+- 晶系条件。
+- 结构重构后端。
+
+先使用每个任务、每个模型、每个 Seed 100 条的初步评价。
+
+如果出现明确收益信号，再扩展正式测试规模。
+
+每个请求必须保留唯一 Sample ID。
+
+C0 和 C2 使用相同的请求条件及对应 Sampling Seed，便于分层比较。
+
+---
+
+## 七、P17-F：评价指标
+
+### 1. 结构生成能力
+
+必须统计：
+
+- Syntax Validity。
+- Parse Success。
+- Full Node Coverage。
+- Reconstruction Success。
+- Reasonable Structure Rate。
+- Unique Valid Structure Count。
+
+尤其注意：
+
+C2 下的节点覆盖率已经接近饱和。
+
+因此不能再把节点覆盖率作为唯一的主要创新指标。
+
+重点比较：
+
+\[
+R_{\mathrm{valid}}
+=
+\frac{N_{\mathrm{reasonable}}}
+{N_{\mathrm{generated}}}
+\]
+
+以及：
+
+\[
+N_{\mathrm{unique,valid}}
+\]
+
+### 2. 条件控制能力
+
+必须分别统计：
+
+**总体属性命中率：**
+
+\[
+R_{\mathrm{hit,all}}
+=
+\frac{N_{\mathrm{hit}}}
+{N_{\mathrm{generated}}}
+\]
+
+**合理结构中的属性命中率：**
+
+\[
+R_{\mathrm{hit,valid}}
+=
+\frac{N_{\mathrm{hit}}}
+{N_{\mathrm{reasonable}}}
+\]
+
+**属性 MAE：**
+
+只对成功重构且满足预先规定评价条件的结构统计，并同时报告有效样本数。
+
+多属性任务需要分别报告：
+
+- 形成能 MAE。
+- 带隙 MAE。
+- 两个属性同时满足的比例。
+
+不能只报告两个属性中的一个。
+
+### 3. 多样性
+
+至少统计：
+
+- 结构等价去重数量。
+- 化学组成分布。
+- 晶系分布。
+- 结构指纹距离。
+- 与训练集的结构新颖性。
+
+不能只使用元素集合 Jaccard 距离证明结构多样性。
+
+### 4. 计算效率
+
+分别记录：
+
+- GPU 生成耗时。
+- CPU 解析耗时。
+- CPU 结构重构耗时。
+- 每分钟合理结构数量。
+- 每分钟合理且唯一结构数量。
+
+由于 P16 已发现 CPU 重构是主要瓶颈，不允许只报告 GPU 生成吞吐。
+
+同时记录串行处理和固定数量 CPU Worker 的并行处理结果。
+
+不要在本阶段为了提高模型结果而修改结构重构环境。
+
+---
+
+## 八、P17-G：统计与实验结论
+
+至少报告三个独立训练 Seed。
+
+主要比较：
+
+1. M2 vs M1：Cross-Attention 的独立贡献。
+2. M3 vs M2：Dynamic Gate 的额外贡献。
+3. M3 vs M1：完整条件融合模块的收益。
+4. M4 vs M1：增加参数量是否本身带来收益。
+
+对每个比较：
+
+- 报告绝对差值。
+- 报告相对变化。
+- 报告 95% 置信区间。
+- 分任务报告。
+- 分 Seed 报告。
+- 分 C0 / C2 报告。
+
+统计时同时考虑训练 Seed 和 Sampling 随机性。
+
+不能把同一个 Checkpoint 生成的几百条样本视为几百个独立训练 Seed。
+
+三个 Seed 的初步结果只能作为小规模研究证据，必要时扩展到五个 Seed。
+
+### 失败判定
+
+如果出现以下情况：
+
+1. M2 不优于 M1，检查 Cross-Attention 是否真正利用条件信息。
+2. M3 不优于 M2，删除 Gate，不强行保留。
+3. 属性 MAE 改善但结构有效率明显下降，分析条件过拟合。
+4. 有效结构增加但合理结构中的属性命中率不变，不能声称属性控制改善。
+5. 训练 Loss 改善但生成质量不变，不能认定算法成功。
+6. 只在 C2 下改善而 C0 不改善，需要分析网络与约束解码之间的交互。
+7. 只在某一个 Seed 改善，不得宣称具有稳定收益。
+
+---
+
+## 九、P17-H：代码质量与模型兼容性
+
+必须保证：
+
+1. 原始 MatterGPT Baseline 可以独立运行。
+2. 关闭 Cross-Attention 后与原始模型等价。
+3. 新增参数与原始参数严格区分。
+4. 原始 Checkpoint 加载没有意外缺失参数。
+5. 不允许静默忽略权重加载错误。
+6. Causal Mask 正确。
+7. Condition Memory 不含未来序列信息。
+8. 不同条件下模型输出确实发生合理变化。
+9. 训练与采样接口一致。
+10. 原始词表不变。
+
+必须再次执行因果测试。
+
+对于两个只有未来 SLICES Token 不同的序列，要求此前位置的隐藏状态和预测结果保持一致。
+
+同时检查不同属性条件是否能影响对应位置的输出分布。
+
+---
+
+## 十、P17 交付物
+
+在：
+
+`experiments/P17_cross_attention/`
+
+保存所有训练配置、Checkpoint、日志、采样和评价结果。
+
+生成报告：
+
+1. `reports/P17_architecture_design.md`
+2. `reports/P17_checkpoint_compatibility.md`
+3. `reports/P17_pilot_results.md`
+4. `reports/P17_training_results.md`
+5. `reports/P17_condition_analysis.md`
+6. `reports/P17_diversity_analysis.md`
+7. `reports/P17_C0_C2_comparison.md`
+8. `reports/P17_ablation_summary.md`
+9. `reports/P17_decision.md`
+10. `reports/P17_experiment_summary.csv`
+
+最终必须回答：
+
+1. Cross-Attention 是否优于原始条件融合？
+2. Dynamic Gate 是否有独立贡献？
+3. 是否只是增加参数量产生收益？
+4. 是否改善了多属性联合条件控制？
+5. 是否提高了合理且唯一结构的产出？
+6. 是否牺牲了多样性？
+7. C0 与 C2 下的结论是否一致？
+8. 是否值得进入 Graph-aware Attention 阶段？
+
+---
+
+## 十一、执行纪律
+
+本阶段允许正式启动小规模训练。
+
+但必须先完成源码核查、权重加载和 Pilot。
+
+不得：
+
+- 重新下载或覆盖 P14 Checkpoint。
+- 修改原始数据划分。
+- 更换属性代理模型。
+- 修改 C2 规则。
+- 混淆 MatterGPT 与 MatGPT。
+- 只报告最好的 Seed。
+- 将代理模型预测说成 DFT 结果。
+- 未经实验就宣称 Cross-Attention 有效。
+
+如果 Pilot 失败，先分析具体原因，不允许直接增加训练步数掩盖问题。
+
+**本阶段最高优先级：证明 Cross-Attention 本身有贡献，并判断 Dynamic Gate 是否提供额外收益。**
+
+现在开始执行 P17。

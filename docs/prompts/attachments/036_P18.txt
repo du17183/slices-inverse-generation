@@ -1,0 +1,630 @@
+# P18：SLICES 周期性图结构感知 Attention 的 CPU 可行性验证
+
+## 一、研究目标
+
+项目目录：
+
+`@PROJECT_ROOT@`
+
+本阶段研究第二个候选网络创新：
+
+**基于周期性晶体图结构的 Graph-aware Self-Attention。**
+
+当前实验状态：
+
+- P14：MatterGPT v4.0.2 工程基线。
+- P15：确认未覆盖节点失败原因。
+- P16：C2 约束解码在 9 个冻结 Checkpoint 上验证结构收益。
+- P17：Cross-Attention + Dynamic Gate 判定 STOP。
+- M1 同预算继续训练是当前更强的网络训练对照。
+- C0 和 C2 必须同时保留。
+- Graph-aware Attention 尚未进行正式训练。
+
+本阶段只进行 CPU 研究，不启动 GPU 训练。
+
+核心研究问题：
+
+1. SLICES 序列中已经出现的周期性图关系，是否包含普通序列位置无法直接表达的预测信息？
+2. 能否在自回归生成过程中增量构建图结构？
+3. 能否建立严格不使用未来 Token 的 Graph Attention Bias？
+4. 图结构信息能否改善后续边端点预测？
+5. 图结构信息能否改善合法 EOS 判断？
+6. 在 C2 已经保证节点覆盖的情况下，Graph Bias 是否仍有独立研究价值？
+
+本阶段必须以实验决定是否保留 Graph-aware Attention，不允许预先认定它有效。
+
+---
+
+## 二、P18-A：归档 P17 并确定新的对照基线
+
+首先读取：
+
+P17：
+- `experiments/P17_cross_attention/reports/P17_decision.md`
+- `experiments/P17_cross_attention/reports/P17_ablation_summary.md`
+- `experiments/P17_cross_attention/reports/P17_condition_analysis.md`
+- `experiments/P17_cross_attention/reports/P17_diversity_analysis.md`
+
+P16：
+- `experiments/P16_constraint_validation/reports/P16_decision.md`
+- `experiments/P16_constraint_validation/reports/P16_component_ablation.md`
+- `experiments/P16_constraint_validation/reports/P16_independent_validation.md`
+
+确认：
+
+1. P14 原始 Checkpoint。
+2. P17 M1 继续训练 Checkpoint。
+3. 三个任务的训练 Seed。
+4. M1 与 M0 的模型差异。
+5. 500 Step 继续训练的实际配置。
+6. 数据划分和词表。
+7. C0、C2 解码器的实际代码。
+8. 24 CPU Worker 重构评价流程。
+
+后续架构实验采用两个对照：
+
+- M0：原始 MatterGPT 权重。
+- M1：同预算继续训练的 MatterGPT。
+
+Graph Bias 的正式实验必须与 M1 使用相同初始化来源、训练数据和训练预算。
+
+P17 的 Cross-Attention 和 Gate 结果完整保留，不再继续调参。
+
+本阶段建立独立目录：
+
+`experiments/P18_graph_attention_cpu/`
+
+不得覆盖任何历史实验。
+
+---
+
+## 三、P18-B：SLICES 增量式周期图解析器
+
+这是本阶段最重要的工作。
+
+必须实际检查 SLICES v4.0.2 的源代码，找到：
+
+- SLICES Tokenization。
+- 原子节点声明。
+- 节点编号。
+- 边端点。
+- 周期性边标签。
+- 图结构构建。
+- 重复边检查。
+- EOS 终止检查。
+- 原生结构重构接口。
+
+不得根据普通分子图或普通字符串语法自行假设 SLICES 的解析规则。
+
+### 1. 建立 Token 到图元素的映射
+
+需要建立：
+
+`Token Position → SLICES Entity`
+
+Entity 类型包括：
+
+- Atom Node。
+- Node Reference。
+- Edge Endpoint。
+- Periodic Edge Label。
+- Special Token。
+- 其他经源码确认的类型。
+
+对于每一个 Token，记录：
+
+- 原始 Token ID。
+- Token 字符串。
+- 序列位置。
+- 对应节点编号。
+- 对应边编号。
+- 对应端点。
+- 对应周期平移信息。
+- 是否已经完成解析。
+
+一个边可能跨越多个 Token，不能简单地把单个 Token 当成一条完整边。
+
+必须按照官方 Parser 的真实语义建立映射。
+
+### 2. 实现增量式 Prefix Parser
+
+构造：
+
+\[
+G_t=\operatorname{ParsePrefix}(s_{\leq t})
+\]
+
+每次输入一个新 Token，更新当前图状态。
+
+建议状态包含：
+
+```python
+class PrefixGraphState:
+    declared_nodes = None
+    completed_edges = None
+    covered_nodes = None
+    node_degrees = None
+    connected_components = None
+    periodic_translations = None
+    unresolved_edge = None
+    eos_legal = None
+    parse_status = None
+```
+
+以上字段只是接口建议，必须根据实际 SLICES 语法确定哪些状态有意义。
+
+要求：
+
+- 支持逐 Token 输入。
+- 支持未完成的边。
+- 支持不完整前缀。
+- 支持节点覆盖检查。
+- 支持重复边检查。
+- 支持周期性边信息。
+- 支持 EOS 合法性检查。
+- 不允许修改输入序列。
+- 不允许通过跳过非法 Token 伪造解析成功。
+
+### 3. Parser 一致性测试
+
+对训练集和验证集中的有效 SLICES 执行：
+
+```text
+完整 SLICES
+     │
+     ├── 官方完整 Parser
+     │
+     └── 增量 Prefix Parser
+                 │
+                 ▼
+          最终图结构比较
+```
+
+要求两种解析方式得到一致的：
+
+- 节点集合。
+- 边集合。
+- 边端点。
+- 周期性平移。
+- 节点覆盖情况。
+- 最终图校验状态。
+
+如果存在差异，必须先解决解析器问题，不允许继续开发 Attention Bias。
+
+---
+
+## 四、P18-C：严格防止未来信息泄漏
+
+这是 Graph-aware Attention 能否成立的关键。
+
+MatterGPT 是自回归生成模型。
+
+在预测位置 t 的下一个 Token 时，模型只能利用：
+
+\[
+s_{<t}
+\]
+
+不能使用：
+
+\[
+s_{\geq t}
+\]
+
+因此：
+
+\[
+G_t=\operatorname{ParsePrefix}(s_{<t})
+\]
+
+不能使用完整晶体图：
+
+\[
+G_{\mathrm{full}}
+\]
+
+直接构造所有位置的 Attention Bias。
+
+### 1. 定义前缀图结构特征
+
+对于生成位置 t，只允许使用已经完整解析的节点和边。
+
+建议研究：
+
+- 当前节点是否已经声明。
+- 当前节点是否已经被边引用。
+- 已完成边的端点关系。
+- 节点当前度数。
+- 当前连通分量。
+- 已知周期性边方向。
+- 当前是否存在未完成边。
+- 当前 EOS 是否合法。
+
+### 2. 定义 Token 之间的结构关系
+
+根据真实 Token—Graph 映射，构造：
+
+\[
+R_{ij}^{(t)}
+=
+\operatorname{Relation}
+(e_i,e_j,G_t)
+\]
+
+候选关系包括：
+
+- Same Node。
+- Same Edge。
+- Directly Connected。
+- Same Connected Component。
+- Graph Distance。
+- Periodic Edge Relation。
+- Unknown / Not Yet Observable。
+
+不要求第一版实现所有关系。
+
+先完成能够被严格因果地计算的最小特征集合。
+
+### 3. 构造 Graph Bias
+
+目标形式：
+
+\[
+B_{ij}^{(h,t)}
+=
+\operatorname{Embedding}_h
+\left(R_{ij}^{(t)}\right)
+\]
+
+然后：
+
+\[
+A_{ij}^{(h,t)}
+=
+\operatorname{softmax}
+\left(
+\frac{Q_iK_j^T}{\sqrt{d_h}}
++B_{ij}^{(h,t)}
++M_{ij}
+\right)
+\]
+
+其中：
+
+- \(M_{ij}\) 为因果 Mask。
+- \(R_{ij}^{(t)}\) 只能由前缀信息计算。
+- 不能通过完整图反向获得未来边信息。
+
+### 4. 因果性测试
+
+构造两条序列：
+
+A、B 在前缀位置 t 之前完全一致，但后缀不同。
+
+要求：
+
+\[
+G_t^{(A)}=G_t^{(B)}
+\]
+
+并且：
+
+\[
+B_{<t}^{(A)}=B_{<t}^{(B)}
+\]
+
+对随机选择的多个前缀进行测试。
+
+如果未来 Token 改变了之前位置的 Graph Bias，则判定 FAIL。
+
+必须额外检查：
+
+- 未完成边不会提前暴露端点。
+- 未来节点不会出现在当前节点集合。
+- 未来周期平移信息不会提前进入 Bias。
+- EOS 预测只读取 EOS 前已经完成的图状态。
+
+因果测试未通过，禁止进入下一阶段。
+
+---
+
+## 五、P18-D：验证图结构是否具有独立预测价值
+
+这是决定 Graph Bias 是否值得训练的核心实验。
+
+不要仅凭 Graph Bias 可以构造出来，就认为它有研究价值。
+
+需要回答：
+
+**图结构信息是否比普通 Token 上下文提供额外预测能力？**
+
+### 1. 建立三个 CPU 预测模型
+
+使用真实训练集和验证集构建轻量预测实验。
+
+不训练 MatterGPT 主模型。
+
+设置：
+
+P0：Token / Position Baseline。
+
+输入：
+
+- 最近 Token。
+- Token 类型。
+- 相对位置。
+- 当前序列长度。
+
+P1：Graph-state Probe。
+
+输入：
+
+- 当前图节点集合。
+- 已完成边集合。
+- 节点度数。
+- 节点覆盖状态。
+- 连通分量。
+- 当前未完成边状态。
+
+P2：Token + Graph Probe。
+
+同时使用 P0 和 P1 的特征。
+
+使用 Logistic Regression 或小型 MLP。
+
+优先采用 CPU 训练。
+
+### 2. 预测任务一：边端点预测
+
+对后续生成的边进行监督学习。
+
+根据当前前缀预测：
+
+- 下一条边的起始节点。
+- 下一条边的终止节点。
+- 下一条边是否引用已存在节点。
+- 下一条边是否完成某个节点的覆盖。
+
+根据 SLICES 真实语法确定可预测标签。
+
+评价：
+
+- Accuracy。
+- Macro-F1。
+- Top-k Accuracy。
+- Cross Entropy。
+
+重点比较：
+
+P2 vs P0。
+
+如果 P2 明显优于 P0，说明图结构信息对边端点预测存在额外价值。
+
+### 3. 预测任务二：EOS 合法性预测
+
+对每个前缀判断：
+
+- 当前是否允许 EOS。
+- 如果不允许，当前缺少哪些结构条件。
+- 当前是否存在未完成的边。
+
+比较：
+
+P0、P1、P2。
+
+评价：
+
+- AUROC。
+- AUPRC。
+- F1。
+- Calibration。
+
+必须使用真正的合法终止条件作为标签，不允许仅用是否达到节点覆盖率作为唯一判断。
+
+### 4. 预测任务三：后续结构闭合成本
+
+对每个前缀统计：
+
+- 距离合法终止还需要多少 Token。
+- 需要增加多少条边。
+- 是否存在无法恢复的前缀。
+- 是否存在多余边生成。
+
+如果图结构特征能够预测后续结构闭合成本，可以作为 Graph-aware Attention 的额外动机。
+
+### 5. 数据划分
+
+严格使用已有结构分组数据划分。
+
+- 训练集：用于 Probe 训练。
+- 验证集：用于选择模型和参数。
+- 测试集：本阶段禁止参与设计。
+
+同一晶体的不同 SLICES 表示不能跨集合。
+
+禁止把同一晶体的不同前缀当作独立晶体进行统计显著性推断。
+
+Bootstrap 必须以晶体 Group ID 为抽样单位。
+
+---
+
+## 六、P18-E：Graph Bias 计算成本分析
+
+不进行 GPU 训练，但必须评估后续实现成本。
+
+测试：
+
+1. 每条序列构造 Prefix Graph 的时间。
+2. 每个 Token 更新图状态的时间。
+3. Graph Bias 构造时间。
+4. Bias 矩阵内存占用。
+5. 不同序列长度的耗时。
+6. 缓存 Graph State 的内存占用。
+7. 增量更新与全量重算的差异。
+
+使用真实 SLICES 序列长度分布。
+
+重点测试：
+
+- 长度 100 左右的常见序列。
+- 长度 200—300 的较长序列。
+- 接近当前最大长度的序列。
+
+如果 Graph Bias 构造需要大量重复解析，应先优化增量状态更新。
+
+不允许通过使用完整晶体图来减少计算量，因为这会造成未来信息泄漏。
+
+---
+
+## 七、P18-F：为后续 GPU 实验设计最小模型改造
+
+只有前面的 CPU 验证通过后，才设计 GPU Pilot。
+
+暂时只输出架构设计，不启动训练。
+
+建议的最小模型：
+
+```text
+MatterGPT M1
+    │
+    ▼
+Token Embedding
+    │
+    ▼
+Causal Self-Attention
+    │
+    ├── Original Positional Information
+    │
+    └── Prefix Graph Attention Bias
+                 │
+                 ▼
+              FFN
+                 │
+                 ▼
+              LM Head
+                 │
+                 ▼
+          Next Token Prediction
+```
+
+第一版只增加：
+
+Graph Distance / Edge Relation Bias。
+
+不增加：
+
+- Cross-Attention。
+- Dynamic Gate。
+- FiLM。
+- AdaLN。
+- Property Head。
+- MoE。
+- RL。
+
+保持原始 Transformer 主体和参数量尽量不变。
+
+### 需要设计的训练对照
+
+G0：M1 继续训练基线。
+
+G1：M1 + Graph Distance Bias。
+
+G2：M1 + Graph Distance Bias + Edge Relation Bias。
+
+G3：参数量和计算量匹配的普通 Attention Bias 对照。
+
+后续正式训练时：
+
+- 使用相同的初始化 Checkpoint。
+- 相同的数据。
+- 相同训练预算。
+- 相同训练 Seed。
+- 相同采样设置。
+- 同时进行 C0 和 C2 评价。
+
+不得只比较 Graph Bias + C2 与 M1 + C0。
+
+---
+
+## 八、P18-G：Go / Stop 判定标准
+
+### GO 条件
+
+必须同时满足：
+
+1. 增量 Parser 与官方 Parser 一致。
+2. Token 到图实体映射能够稳定建立。
+3. 严格因果测试全部通过。
+4. 图结构特征能在验证集上提供超出 Token / Position Baseline 的预测信息。
+5. 预测提升在按晶体分组的统计分析中具有可信证据。
+6. Graph Bias 的计算成本可以接受。
+7. 不依赖完整晶体图的未来信息。
+
+### CONDITIONAL GO
+
+如果图结构 Probe 具有预测价值，但计算成本较高，允许先实现稀疏 Graph Bias 或只在少数 Transformer 层加入。
+
+### STOP
+
+出现以下情况时停止当前 Graph Bias 路线：
+
+- 增量解析无法保证因果性。
+- 图结构特征不能改善验证集预测。
+- 预测提升只来自数据泄漏。
+- Graph Bias 计算成本明显超过潜在收益。
+- Token 与图关系映射错误率过高。
+
+STOP 后不要继续堆叠图结构模块。
+
+应重新考虑 SLICES 等价表示对比学习或结构辅助预测任务。
+
+---
+
+## 九、P18 交付报告
+
+生成：
+
+1. `reports/P18_prefix_parser.md`
+2. `reports/P18_token_graph_mapping.md`
+3. `reports/P18_causality_audit.md`
+4. `reports/P18_graph_probe_results.md`
+5. `reports/P18_graph_bias_cost.md`
+6. `reports/P18_architecture_proposal.md`
+7. `reports/P18_decision.md`
+8. `reports/P18_experiment_summary.csv`
+
+所有数据和代码独立保存。
+
+最终明确回答：
+
+1. SLICES 能否实现可靠的增量周期图解析？
+2. 每个 Token 能否对应明确的图结构实体？
+3. Graph Bias 是否能够严格避免未来信息泄漏？
+4. 图结构信息能否改善边端点预测？
+5. 图结构信息能否改善 EOS 合法性预测？
+6. Graph Bias 的计算成本是否合理？
+7. 是否值得启动 GPU Pilot？
+8. 如果不值得，最合理的替代算法是什么？
+
+---
+
+## 十、执行纪律
+
+本阶段只使用 CPU。
+
+禁止：
+
+- 正式 GPU 训练。
+- 修改 P14—P17 Checkpoint。
+- 修改 C2 解码规则。
+- 修改原始 SLICES 词表。
+- 使用完整晶体图构造自回归前缀 Bias。
+- 使用测试集选择图结构特征。
+- 将 Probe 的预测提升直接宣称为生成模型提升。
+- 将 Graph Bias 的理论可行性当作已经验证的实验收益。
+
+如果因果性或解析一致性不通过，立即 STOP。
+
+**本阶段真正的目标是判断 Graph Bias 是否值得训练，而不是为了得到一个新的 Transformer 名称而强行实现它。**
+
+现在开始执行 P18。

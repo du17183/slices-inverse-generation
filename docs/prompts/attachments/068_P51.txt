@@ -1,0 +1,845 @@
+# P51：MTP 关键实验结果专项复核
+# TOP Numerical Precision Audit + MuToR Equal-time Deep Re-evaluation
+
+## 一、研究目标
+
+项目目录：
+
+`@PROJECT_ROOT@`
+
+毕业论文：
+
+《基于深度学习的材料逆向生成》
+
+本阶段继续寻找 MTP 算法改进方向，但不开展新的训练实验。
+
+核心目标：
+
+1. 核查 TOP 的 FP16 排序目标是否存在严重数值精度问题。
+2. 判断 TOP 的排序学习优势是否真实、可复现。
+3. 深入复核 MuToR R5_clock 的等时训练结果。
+4. 判断 MuToR 是否值得进入三个独立训练 Seed 的正式验证。
+5. 重新评估 TOP、MuToR、LightMTP 三条路线的研究价值。
+6. 如果现有证据仍不足，明确下一步应寻找什么样的 MTP 算法机制。
+
+本阶段严格执行：
+
+- CPU Only。
+- 零 GPU 训练。
+- 零 GPU 推理。
+- 零新生成请求。
+- 零新增 DFT。
+- 不修改历史 Checkpoint。
+- 不覆盖 P50 原始实验结果。
+
+允许使用 CPU 对历史预测结果、Token ID、排序目标、权重、日志和生成结果进行重新计算。
+
+---
+
+# 二、P50 历史实验背景
+
+读取：
+
+`experiments/P50_mtp_future_supervision_research/`
+
+重点文件：
+
+- `README.md`
+- `reports/P50_final_decision.md`
+- `reports/P50_candidate_ranking.md`
+- `reports/P50_resource_summary.md`
+- `reports/P50_experiment_summary.csv`
+
+TOP：
+
+`TOP/reports/P50_TOP_source_audit.md`
+
+`TOP/reports/P50_TOP_objective_audit.md`
+
+`TOP/reports/P50_TOP_cpu_validation.md`
+
+`TOP/reports/P50_TOP_pilot.md`
+
+MuToR：
+
+`MuToR/reports/P50_MuToR_source_audit.md`
+
+`MuToR/reports/P50_MuToR_architecture.md`
+
+`MuToR/reports/P50_MuToR_cpu_validation.md`
+
+`MuToR/reports/P50_MuToR_pilot.md`
+
+LightMTP：
+
+`LightMTP/reports/P50_LightMTP_source_audit.md`
+
+`LightMTP/reports/P50_LightMTP_mathematics.md`
+
+`LightMTP/reports/P50_LightMTP_pilot.md`
+
+同时读取：
+
+- P46 K=2 三 Seed 基线。
+- P48 W3 最强固定权重结果。
+- P30 C2 解码实现。
+- P28 首 EOS 读出修复。
+- P50 所有原始预测结果。
+- P50 原始生成 Token。
+- P50 逐请求评价结果。
+- P50 训练配置。
+- P50 Checkpoint SHA256。
+- P50 源码版本和 Commit Hash。
+
+## 2.1 P50 主要结果
+
+| 方法 | C0 合理唯一/500 | C2 合理唯一/500 | H1 NLL |
+|---|---:|---:|---:|
+| Parallel K=2 | 258 | 458 | 1.644 |
+| TOP T4 | 272 | 422 | 1.838 |
+| TOP 等时 | 280 | 433 | 1.805 |
+| MuToR R4 | 287 | 394 | 1.921 |
+| MuToR R4 等时 | 254 | 442 | 1.412 |
+| MuToR R5 | 296 | 407 | 1.875 |
+| MuToR R5 等时 | 274 | 459 | 1.407 |
+| LightMTP L4 | 271 | 445 | 1.789 |
+| LightMTP L4 等时 | 271 | 446 | 1.743 |
+| LightMTP L5 | 294 | 456 | 1.856 |
+| LightMTP L5 等时 | 270 | 424 | 1.809 |
+
+P50 所有方法均只有一个训练 Seed。
+
+以上区间属于固定 Checkpoint 下的请求级变异，不能当作跨训练 Seed 的置信区间。
+
+P50 最终判定为 STOP。
+
+本阶段不修改这个历史判定，只判断是否存在需要独立复核的技术原因。
+
+---
+
+# 三、P51-A：TOP FP16 数值精度专项审计
+
+这是本轮第一优先级。
+
+## A1. 已发现的问题
+
+P50 TOP 使用作者的排序目标构造机制：
+
+- 根据未来 Token 计算词表内首次出现距离。
+- 未来窗口长度为4096。
+- 未出现 Token 设为负无穷。
+- 将目标分布与独立排序头的 log-softmax 输入 ListNet Top-one 交叉熵。
+
+P50 报告发现：
+
+**94.06% 的真实位置，TOP 首分存在并列。**
+
+可能涉及 FP16 目标转换造成的数值精度损失。
+
+但目前不能直接认定这是 TOP 效果不佳的原因。
+
+必须重新从原始 Token ID 构造排序目标，独立验证。
+
+## A2. 重建三种精度版本
+
+从 P50 原始训练数据和 Token ID 开始。
+
+建立三个 CPU 版本：
+
+### V0：原始 P50 实现
+
+严格复现 P50 使用的精度转换流程。
+
+不修改历史代码。
+
+### V1：FP32 全精度版本
+
+从原始 Token ID 重新计算首次出现距离。
+
+要求：
+
+- 整数距离计算。
+- FP32 目标构造。
+- FP32 Softmax。
+- FP32 LogSoftmax。
+- FP32 ListNet Loss。
+
+不能先将距离转换成 FP16，再转回 FP32。
+
+### V2：稳定数值版本
+
+进一步检查：
+
+- LogSumExp 稳定性。
+- 目标分布归一化。
+- 极端窗口长度。
+- 未出现 Token 的负无穷处理。
+- EOS。
+- Padding。
+- 词表外 Token。
+- 空目标位置。
+
+V2 应与 V1 在数学上保持一致。
+
+如果存在实现差异，必须明确说明。
+
+## A3. 并列率分析
+
+重新计算：
+
+1. 所有 Token 位置的 TOP 首分并列率。
+2. 真实未来 Token 的并列率。
+3. 不同未来距离的并列率。
+4. 不同 Token 类型的并列率。
+5. 节点编号 Token 的并列率。
+6. 第一端点 U 的并列率。
+7. 第二端点 V 的并列率。
+8. 周期标签的并列率。
+9. EOS 的并列率。
+10. 不同窗口长度下的并列率。
+
+特别区分：
+
+- 多个 Token 本来具有相同排序目标。
+- FP16 转换人为产生的并列。
+- 未出现 Token 之间的自然并列。
+
+不能把未出现 Token 目标相同的问题误认为精度错误。
+
+## A4. 排序信息量分析
+
+统计：
+
+- 唯一排序等级数量。
+- 目标分布熵。
+- 首次出现距离分布。
+- 真实未来 Token 的目标概率。
+- TOP Top-1 目标是否能够正确区分最近未来 Token。
+- Top-5 Future Token Recall。
+- 不同精度下的排序相关性。
+
+比较 V0、V1、V2。
+
+## A5. 梯度和数值影响
+
+如果 P50 保存了对应排序预测头的原始 logits：
+
+使用 CPU 重新计算：
+
+- TOP Loss。
+- 排序预测分布。
+- 梯度数值。
+- 梯度方向。
+- 梯度范数。
+- 梯度异常比例。
+
+如果没有保存对应 logits，不得伪造梯度结果。
+
+可以完成目标分布审计，但将模型输出精度影响标记为未验证。
+
+## A6. 作者实现一致性
+
+对照 TOP 官方实现：
+
+https://github.com/zaydzuhri/token-order-prediction
+
+核查：
+
+- 目标距离构造。
+- 目标窗口。
+- 未出现 Token 处理。
+- ListNet 实现。
+- 精度转换。
+- Softmax 和 LogSoftmax。
+- Mask。
+- Loss 归一化。
+
+明确区分：
+
+1. 原论文算法。
+2. 作者官方实现。
+3. P50 实际迁移实现。
+4. 本次拟修复版本。
+
+如果 P50 的 FP16 处理与作者官方实现不同，应重点调查迁移过程中的实现偏差。
+
+不能把原论文的问题与本地迁移错误混为一谈。
+
+输出：
+
+`reports/P51_TOP_precision_audit.md`
+
+`reports/P51_TOP_tie_analysis.md`
+
+`reports/P51_TOP_target_information.md`
+
+`reports/P51_TOP_implementation_difference.md`
+
+---
+
+# 四、P51-B：MuToR R5_clock 深度复核
+
+这是本轮第二优先级，也是最有可能保留为下一阶段候选的方向。
+
+## B1. 核查原始训练配置
+
+读取 P50 MuToR R5 和 R5_clock 的：
+
+- 初始化 Checkpoint。
+- Register 配置。
+- Offset 采样范围。
+- 训练 Batch 清单。
+- Optimizer。
+- Learning Rate。
+- Optimizer Updates。
+- 原始 Token 曝光。
+- Register Token 数量。
+- 有效监督 Token。
+- Forward 时间。
+- Backward 时间。
+- Optimizer 时间。
+- 数据加载时间。
+- GPU 活跃时间。
+- 总墙钟时间。
+- Checkpoint 保存时间。
+
+必须确认：
+
+R5_clock 究竟是：
+
+1. R5 在与标准 MTP 相同训练时间处的中间 Checkpoint。
+2. R5 在相同有效训练时间下的独立训练结果。
+3. 其他时间匹配方案。
+
+不能仅根据文件名推断。
+
+## B2. 重点核查训练时间匹配
+
+P50 报告：
+
+R4/R5 的等曝光活跃训练时间约为：
+
+- R4：303.38 秒。
+- R5：301.70 秒。
+
+标准 Parallel MTP：
+
+- 126.47 秒。
+
+即 MuToR 等曝光训练时间约为标准 MTP 的2.4倍。
+
+R5_clock 的关键意义在于：
+
+判断 MuToR 在标准 MTP 相同活跃训练时间下是否仍然有收益。
+
+必须独立重算：
+
+\[
+T_{\mathrm{active}}
+=
+T_{\mathrm{forward}}
++
+T_{\mathrm{backward}}
++
+T_{\mathrm{optimizer}}
+\]
+
+具体时间口径必须沿用 P50 原始计时定义。
+
+同时报告：
+
+- GPU 活跃时间。
+- 完整训练墙钟。
+- CPU 数据准备时间。
+- Checkpoint I/O。
+- 生成评价时间。
+
+不能把 CPU 等待时间或其他任务占用时间混入 GPU 活跃时间。
+
+## B3. R5_clock 结果复核
+
+重新读取全部500条 C0、500条 C2 请求。
+
+重新计算：
+
+| 指标 | 必须复核 |
+|---|---|
+| C0 合理唯一 | 是 |
+| C2 合理唯一 | 是 |
+| C0 训练集外唯一 | 是 |
+| C2 训练集外唯一 | 是 |
+| 训练集匹配数 | 是 |
+| 几何多样性 | 是 |
+| 形成能代理 MAE | 是 |
+| 目标窗口命中率 | 是 |
+| H1 NLL | 是 |
+| 长序列 NLL | 是 |
+| 每分钟合理唯一结构 | 是 |
+
+所有计算使用 P50 原始生成请求和重构结果。
+
+不得重新采样。
+
+不得删除失败请求。
+
+不得修改 StructureMatcher 参数。
+
+## B4. 重点比较对象
+
+至少比较：
+
+- Frozen MatterGPT。
+- 同曝光 MLE。
+- Parallel MTP K=2。
+- P48 W3。
+- MuToR R5。
+- MuToR R5_clock。
+
+其中 P48 W3 是重要强对照。
+
+必须特别核查：
+
+R5_clock 相对 P48 W3 的：
+
+- C0 合理唯一率。
+- C2 合理唯一率。
+- 训练集外结构。
+- 形成能代理 MAE。
+- 几何多样性。
+- H1 NLL。
+- 训练时间。
+
+如果 R5_clock 只优于 Parallel MTP，但不优于 P48 W3，不能称为超越当前最强 MTP 方法。
+
+## B5. 属性代理专项审计
+
+P50 报告显示 MuToR 的形成能代理护栏没有通过。
+
+必须检查：
+
+1. 合理结构有效样本数量。
+2. 各方法形成能预测覆盖率。
+3. 不同元素组成的分布。
+4. 晶系分布。
+5. 结构规模分布。
+6. 代理模型的适用范围。
+7. 代理 MAE 的分母。
+8. 全部请求目标命中率。
+9. 合理结构中的条件 MAE。
+10. 是否存在某类结构被系统性高估。
+
+分别报告：
+
+- 合理结构中的 MAE。
+- 全部请求中的命中率。
+- 分层后的 MAE。
+- 不同方法共同覆盖样本上的配对 MAE。
+
+避免不同模型生成成功样本的分布差异造成错误结论。
+
+形成能仍然只能称为冻结代理评价，不能称为 DFT。
+
+## B6. Register 信息通路复核
+
+读取 P50 的 MuToR 实现。
+
+确认：
+
+- 普通 Token 是否能够读取 Register。
+- Register 是否能够读取关联普通 Token。
+- Register 之间是否隔离。
+- 位置编码是否正确。
+- 推理删除 Register 后是否与训练时普通 Token 路径一致。
+- 共享 LM Head 是否正确。
+- Embedding 是否共享。
+- 512 个新增参数的统计是否准确。
+
+重点检查：
+
+R5_clock 的低 H1 NLL 是否真实来自 Register 监督，而不是：
+
+- Checkpoint 选择差异。
+- 验证模式差异。
+- Dropout 状态。
+- 数据顺序。
+- 训练曝光差异。
+- 位置编码变化。
+- 评估口径变化。
+
+输出：
+
+`reports/P51_MuToR_training_clock_audit.md`
+
+`reports/P51_MuToR_R5_clock_reaudit.md`
+
+`reports/P51_MuToR_property_audit.md`
+
+`reports/P51_MuToR_novelty_audit.md`
+
+---
+
+# 五、P51-C：LightMTP 结果归档和边界核查
+
+LightMTP 本阶段不再进行训练。
+
+只做已有结果审计。
+
+重点读取：
+
+- P50 LightMTP 数学实现。
+- P50 L4/L5 Checkpoint。
+- 原始预测 SHA256。
+- CPU 数值复核。
+- 有效秩变化。
+- 潜在表示范数。
+- Cosine Loss。
+- H1 NLL。
+- C0/C2 生成结果。
+
+确认：
+
+1. 官方训练代码是否仍未核实。
+2. 本地 C 版本是否准确实现论文目标。
+3. 同参数量对照是否公平。
+4. L4 与 L5 的等时结果是否一致。
+5. 潜在表示是否存在坍塌。
+6. 主任务 NLL 是否退化。
+7. C0/C2 是否存在不同的收益方向。
+
+不重新构造潜在训练目标。
+
+不修改历史权重。
+
+输出：
+
+`reports/P51_LightMTP_reaudit.md`
+
+---
+
+# 六、P51-D：统一重新统计 P50 的 Pareto 关系
+
+本阶段要避免只看某一个指标。
+
+为 TOP、MuToR、LightMTP 建立统一结果表。
+
+指标：
+
+1. C0 合理唯一率。
+2. C2 合理唯一率。
+3. C0 训练集外合理唯一率。
+4. C2 训练集外合理唯一率。
+5. C0 几何多样性。
+6. C2 几何多样性。
+7. C0 形成能代理 MAE。
+8. C2 形成能代理 MAE。
+9. H1 NLL。
+10. 长序列 NLL。
+11. 活跃 GPU 训练时间。
+12. 总训练墙钟。
+13. 每分钟合理唯一结构。
+14. 新增参数量。
+15. 推理额外计算。
+
+建立 Pareto 分析：
+
+- 生成质量。
+- 结构新颖性。
+- 属性控制。
+- 训练成本。
+- 推理成本。
+
+不得使用简单加权平均掩盖严重的单项退化。
+
+分别识别：
+
+- 质量优势。
+- 训练效率优势。
+- 推理效率优势。
+- 新颖性优势。
+
+区分单个 Checkpoint 的请求级统计与独立训练 Seed 统计。
+
+输出：
+
+`reports/P51_cross_method_pareto_analysis.md`
+
+`reports/P51_unified_experiment_summary.csv`
+
+---
+
+# 七、P51-E：下一阶段算法选择
+
+本阶段不训练任何新方法。
+
+但必须给出明确的下一步决定。
+
+## E1. TOP 的后续准入
+
+只有满足以下条件，才允许考虑 TOP 数值修复 Pilot：
+
+1. FP16 并列问题确实存在。
+2. FP32 能恢复真实排序区分度。
+3. 修复不改变原论文的数学目标。
+4. 迁移实现与作者目标一致。
+5. 不需要通过调整窗口长度制造收益。
+6. 结构相关 Token 的排序指标有实际改善潜力。
+
+即使以上条件满足，也只能进入一个有限的新 Pilot。
+
+不能直接进入三 Seed 正式实验。
+
+## E2. MuToR 的后续准入
+
+如果 R5_clock 通过以下检查：
+
+1. 活跃 GPU 时间与强基线真实匹配。
+2. C0 不退化。
+3. C2 不退化。
+4. 相对 P48 W3 存在有意义的独立收益。
+5. 新颖性护栏通过。
+6. 形成能代理误差没有明显恶化。
+7. 训练集外结构有合理表现。
+8. 推理无需 Register 额外计算。
+9. 结果不是 Checkpoint 或评估口径错误造成。
+
+则允许提出一个新的独立训练 Seed 复核方案。
+
+不能仅凭当前 Seed 42 的结果直接宣布算法创新成立。
+
+## E3. LightMTP 的后续准入
+
+只有当：
+
+- 论文公式实现完全可核查。
+- 训练目标与主任务没有严重冲突。
+- 生成结果出现明确正向信号。
+- 相对标准 MTP 和参数匹配对照有独立收益。
+
+才允许继续。
+
+当前原则上归档。
+
+## E4. 如果三条路线均未通过
+
+不要继续重复：
+
+- 调整 K。
+- 调整固定 Loss 权重。
+- 增加新的预测头。
+- 增加简单辅助 Loss。
+- 改变训练调度。
+
+下一阶段应考虑新的 MTP 研究问题：
+
+1. Future Token 的联合分布预测。
+2. 结构关系预测。
+3. 未来不确定性预测。
+4. 基于潜在结构状态的预测。
+5. 结构化序列的多步预测一致性。
+
+先检索和论证，不自动进入训练。
+
+输出：
+
+`reports/P51_next_research_decision.md`
+
+---
+
+# 八、P51-F：统计与证据规范
+
+本阶段所有结果都来自历史固定 Checkpoint。
+
+必须明确：
+
+- P50 训练 Seed：42。
+- 其他 Seed：没有。
+- 500 条请求/单元。
+- 50 个请求组。
+- 14,000 条正式请求。
+- 请求级区间不代表训练 Seed 间差异。
+
+对于 TOP 修复：
+
+使用原始请求和训练标签重新构造目标，不生成新的模型输出。
+
+对于 MuToR：
+
+使用同一 Request ID 对齐不同方法。
+
+Bootstrap 时保留请求组结构。
+
+对于合理唯一结构：
+
+每次 Bootstrap 必须重新执行结构去重。
+
+不能把同一个 Checkpoint 下的 500 条请求当作500个独立训练模型。
+
+不得重新选择最佳 Checkpoint。
+
+不得根据历史测试结果重新调整阈值。
+
+如果原始数据不支持某个结论，明确标记无法验证。
+
+---
+
+# 九、P51-G：执行环境与资源纪律
+
+本阶段严格 CPU Only。
+
+不允许调用 GPU。
+
+不允许启动训练。
+
+不允许启动新生成。
+
+不允许使用：
+
+- CUDA。
+- GPU 前向。
+- GPU 反向。
+- GPU 推理。
+- 新 Checkpoint 训练。
+
+可以使用 CPU：
+
+- PyTorch CPU。
+- NumPy。
+- SciPy。
+- Pandas。
+- 原始 Parser。
+- StructureMatcher。
+- 统计脚本。
+
+服务器：
+
+compute-2。
+
+只进行 CPU 数据处理和报告生成。
+
+P50 历史结果只读。
+
+新目录：
+
+`experiments/P51_mtp_forensic_audit/`
+
+开始前检查：
+
+- CPU 核数。
+- 内存。
+- 磁盘空间。
+- 历史归档可访问性。
+
+不得影响其他任务。
+
+---
+
+# 十、P51-H：交付物
+
+生成：
+
+1. `reports/P51_TOP_precision_audit.md`
+2. `reports/P51_TOP_tie_analysis.md`
+3. `reports/P51_TOP_target_information.md`
+4. `reports/P51_TOP_implementation_difference.md`
+5. `reports/P51_MuToR_training_clock_audit.md`
+6. `reports/P51_MuToR_R5_clock_reaudit.md`
+7. `reports/P51_MuToR_property_audit.md`
+8. `reports/P51_MuToR_novelty_audit.md`
+9. `reports/P51_LightMTP_reaudit.md`
+10. `reports/P51_cross_method_pareto_analysis.md`
+11. `reports/P51_unified_experiment_summary.csv`
+12. `reports/P51_next_research_decision.md`
+13. `reports/P51_decision.md`
+
+保存：
+
+- TOP FP16 原始目标。
+- TOP FP32 重新构造目标。
+- TOP V2 稳定目标。
+- 并列分析 CSV。
+- MuToR R5/R5_clock 原始训练配置。
+- 活跃时间核算表。
+- 原始生成逐请求结果。
+- 代理评价结果。
+- 新颖性分析。
+- Pareto 图。
+- 统计脚本。
+- 所有输入文件 SHA256。
+- 所有新报告 SHA256。
+
+---
+
+# 十一、最终必须回答的问题
+
+### TOP
+
+1. 94.06% 的并列究竟有多少来自 FP16？
+2. 多少属于原始排序目标的自然并列？
+3. FP32 是否恢复了真实首次出现距离的区分度？
+4. 官方 TOP 实现是否使用相同精度？
+5. P50 的实现是否偏离作者方法？
+6. TOP 的排序优势是否具有真实信息量？
+7. 是否值得重新做一次 TOP Pilot？
+
+### MuToR
+
+8. R5_clock 的真实训练时间是什么？
+9. 是否严格匹配 Parallel MTP 的活跃 GPU 时间？
+10. 为什么 R5_clock 的 H1 NLL 达到1.407？
+11. 是否存在验证口径差异？
+12. 是否保留 C0 的改善？
+13. 是否保留 C2 的收益？
+14. 是否优于 P48 W3？
+15. 是否保持结构新颖性？
+16. 形成能代理误差是否可接受？
+17. 是否值得进入新的训练 Seed 复核？
+
+### LightMTP
+
+18. 当前实现是否准确？
+19. 是否存在潜在表示坍塌？
+20. 是否值得继续投入？
+
+### 最终研究
+
+21. TOP、MuToR、LightMTP 哪个最有希望？
+22. 哪个方向有最强的独立算法贡献潜力？
+23. 哪个方向最容易复现？
+24. 哪个方向最值得下一轮 GPU 资源？
+25. 如果都不通过，MTP 下一步应研究什么？
+
+---
+
+# 十二、严格执行纪律
+
+1. P14—P50 历史文件全部只读。
+2. 不覆盖历史 Checkpoint。
+3. 不启动 GPU。
+4. 不启动训练。
+5. 不生成新请求。
+6. 不修改 C0。
+7. 不修改 C2。
+8. 不修改 Tokenizer。
+9. 不修改历史生成结果。
+10. 不删除失败请求。
+11. 不重新选择最佳 Checkpoint。
+12. 不使用测试结果重新调参。
+13. 不把 FP16 并列自动认定为算法失败根因。
+14. 不把 MuToR 低 H1 NLL 自动认定为生成质量提升。
+15. 不把代理预测当作 DFT。
+16. 不把请求级置信区间当作训练 Seed 置信区间。
+17. 不将不同实验的非配对数字强行组合成配对结论。
+18. 不为了得到 GO 而放宽预注册护栏。
+19. 不为了满足两个创新点的毕业要求强行放行。
+20. 所有无法核实的内容明确标记。
+
+**本阶段最高优先级：确认 TOP 的数值精度问题是否真实存在，以及 MuToR R5_clock 是否具有可复现的等计算预算收益。**
+
+本轮结束时必须给出明确决定：
+
+- TOP 是否值得重新 Pilot。
+- MuToR 是否值得独立 Seed 复核。
+- LightMTP 是否正式归档。
+- 下一阶段最值得投入的 MTP 算法机制是什么。
+
+现在开始执行 P51，首先进行历史文件审计，然后完成 TOP 和 MuToR 的 CPU 专项复核。

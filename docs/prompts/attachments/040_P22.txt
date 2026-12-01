@@ -1,0 +1,524 @@
+# P22：局部 RBF 条件编码与 EOS 难度课程学习专项验证
+
+## 一、研究目标
+
+项目目录：
+
+`@PROJECT_ROOT@`
+
+本阶段承接 P21，开展两个独立算法方向的专项验证。
+
+### 方向 A：局部 RBF 残差条件编码
+
+研究问题：
+
+当前 MatterGPT 对非零带隙目标的局部条件区分能力较弱，能否通过在原始线性条件表示上增加 RBF 残差，提高连续属性的局部表达能力？
+
+核心方案：
+
+\[
+e(c)=e_{\mathrm{linear}}(c)+W_r\phi_{\mathrm{RBF}}(c)
+\]
+
+重点比较 Linear、参数匹配 MLP Residual、RBF Residual。
+
+### 方向 B：控制节点数后的 EOS 难度课程学习
+
+研究问题：
+
+在控制序列长度、节点数量和其他基本结构特征后，周期图闭合状态是否仍然包含能够解释 EOS 预测困难程度的信息？
+
+如果存在独立信号，再研究基于 EOS 难度的等预算课程学习。
+
+本阶段不进行完整 Transformer 训练。
+
+两条路线独立执行、独立报告、独立判定。
+
+---
+
+# 二、P22-A：局部 RBF 残差条件编码
+
+## A1. 冻结实验条件
+
+首先读取：
+
+- `experiments/P21_condition_curriculum/reports/P21_condition_response.md`
+- `experiments/P21_condition_curriculum/reports/P21_interval_encoding_design.md`
+- `experiments/P21_condition_curriculum/reports/P21_decision.md`
+- `reports/baseline_report.md`
+- `reports/dataset_audit.md`
+
+确认：
+
+1. 原始条件输入实现。
+2. 连续属性的归一化方法。
+3. 带隙零值的定义。
+4. 非零带隙样本数量。
+5. 三个训练 Seed 的 Checkpoint。
+6. 当前 Condition Embedding 的实际维度。
+7. 条件信息进入 Transformer 的具体位置。
+8. 原始 Checkpoint 的权重绑定关系。
+
+不能假设原始条件编码一定是普通 Linear Layer，必须检查源码。
+
+本阶段优先研究非零带隙。
+
+形成能作为独立参考任务，不与带隙混在同一个统计结果中。
+
+## A2. 设计三个条件编码器
+
+### A0：Original Linear
+
+保留 MatterGPT 原始连续条件编码方式。
+
+作为基线。
+
+### A1：Parameter-matched MLP Residual
+
+保留原始条件编码：
+
+\[
+e(c)=e_{\mathrm{linear}}(c)+f_{\mathrm{MLP}}(c)
+\]
+
+其中 MLP 输出维度与原始条件 Embedding 一致。
+
+### A2：Local RBF Residual
+
+保留原始条件编码：
+
+\[
+e(c)=e_{\mathrm{linear}}(c)+W_r\phi(c)
+\]
+
+RBF：
+
+\[
+\phi_k(c)=
+\exp\left(
+-\frac{(c-\mu_k)^2}{2\sigma_k^2}
+\right)
+\]
+
+其中：
+
+- \(\mu_k\)：RBF 中心。
+- \(\sigma_k\)：RBF 宽度。
+- \(W_r\)：可训练投影矩阵。
+
+RBF 中心只能根据训练集非零带隙分布确定。
+
+不得使用验证集或测试集确定 RBF 中心。
+
+建议先检查训练集分位数，再确定 4、8 个中心的候选配置。
+
+宽度根据相邻中心间距确定，并设置合理下限，避免数值不稳定。
+
+第一版不使用可学习中心，先固定中心，仅训练残差投影层。
+
+这样更容易判断 RBF 基函数本身是否提供了有效的局部表示。
+
+### A3：零值与非零值分支
+
+带隙零值与非零值必须分开处理。
+
+建议：
+
+\[
+e(c)=
+e_{\mathrm{linear}}(c)
++
+e_{\mathrm{zero/nonzero}}
++
+W_r\phi(c)
+\]
+
+其中：
+
+- Zero/Nonzero Indicator 用于区分零带隙与非零带隙。
+- RBF 只对非零连续带隙生效。
+- 零带隙样本不参与非零 RBF 基函数的拟合。
+
+本阶段 A3 作为辅助消融，不必立即进行完整训练。
+
+## A3. 条件编码器的参数匹配
+
+必须保证：
+
+- A1 和 A2 的可训练参数量尽可能一致。
+- 输出维度相同。
+- 初始化策略一致。
+- 训练预算一致。
+- 原始 Transformer Backbone 保持冻结。
+
+不能让 RBF 模型拥有明显更多参数。
+
+同时保留：
+
+- 原始 MatterGPT。
+- M1 同预算继续训练模型。
+
+避免把普通继续训练收益误认为条件编码收益。
+
+## A4. 训练方案
+
+先开展 CPU 数据分析和条件响应测试。
+
+如果通过，再进行小模块 GPU Pilot。
+
+GPU Pilot 限定为：
+
+- 冻结 Transformer 主干。
+- 只训练条件残差模块。
+- 使用原始 LM Head。
+- 不修改 Attention。
+- 不修改 Tokenizer。
+- 不修改 C0、C2。
+- 不增加 Property Head。
+- 不增加辅助端点损失。
+
+比较：
+
+A0：原始条件输入。
+
+A1：MLP Residual。
+
+A2：RBF Residual。
+
+三个模型使用相同的训练数据、更新预算和优化器设置。
+
+建议先用一个 Seed 进行 Pilot，确认有效后再使用三个独立 Seed。
+
+不允许根据测试集结果延长某个模型的训练。
+
+## A5. 条件响应评价
+
+重点使用非零带隙。
+
+对同一个真实晶体 SLICES，构造多个目标带隙：
+
+\[
+c_1,c_2,\ldots,c_K
+\]
+
+计算：
+
+\[
+\log P_\theta(S_i|c_k)
+\]
+
+评价：
+
+1. True-condition Likelihood Rank。
+2. True-condition NLL。
+3. 局部条件区分能力。
+4. 不同目标条件的 Logit 变化。
+5. 不同 Seed 的响应一致性。
+
+重点检查真实属性附近：
+
+\[
+|c-y_i|\leq 0.175\ \mathrm{eV}
+\]
+
+的条件区分表现。
+
+不要要求整个属性范围内的序列似然严格单调。
+
+真正需要判断的是，模型能否更可靠地区分相邻目标条件。
+
+## A6. 生成评价
+
+只有小模块训练出现稳定收益后，才开展生成评价。
+
+每个模型同时使用：
+
+- C0 原始采样。
+- C2 结构约束采样。
+
+固定：
+
+- Temperature。
+- Top-k。
+- Top-p。
+- 最大序列长度。
+- 目标条件。
+- 晶系条件。
+- 重构后端。
+
+统计：
+
+- 合理结构率。
+- 合理且唯一结构数。
+- 非零带隙代理 MAE。
+- 属性命中率。
+- 合理结构中的属性命中率。
+- 多样性。
+- 每分钟有效结构产出。
+
+代理模型评价不得称为 DFT 验证。
+
+## A7. RBF 放行条件
+
+GO：
+
+1. A2 优于 A0。
+2. A2 优于参数量匹配的 A1。
+3. 三个 Seed 结果具有一致性。
+4. 局部带隙条件区分能力改善。
+5. C0 或 C2 下的生成结果出现可重复的属性控制改善。
+6. 不明显损害结构有效率和多样性。
+
+CONDITIONAL GO：
+
+如果 RBF 改善条件似然和局部条件区分，但生成评价尚无足够证据，可以保留为小规模候选，不能直接作为最终论文创新。
+
+STOP：
+
+如果 RBF 只比原始线性编码好，但不优于参数匹配 MLP，则不能证明 RBF 具有独立价值。
+
+如果只是训练集收益，不进入正式训练。
+
+---
+
+# 三、P22-B：控制节点数后的 EOS 难度排序
+
+## B1. 研究范围
+
+本阶段停止通用 Graph Difficulty Curriculum。
+
+只研究：
+
+**Node-count-controlled EOS Prediction Difficulty。**
+
+读取：
+
+- `experiments/P18_graph_attention_cpu/reports/P18_graph_probe_results.md`
+- `experiments/P21_condition_curriculum/reports/P21_length_control_analysis.md`
+- `experiments/P21_condition_curriculum/reports/P21_curriculum_design.md`
+- `experiments/P21_condition_curriculum/reports/P21_decision.md`
+
+重点核查：
+
+P21 的 EOS NLL 是否存在超出节点数量和序列长度的图结构解释能力。
+
+## B2. 定义 EOS 难度标签
+
+使用冻结 M1 Checkpoint 对真实 SLICES 进行 Teacher-forced Evaluation。
+
+对每条序列记录：
+
+1. EOS Token NLL。
+2. EOS Top-1 是否预测正确。
+3. EOS Logit Margin。
+4. EOS 预测概率。
+5. EOS Brier Score。
+6. 合法终止位置上的 EOS 预测误差。
+
+需要明确：
+
+- 真实 EOS 位置。
+- C2 允许 EOS 的位置。
+- 原生 Parser 判定的合法终止位置。
+
+三者不能混淆。
+
+主要难度标签建议使用真实 EOS 位置的 NLL。
+
+辅助标签使用 EOS Top-1 Error。
+
+不要只使用 EOS 是否被 C2 允许作为难度标签，因为它可能只是重复已有语法约束。
+
+## B3. 建立基准预测模型
+
+设置：
+
+E0：Node Count Only。
+
+E1：Node Count + Sequence Length + Edge Count。
+
+E2：E1 + 元素种数 + 晶系。
+
+E3：E2 + Prefix Graph Closure Features。
+
+其中 E3 可以加入：
+
+- 已覆盖节点比例。
+- 未覆盖节点数量。
+- 当前连通分量数量。
+- 未完成边状态。
+- 节点度数分布。
+- 当前合法端点候选数量。
+
+但每个特征必须有真实代码和定义。
+
+不能把完整图中的未来信息当成模型在生成时已经能够观察到的信息。
+
+需要区分两种用途：
+
+1. 训练样本难度调度元数据：可以使用完整训练结构计算，但不能作为生成模型输入。
+2. 前缀难度预测：只能使用当前前缀已经确定的图状态。
+
+主要研究前者是否能够形成稳定的课程排序，辅助研究后者是否具有在线预测价值。
+
+## B4. 控制节点数的分析
+
+将结构按照节点数分层。
+
+在相同节点数或相近节点数的结构中比较：
+
+- 序列长度。
+- 边数量。
+- 未完成边比例。
+- 图闭合特征。
+- EOS NLL。
+
+进一步控制：
+
+- 序列长度。
+- 元素种数。
+- 晶系。
+
+使用：
+
+- Partial R²。
+- Spearman Rank Correlation。
+- MAE。
+- Bootstrap 95% CI。
+
+Bootstrap 必须以 Crystal Group ID 为抽样单位。
+
+不能将同一个晶体的多个前缀当作独立晶体。
+
+特别关注：
+
+加入图闭合特征后，是否能稳定预测 EOS NLL 的额外变化。
+
+如果只有节点数量和序列长度能够解释 EOS 难度，就停止图难度课程路线。
+
+## B5. 跨 Seed 稳定性
+
+分别使用 Seed 42、43、44 的 M1 Checkpoint。
+
+比较三个模型对同一批晶体的 EOS 难度排序。
+
+统计：
+
+- Spearman 相关系数。
+- Kendall 排名相关。
+- 困难样本 Top 20% 重合率。
+- 不同 Seed 的困难样本排序稳定性。
+
+如果图闭合难度在不同 Seed 下不能形成稳定排序，就不适合用于课程调度。
+
+## B6. 课程学习可行性
+
+只有 EOS 难度排序通过上述验证，才设计新的训练调度方案。
+
+对照：
+
+S0：Random Shuffle。
+
+S1：Sequence Length Curriculum。
+
+S2：Node-count-controlled EOS Difficulty Curriculum。
+
+所有方法必须保证：
+
+- 总更新数一致。
+- 样本总曝光次数一致。
+- 有效 Token 曝光量一致。
+- Batch Size 一致。
+- 优化器一致。
+- Learning Rate Schedule 一致。
+- 训练 Seed 一致。
+
+不允许把困难样本永久删除。
+
+困难样本应逐步提高采样比例，最终完整参与训练。
+
+本阶段只设计课程调度，不启动正式 GPU 训练。
+
+## B7. EOS 课程放行条件
+
+GO：
+
+1. 图闭合特征在控制节点数、序列长度和其他协变量后，仍有独立解释能力。
+2. EOS NLL 的预测增量在三个 Seed 上具有一致性。
+3. 困难样本排序具有稳定性。
+4. 能构造等预算课程调度。
+5. 不使用未来信息作为模型输入。
+
+STOP：
+
+- 增量效果接近零。
+- 置信区间跨零。
+- 排序随 Seed 大幅变化。
+- 难度特征主要重复节点数和序列长度。
+- 课程调度不能改善训练效率或最终生成效果。
+
+---
+
+# 四、P22-C：两个方向的联合决策
+
+必须分别输出：
+
+| 研究方向 | 允许的结果 |
+|---|---|
+| 非零带隙 RBF Residual | GO / CONDITIONAL GO / STOP |
+| 目标区间编码 | 保留 / 延后 / STOP |
+| EOS 难度排序 | GO / CONDITIONAL GO / STOP |
+| EOS 课程学习 | GO / CONDITIONAL GO / STOP |
+
+不能因为其中一个方向通过，就默认另一个方向通过。
+
+如果两者都通过，分别开展正式训练，之后再考虑组合。
+
+---
+
+# 五、执行与资源要求
+
+本阶段优先使用 CPU 进行数据构造、统计和难度排序分析。
+
+如果 RBF 条件模块通过 CPU 和冻结模型响应检查，可以使用一张空闲 GPU 进行有限的模块级训练。
+
+不得直接启动三个任务的完整正式训练。
+
+不允许占用正在运行的 GPU 任务。
+
+不覆盖 P14—P21 的任何历史 Checkpoint。
+
+所有新实验建立独立目录：
+
+`experiments/P22_rbf_eos_curriculum/`
+
+---
+
+# 六、交付报告
+
+生成：
+
+1. `reports/P22_condition_encoder_audit.md`
+2. `reports/P22_rbf_residual_design.md`
+3. `reports/P22_rbf_parameter_matched_comparison.md`
+4. `reports/P22_bandgap_local_response.md`
+5. `reports/P22_eos_difficulty_analysis.md`
+6. `reports/P22_node_count_control.md`
+7. `reports/P22_seed_stability.md`
+8. `reports/P22_decision.md`
+9. `reports/P22_experiment_summary.csv`
+
+最终明确回答：
+
+1. RBF 是否真正优于原始线性编码？
+2. RBF 是否优于参数量匹配的 MLP？
+3. 非零带隙局部条件区分是否改善？
+4. 这种改善能否转化为生成属性控制收益？
+5. 图闭合难度能否在控制节点数后预测 EOS NLL？
+6. 这种排序是否跨 Seed 稳定？
+7. 是否值得开展 EOS 课程学习？
+8. 最终最值得进入完整模型训练的两个算法方向是什么？
+
+**本阶段最高优先级：RBF 必须证明相对 MLP 的独立优势；EOS 课程必须证明图结构难度超出节点数和序列长度的独立价值。**
+
+现在开始执行 P22。

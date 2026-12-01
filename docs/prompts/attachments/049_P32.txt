@@ -1,0 +1,975 @@
+# P32：基于结构重构风险的最小风险训练与结构感知多样化束搜索
+
+## 一、研究目标
+
+项目目录：
+
+`@PROJECT_ROOT@`
+
+毕业论文：
+
+《基于深度学习的材料逆向生成》
+
+本阶段研究两个计算机算法方向。
+
+### 方向 A：Minimum Risk Training（MRT）
+
+参考论文：
+
+Minimum Risk Training for Neural Machine Translation
+
+ACL 2016。
+
+论文：
+https://aclanthology.org/P16-1159/
+
+核心研究目标：
+
+利用模型生成的完整 SLICES 候选及其三维结构重构结果，构建不可微的序列级风险函数，直接优化生成模型的结构重构成功率。
+
+重点研究：
+
+- Sequence-level Risk。
+- Minimum Risk Training。
+- Sampling-based Risk Estimation。
+- Differentiable Expected Risk。
+- MLE 与 MRT 的结合。
+- RFT 与 MRT 的公平对照。
+- 结构生成质量与训练目标之间的关系。
+
+### 方向 B：Graph-aware Diverse Beam Search
+
+参考论文：
+
+Diverse Beam Search: Decoding Diverse Solutions from Neural Sequence Models
+
+AAAI 2018。
+
+论文：
+https://ojs.aaai.org/index.php/AAAI/article/view/12340
+
+GitHub：
+https://github.com/Cloud-CV/diverse-beam-search
+
+核心研究目标：
+
+在 C2 约束解码基础上，利用当前 SLICES 前缀中已经可观测的图结构差异，引导不同 Beam Group 探索不同结构生成分支，缓解 C2 几何多样性下降。
+
+重点研究：
+
+- Grouped Beam Search。
+- Diversity Penalty。
+- Prefix Graph Signature。
+- Graph-state Distance。
+- 结构分支探索。
+- 质量与多样性权衡。
+- 端到端生成效率。
+
+### 当前研究基础
+
+P30：
+
+- C0 合理结构：83/300。
+- C2 合理结构：247/300。
+- C2 合理且唯一结构：246/300。
+- C2 每分钟合理且唯一结构：173.9。
+- C2 在 9 个 Checkpoint 上均优于 C0。
+- C2 平均几何指纹距离只有 C0 的 77.7%。
+
+P31：
+
+- DPP 不优于 Greedy Diversity 和 k-Medoids，STOP。
+- DPO 有效偏好对只有 56 对，低于预注册的 60 对，BLOCKED。
+
+因此本阶段：
+
+1. C2 保留为结构约束强基线。
+2. 不再继续 DPP。
+3. 不再扩展当前 DPO。
+4. MRT 不依赖 DPO Winner/Loser 配对。
+5. Graph-aware DBS 不使用 DPP Kernel。
+6. 不修改 MatterGPT Transformer 主体。
+
+新实验目录：
+
+`experiments/P32_mrt_graph_dbs/`
+
+P14—P31 的所有历史文件只读。
+
+---
+
+# 二、P32-A：基于结构重构风险的 Minimum Risk Training
+
+## A1. 原始算法审计
+
+实际检查 MRT 原始论文：
+
+https://aclanthology.org/P16-1159/
+
+必须核查：
+
+1. Minimum Risk Training 的完整目标函数。
+2. 候选序列集合如何生成。
+3. 候选概率如何归一化。
+4. 温度参数或概率幂指数的作用。
+5. Sequence-level Risk 如何定义。
+6. 采样近似如何实现。
+7. 梯度如何计算。
+8. 如何避免概率下溢。
+9. 如何处理候选集合中的重复序列。
+10. 与普通 MLE 的区别。
+
+不能仅根据一个简化公式自行声称复现了完整 MRT。
+
+输出：
+
+`reports/P32_mrt_source_audit.md`
+
+## A2. 研究动机
+
+当前 MatterGPT 使用自回归交叉熵：
+
+\[
+L_{\mathrm{MLE}}
+=
+-\sum_t\log P_\theta(s_t|s_{<t},c)
+\]
+
+该目标优化的是逐 Token 预测。
+
+但最终研究任务是生成完整 SLICES，并通过结构解析和三维重构得到合理晶体。
+
+两者并不完全等价。
+
+本阶段研究：
+
+**能否将完整序列的结构重构结果转化为训练信号，直接降低模型生成不合理结构的概率？**
+
+重点是序列级优化，不是新增材料物理损失。
+
+## A3. 序列级风险定义
+
+第一版只使用已经验证的确定性结构评价结果。
+
+不使用形成能代理模型作为 MRT 的主要奖励。
+
+定义：
+
+\[
+R(S)=
+\begin{cases}
+0,&S\text{ 通过全部既定结构合理性检查}\\
+1,&S\text{ 未通过结构合理性检查}
+\end{cases}
+\]
+
+必须沿用 P30 已冻结的结构合理性判定标准。
+
+不得为了增加奖励信号而修改标准。
+
+进一步保留失败原因：
+
+- Syntax Failure。
+- Parse Failure。
+- Periodic Graph Failure。
+- Reconstruction Failure。
+- Reasonableness Failure。
+- Ambiguous Failure。
+
+原因不明确的样本不得直接归类为确定负样本。
+
+第一版主实验使用二元风险。
+
+失败类型分解只用于辅助分析，不要一开始就人为设计多个惩罚权重。
+
+## A4. 候选序列生成
+
+使用 P17 M1 或经过核实的共同基线 Checkpoint。
+
+优先使用 P17 M1 Seed 42、43、44，分别构造候选池。
+
+对每个训练条件生成多个候选。
+
+候选生成采用 C0 原始采样为主。
+
+原因：
+
+C0 保留更多模型自身的错误生成，可以提供更充分的序列级风险差异。
+
+C2 候选池作为辅助分析，用于检查结构约束已经消除多少风险。
+
+建议：
+
+- 每个条件先生成 8—16 条候选。
+- Pilot 使用约 256 个训练条件。
+- 总候选规模根据实际 GPU 和 CPU 资源确定。
+- 所有候选保存原始 Token ID。
+
+每个候选必须通过：
+
+1. 原始 Token 读取。
+2. 首 EOS 截断。
+3. Padding 删除。
+4. SLICES Parsing。
+5. 周期图检查。
+6. CIF Reconstruction。
+7. StructureMatcher。
+8. 合理结构评价。
+
+所有候选必须保存 Sample ID、Condition ID、Checkpoint ID、Sampling Seed。
+
+同一晶体的不同 SLICES 表示必须使用统一 Crystal Group ID。
+
+### 重要要求
+
+候选生成阶段必须冻结当前策略，先建立一批可复现的候选集合。
+
+正式 Pilot 如果使用固定候选池进行 MRT，必须明确称为：
+
+**Fixed-pool / Offline Candidate-set MRT Pilot。**
+
+如果 Pilot 通过，再考虑采用分轮候选刷新：
+
+1. 当前策略生成候选。
+2. 计算序列风险。
+3. 执行 MRT 更新。
+4. 使用更新后的策略重新生成候选。
+5. 更新风险估计。
+
+不能将固定旧策略产生的候选无限期当作当前策略的完整分布。
+
+## A5. MRT 数学实现
+
+对于同一条件 \(c\)，候选集合：
+
+\[
+\mathcal S(c)=\{S_1,S_2,\ldots,S_K\}
+\]
+
+计算完整序列概率：
+
+\[
+P_\theta(S_i|c)
+=
+\prod_tP_\theta(s_{i,t}|s_{i,<t},c)
+\]
+
+构造候选集合上的归一化概率：
+
+\[
+q_\theta(S_i|c)
+=
+\frac{
+P_\theta(S_i|c)^\alpha
+}{
+\sum_jP_\theta(S_j|c)^\alpha
+}
+\]
+
+其中 \(\alpha\) 为概率分布温度控制参数。
+
+最小风险目标：
+
+\[
+\boxed{
+L_{\mathrm{MRT}}
+=
+\frac{1}{B}
+\sum_{c}
+\sum_{S_i\in\mathcal S(c)}
+q_\theta(S_i|c)R(S_i)
+}
+\]
+
+其中：
+
+- B：条件数量。
+- \(R(S_i)\)：结构重构风险。
+- \(q_\theta\)：当前策略在候选集合上的归一化概率。
+
+必须使用数值稳定的 LogSumExp 实现。
+
+必须检查：
+
+- 梯度有限性。
+- 概率归一化。
+- 候选重复。
+- 序列长度。
+- EOS。
+- Padding Mask。
+- 不同候选集合的有效风险差异。
+
+### 重复候选处理
+
+同一序列可能被重复采样。
+
+不能简单去重后丢失其原始采样概率质量。
+
+可以：
+
+- 保留重复采样实例。
+- 或者对相同序列聚合采样次数及对应概率质量。
+
+必须保证两种处理在期望风险计算上等价。
+
+## A6. 防止 MRT 退化
+
+需要检查：
+
+1. 是否偏好过短序列。
+2. 是否偏好过度简单的结构。
+3. 是否只学习少数成功模式。
+4. 是否降低生成多样性。
+5. 是否提高模型对训练结构的记忆。
+6. 是否降低目标条件响应能力。
+
+特别注意：
+
+如果某个候选仅因为结构有效就获得零风险，并不代表它满足目标形成能。
+
+因此，本阶段只研究结构重构风险。
+
+形成能属性命中率作为独立评价指标，不作为主要 MRT 奖励。
+
+如果结构有效率提升，但形成能控制明显退化，必须报告。
+
+## A7. 建立公平训练对照
+
+必须设置：
+
+| 编号 | 方法 | 作用 |
+|---|---|---|
+| M0 | 原始 M1 Checkpoint | 冻结基线 |
+| M1 | 普通 MLE 继续训练 | 排除继续训练收益 |
+| M2 | Positive-only RFT | 排除仅学习成功样本的收益 |
+| M3 | MRT | 验证完整序列风险优化 |
+
+### MLE
+
+使用原始高可信形成能训练数据。
+
+### RFT
+
+只使用同一候选池中通过结构合理性检查的 Winner。
+
+### MRT
+
+使用同一候选池中的全部有效候选和对应结构风险。
+
+M1、M2、M3 必须使用相同初始化。
+
+必须分别控制：
+
+- Optimizer Updates。
+- 真实监督 Token 数量。
+- 训练时间。
+- 候选曝光次数。
+
+RFT 与 MRT 的训练样本数量可能不同，不能只比较 Epoch。
+
+优先使用 Equal Update Budget 和 Equal Token Budget 两种口径。
+
+如果无法严格匹配，报告实际偏差。
+
+### 核心比较
+
+M3 必须优于 M1 和 M2。
+
+特别是：
+
+**MRT vs Positive-only RFT 是本阶段最重要的比较。**
+
+如果 MRT 只优于 MLE，但不优于 RFT，不能证明序列级风险优化具有独立贡献。
+
+## A8. Pilot 执行
+
+先使用一个 Seed。
+
+建议先进行 200—357 个更新的 Pilot。
+
+具体预算根据候选池规模、实际训练耗时和验证集变化确定。
+
+不允许为 MRT 单独增加训练预算。
+
+训练期间记录：
+
+- MLE NLL。
+- MRT Risk。
+- Candidate Risk Distribution。
+- Candidate Probability。
+- Gradient Norm。
+- Sequence Length。
+- EOS NLL。
+- Validation NLL。
+- GPU Hours。
+
+如果出现：
+
+- Risk 坍缩。
+- 梯度爆炸。
+- 序列长度明显异常。
+- Validation NLL 持续恶化。
+
+立即停止并分析。
+
+## A9. MRT 生成评价
+
+每个模型同时使用：
+
+- C0。
+- C2。
+
+每个实验臂先生成 100 条请求，条件与 Sampling Seed 配对。
+
+评价：
+
+- Reasonable Structure Rate。
+- Unique Valid Structures。
+- Reconstruction Success。
+- Training-set-excluded Valid Structures。
+- Structural Diversity。
+- Novelty。
+- Formation Energy Proxy MAE。
+- Target Hit Rate。
+- 合理结构中的属性命中率。
+- 每分钟合理且唯一结构产出。
+
+所有 C0 使用 P28 修复后的首 EOS 读取。
+
+不能将代理模型预测当作 DFT。
+
+## A10. MRT 放行条件
+
+GO：
+
+1. MRT 优于同预算 MLE。
+2. MRT 优于 Positive-only RFT。
+3. 生成合理且唯一结构数量出现可信改善。
+4. 三个 Seed 方向一致。
+5. 几何多样性没有明显下降。
+6. 形成能条件控制没有明显退化。
+7. 训练和推理成本合理。
+
+CONDITIONAL GO：
+
+MRT 改善结构重构率，但唯一性、多样性或属性控制证据不足。
+
+STOP：
+
+- MRT 不优于 RFT。
+- 只改善训练风险，不改善生成。
+- 生成模式明显集中。
+- 过度偏好短序列。
+- 只在一个 Seed 成立。
+- 依赖不可靠的风险标签。
+
+---
+
+# 三、P32-B：Graph-aware Diverse Beam Search
+
+## B1. 原始 Diverse Beam Search 审计
+
+检查：
+
+https://ojs.aaai.org/index.php/AAAI/article/view/12340
+
+https://github.com/Cloud-CV/diverse-beam-search
+
+同时检查当前 PyTorch / Transformers / MatterGPT 是否有可复用的 Grouped Beam Search 实现。
+
+重点审计：
+
+1. Beam Group。
+2. Diversity Penalty。
+3. Token-level Diversity。
+4. Beam Expansion。
+5. EOS 管理。
+6. Beam Score。
+7. 长度惩罚。
+8. 候选去重。
+9. 计算复杂度。
+
+必须先复现标准 Diverse Beam Search。
+
+不能直接跳到 Graph-aware 版本。
+
+## B2. 当前研究问题
+
+P30 已发现：
+
+C2 提高合理结构产出，但几何平均指纹距离从 0.451 降至 0.351。
+
+P31 已发现：
+
+DPP 不如 Greedy Diversity 和 k-Medoids。
+
+因此本阶段研究：
+
+**能否在自回归生成过程中，通过 Prefix Graph State 差异引导不同 Beam Group 探索不同结构分支？**
+
+与 P31 后处理选择的区别：
+
+- P31：先生成候选，再选择。
+- P32：生成过程中就引导不同分支。
+
+本阶段不使用 DPP。
+
+## B3. Prefix Graph Signature 构造
+
+复用 P18 已经通过因果性验证的增量 Prefix Parser。
+
+对当前生成前缀：
+
+\[
+s_{<t}
+\]
+
+构造：
+
+\[
+G_t=\operatorname{ParsePrefix}(s_{<t})
+\]
+
+提取当前可观测结构特征。
+
+候选特征：
+
+1. 已声明节点数量。
+2. 已完成边数量。
+3. 当前节点覆盖比例。
+4. 当前节点度数直方图。
+5. 当前连通分量数量。
+6. 已提交的周期性边类型。
+7. 已完成边的端点关系。
+8. 当前未完成边状态。
+9. 当前元素分布。
+10. 当前结构闭合状态。
+
+必须注意：
+
+只使用当前 Prefix 已经完整确定的信息。
+
+不能使用完整晶体图。
+
+不能使用未来节点。
+
+不能使用未来边端点。
+
+不能使用未来周期平移信息。
+
+如果某种特征尚未完全确定，标记为 Unknown，而不是从完整结构中补全。
+
+### 图签名
+
+构造：
+
+\[
+\phi(G_t)
+\]
+
+可以先采用归一化直方图和状态特征拼接。
+
+不要一开始训练新的图神经网络。
+
+优先使用可解释的轻量结构签名。
+
+## B4. 第一阶段：CPU 验证图签名的预测价值
+
+在真正实现 Graph-aware DBS 之前，先检查 Prefix Graph Signature 是否能够预测最终结构差异。
+
+对于同一晶体生成的不同有效前缀，或者不同候选结构的相同生成进度前缀，统计：
+
+- Prefix Graph Signature Distance。
+- 最终三维结构指纹距离。
+- Token Edit Distance。
+- 序列长度差异。
+- 元素组成差异。
+
+计算：
+
+- Spearman Correlation。
+- Partial Correlation。
+- 按前缀比例分组的相关性。
+- 不同节点数条件下的相关性。
+
+重点控制：
+
+- 已生成 Token 数量。
+- 已声明节点数。
+- 元素组成。
+
+避免图签名只是重复表达节点数量或 Token 长度。
+
+### CPU GO 条件
+
+如果 Prefix Graph Signature 在控制 Token 距离、节点数量和元素组成后，仍然能够预测最终几何差异，才进入 Graph-aware DBS GPU 推理验证。
+
+如果没有独立信号，STOP 当前 Graph-aware DBS，不要强行增加更多图特征。
+
+## B5. 标准 Diverse Beam Search
+
+首先实现：
+
+\[
+\operatorname{DBS}_{\mathrm{token}}
+\]
+
+采用分组 Beam Search。
+
+总 Beam Size 可以从 8 或 12 开始，根据 MatterGPT 实际显存和序列长度调整。
+
+Group 数量建议先测试 2、4。
+
+标准 DBS 使用 Token-level Diversity Penalty。
+
+必须验证：
+
+- Beam Score。
+- EOS。
+- C2 合法候选集合。
+- Beam 状态更新。
+- Prefix Cache。
+- 生成结果读出。
+
+## B6. Graph-aware Diverse Beam Search
+
+在标准 DBS 上增加结构签名差异惩罚。
+
+设第 g 个 Beam Group 的当前候选为 \(y\)，其当前前缀图状态为 \(G_t(y)\)。
+
+定义：
+
+\[
+\operatorname{Score}_g(y)
+=
+\log P_\theta(y|c)
+-
+\lambda_t
+\sum_{g'<g}
+\operatorname{Sim}
+\left(
+\phi(G_t(y)),
+\phi(G_t(y^{g'}))
+\right)
+\]
+
+其中：
+
+- \(\log P_\theta\)：原始模型生成分数。
+- \(\phi(G_t)\)：当前 Prefix Graph Signature。
+- \(\operatorname{Sim}\)：结构签名相似度。
+- \(\lambda_t\)：结构多样性惩罚强度。
+
+第一版可以采用固定 \(\lambda\)。
+
+后续再考虑按生成进度调整：
+
+\[
+\lambda_t=f(t/L)
+\]
+
+但必须先证明固定权重版本有效。
+
+### 重要限制
+
+1. 只比较当前前缀。
+2. 只使用已经完成解析的图信息。
+3. 不使用完整结构。
+4. 不使用未来 Token。
+5. 不改变 C2 的合法候选集合。
+6. 不允许因多样性惩罚选择非法 Token。
+7. 已完成 EOS 的 Beam 不再更新图签名。
+8. 不同 Beam Group 的状态必须相互独立。
+
+如果当前 Prefix Graph State 尚未形成足够结构信息，不施加或降低结构多样性惩罚。
+
+不能在结构尚不可辨识时强行区分 Beam。
+
+## B7. 对照实验
+
+设置：
+
+| 编号 | 方法 | 目的 |
+|---|---|---|
+| B0 | C2 Sampling | 当前强基线 |
+| B1 | C2 + Standard Beam Search | 检查普通 Beam |
+| B2 | C2 + Token-level DBS | 复现通用 DBS |
+| B3 | C2 + Graph-aware DBS | 验证结构签名引导 |
+| B4 | C2 Sampling + Greedy Diversity | P31 强基线 |
+| B5 | C2 Sampling + k-Medoids | P31 强基线 |
+
+所有方法尽可能匹配：
+
+- 最终输出数量。
+- 总候选数量。
+- GPU 前向次数。
+- 生成 Token 预算。
+- CPU 结构重构预算。
+
+对于 Beam Search 与 Sampling 的不同计算开销，必须单独报告，不得只比较最终结构数量。
+
+B3 必须优于 B2，才说明图签名提供了超过 Token-level Diversity 的额外收益。
+
+同时应与 B4、B5 比较。
+
+如果 B3 只优于 Standard Beam，却不优于简单 Greedy Diversity，就不能宣称它具有明显的实际优势。
+
+## B8. 评价指标
+
+主要：
+
+- Reasonable Structure Rate。
+- Unique Valid Structures。
+- Average Geometric Fingerprint Distance。
+- Average Nearest-neighbor Distance。
+- Geometric Cluster Count。
+- Structural Coverage。
+- Training-set-excluded Valid Structures。
+
+次要：
+
+- Token Diversity。
+- Sequence Edit Distance。
+- Beam Score。
+- EOS Rate。
+- Average Sequence Length。
+- Constraint Trigger Rate。
+
+效率：
+
+- GPU Tokens/s。
+- GPU Samples/s。
+- CPU Parser Time。
+- CPU Reconstruction Time。
+- End-to-end Wall Time。
+- 每分钟合理且唯一结构数量。
+
+必须区分 Token 多样性和三维几何多样性。
+
+不能仅凭 Token Edit Distance 上升就认定几何多样性提高。
+
+## B9. Graph-aware DBS 放行条件
+
+GO：
+
+1. Prefix Graph Signature 具有独立预测价值。
+2. Graph-aware DBS 优于 Standard DBS。
+3. Graph-aware DBS 优于 P31 Greedy Diversity 或 k-Medoids 中至少一个强基线。
+4. 几何多样性改善。
+5. 合理结构率没有明显下降。
+6. 每分钟合理且唯一结构产出具有实际价值。
+7. 没有因果信息泄漏。
+8. 不同 Seed 和不同任务结果具有一致性。
+
+CONDITIONAL GO：
+
+几何多样性明显改善，但计算成本较高，允许进一步优化。
+
+STOP：
+
+- Prefix Graph Signature 无独立价值。
+- 只提高 Token Diversity。
+- 不优于 Standard DBS。
+- 不优于简单后处理方法。
+- 结构有效率明显下降。
+- 生成吞吐不可接受。
+- 因果性测试失败。
+
+---
+
+# 四、P32-C：统一公平比较协议
+
+两个方向都必须使用：
+
+- P28 修复后的首 EOS 读出。
+- 同一 C0/C2 规则。
+- 同一 SLICES Parser。
+- 同一 CIF Reconstruction Backend。
+- 同一 StructureMatcher。
+- 同一结构合理性标准。
+- 同一结构指纹定义。
+- 同一形成能代理模型版本。
+
+不得修改 C2 原始规则来帮助 Graph-aware DBS。
+
+所有形成能结果都必须标记为代理评价，不得称为 DFT 验证。
+
+### 统计规范
+
+- 报告绝对差值。
+- 报告相对变化。
+- 报告 95% CI。
+- 按任务分组。
+- 按训练 Seed 分组。
+- 按 Crystal Group 分组 Bootstrap。
+
+MRT 至少三个独立训练 Seed 才能形成正式稳定性结论。
+
+Graph-aware DBS 必须使用多个独立候选池，不能把同一候选池中的多个结构当作独立实验。
+
+先做单 Seed 或固定候选池 Pilot，放行后再扩大。
+
+---
+
+# 五、P32-D：资源与执行顺序
+
+首先检查 compute-1 GPU 状态和 CPU 资源。
+
+不得终止其他任务。
+
+### 第一阶段：CPU 审计
+
+同时进行：
+
+- MRT 源码与风险函数审计。
+- MRT 候选池可行性分析。
+- Prefix Graph Signature 预测价值分析。
+- DBS 原始实现审计。
+
+这一阶段不需要正式 GPU 训练。
+
+### 第二阶段：MRT Pilot
+
+前置条件：
+
+- C0 首 EOS 读取正确。
+- 结构风险判定可靠。
+- 候选池存在足够的风险差异。
+- 训练和验证结构没有泄漏。
+
+满足后，使用一张空闲 GPU 做单 Seed Pilot。
+
+先比较 MLE、RFT、MRT。
+
+### 第三阶段：DBS Pilot
+
+前置条件：
+
+- Prefix Graph Signature 通过 CPU 检验。
+- 标准 DBS 正确。
+- C2 约束接口兼容。
+
+允许先使用 GPU 推理，不需要重新训练生成模型。
+
+### 第四阶段：独立放行
+
+分别给出：
+
+- MRT：GO / CONDITIONAL GO / STOP。
+- Graph-aware DBS：GO / CONDITIONAL GO / STOP。
+
+### 第五阶段：三个 Seed 正式验证
+
+只有单 Seed Pilot 通过，才扩大 MRT 的正式训练。
+
+Graph-aware DBS 使用多个独立训练 Checkpoint 和候选池进行验证。
+
+### 第六阶段：联合实验
+
+只有两个方向独立通过，才考虑：
+
+MRT 优化后的 MatterGPT + Graph-aware DBS。
+
+联合实验必须证明额外收益，不能直接把两个单独收益相加。
+
+---
+
+# 六、P32 交付报告
+
+建立：
+
+`experiments/P32_mrt_graph_dbs/`
+
+生成：
+
+1. `reports/P32_mrt_source_audit.md`
+2. `reports/P32_mrt_risk_definition.md`
+3. `reports/P32_mrt_candidate_pool_audit.md`
+4. `reports/P32_mrt_training_results.md`
+5. `reports/P32_mle_rft_mrt_comparison.md`
+6. `reports/P32_mrt_C0_C2_generation.md`
+7. `reports/P32_dbs_source_audit.md`
+8. `reports/P32_prefix_graph_signature.md`
+9. `reports/P32_graph_signature_predictive_value.md`
+10. `reports/P32_graph_dbs_implementation.md`
+11. `reports/P32_graph_dbs_generation_results.md`
+12. `reports/P32_diversity_analysis.md`
+13. `reports/P32_throughput_analysis.md`
+14. `reports/P32_decision.md`
+15. `reports/P32_experiment_summary.csv`
+
+所有实验保存：
+
+- Config。
+- Checkpoint。
+- Candidate Manifest。
+- Risk Labels。
+- Beam Trace。
+- Prefix Graph State。
+- 逐样本生成结果。
+- 逐样本重构结果。
+- 统计脚本。
+- SHA256。
+
+---
+
+# 七、最终必须回答的问题
+
+### MRT
+
+1. 结构重构结果能否形成可靠的序列级风险？
+2. 候选集合是否包含足够的风险差异？
+3. MRT 是否优于同预算 MLE？
+4. MRT 是否优于 Positive-only RFT？
+5. 是否提高 C0/C2 合理且唯一结构产出？
+6. 是否造成生成模式坍缩？
+7. 是否降低几何多样性？
+8. 是否值得成为论文第二个核心算法？
+
+### Graph-aware DBS
+
+1. Prefix Graph Signature 能否预测最终几何差异？
+2. 是否能够严格避免未来信息泄漏？
+3. Graph-aware DBS 是否优于 Standard DBS？
+4. 是否优于 Greedy Diversity？
+5. 是否改善 C2 的几何多样性？
+6. 是否保持合理结构率？
+7. 端到端吞吐是否合理？
+8. 是否值得成为论文独立算法？
+
+### 毕业论文
+
+最终必须给出：
+
+- 哪些方向 GO。
+- 哪些方向 CONDITIONAL GO。
+- 哪些方向 STOP。
+- 是否已经有两个可验证的核心算法贡献。
+- 如果没有，下一步最值得研究的计算机算法方向是什么。
+
+---
+
+# 八、执行纪律
+
+1. P14—P31 历史文件只读。
+2. 不覆盖历史 Checkpoint。
+3. 不修改 C0/C2 原始规则。
+4. 所有 C0 使用首 EOS 截断。
+5. 不使用未经认证的旧 Alex 数据。
+6. 不使用测试集构造 MRT 风险训练数据。
+7. 不使用完整未来图信息构造 Graph-aware DBS。
+8. 不把普通 RFT 称为 MRT。
+9. 不把 Token Diversity 称为几何多样性。
+10. 不把 Greedy Diversity 称为 DPP。
+11. 不将代理预测当作 DFT。
+12. MRT 必须与 RFT 对照。
+13. Graph-aware DBS 必须与 Standard DBS 和简单多样性选择对照。
+14. 两个方向独立通过之前不联合。
+15. 不只报告最好 Seed。
+16. 不通过降低结构合理性标准制造收益。
+
+任何前置门禁失败，都应明确 BLOCKED 或 STOP。
+
+**本阶段最高优先级：先验证 MRT 是否能利用完整结构重构风险改善 MatterGPT 的序列生成，再验证 Graph-aware DBS 是否能在 C2 的高结构有效率基础上恢复几何多样性。**
+
+现在开始执行 P32。

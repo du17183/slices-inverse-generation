@@ -1,0 +1,3 @@
+# Research prompts
+
+See the [index](INDEX.csv) for pinned source hashes and redacted public copies. Attachments, on-disk execution protocols, and recovered user chat messages are distinct evidence classes. The chat recovery was limited to matching project task messages and the evaluation-power standard in accessible project session history. Private rollout records, credential paths and unrelated conversations were excluded. Task text missing from these sources remains undocumented. The recorded P10 message ends mid-sentence; the surviving text is preserved. No reconstructed summary is treated as an original prompt.

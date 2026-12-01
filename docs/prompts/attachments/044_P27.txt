@@ -1,0 +1,627 @@
+# P27：SLICES 自监督序列预训练与形成能单属性条件迁移实验
+
+## 一、研究目标
+
+项目目录：
+
+`@PROJECT_ROOT@`
+
+本阶段正式开展两阶段训练实验：
+
+**Stage 1：SLICES Self-supervised Pretraining**
+
+利用高可信无标签 SLICES 序列进行自回归语言模型预训练。
+
+**Stage 2：Formation Energy Conditional Fine-tuning**
+
+利用高可信结构—形成能配对数据进行单属性条件生成微调。
+
+研究目标：
+
+1. 验证无标签 SLICES 序列预训练是否改善 MatterGPT 的序列建模能力。
+2. 验证预训练是否能够提高小样本形成能条件生成性能。
+3. 比较全量微调、冻结 Backbone 和部分解冻的迁移效果。
+4. 区分预训练收益与单纯增加训练预算带来的收益。
+5. 建立可复现的两阶段生成模型训练流程。
+
+本阶段不使用带隙作为主要任务。
+
+不进行双属性联合训练。
+
+不加入 Cross-Attention、Graph Bias、RBF、对比学习、LESS、Unlikelihood 或 EOS 课程学习。
+
+保持 MatterGPT 原始 Transformer 架构。
+
+---
+
+## 二、P27-A：读取并锁定 P26 数据
+
+首先读取：
+
+`experiments/P26_dataset_reconstruction/`
+
+重点检查：
+
+- `reports/P26_dataset_reconstruction.md`
+- `reports/P26_data_provenance.md`
+- `reports/P26_property_distribution.md`
+- `reports/P26_pretraining_finetuning_design.md`
+- `reports/P26_decision.md`
+- `reports/P26_dataset_A_manifest.csv`
+- `reports/P26_dataset_B_manifest.csv`
+- `reports/P26_dataset_C_manifest.csv`
+
+当前数据规模：
+
+| 数据 | 数量 |
+|---|---:|
+| 高可信无标签 SLICES | 24,668 |
+| 其中新增 MP-20 结构组 | 22,821 |
+| 可追溯结构—属性配对 | 2,379 |
+| 形成能工程训练样本 | 1,847 |
+| 带隙工程训练样本 | 1,847 |
+
+必须重新核对实际 Manifest，不允许仅根据数量推断数据之间的包含关系。
+
+### 1. 无标签预训练数据
+
+首先核实：
+
+- 24,668 条记录的实际来源。
+- 22,821 个 MP-20 结构组的身份。
+- 其余记录的来源和结构 ID。
+- 与 Dataset A 的重合情况。
+- 与验证集和测试集的重合情况。
+- SLICES Tokenizer 兼容性。
+- 未知 Token 比例。
+- 序列长度分布。
+- EOS 合法性。
+- 结构解析成功率。
+- 精确重复和结构等价重复。
+
+优先构造一个外部无标签预训练子集：
+
+**B_external：仅使用与 Dataset A 训练、验证、测试结构均不重合的独立 MP-20 结构。**
+
+如果 22,821 个新增 MP-20 结构全部通过核查，可以作为该子集的候选。
+
+其余 1,847 条可能与 Dataset A 训练结构重合的序列单独保存，不默认加入外部预训练集。
+
+这样能够明确检验新增无标签数据的迁移价值。
+
+### 2. 形成能条件数据
+
+优先使用 P26 审计后的形成能数据。
+
+核对：
+
+- 训练组数量。
+- 验证组数量。
+- 测试组数量。
+- 形成能分布。
+- 目标区间覆盖。
+- 数据来源。
+- 结构唯一性。
+
+只使用 P26 正式允许进入工程试验的样本。
+
+注意：
+
+目前逐标签核实计算任务、方法和修正的样本为 0。
+
+因此本阶段形成能标签统一称为：
+
+**可追溯数据库快照标签。**
+
+不能称为经过逐条 DFT 核验的真实物理标签。
+
+不能将本阶段的代理评价结果表述为 DFT 验证结果。
+
+### 3. 数据冻结
+
+生成新的数据版本：
+
+`experiments/P27_pretrain_transfer/data_manifest/`
+
+必须保存：
+
+- Dataset A 版本。
+- Dataset B 版本。
+- Train Group ID。
+- Validation Group ID。
+- Test Group ID。
+- 数据 SHA256。
+- 预训练数据与条件训练数据的重合统计。
+
+不允许修改 P14—P26 历史数据。
+
+---
+
+## 三、P27-B：模型初始化与权重兼容性审计
+
+这是正式训练之前的关键门禁。
+
+首先检查：
+
+- P14 原始 MatterGPT Checkpoint。
+- P17 M0。
+- P17 M1 Seed 42、43、44。
+- 最初未训练的模型初始化权重。
+- 原始 Tokenizer。
+- 原始词表。
+- 属性条件输入方式。
+
+回答：
+
+1. 是否存在尚未经过属性监督训练的 MatterGPT 初始化 Checkpoint？
+2. P14 Checkpoint 是否已经在 Dataset A 上进行过监督训练？
+3. 当前 MatterGPT 是否支持不带属性条件的自回归训练？
+4. 属性输入在模型中具体如何实现？
+5. 无条件预训练时如何处理属性 Token 或数值条件？
+6. 是否可以保持同一个模型结构完成两个阶段？
+7. 预训练权重能否完整加载到条件生成模型？
+
+### 初始化策略
+
+优先采用以下方案：
+
+**情况 A：存在干净的初始 Checkpoint。**
+
+所有实验从相同的初始权重开始：
+
+- T0：直接进行形成能条件训练。
+- T1：先无条件自监督预训练，再进行形成能条件微调。
+
+这是最理想的两阶段预训练对照。
+
+**情况 B：不存在干净的初始 Checkpoint。**
+
+可以使用 P14 原始模型作为共同初始化，开展：
+
+- T0：直接继续形成能条件训练。
+- T1：先进行外部无标签 SLICES 自监督继续预训练，再进行形成能条件微调。
+
+但必须将 T1 准确命名为：
+
+**Self-supervised Continued Pretraining + Conditional Fine-tuning。**
+
+不得将已经接受过属性监督的模型称为从头预训练。
+
+三个 Seed 必须使用相同来源的初始化权重。
+
+禁止把 P17 M1 与 P14 M0 混合比较。
+
+---
+
+## 四、P27-C：Stage 1 自监督预训练
+
+### 1. 训练目标
+
+使用标准自回归语言建模：
+
+\[
+L_{\mathrm{pre}}
+=
+-\frac{1}{N}
+\sum_{t=1}^{N}
+\log P_\theta(s_t|s_{<t})
+\]
+
+输入只有 SLICES 序列。
+
+不使用形成能、带隙或其他属性标签。
+
+### 2. 模型结构
+
+保持 MatterGPT 原有：
+
+- Token Embedding。
+- Position Embedding。
+- Transformer Blocks。
+- Causal Self-Attention。
+- FFN。
+- LM Head。
+
+不修改网络结构。
+
+不新增 Attention 或辅助预测头。
+
+### 3. 数据处理
+
+要求：
+
+- 使用原始 SLICES 词表。
+- 保留正确的起始和结束 Token。
+- 正确处理 Padding。
+- 保证 Causal Mask。
+- 不将属性数值 Token 当作普通 SLICES 内容。
+- 预训练与微调的序列表示必须兼容。
+
+如果模型需要一个无条件输入模式，必须检查源码后确定实现方式。
+
+不能随意把属性值设成 0 或 1 来假装无条件生成。
+
+需要通过单元测试证明无条件预训练路径没有泄漏属性标签。
+
+### 4. 预训练数据划分
+
+B_external 按 Crystal Group ID 划分：
+
+- Pretrain Train。
+- Pretrain Validation。
+
+验证数据不能参与梯度更新。
+
+Test 结构必须完全隔离。
+
+### 5. 预训练预算
+
+先统计：
+
+- 总序列数。
+- 总 Token 数。
+- 平均序列长度。
+- P50 / P90 / P95 序列长度。
+- Token 词频。
+- EOS 比例。
+- 每个 Epoch 的有效 Token 数。
+
+先进行小规模 Pilot。
+
+建议从 1 个 Epoch 开始，观察：
+
+- Training NLL。
+- Pretraining Validation NLL。
+- Token Accuracy。
+- EOS NLL。
+- 梯度范数。
+- 是否过拟合。
+
+如果验证 NLL 已经明显恶化，不得继续增加 Epoch。
+
+如果 1 Epoch 仍然处于明显学习阶段，可以在预先规定的预算范围内测试第二个 Epoch。
+
+不允许无限延长预训练。
+
+---
+
+## 五、P27-D：Stage 2 形成能条件微调
+
+使用 Dataset A 中的形成能单属性数据。
+
+条件目标：
+
+\[
+P_\theta(S|E_f)
+\]
+
+训练损失保持原始 MatterGPT：
+
+\[
+L_{\mathrm{fine}}
+=
+-\frac{1}{N}
+\sum_t
+\log P_\theta(s_t|s_{<t},E_f)
+\]
+
+属性标准化参数只使用训练集计算。
+
+条件输入方式与原始 MatterGPT 保持一致。
+
+不使用 Cross-Attention。
+
+不使用 RBF。
+
+不使用额外属性预测 Loss。
+
+### 主要任务
+
+形成能单属性条件生成。
+
+优先使用 P26 中已经有足够样本覆盖的目标区间。
+
+不允许为了增加命中数而修改目标窗口。
+
+### 带隙任务
+
+暂时不进入主要训练。
+
+原因：
+
+- 存在历史标签冲突。
+- 零值和非零值分布不同。
+- 标签计算方法尚未逐条核实。
+
+形成能迁移验证通过后，再单独启动带隙任务。
+
+---
+
+## 六、P27-E：迁移方式消融
+
+这是本阶段的重要计算机算法研究内容。
+
+使用同一个预训练 Checkpoint，比较三种微调方式。
+
+### T0：Direct Conditional Training
+
+从共同的干净初始化权重直接进行形成能条件训练。
+
+如果没有干净初始化，按照 P27-B 的情况 B 使用同一 P14 Checkpoint 作为初始化。
+
+### T1：Pretraining + Full Fine-tuning
+
+先使用 Dataset B_external 进行自监督预训练。
+
+再使用 Dataset A 进行完整模型条件微调。
+
+所有 Transformer 参数均可更新。
+
+### T2：Pretraining + Frozen Backbone
+
+使用 T1 完成的同一个预训练 Checkpoint。
+
+冻结 Transformer Backbone。
+
+只允许训练当前架构中实际存在的条件相关参数。
+
+如果原始 MatterGPT 没有独立的 Condition Encoder，必须根据真实模型实现定义可训练参数组。
+
+不能凭空增加一个新的网络模块。
+
+如果无法实现真正有意义的条件参数微调，记录 BLOCKED，不得强行构造实验。
+
+### T3：Pretraining + Partial Fine-tuning
+
+使用与 T1 相同的预训练 Checkpoint。
+
+冻结底部 Transformer 层。
+
+逐步解冻顶部若干层和现有条件相关参数。
+
+如果实际模型是 12 层，可以先测试：
+
+- 只解冻顶部 2 层。
+- 解冻顶部 4 层。
+- 完整解冻。
+
+如果层数不同，按实际模型调整。
+
+不要提前认定部分解冻一定更好。
+
+### 比较目的
+
+| 比较 | 研究问题 |
+|---|---|
+| T1 vs T0 | 自监督预训练是否有价值 |
+| T2 vs T1 | 冻结 Backbone 是否能够有效迁移 |
+| T3 vs T1 | 部分解冻是否更适合小样本条件微调 |
+| T3 vs T2 | 解冻更多参数能否带来额外收益 |
+
+---
+
+## 七、P27-F：严格控制训练预算
+
+本阶段必须同时报告两种比较。
+
+### 1. Equal Supervised Token Budget
+
+所有模型在 Stage 2 使用相同的真实监督 Token 数量。
+
+用于判断预训练是否改善了相同条件训练预算下的迁移效果。
+
+### 2. Equal Total Compute Budget
+
+将 Stage 1 预训练时间也计入总成本。
+
+Direct Training 必须有对应的等总预算对照。
+
+可以让直接监督训练使用更多重复曝光，但必须记录过拟合和数据重复次数。
+
+分别报告：
+
+- 总 GPU Hours。
+- 总 Optimizer Updates。
+- 总 Token Exposure。
+- Supervised Token Exposure。
+- Unsupervised Token Exposure。
+
+不能只报告 Epoch。
+
+不能只比较 Stage 2 的训练时间。
+
+如果预训练模型效果更好，但总计算成本高很多，必须明确说明其数据效率与计算效率的区别。
+
+---
+
+## 八、P27-G：实验执行顺序
+
+不要立即启动全部正式实验。
+
+### 第一阶段：单 Seed Pilot
+
+使用一个 Seed。
+
+比较：
+
+- T0 Direct Training。
+- T1 Pretraining + Full Fine-tuning。
+- T2 Frozen Backbone。
+- T3 Partial Fine-tuning。
+
+先完成：
+
+1. 预训练。
+2. 条件微调。
+3. 验证集评价。
+4. C0/C2 小规模生成。
+
+Pilot 通过后，再启动三个 Seed。
+
+### 第二阶段：三个 Seed 正式实验
+
+使用：
+
+- Seed 42。
+- Seed 43。
+- Seed 44。
+
+每个 Seed 的 T0、T1、T2、T3 必须从对应的共同初始化权重开始。
+
+所有实验使用：
+
+- 相同训练集。
+- 相同验证集。
+- 相同 Tokenizer。
+- 相同词表。
+- 相同条件目标。
+- 相同结构重构后端。
+
+如果算力不足，先保证 T0 和 T1 的完整三 Seed 对照，再补充 T2、T3。
+
+不要为了完成所有消融而降低主要对照的 Seed 数量。
+
+---
+
+## 九、P27-H：评价指标
+
+### 1. 自监督预训练
+
+- Train NLL。
+- Validation NLL。
+- Perplexity。
+- Token Accuracy。
+- EOS NLL。
+- 不同序列长度的 NLL。
+- GPU Hours。
+
+### 2. 条件微调
+
+- Formation Energy Conditional NLL。
+- Formation Energy Target Response。
+- Validation NLL。
+- 过拟合程度。
+- 不同形成能区间的表现。
+
+### 3. 生成评价
+
+每个模型都必须使用：
+
+- C0 原始采样。
+- C2 结构约束采样。
+
+统计：
+
+- Syntax Validity。
+- Parse Success。
+- Reconstruction Success。
+- Reasonable Structure Rate。
+- Unique Valid Structures。
+- Property MAE。
+- Target Hit Rate。
+- 合理结构中的属性命中率。
+- 多样性。
+- 每分钟合理且唯一结构产出。
+
+代理模型评价必须标记为代理预测。
+
+不得称为 DFT 验证。
+
+### 4. 数据效率
+
+报告：
+
+- 达到指定验证 NLL 所需 GPU Hours。
+- 达到指定有效结构产出所需 GPU Hours。
+- 每百万监督 Token 的性能变化。
+- 预训练成本与下游收益。
+
+---
+
+## 十、P27-I：放行标准
+
+### 两阶段训练 GO
+
+满足：
+
+1. T1 的验证序列建模能力优于 T0。
+2. 条件微调后收益没有消失。
+3. C0 或 C2 的合理且唯一结构产出具有可重复改善。
+4. 三个 Seed 的方向一致。
+5. 多样性没有明显下降。
+6. 计算成本具有合理性。
+
+### 冻结 Backbone GO
+
+T2 必须在相同预训练权重下，与 T1 相比具备有意义的性能和成本优势。
+
+### 部分解冻 GO
+
+T3 必须比 T2 更好，或者在明显更低计算成本下达到相近效果。
+
+### STOP
+
+如果预训练只降低无条件 NLL，但条件生成没有改善，不得认定两阶段训练成功。
+
+如果 T1 只在一个 Seed 改善，不得直接进入论文正式结论。
+
+如果数据标签误差明显影响训练结果，标记研究边界，不得宣称物理性质得到可靠优化。
+
+---
+
+## 十一、P27 交付物
+
+建立：
+
+`experiments/P27_pretrain_transfer/`
+
+生成：
+
+1. `reports/P27_initialization_audit.md`
+2. `reports/P27_pretraining_data_audit.md`
+3. `reports/P27_pretraining_results.md`
+4. `reports/P27_finetuning_results.md`
+5. `reports/P27_freeze_unfreeze_comparison.md`
+6. `reports/P27_equal_compute_analysis.md`
+7. `reports/P27_C0_C2_generation_results.md`
+8. `reports/P27_diversity_analysis.md`
+9. `reports/P27_decision.md`
+10. `reports/P27_experiment_summary.csv`
+
+最终回答：
+
+1. 24,668 条 SLICES 是否足以产生有效预训练收益？
+2. 自监督预训练是否优于直接形成能条件训练？
+3. 预训练收益是否能够迁移到形成能条件生成？
+4. 冻结 Backbone 是否可行？
+5. 部分解冻是否优于完全冻结？
+6. 是否存在预训练过拟合？
+7. Equal Compute 下是否仍然有效？
+8. 是否值得进入更大规模正式实验？
+9. 是否具备计算机专业毕业论文的算法研究价值？
+
+---
+
+## 十二、执行纪律
+
+本阶段允许 GPU Pilot。
+
+但必须：
+
+- 先完成数据和初始化审计。
+- 先运行一个 Seed。
+- Pilot 通过后再扩展。
+- 不修改历史 Checkpoint。
+- 不修改 C0/C2。
+- 不修改 SLICES 词表。
+- 不混合未经核验的旧 Alex 数据。
+- 不将代理预测当成 DFT。
+- 不只报告最佳 Seed。
+- 不把额外训练时间带来的提升误认为预训练收益。
+- 不把已经监督训练的 Checkpoint 上的无标签继续训练称为从头预训练。
+
+如果数据、初始化或条件输入不兼容，先 BLOCKED，不允许绕过。
+
+**本阶段最高优先级：证明无标签 SLICES 自监督预训练能否改善形成能单属性条件生成，并确定最合适的微调方式。**
+
+现在开始执行 P27。

@@ -1,0 +1,1332 @@
+# P50：新型 Multi-Token Prediction 算法探索
+# TOP → MuToR → LightMTP
+
+## 一、研究目标
+
+项目：
+
+`@PROJECT_ROOT@`
+
+毕业论文：
+
+《基于深度学习的材料逆向生成》
+
+本阶段继续围绕 MTP 寻找第二个计算机方向的算法创新点。
+
+本阶段不转向 Mamba，不开展材料数据扩展，不开展 DFT。
+
+重点研究一个问题：
+
+**未来信息应该以什么形式监督当前 Transformer 隐藏状态，才能改善 SLICES 结构化自回归生成？**
+
+本阶段按以下顺序执行：
+
+1. TOP：Token Order Prediction，未来 Token 顺序预测。
+2. MuToR：Multi-Token Prediction Needs Registers，Register-based MTP。
+3. LightMTP：Latent Multi-Token Prediction，未来潜在表示预测。
+
+三条路线必须按顺序推进，不同时启动三个训练任务。
+
+每条路线先做源码核查和 CPU 正确性验证，通过后再进入 GPU Pilot。
+
+最终选出最有希望的一个方向，决定是否进入三个训练 Seed 的正式实验。
+
+---
+
+# 二、历史实验背景
+
+必须读取 P45—P49 的历史报告。
+
+重点目录：
+
+`experiments/P45_advanced_sequence_architecture/`
+
+`experiments/P46_mtp_k2_replication/`
+
+`experiments/P47_constraint_aware_mtp/`
+
+`experiments/P48_mtp_auxiliary_task_optimization/`
+
+`experiments/P49_sequential_mtp/`
+
+### 2.1 当前最强 MTP 基线
+
+P46 标准 K=2 Parallel MTP 已完成三个训练 Seed。
+
+相对同曝光 MLE：
+
+| 指标 | K=2 相对 MLE |
+|---|---:|
+| C0 合理唯一率 | -4.20 pp |
+| C2 合理唯一率 | +9.67 pp |
+| C2 95% CI | [+4.64, +14.69] pp |
+| 下一 Token NLL | -0.303 nat/token |
+| 长序列 NLL | -0.467 nat/token |
+| 等 GPU 时间 C2 收益 | +8.80 pp |
+
+结论：
+
+标准 K=2 MTP 有明确的局部生成收益，但存在 C0 和属性控制方面的性能权衡。
+
+### 2.2 P47/P48
+
+CA-MTP、GP-MTP、S-MTP 均未取得独立收益。
+
+不再重复这些配置。
+
+### 2.3 P49
+
+Sequential MTP STOP。
+
+主要结果：
+
+| 方法 | C0 合理唯一 | C2 合理唯一 |
+|---|---:|---:|
+| MLE | 254 | 375 |
+| Parallel MTP | 251 | 447 |
+| Sequential MTP | 252 | 438 |
+| 参数匹配 Parallel MTP | 252 | 426 |
+| P48 W3 | 256 | 447 |
+
+Sequential MTP 的辅助预测 NLL 更低，但没有转化为生成收益。
+
+因此本阶段不再尝试增加顺序式预测模块。
+
+### 2.4 当前基线体系
+
+统一保留：
+
+- M0：Frozen MatterGPT。
+- M1：同曝光 MLE。
+- M2：Parallel MTP K=2。
+- M3：P48 W3 固定权重 MTP。
+
+其中 M2 和 M3 是最重要的强对照。
+
+历史 Checkpoint 可以复用，但必须先核实初始化、数据、Seed、训练预算和代码版本。
+
+不能重复训练完全一致的历史模型。
+
+---
+
+# 三、P50-A：总体实验策略
+
+本阶段不是一次性训练三种算法，而是逐个研究。
+
+## A1. 执行顺序
+
+```text
+P50
+ |
+ v
+TOP 源码审计
+ |
+ v
+TOP CPU 验证
+ |
+ v
+TOP GPU Pilot
+ |
+ v
+TOP GO/STOP
+ |
+ v
+MuToR 源码审计
+ |
+ v
+MuToR CPU 验证
+ |
+ v
+MuToR GPU Pilot
+ |
+ v
+MuToR GO/STOP
+ |
+ v
+LightMTP 源码审计
+ |
+ v
+LightMTP CPU 验证
+ |
+ v
+LightMTP GPU Pilot
+ |
+ v
+最终候选排序
+ |
+ v
+选择一个最优方法进入三 Seed 正式实验
+```
+
+任何一个方法失败，不意味着终止后面两个方法。
+
+但是如果某个方法已经通过较强的 Pilot 门槛，可以完成本阶段剩余的低成本验证后，再统一进行最终候选排序。
+
+不提前启动三个 Seed 正式实验。
+
+## A2. 公平初始化
+
+新方法全部从同一个经过审计的 MatterGPT 基础 Checkpoint 开始。
+
+优先使用 P46/P47 共同初始化的原始模型。
+
+不得：
+
+- 使用训练完成的 K=2 权重初始化新方法。
+- 将不同训练阶段的权重混合。
+- 将 P46 K=2 权重当成 MLE 初始化。
+- 只给某一种新方法使用更好的初始权重。
+
+新增模块按各自原论文的初始化方法执行。
+
+保存初始化 SHA256。
+
+## A3. 数据
+
+优先使用 P26 已审计的：
+
+- 24,668 条无标签 SLICES 语料。
+- 1,847 条形成能监督训练结构。
+- 现有固定训练、验证、测试 Crystal Group。
+
+必须核查不同数据规模的包含关系，不能重复计数。
+
+所有同晶体的不同 SLICES 序列化形式必须处于同一数据划分。
+
+不使用未经认证的旧 Alex 数据。
+
+## A4. 公平性
+
+每个新方法必须尽量匹配：
+
+- 原始 Token 曝光。
+- Optimizer Updates。
+- 有效监督 Token。
+- 训练数据。
+- 训练 Seed。
+- 优化器。
+- 学习率。
+- Batch Size。
+- 生成条件。
+- C0/C2 解码。
+
+如果算法改变了有效预测目标数量，必须单独报告，不能将辅助标签数量等同于额外原始数据。
+
+同时报告：
+
+- Equal Original Token Exposure。
+- Equal GPU Hours。
+- 训练 FLOPs 估计。
+
+不能只匹配更新次数。
+
+---
+
+# 四、P50-B：方向一——TOP Token Order Prediction
+
+优先级最高，首先执行。
+
+## B1. 论文和代码
+
+论文：
+
+Predicting the Order of Upcoming Tokens Improves Language Modeling
+
+ICML 2026。
+
+正式论文：
+
+https://proceedings.mlr.press/v306/zuhri26a.html
+
+官方 GitHub：
+
+https://github.com/zaydzuhri/token-order-prediction
+
+训练代码：
+
+https://github.com/zaydzuhri/flame/tree/token-order-prediction
+
+相关实验：
+
+https://github.com/zaydzuhri/Next-Token-Failures
+
+必须实际核查：
+
+1. 原论文数学定义。
+2. TOP 目标构造方式。
+3. 未来 Token 窗口。
+4. 排序目标归一化。
+5. ListNet Loss。
+6. 未出现 Token 的处理。
+7. 预测头架构。
+8. 原始 NTP 与 TOP 的联合训练方式。
+9. 训练数据处理。
+10. 官方代码和配置。
+11. Star Graph 实验。
+12. 模型规模和训练成本。
+
+不能仅凭论文摘要实现 TOP。
+
+必须复用原论文真实训练目标。
+
+如果仓库的实际实现与论文描述存在差异，记录差异并以作者明确的正式实现为依据。
+
+## B2. 标准 MTP 与 TOP 的区别
+
+标准 MTP：
+
+\[
+L_{\mathrm{MTP}}
+=
+L_{\mathrm{NTP}}+\lambda L_{\mathrm{future}}
+\]
+
+要求预测未来 Token 的具体身份。
+
+TOP：
+
+\[
+L_{\mathrm{TOP}}
+=
+L_{\mathrm{NTP}}+\beta L_{\mathrm{order}}
+\]
+
+主要目标是学习未来 Token 的相对出现顺序。
+
+重点不是调整原 MTP 的辅助权重，而是改变辅助监督的数学目标。
+
+## B3. TOP 迁移到 SLICES
+
+先使用原始 TOP 目标，不做任何 SLICES 专用改造。
+
+检查：
+
+- SLICES Tokenizer 与 TOP 目标构造是否兼容。
+- 未来窗口长度是否适合当前序列。
+- 节点编号的重复频率。
+- 特殊 Token 的排序目标。
+- EOS 的处理。
+- Padding 的处理。
+- 不同 Token 类别的排序分布。
+- 排序目标是否存在大量相同或冲突标签。
+
+重点分析：
+
+SLICES 中的节点编号、端点引用、周期标签是否会产生有意义的未来排序信号。
+
+不能直接把节点编号出现频率当作结构依赖。
+
+不能使用未来 Token 构造模型输入。
+
+未来 Token 只允许作为训练目标。
+
+## B4. SLICES 专用候选改进
+
+在原始 TOP 通过正确性验证之后，才研究：
+
+Structure-aware Token Order Prediction。
+
+候选研究问题：
+
+**未来 Token 的出现顺序，是否能够进一步结合 SLICES 的节点引用关系，学习更有价值的结构依赖？**
+
+优先研究：
+
+- 已声明节点编号的未来引用顺序。
+- 边端点相关 Token 的未来出现顺序。
+- 周期标签 Token 的未来出现顺序。
+- 普通结构 Token 与节点引用 Token 的排序差异。
+
+但不得直接做简单的事件类别 Loss 加权。
+
+P45 EA1、P47 CA-MTP 已经失败。
+
+必须设计一个真正改变排序目标构造或候选集合的机制，并与原始 TOP 做机制去重。
+
+如果暂时无法找到具有独立数学定义的改进，先只完成原始 TOP 迁移，不强行创造新算法。
+
+## B5. TOP 实验矩阵
+
+| 编号 | 方法 | 作用 |
+|---|---|---|
+| T0 | Frozen MatterGPT | 原始参考 |
+| T1 | 同曝光 MLE | 强基线 |
+| T2 | Parallel MTP K=2 | 最重要基线 |
+| T3 | P48 W3 | 低权重强基线 |
+| T4 | Original TOP | 原始方法迁移 |
+| T5 | Structure-aware TOP | SLICES 专用改进候选 |
+
+T0—T3 优先复用历史 Checkpoint。
+
+T4 必须重新训练。
+
+T5 只有在 T4 完成机制验证后才考虑。
+
+## B6. TOP 主要评价
+
+训练指标：
+
+- NTP NLL。
+- TOP ListNet Loss。
+- Future Token Ranking Accuracy。
+- Ranking Correlation。
+- Top-k Future Token Recall。
+- 长序列 NLL。
+
+结构相关指标：
+
+- 节点引用 Token 的排序准确率。
+- 第一端点相关 Token 的排序准确率。
+- 第二端点相关 Token 的排序准确率。
+- 周期标签相关 Token 的排序准确率。
+- EOS 位置相关的排序表现。
+
+生成指标：
+
+- C0 合理唯一结构。
+- C2 合理唯一结构。
+- 训练集外合理唯一结构。
+- 几何多样性。
+- 形成能代理 MAE。
+- 每分钟合理唯一结构。
+
+注意：
+
+TOP 的排序 Loss 更低，不代表生成一定更好。
+
+必须完成自由生成评价。
+
+输出：
+
+`reports/P50_TOP_source_audit.md`
+
+`reports/P50_TOP_objective_audit.md`
+
+`reports/P50_TOP_cpu_validation.md`
+
+`reports/P50_TOP_pilot.md`
+
+---
+
+# 五、P50-C：方向二——MuToR Register-based MTP
+
+TOP 阶段完成后再开始。
+
+## C1. 论文和代码
+
+论文：
+
+Multi-Token Prediction Needs Registers
+
+NeurIPS 2025。
+
+论文：
+
+https://arxiv.org/abs/2505.10518
+
+官方仓库：
+
+https://github.com/nasosger/MuToR
+
+必须实际核查：
+
+- Register Token 插入方式。
+- Register Embedding。
+- Register Attention Mask。
+- Register 与普通 Token 的可见性关系。
+- Future Offset 的采样。
+- Register Prediction Loss。
+- LM Head 共享方式。
+- Token Embedding 共享方式。
+- 推理阶段是否删除 Register。
+- 训练和推理位置编码是否一致。
+- 官方预训练模型和微调代码。
+
+不能只根据论文图示自行实现。
+
+优先复用官方实现中的：
+
+- Register 插入代码。
+- Attention Mask。
+- 预测目标生成。
+- Loss 计算。
+- 训练配置。
+
+如果官方模型结构与 MatterGPT 不兼容，说明具体原因。
+
+## C2. 研究动机
+
+P45—P49 的 MTP 改进主要使用额外预测头或额外 Transformer Module。
+
+MuToR 的研究重点是：
+
+**通过训练专用 Register Token 承载未来预测监督，减少对普通 Token 因果路径的直接干扰。**
+
+研究假设：
+
+这可能缓解 P46 标准 MTP 的 C0 退化，同时保留 C2 收益。
+
+但不能预先认定一定有效。
+
+## C3. 网络结构
+
+```text
+Original SLICES Tokens
+        |
+        v
+Insert Training Registers
+        |
+        v
+Shared MatterGPT Transformer
+        |
+        +---- Original Token Positions
+        |             |
+        |             v
+        |       Original NTP Loss
+        |
+        +---- Register Positions
+                      |
+                      v
+              Future Token Prediction
+```
+
+Register 的因果可见性必须以 MuToR 原始实现为准。
+
+特别检查：
+
+- Register 是否能够访问此前普通 Token。
+- 普通 Token 是否能够访问 Register。
+- Register 是否相互可见。
+- 预测偏移量如何定义。
+- Register 是否改变普通 Token 的 Attention 结果。
+- 推理阶段删除 Register 后，原始 Token 位置是否保持一致。
+
+## C4. MatterGPT 迁移
+
+优先保留：
+
+- 原始 Tokenizer。
+- 原始 Embedding。
+- 原始 Transformer。
+- 原始 LM Head。
+- 原始条件输入路径。
+
+新增 Register 只用于训练阶段。
+
+如果插入 Register 会改变普通 Token 的位置编码或 Attention 计算，必须单独分析。
+
+不能声称完全零推理成本，除非经过实测。
+
+## C5. MuToR 实验矩阵
+
+| 编号 | 方法 |
+|---|---|
+| R0 | Frozen MatterGPT |
+| R1 | 同曝光 MLE |
+| R2 | Parallel MTP K=2 |
+| R3 | P48 W3 |
+| R4 | MuToR 固定偏移量 |
+| R5 | MuToR 随机偏移量 |
+
+优先按照官方论文确定固定与随机偏移配置。
+
+如果原论文没有这两个完全对应的实验，必须明确说明。
+
+不能为了满足表格而虚构原论文配置。
+
+## C6. 核心评价
+
+重点：
+
+1. C0 是否优于标准 MTP。
+2. C2 是否保留标准 MTP 的收益。
+3. 是否优于 P48 W3。
+4. 普通 Token 的主任务 NLL 是否保持。
+5. Register 是否改善未来预测。
+6. 训练集外结构是否保持。
+7. 几何多样性是否保持。
+8. 训练成本增加多少。
+9. 推理是否需要额外 Register 计算。
+
+输出：
+
+`reports/P50_MuToR_source_audit.md`
+
+`reports/P50_MuToR_architecture.md`
+
+`reports/P50_MuToR_cpu_validation.md`
+
+`reports/P50_MuToR_pilot.md`
+
+---
+
+# 六、P50-D：方向三——LightMTP Latent Multi-Token Prediction
+
+MuToR 阶段完成后再开始。
+
+## D1. 论文核查
+
+论文：
+
+LightMTP: Lightweight Latent Multi-Token Prediction
+
+https://arxiv.org/abs/2610.06031
+
+必须首先核查：
+
+- arXiv 页面是否真实可访问。
+- 论文版本。
+- 作者。
+- 发布时间。
+- 公式。
+- 实验。
+- 是否存在官方 GitHub。
+- 是否存在训练代码。
+- 是否存在预训练权重。
+
+特别注意：
+
+目前不能默认存在官方开源训练仓库。
+
+如果仓库没有核实到，明确标记为：
+
+`Official training code not verified`
+
+不能编造 GitHub 链接。
+
+必须基于论文实际数学定义判断是否可以复现。
+
+## D2. 研究动机
+
+标准 MTP 预测未来 Token 的离散概率分布：
+
+\[
+P(s_{t+k}|S_{\leq t})
+\]
+
+LightMTP 的研究思路是预测未来隐藏表示：
+
+\[
+h_{t+k}
+\]
+
+模型通过潜在空间学习未来表示，而不是直接预测完整词表分布。
+
+候选训练目标：
+
+\[
+L_{\mathrm{latent}}
+=
+D(\hat h_{t,k},\operatorname{sg}(h_{t+k}))
+\]
+
+具体：
+
+- 预测头。
+- 隐藏层选择。
+- 归一化。
+- 相似度损失。
+- Stop-gradient。
+- 多预测跨度。
+
+全部依据论文原始方法。
+
+不能自行用普通 MSE 替代论文目标后，仍称为复现。
+
+## D3. 研究假设
+
+P46 标准 MTP 存在：
+
+- C2 生成收益。
+- C0 生成退化。
+- 形成能代理评价退化。
+
+一个待验证假设是：
+
+**未来隐藏状态监督可能比未来 Token 的精确词表预测更适合改善共享 Backbone，同时减少离散预测目标对主任务的干扰。**
+
+但不能预先认为潜在空间目标一定更好。
+
+必须检查：
+
+- Latent Representation 是否坍塌。
+- 预测目标是否具有足够信息。
+- 未来隐藏状态是否过度携带 Token 身份。
+- 是否出现 Teacher Layer 与 Student Layer 不匹配。
+- 是否存在表示分布漂移。
+- 是否需要额外 Predictor。
+
+## D4. 网络结构
+
+```text
+                 MatterGPT Backbone
+                         |
+                         v
+                    Hidden State
+                         |
+              +----------+----------+
+              |                     |
+              v                     v
+        Original LM Head       Latent Predictor
+              |                     |
+              v                     v
+        Next Token Loss       Future Hidden State Loss
+              |                     |
+              +----------+----------+
+                         |
+                         v
+                   Shared Backbone
+```
+
+推理阶段优先关闭 Latent Predictor。
+
+只保留原始自回归模型。
+
+## D5. 实验矩阵
+
+| 编号 | 方法 |
+|---|---|
+| L0 | Frozen MatterGPT |
+| L1 | 同曝光 MLE |
+| L2 | Parallel MTP K=2 |
+| L3 | P48 W3 |
+| L4 | Original LightMTP |
+| L5 | 参数量匹配的 Latent Predictor 对照 |
+
+L5 需要排除收益仅来自新增预测器参数量。
+
+具体结构根据论文和源码确定。
+
+如果无法获得足够的官方实现信息，先完成数学和小模型复现，不直接启动 MatterGPT GPU 训练。
+
+输出：
+
+`reports/P50_LightMTP_source_audit.md`
+
+`reports/P50_LightMTP_mathematics.md`
+
+`reports/P50_LightMTP_cpu_validation.md`
+
+`reports/P50_LightMTP_pilot.md`
+
+---
+
+# 七、P50-E：三种方法统一评价协议
+
+所有方法必须使用统一评价标准。
+
+## E1. 生成请求
+
+每个候选方法的单 Seed Pilot：
+
+每臂、每种解码至少300条请求。
+
+C0：
+
+300条。
+
+C2：
+
+300条。
+
+如果 CPU 重构成本允许，优先500条。
+
+不能使用32条、96条或128条作为最终 Pilot 结论。
+
+三个方法使用共同的开发请求清单。
+
+正式确认阶段使用全新的独立请求。
+
+## E2. 强基线
+
+每种方法至少比较：
+
+- Frozen MatterGPT。
+- 同曝光 MLE。
+- Parallel MTP K=2。
+- P48 W3。
+
+完全一致的历史 Checkpoint 可以复用。
+
+但是：
+
+- 必须核对配置。
+- 必须核对权重 SHA256。
+- 必须核对训练 Seed。
+- 必须核对数据划分。
+- 必须使用当前候选方法的共同请求进行评价。
+
+不能直接把不同轮次的历史生成数字拼接成配对比较。
+
+## E3. 统一生成条件
+
+所有方法使用：
+
+- 相同目标形成能。
+- 相同晶系条件。
+- 相同 Sampling Seed。
+- 相同 Sampling 参数。
+- 相同 C0/C2。
+- 相同 C2 Parser。
+- 相同 CIF 重构后端。
+- 相同 StructureMatcher。
+- 相同首 EOS 读取。
+
+所有生成失败必须保留。
+
+C0 使用 P28 修复后的首 EOS 截断。
+
+C2 使用 P30 冻结版本。
+
+## E4. 评价指标
+
+### 生成质量
+
+- SLICES Parse Success。
+- CIF Reconstruction Success。
+- Reasonable Structure Rate。
+- Reasonable Unique Structures。
+- Training-set-excluded Unique Structures。
+
+### 多样性
+
+- 几何平均两两距离。
+- 平均最近邻距离。
+- 结构簇数量。
+- 独立角度指纹。
+
+### 条件控制
+
+- Formation Energy Proxy MAE。
+- Target Hit Rate。
+- 合理结构中的代理命中率。
+
+必须标记代理评价，不得称为 DFT。
+
+### 效率
+
+- Token/s。
+- 单样本生成时间。
+- GPU 时间。
+- CPU 重构时间。
+- 完整流水线墙钟。
+- 每分钟合理唯一结构数量。
+
+CPU Worker 数量、核数和缓存设置必须固定。
+
+---
+
+# 八、P50-F：各算法的放行标准
+
+不要求三个算法都通过。
+
+每个候选方法独立判断。
+
+## TOP 放行
+
+必须满足：
+
+1. 原论文目标构造正确。
+2. ListNet Loss 正确。
+3. 因果性通过。
+4. NTP 主任务没有严重退化。
+5. 相对标准 K=2 或 P48 W3 出现有意义的结构生成收益。
+6. 长距离节点引用或其他结构相关预测有可解释改善。
+7. 几何多样性通过。
+8. 新颖性没有明显退化。
+9. 训练成本合理。
+
+仅 TOP Loss 下降不算通过。
+
+## MuToR 放行
+
+必须满足：
+
+1. Register Attention Mask 正确。
+2. 无未来信息泄漏。
+3. 原始 Token 路径正确。
+4. 相对标准 K=2 有独立收益信号。
+5. C0/C2 生成权衡得到改善。
+6. 推理阶段没有不可接受的额外开销。
+7. 参数量和训练成本合理。
+
+## LightMTP 放行
+
+必须满足：
+
+1. 原论文潜在目标正确实现。
+2. 隐藏状态目标构造正确。
+3. Stop-gradient 正确。
+4. 不发生表示坍塌。
+5. 主任务 NLL 不明显恶化。
+6. 相对标准 K=2 有独立收益信号。
+7. C0/C2 生成质量改善。
+8. 训练成本合理。
+
+### 通用判定
+
+GO：
+
+有明确正向生成收益，且必要护栏通过。
+
+CONDITIONAL GO：
+
+存在有意义的正向点估计，但样本量不足，允许一次有限确认。
+
+STOP：
+
+明显退化、机制错误、训练成本不合理，或相对最强对照没有独立收益。
+
+INCONCLUSIVE：
+
+统计证据不足，不能确认有效，也不能确认无效。
+
+不允许为了凑两个创新点而强行 GO。
+
+---
+
+# 九、P50-G：创新性审计
+
+必须严格区分：
+
+- 原论文提出的内容。
+- 原项目已经实现的内容。
+- 我们实际复现的内容。
+- 我们新增的 SLICES 适配。
+- 我们新增的算法机制。
+
+重点回答：
+
+### TOP
+
+是否只是把未来 Token 排序目标迁移到 SLICES？
+
+是否设计了具有独立意义的节点引用排序机制？
+
+是否优于原始 TOP？
+
+### MuToR
+
+是否只是把 Register 插入 MatterGPT？
+
+是否具有针对 SLICES 的预测偏移或结构依赖改进？
+
+是否只是复现原论文？
+
+### LightMTP
+
+是否只是将原始隐藏状态预测迁移到 MatterGPT？
+
+是否具有 SLICES 专用的潜在表示学习机制？
+
+是否比标准 MTP 具有额外生成收益？
+
+如果没有独立技术改动，准确定位为算法迁移和领域适配，不得宣称原创。
+
+输出：
+
+`reports/P50_novelty_audit.md`
+
+---
+
+# 十、P50-H：compute-2 GPU 资源配置
+
+本阶段严格使用：
+
+**compute-2 物理 GPU 0 和 GPU 5。**
+
+允许与其他训练任务共享。
+
+不要求独占。
+
+不得终止其他任务。
+
+不得修改其他任务配置。
+
+不得将其他 GPU 作为默认资源。
+
+### H1. 启动前检查
+
+```bash
+nvidia-smi
+nvidia-smi -L
+nvidia-smi pmon -c 1
+lscpu
+free -h
+df -h
+```
+
+记录：
+
+- GPU 0 型号、显存、利用率。
+- GPU 5 型号、显存、利用率。
+- 现有进程。
+- 可用显存。
+- CPU 核数。
+- 内存。
+- 磁盘空间。
+
+必须区分物理 GPU ID 和进程内 CUDA 设备 ID。
+
+例如：
+
+只使用物理 GPU 5 时：
+
+`CUDA_VISIBLE_DEVICES=5`
+
+进程内通常显示为 `cuda:0`。
+
+同时使用物理 GPU 0、5 时：
+
+`CUDA_VISIBLE_DEVICES=0,5`
+
+进程内对应 `cuda:0`、`cuda:1`。
+
+不得因 CUDA_VISIBLE_DEVICES 映射而误用其他物理 GPU。
+
+### H2. 共享运行规则
+
+1. 不申请 GPU 独占模式。
+2. 不终止其他任务。
+3. 不覆盖其他进程。
+4. 不默认使用全部显存。
+5. 启动前检查剩余显存。
+6. 根据实时可用显存调整 Batch Size。
+7. 优先通过 Gradient Accumulation 保持有效 Batch。
+8. 监控 OOM 和显存增长。
+9. 如果其他任务占用增加，暂停新的训练启动。
+10. 已有训练任务不能通过强制杀进程释放资源。
+11. 每个阶段结束后保存权重并释放本任务显存。
+12. 记录其他任务共存时的实际吞吐变化。
+
+### H3. 执行顺序
+
+默认一次只运行一种算法的 GPU Pilot。
+
+允许在 GPU 0 和 GPU 5 同时执行同一算法的独立对照训练，但必须满足：
+
+- 两张卡都有足够的剩余显存。
+- 不影响其他任务。
+- 没有明显 GPU 争用。
+- 两个训练任务各自有明确显存上限。
+
+不允许 TOP、MuToR、LightMTP 三个算法同时启动 GPU 训练。
+
+### H4. 预算
+
+本阶段三个算法 Pilot 总 GPU 预算暂定：
+
+**最多 6 GPU·h。**
+
+建议初始分配：
+
+| 方法 | 初始预算上限 |
+|---|---:|
+| TOP | 2 GPU·h |
+| MuToR | 2 GPU·h |
+| LightMTP | 2 GPU·h |
+
+这是资源规划，不是实测耗时。
+
+如果某个方法通过 CPU 但实际训练成本高于预算：
+
+- 先报告。
+- 重新估算。
+- 不擅自超过总预算。
+
+优先保证三个方向有可比较的机制验证，而不是在第一个方向上无限训练。
+
+如果预算不足，优先顺序仍然是 TOP、MuToR、LightMTP。
+
+---
+
+# 十一、P50-I：训练和执行规范
+
+每种算法：
+
+- 单 Seed 42 Pilot。
+- 使用相同训练 Crystal Group。
+- 相同基础 MatterGPT Checkpoint。
+- 相同形成能条件。
+- 相同数据划分。
+- 相同评价请求。
+
+每个候选方法：
+
+1. CPU 正确性。
+2. 小型 GPU 冒烟。
+3. 单 Seed 训练。
+4. 统一验证。
+5. C0/C2 生成。
+6. CPU 重构。
+7. 多样性和新颖性分析。
+8. 成本统计。
+9. GO/STOP。
+
+如果某个候选在机制阶段出现明确错误，停止该候选，不必为了完成表格强行训练。
+
+如果某个候选 CPU 正确性通过，即使冻结模型探针没有明显收益，也允许进行预算内的端到端 Pilot。
+
+不能仅用冻结 Backbone 的小规模探针否决需要端到端训练的算法。
+
+但必须有合理的论文动机和可执行的完整实现。
+
+---
+
+# 十二、P50-J：三个候选最终排序
+
+完成三个 Pilot 后统一比较。
+
+| 维度 | 权重 |
+|---|---:|
+| 相对 Parallel MTP 的生成收益 | 25% |
+| C0/C2 综合表现 | 20% |
+| 新颖性与几何多样性 | 15% |
+| 计算成本 | 15% |
+| SLICES 专用算法改进 | 15% |
+| 开源复现与答辩适配性 | 10% |
+
+分别给出：
+
+- TOP。
+- MuToR。
+- LightMTP。
+
+必须有真实数据和评分理由。
+
+不能因为某个方法较新就给高分。
+
+最终只选择一个最值得进入三个 Seed 正式实验的方案。
+
+如果三个方法都没有足够收益，允许全部 STOP。
+
+---
+
+# 十三、P50-K：正式三 Seed 实验预案
+
+仅在某个候选 Pilot 通过后启动。
+
+正式训练 Seed：
+
+43、44、45。
+
+保留 Seed 42 作为开发结果。
+
+正式对照至少包括：
+
+- 同曝光 MLE。
+- 标准 Parallel MTP K=2。
+- P48 W3。
+- 最终选定的新算法。
+
+每个 Seed、每臂、每种解码目标 500 条请求。
+
+资源不足最低 300 条。
+
+使用全新的独立生成请求。
+
+分别报告：
+
+- 三个训练 Seed。
+- 跨 Seed 效应。
+- 保守 95% CI。
+- C0/C2。
+- 新颖性。
+- 多样性。
+- 属性代理评价。
+- 训练效率。
+- 端到端吞吐。
+
+不能使用开发请求证明正式收益。
+
+不能在正式实验过程中修改算法配置。
+
+---
+
+# 十四、P50-L：交付目录
+
+建立：
+
+`experiments/P50_mtp_future_supervision_research/`
+
+建议结构：
+
+```text
+P50_mtp_future_supervision_research/
+├── README.md
+├── scripts/
+├── configs/
+├── manifests/
+├── TOP/
+│   ├── source_audit/
+│   ├── training/
+│   ├── generation/
+│   └── reports/
+├── MuToR/
+│   ├── source_audit/
+│   ├── training/
+│   ├── generation/
+│   └── reports/
+├── LightMTP/
+│   ├── source_audit/
+│   ├── training/
+│   ├── generation/
+│   └── reports/
+├── comparative_analysis/
+│   ├── candidate_ranking.md
+│   └── final_decision.md
+└── SHA256SUMS
+```
+
+必须生成：
+
+1. `reports/P50_project_audit.md`
+2. `reports/P50_compute_resource_audit.md`
+3. `TOP/reports/P50_TOP_source_audit.md`
+4. `TOP/reports/P50_TOP_objective_audit.md`
+5. `TOP/reports/P50_TOP_cpu_validation.md`
+6. `TOP/reports/P50_TOP_pilot.md`
+7. `MuToR/reports/P50_MuToR_source_audit.md`
+8. `MuToR/reports/P50_MuToR_architecture.md`
+9. `MuToR/reports/P50_MuToR_cpu_validation.md`
+10. `MuToR/reports/P50_MuToR_pilot.md`
+11. `LightMTP/reports/P50_LightMTP_source_audit.md`
+12. `LightMTP/reports/P50_LightMTP_mathematics.md`
+13. `LightMTP/reports/P50_LightMTP_cpu_validation.md`
+14. `LightMTP/reports/P50_LightMTP_pilot.md`
+15. `reports/P50_novelty_audit.md`
+16. `reports/P50_candidate_ranking.md`
+17. `reports/P50_resource_summary.md`
+18. `reports/P50_final_decision.md`
+19. `reports/P50_experiment_summary.csv`
+
+保存：
+
+- 论文与仓库核查记录。
+- 实际源码版本和 Commit Hash。
+- 模型初始化 SHA256。
+- 训练配置。
+- Tokenizer。
+- Vocabulary。
+- 训练数据清单。
+- 训练日志。
+- 学习曲线。
+- 原始生成 Token。
+- C0/C2 请求清单。
+- CIF 重构结果。
+- StructureMatcher 结果。
+- 几何指纹。
+- 逐请求评价。
+- 统计脚本。
+- GPU 资源记录。
+- SHA256 清单。
+
+---
+
+# 十五、最终必须回答的问题
+
+### TOP
+
+1. TOP 的真实排序目标是什么？
+2. 官方代码能否直接迁移到 MatterGPT？
+3. SLICES 未来 Token 排序是否具有可学习性？
+4. 是否改善节点引用预测？
+5. 是否改善 C0/C2 生成？
+6. 是否优于标准 MTP？
+
+### MuToR
+
+7. Register 的 Attention Mask 如何工作？
+8. 普通 Token 的因果路径是否受到影响？
+9. 是否能够复用 MatterGPT 权重？
+10. 是否比标准 Parallel MTP 更好？
+11. 推理时删除 Register 是否保持原始生成行为？
+12. 训练成本是否值得？
+
+### LightMTP
+
+13. 原论文的潜在预测目标如何实现？
+14. 是否有真实官方训练代码？
+15. 是否出现潜在表示坍塌？
+16. 是否改善主任务 NLL？
+17. 是否改善 C0/C2 生成？
+18. 是否比标准 MTP 更适合小型 MatterGPT？
+
+### 最终研究
+
+19. 哪个方法最有希望成为第二算法创新？
+20. 哪个方法最容易复现？
+21. 哪个方法最适合当前数据规模？
+22. 哪个方法最适合 H20 资源？
+23. 哪个方法真正改善了 SLICES 的结构化生成？
+24. 哪个方法具有独立于标准 MTP 的技术贡献？
+25. 是否值得进入三 Seed 正式实验？
+
+---
+
+# 十六、严格执行纪律
+
+1. P14—P49 历史文件只读。
+2. 不覆盖历史 Checkpoint。
+3. 不修改 C0。
+4. 不修改 C2。
+5. 不修改原始 Tokenizer。
+6. 不训练 K=3。
+7. 不重复 CA-MTP。
+8. 不重复 GP-MTP。
+9. 不重复 S-MTP。
+10. 不重复 Sequential MTP。
+11. 不重新训练 D3。
+12. 不启动 Mamba。
+13. 不启动 VAE。
+14. 不开展 DFT。
+15. 不扩大材料数据库。
+16. 不使用未经认证的旧 Alex 数据。
+17. 不将原论文直接迁移称为原创。
+18. 不编造论文、GitHub、模型权重和训练代码。
+19. 不将辅助 Loss 改善等同于生成收益。
+20. 不将 CPU Probe 冒充完整模型训练。
+21. 不将同一 Checkpoint 的采样重复当成训练 Seed。
+22. 不根据正式测试集调整方法。
+23. 不只报告 C2。
+24. 必须报告 C0。
+25. 必须报告训练集外结构。
+26. 必须报告几何多样性。
+27. 必须报告形成能代理误差。
+28. 必须报告训练 GPU Hours。
+29. 必须报告端到端吞吐。
+30. 不允许同时启动三个算法的 GPU 训练。
+31. 只允许使用 compute-2 物理 GPU 0 和 5。
+32. 允许与其他任务共享 GPU。
+33. 不得终止其他任务。
+34. 不得申请 GPU 独占。
+35. 不得超过预先冻结的资源预算。
+36. 所有失败结果完整归档。
+37. 所有方法独立 GO/STOP。
+38. 不为了满足两个创新点的毕业要求强行放行。
+
+---
+
+# 十七、最终研究目标
+
+目前论文已有第一核心候选：
+
+**SLICES 动态端点引用与闭合预算约束解码。**
+
+P46 标准 K=2 MTP 保留为有效的训练策略研究贡献。
+
+P50 的目标是寻找第二个真正有独立机制的 MTP 改进：
+
+- TOP：改变未来 Token 的监督目标。
+- MuToR：改变未来监督的信息通路。
+- LightMTP：改变未来监督的表示空间。
+
+这三个方向分别对应不同的计算机算法问题。
+
+必须逐一验证，而不是把它们堆叠在同一个网络中。
+
+最终选择一个最有收益、最容易复现、最适合硕士论文的方向进入三 Seed 正式实验。
+
+现在开始执行 P50。
+
+首先检查 compute-2 物理 GPU 0、5 的实时占用，完成 TOP 的源码审计和 CPU 正确性验证。TOP 阶段结束后再进入 MuToR，最后进入 LightMTP。

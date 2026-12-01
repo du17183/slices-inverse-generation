@@ -1,0 +1,575 @@
+# MatterGPT P1 跨条件泛化验证：C2 / C3
+
+## 一、实验目标
+
+项目：SLICES + MatterGPT 晶体材料逆向生成。
+
+当前 P1 状态：CONDITIONAL GO。
+
+已完成的工作：
+
+- E0：原始 MatterGPT 基线审计。
+- E1：FSM 动态语法约束解码。
+- FSM 真实合法数据误拒绝：0/10,214。
+- 人工非法序列误接受：0/1,400。
+- 原始 MatterGPT 合法率：98.33%。
+- FSM 合法率：100%。
+- 原始 MatterGPT CIF 可读率：87.87%。
+- FSM CIF 可读率：89.33%。
+- 四臂采样实验已经完成。
+- 最终确定 B（Mask → Top-p）为 P1 默认算法。
+- C（Top-p → Mask）作为可选敏感性对照。
+- D（Mask Only）保留为消融对照。
+
+本次不再研究采样顺序，不再扩大 B/C 同条件对比。
+
+本次唯一目标：
+
+**验证 FSM 动态约束解码在不同材料目标条件下是否具有可重复的合法性和结构产出改善。**
+
+需要回答：
+
+1. FSM 是否只对 Formation Energy=-1.0、Band Gap=2.0 有效？
+2. 当形成能改变时，FSM 是否依然有效？
+3. 当带隙改变时，FSM 是否依然有效？
+4. 不同目标条件下，结构重建率是否稳定提高？
+5. FSM 是否在不同条件下都不会明显牺牲生成多样性？
+6. P1 是否具备正式 GO 的实验依据？
+
+## 二、服务器和 GPU
+
+目标服务器：
+
+```bash
+compute-2
+```
+
+指定 GPU：
+
+- GPU 4：Original MatterGPT。
+- GPU 7：FSM Mask → Top-p。
+
+执行前必须检查：
+
+```bash
+hostname -f
+
+nvidia-smi
+
+nvidia-smi --query-gpu=index,uuid,name,memory.total,memory.used,utilization.gpu --format=csv
+```
+
+要求：
+
+1. 确认当前服务器为 compute-2。
+2. 检查 GPU 4、7 是否可以安全使用。
+3. 不得杀死其他进程。
+4. 不得使用其他 GPU。
+5. 不得因为 GPU 占用而擅自换卡。
+6. 两个方法分别运行独立进程。
+7. 使用独立日志、独立输出目录。
+8. 使用 tmux 或 nohup 保证任务持续运行。
+9. 如果指定 GPU 不可用，停止并报告。
+
+GPU 映射必须正确：
+
+```bash
+CUDA_VISIBLE_DEVICES=4
+```
+
+```bash
+CUDA_VISIBLE_DEVICES=7
+```
+
+必须通过 GPU UUID 和实际进程 PID 确认物理设备。
+
+## 三、项目版本与实验环境冻结
+
+沿用之前已经验收的 P1 项目，不重新安装或升级环境。
+
+固定：
+
+- MatterGPT 官方预训练权重。
+- 原始 Tokenizer。
+- 冻结的 132 项词表。
+- 原始模型架构。
+- SLICES 4.0.2。
+- FSM 已验收版本。
+- 原始 Temperature=1.2。
+- Top-p=0.9。
+- Top-k=0。
+- 上下文长度 397（含 BOS）。
+- 固定生成步数与 EOS 填充规则。
+
+结构重建及评估固定：
+
+- SLI2Cry strategy 4。
+- CHGNet 0.3.0 CPU。
+- ASE FIRE。
+- FrechetCellFilter。
+- fmax=0.20 eV/Å。
+- 最大弛豫步数 100。
+
+本次不得修改：
+
+- MatterGPT 权重。
+- Tokenizer。
+- FSM 规则。
+- FSM 状态转移。
+- Mask 与 Top-p 的执行顺序。
+- SLI2Cry 配置。
+- CHGNet 配置。
+- 结构评估规则。
+
+不能混合不同版本的 SLICES 编码规则。
+
+## 四、第一阶段：检查目标条件的训练分布支持
+
+本阶段优先执行，不需要 GPU。
+
+计划测试两个新条件：
+
+| 条件 | Formation Energy | Band Gap |
+|---|---:|---:|
+| C1（历史参考） | -1.0 eV/atom | 2.0 eV |
+| C2 | -2.0 eV/atom | 2.0 eV |
+| C3 | -1.0 eV/atom | 3.0 eV |
+
+重点检查 MatterGPT 原始训练数据。
+
+需要读取：
+
+1. 训练集形成能分布。
+2. 训练集带隙分布。
+3. 两种性质的最小值、最大值。
+4. 中位数、均值、标准差。
+5. 5%、25%、50%、75%、95% 分位数。
+6. 联合属性分布。
+7. 条件输入的归一化方式。
+8. 两个新条件是否处于有效训练范围。
+9. 两个新条件附近是否有足够的训练样本。
+
+不能仅根据两个数值位于各自的最小值和最大值之间，就认定联合条件有充分训练支持。
+
+需要进一步分析形成能和带隙的联合分布。
+
+输出：
+
+```text
+reports/cross_condition/
+    condition_support_report.md
+    property_distribution.csv
+    joint_property_distribution.csv
+```
+
+### 停止条件
+
+如果 C2 或 C3 超出模型训练分布，或者条件输入归一化不正确：
+
+- 不得直接运行正式生成。
+- 不得擅自修改目标条件。
+- 输出不支持的具体原因。
+- 提出训练分布内的替代条件。
+- 等待确认后再继续。
+
+如果条件有效，进入下一阶段。
+
+## 五、第二阶段：实验设计
+
+只比较两种方法：
+
+A：Original MatterGPT。
+
+B：MatterGPT + FSM Mask → Top-p。
+
+不再运行 C、D。
+
+### 实验矩阵
+
+| 条件 | 方法 | Seed | 每个 Seed 生成数 | 总数量 |
+|---|---|---|---:|---:|
+| C2 | A | 42、43、44 | 100 | 300 |
+| C2 | B | 42、43、44 | 100 | 300 |
+| C3 | A | 42、43、44 | 100 | 300 |
+| C3 | B | 42、43、44 | 100 | 300 |
+
+总计：
+
+- 4 个实验组。
+- 每组 300 条。
+- 共 1200 条生成请求。
+- 其中 C2、C3 各有 600 条。
+
+每个 Seed 使用 4 个批次，每批 25 条。
+
+### GPU 分配
+
+GPU 4：
+
+```text
+C2-A：Original MatterGPT
+C3-A：Original MatterGPT
+```
+
+GPU 7：
+
+```text
+C2-B：FSM
+C3-B：FSM
+```
+
+建议按条件分阶段运行：
+
+第一轮：
+
+```text
+C2-A vs C2-B
+```
+
+完成并保存后，再运行：
+
+```text
+C3-A vs C3-B
+```
+
+这样可以及时发现条件相关问题。
+
+如果 GPU 资源允许，也可以按固定批次交替运行两个条件，但必须保留清晰的运行顺序和资源记录。
+
+### 随机数与配对
+
+每个方法使用相同的：
+
+- Seed。
+- Prompt。
+- 目标条件。
+- 批次划分。
+- 初始 RNG 状态。
+- 模型权重。
+- 最大长度。
+- 解码步数。
+
+优先使用已有实验中验证过的固定随机数收据机制。
+
+必须核验 RNG 初始状态和批次末状态。
+
+如果无法恢复完全匹配的 RNG 状态：
+
+- 不得声称严格配对。
+- 单独记录随机数恢复失败。
+- 采用独立种子重复实验，并标注统计限制。
+- 不得伪造 RNG 哈希。
+
+## 六、第三阶段：生成实验
+
+### A：Original MatterGPT
+
+配置：
+
+```python
+temperature = 1.2
+do_sample = True
+top_p = 0.9
+top_k = 0
+```
+
+不使用 FSM。
+
+### B：FSM Constrained MatterGPT
+
+配置：
+
+```python
+temperature = 1.2
+do_sample = True
+top_p = 0.9
+top_k = 0
+```
+
+在原始概率分布上执行：
+
+```text
+Temperature Scaling
+→ FSM Mask
+→ Probability Renormalization
+→ Top-p
+→ Sampling
+```
+
+其他设置完全一致。
+
+### 生成过程记录
+
+每条样本记录：
+
+- Condition ID。
+- Method。
+- Seed。
+- Sample ID。
+- 原始 SLICES。
+- Token 数量。
+- EOS 位置。
+- FSM 是否触发。
+- 被屏蔽 Token 数量。
+- 生成时间。
+- 是否发生生成错误。
+- RNG 收据。
+- 对应 CIF 文件路径。
+
+不能只保存最终合法序列，必须保留失败序列。
+
+## 七、第四阶段：统一结构评估
+
+所有 1200 条样本使用同一个评估脚本。
+
+每条材料经过：
+
+```text
+SLICES
+→ 官方解析器
+→ 图结构检查
+→ SLI2Cry
+→ CIF 写出
+→ CIF 重新读取
+→ CHGNet 结构弛豫
+```
+
+必须分别记录：
+
+### 1. Token Validity
+
+\[
+V_{\mathrm{token}}=
+\frac{N_{\mathrm{token\ valid}}}{N_{\mathrm{generated}}}
+\]
+
+### 2. SLICES Validity
+
+\[
+V_{\mathrm{slices}}=
+\frac{N_{\mathrm{valid\ slices}}}{N_{\mathrm{generated}}}
+\]
+
+### 3. Graph Validity
+
+\[
+V_{\mathrm{graph}}=
+\frac{N_{\mathrm{valid\ graph}}}{N_{\mathrm{generated}}}
+\]
+
+### 4. CIF Readability
+
+\[
+R_{\mathrm{CIF}}=
+\frac{N_{\mathrm{readable\ CIF}}}{N_{\mathrm{generated}}}
+\]
+
+### 5. Relaxation Success
+
+\[
+R_{\mathrm{relax}}=
+\frac{N_{\mathrm{converged}}}{N_{\mathrm{generated}}}
+\]
+
+### 6. Uniqueness
+
+\[
+U=
+\frac{N_{\mathrm{unique}}}{N_{\mathrm{readable\ CIF}}}
+\]
+
+使用 Pymatgen StructureMatcher，并固定匹配容差。
+
+### 7. Novelty
+
+如果完整训练集参考数据仍然不可用：
+
+- 留空。
+- 不得使用唯一性代替新颖性。
+- 不得使用化学式不同代替结构新颖性。
+
+### 8. 条件重建率
+
+额外统计：
+
+\[
+R_{\mathrm{conditional}}=
+\frac{N_{\mathrm{readable\ CIF}}}
+{N_{\mathrm{strictly\ valid\ SLICES}}}
+\]
+
+用于判断 FSM 是否只消除了语法失败，还是也改善了合法序列后续的结构重建。
+
+### 9. 物理性质评价边界
+
+本次不增加 MatterSim 或 DFT 计算。
+
+形成能和带隙只是模型条件输入，不代表生成材料已经达到目标。
+
+CHGNet 弛豫成功不等于热力学稳定。
+
+报告中必须明确这一点。
+
+## 八、第五阶段：统计分析
+
+每个条件分别统计 A/B。
+
+核心表格：
+
+| Condition | Method | Validity | Graph Validity | CIF Readability | Relaxation | Uniqueness |
+|---|---|---:|---:|---:|---:|---:|
+| C2 | A | | | | | |
+| C2 | B | | | | | |
+| C3 | A | | | | | |
+| C3 | B | | | | | |
+
+### Seed 级别结果
+
+分别列出：
+
+| Condition | Seed | A CIF | B CIF | Difference |
+|---|---|---:|---:|---:|
+| C2 | 42 | | | |
+| C2 | 43 | | | |
+| C2 | 44 | | | |
+| C3 | 42 | | | |
+| C3 | 43 | | | |
+| C3 | 44 | | | |
+
+必须报告：
+
+- 各 Seed 结果。
+- 均值。
+- 标准差。
+- 配对百分点差。
+- 95% 置信区间。
+- 逐请求配对结果。
+- 不同 Seed 的方向是否一致。
+
+三个种子仍然只是初步验证，不能把 600 条请求当成 600 个独立实验重复。
+
+如使用 McNemar 检验，需基于相同请求位置的二元配对结果。
+
+不得仅根据一个条件的改善就宣称具有跨条件泛化能力。
+
+## 九、第六阶段：P1 最终验收标准
+
+### GO
+
+需要满足：
+
+1. FSM 真实合法序列兼容性保持可靠。
+2. 不存在明显误拒绝。
+3. C2、C3 均能正常运行。
+4. 两个条件下合法率均稳定改善。
+5. CIF 产出率总体改善，且不是由单个 Seed 偶然造成。
+6. 生成多样性没有明显下降。
+7. RNG、模型和评估环境均可追溯。
+
+### CONDITIONAL GO
+
+适用于：
+
+- 两个条件中只有一个出现稳定改善。
+- 合法率提高，但 CIF 产出改善不稳定。
+- 条件泛化证据仍然有限。
+- 实验实现正确，但统计证据不足。
+
+这种情况下保留 P1 作为辅助解码模块，不作为唯一核心创新。
+
+### NO-GO
+
+适用于：
+
+- 跨条件出现明显误拒绝。
+- 语法合法率改善无法复现。
+- CIF 产出没有改善且存在多样性损失。
+- 发现原有实验统计口径或实现存在严重错误。
+
+## 十、下一阶段决策
+
+本轮完成后，不要自动启动 P2。
+
+先给出：
+
+1. C2 是否通过。
+2. C3 是否通过。
+3. 两个条件下的 FSM 平均改善。
+4. 是否存在条件依赖性。
+5. 是否建议将随机种子扩展到 8 个。
+6. P1 是否达到 GO。
+7. 是否建议进入 P2。
+
+如果两个条件都通过，下一步可以增加独立 Seed，进行最终统计确认。
+
+如果只有一个条件通过，需要分析原因，而不是简单扩大生成数量。
+
+如果两个条件都没有通过，重新审视 P1 的适用边界。
+
+## 十一、目录与文件交付
+
+所有实验结果保存在：
+
+```text
+reports/cross_condition/
+```
+
+目录结构：
+
+```text
+reports/cross_condition/
+    condition_support_report.md
+    property_distribution.csv
+    joint_property_distribution.csv
+
+    C2/
+        baseline/
+        fsm/
+        metrics.csv
+
+    C3/
+        baseline/
+        fsm/
+        metrics.csv
+
+    cross_condition_metrics.csv
+    per_seed_metrics.csv
+    paired_sample_metrics.csv
+    failure_analysis.csv
+    environment_manifest.txt
+    experiment_manifest.json
+    figures/
+
+    P1_Cross_Condition_Report.md
+```
+
+最终报告必须说明：
+
+- 实际完成的样本数量。
+- 各个 Seed 的运行情况。
+- GPU 使用情况。
+- 是否严格配对。
+- 所有失败类型。
+- 所有指标分母。
+- 条件分布支持情况。
+- 统计不确定性。
+- P1 的最终判断。
+
+## 十二、执行纪律
+
+1. 必须先审计训练数据中的目标条件分布。
+2. 不允许擅自替换 C2、C3。
+3. 不允许修改 MatterGPT 权重。
+4. 不允许修改 FSM 规则。
+5. 不允许修改模型采样参数。
+6. 不允许跳过失败样本。
+7. 不允许只报告成功的 CIF。
+8. 不允许将条件输入当成实际性质验证。
+9. 不允许将 CHGNet 收敛当成热力学稳定。
+10. 不允许使用其他 GPU。
+11. 不允许杀死其他进程。
+12. 不允许自动扩大正式实验规模。
+13. 每个阶段结束保存日志。
+14. 遇到阻塞时保留现场并报告。
+
+**现在开始执行：首先检查训练集属性分布，确认 C2 和 C3 的有效性；通过后在 compute-2 的 GPU 4、7 上执行两条件 A/B 配对 Pilot，各条件各 300 条，完成统一结构评估和统计报告。最终根据真实数据决定 P1 是否可以从 CONDITIONAL GO 升级为 GO。**

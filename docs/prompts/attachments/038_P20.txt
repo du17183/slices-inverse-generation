@@ -1,0 +1,488 @@
+# P20：SLICES 多视图等价表示与对比学习可行性研究
+
+## 一、研究目标
+
+项目目录：
+
+`@PROJECT_ROOT@`
+
+本阶段重新评估毕业论文的算法研究路线。
+
+历史实验：
+
+- P14：MatterGPT v4.0.2 工程基线。
+- P15：SLICES 节点覆盖失败分析。
+- P16：C2 结构约束解码独立验证。
+- P17：Cross-Attention + Dynamic Gate，STOP。
+- P18：Graph-aware Attention，STOP。
+- P19：合法端点归一化辅助损失，STOP。
+
+本阶段不再继续修改 Attention 或端点预测损失。
+
+研究新的候选方向：
+
+**基于 SLICES 等价表示的多视图对比学习（Multi-view Contrastive Representation Learning）。**
+
+核心假设：
+
+同一个晶体结构可能具有多个不同的合法 SLICES 字符串表示。
+
+如果模型能够学习这些表示之间的结构不变性，就可能获得更加稳定的结构表征，从而改善后续条件生成。
+
+但必须首先证明：
+
+1. 同一晶体是否存在多个有效 SLICES 表示。
+2. 不同表示是否确实重构为同一晶体。
+3. 现有 SLICES 数据增强是否能够产生足够多的有效视图。
+4. 当前训练集是否足以支持对比学习。
+5. 这种表示学习是否具有独立于普通数据增强的研究价值。
+
+本阶段只进行数据审计、代码研究和 CPU 可行性验证。
+
+不启动正式 GPU 训练。
+
+---
+
+## 二、P20-A：重新审计数据规模
+
+读取：
+
+- `reports/dataset_audit.md`
+- `reports/code_audit.md`
+- `reports/baseline_report.md`
+- `experiments/P16_constraint_validation/reports/P16_decision.md`
+- `experiments/P17_cross_attention/reports/P17_decision.md`
+- `experiments/P18_graph_attention_cpu/reports/P18_decision.md`
+- `experiments/P19_legal_endpoint_loss/reports/P19_decision.md`
+
+当前已知结构级数据划分：
+
+| Split | 结构数量 |
+|---|---:|
+| Train | 1,903 |
+| Validation | 238 |
+| Test | 238 |
+
+必须重新核实实际文件。
+
+统计：
+
+1. 独立晶体数量。
+2. SLICES 数量。
+3. CIF 数量。
+4. 属性标签数量。
+5. 形成能覆盖率。
+6. 带隙覆盖率。
+7. 联合属性覆盖率。
+8. 各元素组合分布。
+9. 各晶系分布。
+10. SLICES 序列长度分布。
+11. 不同晶体之间的结构相似度。
+12. 等价结构的重复情况。
+
+尤其需要回答：
+
+**目前 1,903 个训练结构是否足以支撑毕业论文中的深度生成模型研究？**
+
+不能只根据样本总量判断，需要结合：
+
+- 每种属性的有效样本数。
+- 属性值覆盖范围。
+- 属性分布密度。
+- 目标条件附近的样本数量。
+- 不同化学组成的覆盖程度。
+
+---
+
+## 三、P20-B：继续解决完整 Alex-20 数据获取问题
+
+之前确认：
+
+作者仓库中的 Alex 数据文件实测有 280,033 行 SLICES–带隙记录。
+
+但缺少：
+
+- 完整 CIF 映射。
+- 形成能。
+- 原始划分。
+- 完整作者归档中的其他关联文件。
+
+Zenodo 完整归档此前返回 HTTP 403。
+
+本阶段重新检查：
+
+1. Zenodo 官方记录。
+2. GitHub 仓库中的下载链接。
+3. 作者提供的数据文件。
+4. 公开数据镜像。
+5. Materials Project 中可获取的关联结构和性质数据。
+6. 数据文件的版本和校验信息。
+
+如果能够取得更多数据：
+
+必须确认 SLICES、CIF、结构 ID 和属性之间的映射关系。
+
+不得通过化学组成相同就假定两个晶体结构相同。
+
+如果需要 Materials Project API：
+
+检查当前环境是否已经具备合法的访问凭证，不得伪造 API Key。
+
+如果完整归档仍不可用，输出具体的 BLOCKED 原因和可行替代数据源。
+
+禁止用不完整的数据文件冒充完整 Alex-20。
+
+输出：
+
+`reports/P20_dataset_scale_audit.md`
+
+---
+
+## 四、P20-C：研究 SLICES 等价表示生成机制
+
+实际检查官方 SLICES 源码：
+
+https://github.com/xiaohang007/SLICES
+
+重点检查：
+
+- SLICES 编码函数。
+- Canonical SLICES。
+- Randomized SLICES。
+- Data Augmentation。
+- 晶体原子排列变化。
+- 边排列变化。
+- 对称性变换。
+- SLICES 重构。
+- 结构等价判断。
+
+不能只通过字符串随机打乱 Token 来制造正样本。
+
+生成的两个视图必须具有相同的晶体结构语义。
+
+### 1. 为每个训练结构生成多视图
+
+尝试：
+
+\[
+S_i^{(1)},S_i^{(2)},\ldots,S_i^{(K)}
+\]
+
+其中 K 根据官方数据增强接口确定。
+
+每个视图必须经过：
+
+1. Tokenization。
+2. SLICES Parsing。
+3. Crystal Reconstruction。
+4. StructureMatcher。
+5. 结构等价确认。
+
+统计：
+
+- 每个晶体可产生的有效视图数。
+- 不同视图之间的 Token 编辑距离。
+- 不同视图之间的长度差异。
+- 不同视图的节点顺序差异。
+- 不同视图的边排列差异。
+- 无效视图比例。
+- 完全相同字符串的重复率。
+
+### 2. 视图覆盖率
+
+定义：
+
+\[
+R_{\mathrm{multi}}
+=
+\frac{
+N_{\mathrm{crystal,\ with\ at\ least\ 2\ valid\ views}}
+}{
+N_{\mathrm{crystal}}
+}
+\]
+
+同时统计：
+
+- 至少 2 个视图。
+- 至少 3 个视图。
+- 至少 5 个视图。
+
+如果绝大部分晶体都只有一个有效表示，则对比学习的正样本构造可能不具备足够基础。
+
+不能为了增加视图数量而放宽结构等价判断。
+
+---
+
+## 五、P20-D：检索 SMILES 多视图对比学习的成熟方法
+
+重点检查以下项目：
+
+### 1. SMICLR
+
+https://github.com/CIDAG/SMICLR
+
+研究：
+
+- SMILES 与分子图的对比学习。
+- 正负样本构造。
+- InfoNCE。
+- 表征融合。
+- 训练脚本。
+- 预训练权重。
+
+### 2. MolCLR
+
+https://github.com/yuyangw/MolCLR
+
+研究：
+
+- 分子图增强。
+- 对比损失。
+- 预训练表示。
+- 下游任务迁移。
+
+### 3. SimSon
+
+https://github.com/lee00206/SimSon
+
+研究：
+
+- Randomized SMILES。
+- 同一分子的多视图。
+- 对比学习目标。
+- 表征不变性。
+
+### 4. 其他相关方法
+
+检查 2023—2026 年：
+
+- Molecular Contrastive Learning。
+- Multi-view Sequence Representation Learning。
+- Equivariant Contrastive Learning。
+- Graph-Sequence Contrastive Learning。
+- Self-supervised Molecular Language Modeling。
+
+必须确认论文、代码和权重的真实状态。
+
+不要把图像对比学习的现成实现直接当作 SLICES 对比学习实现。
+
+本阶段只借鉴可复现的训练机制。
+
+---
+
+## 六、P20-E：设计 SLICES 对比学习方案
+
+如果多视图数据通过审计，设计以下训练方案。
+
+共享 Transformer：
+
+\[
+z_i^{(1)}=f_\theta(S_i^{(1)})
+\]
+
+\[
+z_i^{(2)}=f_\theta(S_i^{(2)})
+\]
+
+使用 Pooling 和 Projection Head：
+
+\[
+u_i^{(1)}=g_\phi(z_i^{(1)})
+\]
+
+\[
+u_i^{(2)}=g_\phi(z_i^{(2)})
+\]
+
+使用 InfoNCE：
+
+\[
+L_{\mathrm{CL}}
+=
+-\frac{1}{N}
+\sum_i
+\log
+\frac{
+\exp(\operatorname{sim}(u_i^{(1)},u_i^{(2)})/\tau)
+}{
+\sum_j
+\exp(\operatorname{sim}(u_i^{(1)},u_j^{(2)})/\tau)
+}
+\]
+
+同一晶体的不同 SLICES 视图作为正样本。
+
+不同晶体作为负样本，但必须处理结构等价晶体，不能把同一晶体的不同表示错误地作为负样本。
+
+### 需要比较的方案
+
+C0：原始 MatterGPT。
+
+C1：SLICES 随机化数据增强，不使用对比损失。
+
+C2：SLICES 多视图 + InfoNCE。
+
+C3：多视图 + InfoNCE + 自回归生成损失。
+
+特别注意：
+
+如果 C1 已经取得与 C2 类似的效果，那么不能把收益归因于对比学习。
+
+### 联合训练目标
+
+\[
+L_{\mathrm{total}}
+=
+L_{\mathrm{AR}}
++
+\lambda_{\mathrm{CL}}L_{\mathrm{CL}}
+\]
+
+对比学习仅作用于共享 Transformer 的序列表示，不改变原始 LM Head 和自回归采样过程。
+
+先研究 Pooling 方式：
+
+- Mean Pooling。
+- EOS Pooling。
+- CLS Token Pooling（如果新增 CLS，需要评估词表和模型兼容性）。
+
+不允许一开始同时改变 Backbone、Tokenizer、生成目标和损失函数。
+
+---
+
+## 七、P20-F：CPU 可行性验证
+
+不启动完整 Transformer GPU 训练。
+
+先进行：
+
+1. 正样本配对正确性。
+2. 负样本去重。
+3. 同一晶体跨视图结构一致性。
+4. 视图间序列差异分析。
+5. Frozen M1 表示提取。
+6. 线性 Probe。
+7. 跨视图检索。
+8. 结构等价识别。
+
+重点指标：
+
+- Positive Pair Similarity。
+- Negative Pair Similarity。
+- Retrieval Recall@1。
+- Retrieval Recall@5。
+- Retrieval Recall@10。
+- Representation Collapse。
+- 跨视图一致性。
+- 不同组成之间的区分能力。
+
+所有分析必须按 Crystal Group ID 进行分组。
+
+不能将同一晶体的不同视图拆到不同数据集合。
+
+测试集保持封存。
+
+注意：
+
+CPU Probe 只能验证表示学习可行性，不能证明生成模型性能会提升。
+
+---
+
+## 八、P20-G：判断是否值得正式训练
+
+GO 条件：
+
+1. 能稳定生成多个语义等价且有效的 SLICES 视图。
+2. 正负样本构造正确。
+3. 结构等价样本不会被错误当作负样本。
+4. 跨视图检索有明确改善。
+5. 不发生表示坍塌。
+6. 相比普通随机化增强，存在可测量的额外收益。
+7. 训练规模和属性覆盖足以支持下游生成评价。
+
+如果不满足：
+
+STOP 当前多视图对比学习路线。
+
+不要直接启动 GPU 训练。
+
+如果数据量不足，优先解决数据来源与标签覆盖，而不是继续增加模型模块。
+
+---
+
+## 九、P20-H：为毕业论文规划两个相互独立的创新方向
+
+本阶段不要求强行确定最终两个创新点。
+
+根据实际结果比较：
+
+方向 A：多视图 SLICES 对比学习。
+
+方向 B：条件生成中的属性感知训练策略。
+
+方向 C：结构辅助预测与 EOS 合法性多任务学习。
+
+方向 D：基于课程学习的困难结构训练。
+
+方向 E：属性条件连续值编码与目标区间建模。
+
+每个方向需要明确：
+
+- 真实论文来源。
+- 开源代码。
+- 与 MatterGPT 的兼容性。
+- 最小可行实现。
+- 训练成本。
+- 可量化指标。
+- 失败风险。
+
+重点要求两个最终创新点不要都集中在同一个 Loss 或同一个 Attention 模块。
+
+---
+
+## 十、P20 交付物
+
+生成：
+
+1. `reports/P20_dataset_scale_audit.md`
+2. `reports/P20_slices_equivalence_analysis.md`
+3. `reports/P20_augmentation_statistics.md`
+4. `reports/P20_contrastive_method_review.md`
+5. `reports/P20_frozen_representation_probe.md`
+6. `reports/P20_algorithm_candidates.md`
+7. `reports/P20_decision.md`
+8. `reports/P20_experiment_summary.csv`
+
+最终回答：
+
+1. 当前数据规模是否足以支持算法创新？
+2. 是否能够取得完整 Alex-20？
+3. 一个晶体平均能生成多少个有效 SLICES 视图？
+4. 多视图对比学习是否比普通数据增强有额外价值？
+5. 是否值得进入 GPU 训练？
+6. 下一步最值得实现的两个计算机算法创新是什么？
+
+---
+
+## 十一、执行纪律
+
+本阶段以 CPU 和数据分析为主。
+
+禁止：
+
+- 大规模 GPU 训练。
+- 修改历史 Checkpoint。
+- 修改历史数据划分。
+- 使用测试集进行算法选择。
+- 将不同晶体的结构相似样本随意作为负样本。
+- 将随机 Token 打乱后得到的字符串当作有效 SLICES。
+- 将检索准确率改善直接称为材料生成质量改善。
+
+如果数据不足，优先解决数据问题。
+
+如果多视图对比学习没有独立收益，直接 STOP。
+
+**本阶段最高优先级：确认 SLICES 等价多视图是否提供真实、可规模化、可用于深度学习训练的监督信号。**
+
+现在开始执行 P20。

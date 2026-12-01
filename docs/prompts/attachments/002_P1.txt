@@ -1,0 +1,601 @@
+# SLICES + MatterGPT：创新点 P1 实验执行任务
+
+## 一、任务目标
+
+在 compute-2 服务器上，基于官方 SLICES + MatterGPT 项目，开展第一个算法创新实验：
+
+**基于有限状态机（FSM）的 SLICES 动态约束解码算法。**
+
+本次任务分为两个阶段：
+
+- E0：原始 MatterGPT 基线审计，找出生成失败的具体原因。
+- E1：实现 FSM 动态约束解码，并与原始 MatterGPT 对比。
+
+本次不训练新的 MatterGPT，不修改模型权重，不开展其他创新点。
+
+最终需要回答：
+
+1. 原始 MatterGPT 生成的 SLICES 有多少比例不合法？
+2. 主要失败发生在 Token、语法、图拓扑还是三维结构重建阶段？
+3. FSM 能否减少非法 SLICES？
+4. FSM 能否进一步提高三维结构重建成功率？
+5. 提高合法率是否以牺牲生成多样性和速度为代价？
+
+## 二、服务器和 GPU 约束
+
+目标服务器：compute-2
+
+指定物理 GPU：
+
+- GPU 4：原始 MatterGPT Baseline。
+- GPU 7：FSM Constrained Decoding。
+
+必须严格遵守：
+
+1. 首先确认当前 SSH 主机确实是 compute-2，不得擅自切换到 h200-2、h200-1 或其他服务器。
+2. 检查 GPU 4、7 的型号、显存、利用率、现有进程和进程归属。
+3. 不得杀死、暂停或覆盖其他用户的进程。
+4. 不得使用 GPU 0、1、2、3、5、6。
+5. 不得执行 GPU Reset。
+6. 如果 GPU 4 或 GPU 7 被占用，先报告，不得擅自换卡。
+7. 两张 GPU 分别使用独立进程、独立日志和独立输出目录。
+8. 设置 CUDA_VISIBLE_DEVICES，确保进程实际使用指定物理 GPU。
+9. 不要创建新的 systemd 服务或定时任务。
+10. 使用 tmux 或 nohup 保证实验不因 SSH/Codex 会话结束而中断。
+
+执行前记录：
+
+```bash
+hostname -f
+nvidia-smi
+nvidia-smi --query-gpu=index,uuid,name,memory.total,memory.used,utilization.gpu --format=csv
+```
+
+如果无法确认服务器身份或 GPU 资源归属，立即停止并报告。
+
+## 三、项目定位与版本审计
+
+优先检查：
+
+```bash
+@LOCAL_PATH@/
+```
+
+寻找已有的 SLICES、MatterGPT 项目、模型权重、Tokenizer、数据集和 Conda 环境。
+
+如果已有项目：
+
+- 不要覆盖。
+- 不要直接修改原始项目。
+- 优先使用独立 Git Worktree 或独立实验副本。
+
+如果没有项目，在以下目录创建独立工作区：
+
+```bash
+@LOCAL_PATH@/SLICES_mattergpt_fsm/
+```
+
+仓库：
+
+https://github.com/xiaohang007/SLICES
+
+重点审计：
+
+1. Git commit SHA、分支、Tag。
+2. MatterGPT 当前使用的模型实现。
+3. MatterGPT_old 与 MatterGPT 的区别。
+4. Tokenizer 实现和词表。
+5. 模型 checkpoint 来源及 SHA256。
+6. SLICES 编码和解码版本。
+7. 当前 SLICES 是否包含 SLICES-PLUS 对称群前缀。
+8. 数据集及其训练/验证/测试划分。
+9. SLI2Cry 结构重建接口。
+10. 当前结构重建使用的原子间势及版本。
+
+特别注意：
+
+当前 SLICES 新版本可能已经改变字符串表示。必须验证模型训练时的 Tokenizer 与当前解码器兼容。
+
+不能仅因为当前 GitHub main 是最新版本，就直接使用它。
+
+如果模型权重、Tokenizer、SLICES 编码规则不匹配，先解决兼容性问题，不得混合不同版本进行正式实验。
+
+保留完整版本信息。
+
+## 四、E0：原始 MatterGPT 基线实验
+
+### 4.1 模型配置
+
+优先使用官方公开的 MatterGPT 预训练权重，不重新训练。
+
+如果使用官方 Hugging Face 模型：
+
+```text
+xiaohang07/MatterGPT
+```
+
+按照模型仓库提供的模型加载和 Tokenizer 接口执行。
+
+目标属性：
+
+```python
+condition = [-1.0, 2.0]
+```
+
+依次代表：
+
+- Formation Energy：-1.0 eV/atom
+- Band Gap：2.0 eV
+
+生成配置：
+
+```python
+temperature = 1.2
+do_sample = True
+top_k = 0
+top_p = 0.9
+```
+
+最大长度遵循模型原始配置，不擅自修改。
+
+### 4.2 实验规模
+
+先进行小规模 Smoke Test：
+
+- 每个随机种子生成 32 条。
+- 检查模型能否正常加载。
+- 检查 Tokenizer 是否匹配。
+- 检查生成序列是否正常。
+- 检查 SLICES 解析和结构重建接口。
+
+通过后进行 Pilot：
+
+- 3 个随机种子：42、43、44。
+- 每个种子生成 100 条。
+- 共计 300 条。
+
+先不要直接启动大规模实验。
+
+### 4.3 失败分类
+
+每条生成结果都必须保留原始文本，并分阶段记录：
+
+A. Token 阶段：
+
+- 是否存在未知 Token。
+- 是否存在异常特殊 Token。
+- 是否提前终止。
+- 是否超过最大长度。
+
+B. SLICES 语法阶段：
+
+- 是否可以被官方解析器解析。
+- 是否符合当前版本的字符串格式。
+- 是否存在不完整记录。
+- 是否存在非法字段。
+
+C. 图结构阶段：
+
+- 原子节点索引是否合法。
+- 边记录是否完整。
+- 是否引用不存在的节点。
+- 周期平移标签是否合法。
+- 是否存在违反编码规则的重复边。
+
+D. 三维重建阶段：
+
+- 是否成功重建 CIF。
+- 重建失败的具体错误信息。
+- 重建所需时间。
+
+E. 结构弛豫阶段：
+
+- 是否成功完成结构优化。
+- 是否出现 NaN/Inf。
+- 是否发生严重结构异常。
+- 优化前后结构变化。
+
+不能将所有失败简单归为 SLICES 无效。
+
+必须区分语法错误、图结构错误、几何重建错误和弛豫错误。
+
+### 4.4 基线评价指标
+
+至少统计：
+
+```text
+Total Generated
+Token Validity
+SLICES Validity
+Graph Validity
+Reconstruction Rate
+Relaxation Success Rate
+Uniqueness
+Novelty（如果有完整训练集）
+Average Generation Time
+Average Reconstruction Time
+```
+
+每个指标都要说明分母。
+
+例如：
+
+```text
+SLICES Validity = 合法 SLICES 数 / 总生成数
+
+Reconstruction Rate = 成功重建数 / 总生成数
+
+Conditional Reconstruction Rate =
+成功重建数 / 合法 SLICES 数
+```
+
+不能混淆不同分母。
+
+## 五、E1：实现 FSM 动态约束解码
+
+只有 E0 完成、确认代码兼容性，并找到确实存在的语法错误后，才进入正式实现。
+
+### 5.1 算法目标
+
+在 MatterGPT 自回归生成的每一步，根据当前 SLICES 前缀状态，确定合法 Token 集合。
+
+原始模型：
+
+```python
+logits = model(...)
+probs = softmax(logits)
+next_token = sample(probs)
+```
+
+改进模型：
+
+```python
+logits = model(...)
+
+allowed_tokens = fsm.get_allowed_tokens(current_state)
+
+logits[disallowed_tokens] = -inf
+
+probs = apply_original_sampling(
+    logits,
+    temperature=1.2,
+    top_p=0.9,
+    top_k=0
+)
+
+next_token = sample(probs)
+```
+
+对应数学表达：
+
+\[
+P'(x_t)=
+\frac{P(x_t)M(x_t,s_t)}
+{\sum_jP(x_j)M(x_j,s_t)}
+\]
+
+其中：
+
+- \(s_t\)：当前 SLICES 解析状态。
+- \(M(x_t,s_t)\)：动态合法性掩码。
+- 合法 Token 为 1，非法 Token 为 0。
+
+### 5.2 FSM 状态设计
+
+必须依据当前项目实际使用的 SLICES 语法实现，不得凭经验编写一套虚构的语法。
+
+先阅读官方编码器、解码器、Tokenizer 和解析器源码。
+
+根据真实语法设计状态转移。
+
+状态需要能够记录：
+
+- 当前解析阶段。
+- 已解析原子节点数量。
+- 当前边记录解析进度。
+- 当前节点索引。
+- 周期平移字段解析状态。
+- 当前是否处于完整序列接受状态。
+- 当前 Token 是否允许结束序列。
+
+对于依赖节点数量、索引范围等上下文的信息，使用带状态变量的扩展有限状态机，而不是强行将所有状态写成固定 DFA。
+
+### 5.3 约束原则
+
+本次只做严格语法和编码规则约束。
+
+允许检查：
+
+- Token 是否符合当前词法规则。
+- 原子字段是否完整。
+- 边记录是否完整。
+- 节点索引是否有效。
+- 周期平移字段是否符合当前版本定义。
+- 是否可以合法结束序列。
+
+本次禁止：
+
+- 擅自加入元素价态限制。
+- 擅自加入材料稳定性限制。
+- 擅自加入形成能阈值。
+- 擅自加入带隙限制。
+- 将普通化学键规则直接套用于所有晶体。
+- 因为某种结构看起来不常见就屏蔽 Token。
+
+避免误删真实合法材料。
+
+### 5.4 工程实现
+
+尽量使用独立模块，例如：
+
+```text
+fsm/
+    slices_parser.py
+    slices_state.py
+    slices_grammar.py
+    logits_processor.py
+    constrained_generator.py
+    tests/
+```
+
+具体路径根据原始项目结构调整。
+
+要求：
+
+1. 不修改模型权重。
+2. 不修改训练流程。
+3. 不改变原始 Tokenizer。
+4. 不改变模型条件输入。
+5. 不改变 Temperature、Top-p 等采样参数。
+6. 原始 MatterGPT 生成路径完整保留。
+7. FSM 作为独立解码模块接入。
+8. 保存每一步状态转移的调试信息。
+9. 出现无合法 Token 的状态时，记录前缀并报错，不允许静默解除全部掩码。
+10. 记录每个样本的约束次数、屏蔽 Token 数量和解码耗时。
+
+### 5.5 单元测试
+
+正式生成之前，必须完成：
+
+**测试一：真实数据接受测试**
+
+从当前模型匹配的数据集中抽取至少 1000 条真实 SLICES。
+
+逐 Token 输入 FSM。
+
+要求：
+
+- 每条真实序列都能被 FSM 接受。
+- 每个真实的下一个 Token 都必须在对应状态的合法 Token 集合中。
+- 完整序列结束时进入接受状态。
+
+如果存在误拒绝，先修复，不能带着语法解析错误开始正式实验。
+
+**测试二：非法序列拒绝测试**
+
+构造不完整记录、越界索引、非法字段和错误结束位置等测试样本。
+
+检查 FSM 能否正确识别。
+
+**测试三：编码器往返测试**
+
+从 CIF 生成 SLICES，再检查 FSM 是否能够接受。
+
+**测试四：与官方解析器一致性测试**
+
+FSM 的完整序列判断结果必须与官方解析器保持一致。
+
+## 六、正式对比实验
+
+完成 FSM 测试后，使用两张 GPU 并行运行。
+
+### GPU 分配
+
+GPU 4：
+
+```text
+B0：Original MatterGPT
+```
+
+GPU 7：
+
+```text
+Ours：MatterGPT + FSM Dynamic Decoding
+```
+
+每个进程使用独立环境变量：
+
+```bash
+CUDA_VISIBLE_DEVICES=4
+```
+
+```bash
+CUDA_VISIBLE_DEVICES=7
+```
+
+注意：设置 CUDA_VISIBLE_DEVICES 后，进程内部通常通过 cuda:0 使用映射后的唯一 GPU。必须核对实际物理 GPU UUID。
+
+### 公平性约束
+
+两组实验必须使用：
+
+- 完全相同的模型权重。
+- 完全相同的 Tokenizer。
+- 完全相同的模型配置。
+- 完全相同的目标属性。
+- 完全相同的随机种子。
+- 完全相同的生成数量。
+- 完全相同的最大序列长度。
+- 完全相同的结构重建工具。
+- 完全相同的结构优化后端。
+
+正式实验：
+
+- 3 个随机种子：42、43、44。
+- 每个种子 500 条。
+- 每种方法共 1500 条。
+- 先只使用目标条件 [-1.0, 2.0]。
+
+如果 Pilot 发现 FSM 没有可改善的语法错误空间，停止正式扩展，并提交原因。
+
+### 增加一个 Rejection Sampling 对照
+
+利用 B0 的原始生成结果进行事后过滤：
+
+- 语法合法的序列保留。
+- 非法序列丢弃。
+- 统计固定生成预算下的有效产出。
+- 额外统计达到相同有效材料数量需要的尝试次数和耗时。
+
+这样可以比较实时约束生成和事后过滤的区别。
+
+## 七、结果统计
+
+最终生成一张主实验表：
+
+| 方法 | SLICES Validity | Graph Validity | Reconstruction Rate | Relaxation Success | Uniqueness | Novelty | Throughput |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Original MatterGPT | | | | | | | |
+| Rejection Sampling | | | | | | | |
+| FSM Constrained | | | | | | | |
+
+还需要生成：
+
+1. 不同失败类型的数量统计。
+2. 三个随机种子的独立结果。
+3. SLICES 合法率对比图。
+4. 三维结构重建成功率对比图。
+5. 生成速度对比图。
+6. FSM Token 屏蔽数量分布。
+7. 失败案例及原因分析。
+8. 生成材料 CIF 示例。
+
+统计均值、标准差和适当的置信区间。
+
+不能仅凭一次随机生成结果就宣称算法有效。
+
+## 八、实验目录与文件管理
+
+所有文件统一保存在独立实验目录：
+
+```text
+@LOCAL_PATH@/SLICES_mattergpt_fsm/
+    source/
+    checkpoints/
+    configs/
+    data/
+    fsm/
+    runs/
+        E0_baseline/
+        E1_fsm/
+        rejection_sampling/
+    reports/
+    figures/
+    logs/
+```
+
+如果实际已有项目目录，应使用不覆盖原文件的独立实验目录。
+
+每次运行保存：
+
+- Git commit。
+- 模型权重 SHA256。
+- Tokenizer 词表 SHA256。
+- Python、PyTorch、CUDA 版本。
+- SLICES 版本。
+- SLI2Cry 后端版本。
+- GPU UUID。
+- 随机种子。
+- 目标属性。
+- 完整生成配置。
+- 运行日志。
+- 原始 SLICES。
+- 重建 CIF。
+- 失败原因。
+- CSV 统计结果。
+
+不得覆盖历史实验结果。
+
+## 九、阶段验收标准
+
+### E0 验收
+
+必须有：
+
+- 可运行的原始 MatterGPT。
+- 至少 300 条基线生成结果。
+- 完整失败分类。
+- 基线指标表。
+- 典型失败案例。
+
+### E1 验收
+
+必须有：
+
+- FSM 源码。
+- 单元测试。
+- 1000 条真实数据接受测试。
+- 非法序列拒绝测试。
+- 与官方解析器的一致性测试。
+- FSM 正式生成结果。
+- 与原始 MatterGPT 的对照实验。
+- 完整实验报告。
+
+### 科学判断
+
+如果原始 MatterGPT 的语法有效率已经非常高，且语法错误并不是结构重建失败的主要原因：
+
+- 不得为了体现创新而强行加入更多规则。
+- 不得修改统计口径。
+- 不得夸大提升。
+- 应判断 P1 是否值得继续。
+
+如果 FSM 提高了字符串合法率，但没有提高结构重建率，也不能直接认定创新成功。
+
+如果 FSM 造成多样性显著下降或生成速度大幅降低，也必须报告。
+
+## 十、最终报告
+
+生成：
+
+```text
+reports/E0_E1_FSM_Experiment_Report.md
+reports/baseline_metrics.csv
+reports/fsm_metrics.csv
+reports/rejection_metrics.csv
+reports/failure_analysis.csv
+reports/ablation_analysis.md
+reports/environment_manifest.txt
+reports/experiment_manifest.json
+```
+
+报告必须包含：
+
+1. 项目和模型版本。
+2. 实验环境和 GPU 分配。
+3. 原始模型运行情况。
+4. 失败原因分布。
+5. FSM 算法设计。
+6. 状态转移逻辑。
+7. 单元测试结果。
+8. Baseline 对比。
+9. 消融实验（如果完成）。
+10. 算法是否真正有效的结论。
+11. 后续是否应该进入 P2 的建议。
+
+## 十一、执行纪律
+
+- 不要只给我执行计划，要实际检查代码并执行。
+- 不要虚构实验结果。
+- 不要用随机生成的假数据填充指标。
+- 不要跳过模型和 Tokenizer 版本审计。
+- 不要重新训练 MatterGPT。
+- 不要修改官方原始模型权重。
+- 不要占用指定以外的 GPU。
+- 不要杀死其他进程。
+- 不要盲目安装依赖。
+- 不要因为某个测试失败就跳过测试继续跑大规模实验。
+- 每个阶段完成后保存检查点和报告。
+- 如果遇到阻塞，保留现场，报告具体错误和已经完成的工作。
+
+**现在开始执行：先检查 compute-2、GPU 4/7、项目路径、模型权重、Tokenizer 和环境，然后开始 E0。E0 通过后实现 E1。最终以真实实验数据判断 FSM 是否有效。**

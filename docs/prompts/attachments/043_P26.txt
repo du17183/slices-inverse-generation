@@ -1,0 +1,518 @@
+# P26：SLICES 材料生成数据集重建与训练任务系统性审计
+
+## 一、研究目标
+
+项目：
+
+`@PROJECT_ROOT@`
+
+本阶段暂时停止开发新的 Transformer 模块和 Loss。
+
+核心任务：
+
+**重新建立可信的数据体系，并重新设计 MatterGPT 的预训练与条件生成训练流程。**
+
+历史实验：
+
+- P14：MatterGPT v4.0.2 工程基线。
+- P15–P16：C2 结构约束解码验证。
+- P17：Cross-Attention + Gate，STOP。
+- P18：Graph Bias，STOP。
+- P19：合法端点损失，STOP。
+- P20：多视图对比学习，STOP。
+- P21–P22：条件编码和 EOS 难度分析。
+- P23：EOS 难度课程学习，保留为 CONDITIONAL GO 候选。
+- P24：ICL-SC STOP，Rho-1 BLOCKED。
+- P25：LESS STOP，Unlikelihood STOP。
+
+本阶段不启动正式 GPU 训练。
+
+目标是解决三个问题：
+
+1. 如何建立高可信度的 SLICES 无标签序列数据集？
+2. 如何建立高可信度的 SLICES—晶体结构—材料属性配对数据集？
+3. 如何重新设计无条件序列预训练和属性条件生成的训练任务？
+
+新目录：
+
+`experiments/P26_dataset_reconstruction/`
+
+所有 P14—P25 历史文件保持只读。
+
+---
+
+## 二、P26-A：完整审计现有数据来源
+
+读取：
+
+- `reports/dataset_audit.md`
+- `reports/code_audit.md`
+- `experiments/P20_multiview_contrastive_cpu/reports/P20_dataset_scale_audit.md`
+- `experiments/P24_nlp_training_algorithms/reports/P24_dataset_expansion_audit.md`
+- `experiments/P25_data_selection_unlikelihood/reports/P25_decision.md`
+
+当前已知数据：
+
+| 数据 | 数量或状态 |
+|---|---|
+| 当前 Train | 1,903 个独立结构 |
+| 当前 Validation | 238 个独立结构 |
+| 当前 Test | 238 个独立结构 |
+| 本地 Alex 派生文件 | 280,033 行 SLICES–带隙记录 |
+| 标签冲突 | 9,213 个相同字符串对应不同带隙 |
+| 测试集潜在重叠 | 43 条规范化图正文吻合 |
+| 完整 Alex-20 归档 | 此前 HTTP 403 |
+
+必须重新检查实际文件，不能只依赖历史报告。
+
+对每个数据文件记录：
+
+- 原始来源。
+- 下载地址。
+- 下载时间。
+- 文件大小。
+- SHA256。
+- 论文引用。
+- 数据字段。
+- 结构 ID。
+- 属性标签来源。
+- 属性计算方法。
+- 数据处理历史。
+- 是否能够追溯到原始 CIF。
+
+建立数据来源登记表：
+
+`reports/P26_data_provenance.csv`
+
+每个文件必须有唯一 Dataset ID。
+
+---
+
+## 三、P26-B：重新调查 Alex-20 完整数据
+
+优先调查：
+
+1. 官方 SLICES GitHub。
+2. MatterGPT GitHub。
+3. MatterGPT 论文补充材料。
+4. Zenodo DOI 记录。
+5. MatGPT Figshare 数据。
+6. 相关公开数据镜像。
+7. Materials Project 中可以关联的结构与属性记录。
+
+原始链接：
+
+https://github.com/xiaohang007/SLICES
+
+https://github.com/YuanNang/MatterGPT
+
+https://github.com/devalab/matgpt
+
+https://zenodo.org/records/16879675
+
+必须检查：
+
+- 280,033 行文件是否为完整数据集的派生表。
+- 文件对应的论文和代码版本。
+- 是否能够获取完整 CIF 映射。
+- 是否存在形成能数据。
+- 是否存在原始训练集划分。
+- Figshare 数据是否能验证来源。
+- Zenodo 是否仍然无法访问。
+
+如果再次出现 HTTP 403：
+
+记录具体响应、访问方式和时间。
+
+不得使用未经认证的镜像替代官方数据。
+
+### 额外数据源调查
+
+如果 Alex-20 无法恢复，调查是否能够从 Materials Project 等公开材料数据库建立独立数据集。
+
+必须确认：
+
+- 是否有合法可用的 API。
+- 是否能获取 CIF。
+- 是否能获取形成能。
+- 是否能获取带隙。
+- 计算方法和数据版本是否一致。
+- 是否能建立稳定 Structure ID。
+- 是否能获得足够多的独立结构。
+
+不要直接把不同计算方法得到的形成能和带隙混在同一个训练标签中。
+
+对于同一结构存在多个计算记录的情况，必须记录：
+
+- 计算方法。
+- 理论近似。
+- 计算版本。
+- 数据来源。
+- 选择哪条记录作为正式标签的理由。
+
+---
+
+## 四、P26-C：调查 9,213 条标签冲突
+
+这是本阶段最高优先级之一。
+
+对 9,213 个相同 SLICES 对应不同带隙的记录，逐类分析。
+
+可能原因包括：
+
+1. 同一字符串对应不同原始结构。
+2. 同一结构有不同计算方法的带隙结果。
+3. 不同数据库记录重复。
+4. 不同计算版本。
+5. 数据处理映射错误。
+6. SLICES 表示未能唯一保留相关结构信息。
+7. 其他尚未确认的原因。
+
+必须通过 CIF、Structure ID、计算来源和属性记录进行核查。
+
+不能仅根据 SLICES 字符串判断两个记录一定是同一晶体。
+
+### 冲突分类
+
+每组冲突至少输出：
+
+- 原始 SLICES。
+- 不同带隙值。
+- 记录数量。
+- CIF 是否存在。
+- Structure ID。
+- 结构等价性。
+- 属性来源。
+- 计算方法。
+- 最终判定。
+
+最终分成：
+
+A：真实重复结构，属性记录一致。
+
+B：真实重复结构，属性记录来自不同计算方法。
+
+C：不同结构具有相同 SLICES。
+
+D：数据映射错误。
+
+E：无法确定。
+
+不能简单删除所有冲突记录。
+
+对于无法确认的样本，进入隔离区。
+
+输出：
+
+`reports/P26_bandgap_conflict_analysis.md`
+
+---
+
+## 五、P26-D：处理 43 条测试集重叠记录
+
+必须对 P24 发现的 43 条记录进行完整审计。
+
+确认：
+
+1. 是否与 Test 中的晶体完全相同。
+2. 是否仅仅是相同元素组成。
+3. 是否是不同 SLICES 表示的等价结构。
+4. 是否存在原子排序差异。
+5. 是否存在晶胞变换。
+6. 是否存在结构哈希冲突。
+
+所有与测试集存在确认重叠的数据：
+
+不得进入正式训练数据。
+
+同时重新检查：
+
+- Train 与 Test。
+- Validation 与 Test。
+- 外部数据与 Test。
+- 多视图增强数据与 Test。
+
+所有判断必须以结构级身份为依据。
+
+如果某条记录没有 CIF，无法判断结构级等价性，应标记为无法确认，而不是自动判定为无重叠。
+
+输出：
+
+`reports/P26_test_leakage_audit.md`
+
+---
+
+## 六、P26-E：建立三类正式数据集
+
+### Dataset A：高可信结构—属性配对数据
+
+字段：
+
+- Structure ID。
+- CIF。
+- SLICES。
+- Composition。
+- Formation Energy。
+- Band Gap。
+- Crystal System。
+- Property Source。
+- Calculation Method。
+- Dataset Version。
+- Group ID。
+- Split。
+
+只有能够追溯来源、通过结构检查、属性标签可靠的数据才能进入。
+
+主要用于：
+
+- 属性条件生成。
+- 属性控制评价。
+- 条件模型微调。
+
+### Dataset B：高可信无标签 SLICES 数据
+
+允许没有形成能和带隙。
+
+但必须：
+
+- 来源可追溯。
+- SLICES 能正确 Tokenize。
+- SLICES 能通过必要的语法和解析检查。
+- 重复情况已审计。
+- 不与 Test 发生结构级泄漏。
+
+主要用于：
+
+- 自回归序列预训练。
+- 通用 SLICES 语言建模。
+- 长序列依赖学习。
+- 后续小样本条件微调。
+
+### Dataset C：待核验数据
+
+包括：
+
+- 9,213 条标签冲突。
+- 43 条潜在测试集重叠。
+- 缺少 CIF 的记录。
+- 来源不明确的数据。
+- 词表不兼容的数据。
+- 结构解析失败的数据。
+
+这些数据只用于审计，不得进入正式训练。
+
+### 特别要求
+
+Dataset A 与 Dataset B 可以存在交集，但必须记录来源关系。
+
+进行预训练和条件微调时，需要确保测试结构不会通过 Dataset B 提前进入模型。
+
+---
+
+## 七、P26-F：重新设计训练任务
+
+本阶段不训练模型，只设计训练协议。
+
+### Task 1：无条件序列预训练
+
+目标：
+
+\[
+P_\theta(S)
+=
+\prod_tP_\theta(s_t|s_{<t})
+\]
+
+使用 Dataset B。
+
+学习：
+
+- Token 分布。
+- SLICES 序列模式。
+- 长距离依赖。
+- 通用序列生成能力。
+
+不要求属性标签。
+
+### Task 2：单属性条件微调
+
+目标：
+
+\[
+P_\theta(S|c)
+\]
+
+优先分别研究：
+
+- Formation Energy。
+- Band Gap。
+
+使用 Dataset A。
+
+必须统计每个属性的有效样本量、属性分布和目标覆盖范围。
+
+### Task 3：双属性联合条件生成
+
+目标：
+
+\[
+P_\theta(S|E_f,E_g)
+\]
+
+当前双属性目标附近样本只有 19 个训练结构。
+
+因此暂时不允许将它作为主要训练任务。
+
+先调查：
+
+- 更大数据源是否能够补足样本。
+- 是否存在足够多的目标属性组合。
+- 是否需要重新定义目标窗口。
+- 是否可以采用多个属性目标的联合采样训练。
+
+目标窗口必须符合实际研究问题，不能为了增加样本而随意放宽。
+
+### Task 4：预训练与条件微调对照
+
+设计以下实验：
+
+| 模型 | 训练方式 |
+|---|---|
+| T0 | 仅 Dataset A 直接训练 |
+| T1 | Dataset B 自回归预训练，再用 Dataset A 微调 |
+| T2 | Dataset B 预训练后冻结 Backbone，只微调条件模块 |
+| T3 | Dataset B 预训练后，部分解冻 Backbone 微调 |
+
+注意：
+
+T2 不是预设推荐方案，而是一个需要验证的参数高效微调对照。
+
+不同模型使用相同条件生成测试集。
+
+必须报告预训练数据是否包含测试结构。
+
+---
+
+## 八、P26-G：重新定义生成任务评价
+
+将评价分为：
+
+### 1. 序列学习
+
+- Token Accuracy。
+- NLL。
+- Perplexity。
+- EOS NLL。
+- 不同长度序列的 NLL。
+
+### 2. 结构生成
+
+- Syntax Validity。
+- Parse Success。
+- Reconstruction Success。
+- Reasonable Structure Rate。
+- Unique Valid Structure Count。
+
+### 3. 条件控制
+
+- Property MAE。
+- Target Hit Rate。
+- 合理结构中的属性命中率。
+- 不同目标区间下的响应一致性。
+
+### 4. 数据效率
+
+- GPU Hours。
+- Supervised Tokens。
+- Samples Exposure。
+- 每分钟有效结构产出。
+- 达到同等验证质量所需更新数。
+
+### 5. 泛化
+
+- 未见结构。
+- 未见 SLICES 等价表示。
+- 不同化学组成。
+- 不同属性区间。
+
+所有模型继续使用 C0 和 C2 双解码评价。
+
+---
+
+## 九、P26-H：数据重建后的训练算法规划
+
+根据真实数据结果，重新筛选计算机算法。
+
+重点研究：
+
+1. 自监督预训练。
+2. 迁移学习。
+3. 参数高效微调。
+4. 多任务学习。
+5. 数据重加权。
+6. 动态样本选择。
+7. 序列级偏好优化。
+8. 小样本泛化。
+9. 知识蒸馏。
+
+不要提前决定哪一个方法必须成为创新点。
+
+P23 EOS Curriculum 仍然保留为独立候选，但暂不与新的数据训练流程组合。
+
+如果 P26 发现 Dataset B 数据规模和质量满足预训练要求，可以进一步评估 P23 是否仍然值得在新数据体系上验证。
+
+---
+
+## 十、P26 交付物
+
+生成：
+
+1. `reports/P26_data_provenance.md`
+2. `reports/P26_dataset_reconstruction.md`
+3. `reports/P26_bandgap_conflict_analysis.md`
+4. `reports/P26_test_leakage_audit.md`
+5. `reports/P26_dataset_A_manifest.csv`
+6. `reports/P26_dataset_B_manifest.csv`
+7. `reports/P26_dataset_C_manifest.csv`
+8. `reports/P26_property_distribution.md`
+9. `reports/P26_training_task_reconstruction.md`
+10. `reports/P26_pretraining_finetuning_design.md`
+11. `reports/P26_algorithm_recommendations.md`
+12. `reports/P26_decision.md`
+
+最终回答：
+
+1. 能否取得完整 Alex-20？
+2. 9,213 条标签冲突的真实原因是什么？
+3. 43 条测试集重叠记录如何处理？
+4. 当前可信无标签 SLICES 数据到底有多少？
+5. 当前可信结构—属性配对数据到底有多少？
+6. 能否建立无标签预训练与条件微调的两阶段体系？
+7. 形成能和带隙分别有多少可信训练样本？
+8. 双属性目标是否具备足够的数据基础？
+9. 当前 MatterGPT 的主要限制究竟来自数据、训练目标还是网络？
+10. 下一阶段最值得训练的两个计算机算法是什么？
+
+---
+
+## 十一、执行纪律
+
+本阶段不启动 GPU 正式训练。
+
+不得：
+
+- 将未经认证的旧 Alex 数据直接混入训练。
+- 删除标签冲突后不保留审计记录。
+- 将同一晶体不同 SLICES 当作独立晶体。
+- 将不同计算方法的属性标签混合。
+- 通过修改测试集制造更好的结果。
+- 使用测试集选择训练参数。
+- 将无 CIF 映射的数据宣称为结构级去重完成。
+- 为了增加样本数量降低结构验证标准。
+- 在数据审计完成前继续尝试新的算法模块。
+
+如果数据源无法恢复，明确标记 BLOCKED，并给出可验证的替代方案。
+
+**本阶段的最高优先级不是增加模型参数，而是建立一套真正可信、可追溯、能够支持计算机算法研究的数据体系。**
+
+现在开始执行 P26。

@@ -1,0 +1,820 @@
+# P13：MatterSim / NequIP / DFT 四结构配对评价与高通量后端验证
+
+## 一、研究目标
+
+基于 P12 已完成的 CPU DFT 技术试跑，开展 MatterSim 机器学习原子间势与现有 NequIP 后端的配对评价。
+
+核心目标：
+
+判断 MatterSim-v1.0.0-1M 和 MatterSim-v1.0.0-5M 是否适合成为 SLI2Cry 的高通量结构弛豫与能量评价后端。
+
+本轮重点回答：
+
+1. MatterSim 1M 和 5M 是否能够稳定弛豫四种晶体？
+2. MatterSim 与 NequIP 的几何优化结果是否一致？
+3. MatterSim 对 PBE DFT 参考结构的几何和力预测是否合理？
+4. MatterSim 是否存在明显的元素体系外推问题？
+5. 1M 与 5M 的速度和结构质量如何权衡？
+6. MatterSim 能否承担后续 3832 个历史候选的批量评价？
+7. 是否需要保留 NequIP 作为异常结构的独立复核后端？
+
+本轮不预设 MatterSim 一定优于 NequIP。
+
+最终需要确定一个可复现的高通量评价方案，而不是简单比较两个模型的参数量或运行速度。
+
+---
+
+# 二、实验资源与安全要求
+
+目标服务器：compute-1。
+
+资源分配：
+
+| 资源 | 用途 |
+|---|---|
+| GPU 3 | MatterSim 1M/5M 推理与结构弛豫 |
+| GPU 4 | 保持空闲 |
+| CPU | CIF 处理、NequIP、结构匹配、统计 |
+| DFT | 仅复用 P12 已完成的结果，不新增计算 |
+
+首先检查：
+
+- hostname；
+- nvidia-smi；
+- GPU 3 UUID；
+- GPU 3 当前进程；
+- GPU 3 显存；
+- CPU 核数；
+- 内存；
+- 磁盘空间；
+- Python 环境；
+- MatterSim 安装情况；
+- NequIP 环境。
+
+使用：
+
+CUDA_VISIBLE_DEVICES=3
+
+注意进程内部可见 GPU 通常重新编号为 cuda:0。
+
+如果 GPU 3 被其他任务占用，不得抢占。
+
+禁止：
+
+- 使用 GPU 4；
+- kill 其他进程；
+- 重置 GPU；
+- 修改系统级 CUDA 环境；
+- 覆盖已有 Checkpoint；
+- 删除 P12 原始结果；
+- 自动启动 3832 个结构的批量任务。
+
+本轮所有新增结果保存到独立实验目录。
+
+---
+
+# 三、第一阶段：恢复 P12 与历史 NequIP 数据
+
+项目根目录：
+
+@WORKSPACE@/
+
+P12：
+
+experiments/20261121_compute-1_mattersim_p12/
+
+P6–P8：
+
+experiments/20261121_compute-1_sli2cry_p6/
+
+experiments/20261121_compute-1_sli2cry_p7/
+
+experiments/20261121_compute-1_sli2cry_p8/
+
+P11：
+
+experiments/20261121_compute-1_mattergpt_p11/
+
+首先读取：
+
+- P12 README；
+- P12_Technical_Pilot_Report.md；
+- P12_Convergence_Report.md；
+- P12_Cost_Report.md；
+- P12_GO_STOP_Decision.md；
+- P12 DFT 输入和输出文件；
+- P12 四个原始结构；
+- P11 Candidate_Master_Table.csv；
+- 历史 NequIP 计算记录。
+
+重新核查 SHA256。
+
+不得修改 P12 原始输入、输出和计算记录。
+
+## 3.1 四个测试结构
+
+严格使用 P12 原始 CIF：
+
+1. Si；
+2. NaCl；
+3. BaS；
+4. Ag₂S₂。
+
+不能自行替换成同名数据库结构。
+
+每个结构恢复：
+
+- 原始 CIF；
+- 原始结构 ID；
+- 元素组成；
+- 原子数量；
+- 晶格参数；
+- 空间群；
+- P12 初始结构；
+- P12 弛豫结构；
+- P12 DFT 总能；
+- P12 DFT 带隙；
+- P12 收敛记录；
+- 历史 NequIP 输入；
+- 历史 NequIP 输出。
+
+必须注意：
+
+Ag₂S₂ 在 P12 只完成了初始 SCF 和三种自旋初态检查，没有完成截断能验证、完整弛豫和终态带隙计算。
+
+因此：
+
+Ag₂S₂ 不能作为具有完整 DFT 弛豫参考结构的样本。
+
+它只用于 MatterSim 的适用性和异常结构测试。
+
+不得伪造 Ag₂S₂ 的 DFT 终态标签。
+
+---
+
+# 四、第二阶段：MatterSim 模型与环境审计
+
+官方项目：
+
+https://github.com/microsoft/mattersim
+
+论文：
+
+https://arxiv.org/abs/2405.04967
+
+测试模型：
+
+- MatterSim-v1.0.0-1M；
+- MatterSim-v1.0.0-5M。
+
+## 4.1 模型审计
+
+分别记录：
+
+- 模型版本；
+- 权重文件；
+- 权重 SHA256；
+- 参数量；
+- 精度；
+- 推理设备；
+- 支持的元素范围；
+- 模型适用范围；
+- 许可信息；
+- 官方模型卡说明。
+
+优先使用官方预训练权重。
+
+不重新训练 MatterSim。
+
+不使用来源不明的模型文件。
+
+## 4.2 环境审计
+
+记录：
+
+- MatterSim 版本；
+- PyTorch 版本；
+- CUDA 版本；
+- ASE 版本；
+- NumPy；
+- SciPy；
+- pymatgen；
+- GPU 驱动。
+
+必须使用当前实际安装版本支持的 API。
+
+不要根据其他版本的示例推测接口。
+
+## 4.3 Smoke Test
+
+先对 Si 执行：
+
+1. 模型加载；
+2. CUDA 推理；
+3. 能量计算；
+4. 原子力计算；
+5. 应力计算；
+6. ASE Calculator 调用；
+7. 单步优化；
+8. 模型卸载与重新加载。
+
+确认 1M、5M 都可以正常运行后，再进行四结构正式实验。
+
+---
+
+# 五、第三阶段：建立统一评价接口
+
+新建独立模块：
+
+src/mattersim_evaluator.py
+
+src/nequip_evaluator.py
+
+src/structure_metrics.py
+
+src/paired_evaluation.py
+
+输入：
+
+- CIF；
+- pymatgen Structure；
+- ASE Atoms。
+
+输出：
+
+- Total Energy；
+- Energy per Atom；
+- Atomic Forces；
+- Stress；
+- Relaxed Structure；
+- Maximum Force；
+- Minimum Periodic Distance；
+- Cell Volume；
+- Lattice Parameters；
+- Relaxation Steps；
+- Relaxation Status；
+- Runtime；
+- GPU Memory Peak。
+
+所有输出使用统一单位：
+
+- 能量：eV；
+- 每原子能量：eV/atom；
+- 力：eV/Å；
+- 应力：GPa；
+- 长度：Å；
+- 时间：秒。
+
+每个结构必须保存：
+
+- 原始结构；
+- 弛豫前结构；
+- 弛豫后结构；
+- 优化日志；
+- 失败记录。
+
+不得覆盖 CIF。
+
+---
+
+# 六、第四阶段：四结构 MatterSim 1M/5M 正式实验
+
+每个结构分别使用：
+
+- MatterSim 1M；
+- MatterSim 5M。
+
+## 6.1 原始结构单点计算
+
+对于每个输入 CIF：
+
+计算：
+
+- 能量；
+- 每原子能量；
+- 原子力；
+- 晶格应力；
+- 推理时间；
+- 显存。
+
+保存完整原子力数组和应力张量。
+
+## 6.2 固定晶胞原子弛豫
+
+保持晶格不变，仅优化原子位置。
+
+记录：
+
+- 初始能量；
+- 最终能量；
+- 最大原子力；
+- 优化步数；
+- 最短周期距离；
+- 最终结构；
+- 收敛状态。
+
+## 6.3 晶格与原子联合弛豫
+
+在模型支持的情况下进行完整晶格和原子联合优化。
+
+记录：
+
+- 晶格参数变化；
+- 晶胞体积变化；
+- 晶格角变化；
+- 原子坐标变化；
+- 最终能量；
+- 最终力；
+- 最终应力；
+- 优化步数；
+- 墙钟时间。
+
+MatterSim 1M 与 5M 必须使用相同的优化目标、力阈值和最大迭代预算。
+
+建议原子力收敛标准采用 0.02 eV/Å。
+
+晶格应力标准根据当前 ASE 优化器和 MatterSim 接口实际支持的参数设定，并在实验前固定。
+
+## 6.4 四个结构的特殊要求
+
+### Si
+
+检查：
+
+- 晶格常数；
+- Si-Si 距离；
+- 结构对称性；
+- 能量；
+- 力和应力；
+- 弛豫稳定性。
+
+### NaCl
+
+检查：
+
+- Na-Cl 距离；
+- 配位环境；
+- 晶格常数；
+- 晶胞体积；
+- 结构是否出现异常畸变。
+
+### BaS
+
+检查：
+
+- 重元素体系；
+- 晶格参数；
+- 局部配位；
+- 几何优化；
+- 能量与力。
+
+### Ag₂S₂
+
+重点检查：
+
+- 原始结构；
+- 化学计量；
+- 弛豫过程中是否发生明显结构变化；
+- 是否出现原子聚集；
+- 是否发生晶胞塌缩；
+- 1M 与 5M 是否给出明显不同的结果。
+
+Ag₂S₂ 的磁性不能通过标准 MatterSim 原子间势直接确认。
+
+不能用 MatterSim 普通能量结果得出其真实磁性基态结论。
+
+如果弛豫结果异常，保留失败记录，不得人为修改结构使其通过。
+
+---
+
+# 七、第五阶段：NequIP 配对对照
+
+优先恢复已有 NequIP 后端和历史计算记录。
+
+如果能够在相同输入结构上进行复算，则建立严格配对。
+
+比较：
+
+A0：历史 NequIP；
+
+A1：MatterSim 1M；
+
+A2：MatterSim 5M。
+
+如果历史 NequIP 的输入结构与当前原始 CIF 不同，必须重新进行同起点比较，不能直接混合。
+
+## 7.1 单点计算对照
+
+在完全相同的原始结构上比较：
+
+- 能量；
+- 原子力；
+- 应力。
+
+特别注意：
+
+不同势函数的绝对能量零点不同。
+
+不能直接比较：
+
+E_MatterSim < E_NequIP
+
+并得出 MatterSim 更稳定的结论。
+
+重点比较：
+
+- 力的方向和大小差异；
+- 应力差异；
+- 相同结构上的能量变化趋势；
+- 相对能量排序。
+
+## 7.2 弛豫结构对照
+
+比较：
+
+- 是否收敛；
+- 优化步数；
+- 最终晶格参数；
+- 晶胞体积；
+- 最短周期距离；
+- 配位环境；
+- 最终结构匹配；
+- 几何质量。
+
+StructureMatcher 必须采用固定参数。
+
+同时计算几何差异指标，不要只依赖 StructureMatcher。
+
+## 7.3 重要限制
+
+NequIP 与 MatterSim 都是机器学习势。
+
+没有 DFT 参考的结构，不能判断哪个模型的绝对能量更准确。
+
+本轮只有 Si、NaCl、BaS 三个体系拥有完整 P12 PBE 终态参考。
+
+Ag₂S₂ 只用于模型行为和稳定性异常检查。
+
+---
+
+# 八、第六阶段：MatterSim 与 DFT 配对验证
+
+这一部分是本轮最重要的独立精度检查。
+
+只对 P12 已有的 DFT 结果进行复用，不新增 DFT。
+
+## 8.1 统一比较对象
+
+对于 Si、NaCl、BaS：
+
+恢复：
+
+- P12 原始结构；
+- P12 最终 PBE 结构；
+- PBE 最终能量；
+- PBE 原子力；
+- PBE 应力；
+- PBE 带隙。
+
+优先在同一个固定结构上，分别计算：
+
+- MatterSim 1M 能量、力、应力；
+- MatterSim 5M 能量、力、应力；
+- NequIP 能量、力、应力。
+
+这样才能建立真正的单点配对比较。
+
+## 8.2 几何评价
+
+比较：
+
+- 晶格常数误差；
+- 晶胞体积误差；
+- 原子位置 RMSD；
+- 最短周期距离；
+- StructureMatcher；
+- 配位环境变化。
+
+如果 MatterSim 弛豫结果与 PBE 终态结构不同，不能直接将其称为错误。
+
+需要进一步检查：
+
+1. 是否收敛到不同局部极小值；
+2. 是否存在多晶型；
+3. 是否发生对称性破缺；
+4. 是否出现几何异常；
+5. 是否是模型外推。
+
+## 8.3 能量比较
+
+MatterSim 与 PBE 的绝对总能量不能直接混合。
+
+对同一化学组成，可以比较：
+
+- 同一结构上的能量变化；
+- 相同结构弛豫前后的能量差；
+- 相同化学组成下不同结构的相对能量排序。
+
+如果要比较形成能，必须先分别建立：
+
+- MatterSim 元素参考态；
+- PBE 元素参考态。
+
+不能混用两种模型的元素化学势。
+
+## 8.4 DFT 带隙边界
+
+MatterSim 不直接输出常规 Kohn-Sham 带隙。
+
+本轮带隙比较仍然使用：
+
+P12 PBE DFT 与历史 ALIGNN 预测。
+
+对于 BaS：
+
+ALIGNN：1.8964 eV。
+
+PBE DFT：2.2428 eV。
+
+必须保留这一对照。
+
+但差值同时受到结构弛豫和模型评价方法影响，不能直接归因于 ALIGNN 的纯预测误差。
+
+Si、NaCl 也可以恢复历史 ALIGNN 预测进行对照。
+
+Ag₂S₂ 没有终态 DFT 带隙，不进行强行比较。
+
+---
+
+# 九、第七阶段：模型适用性与异常检测
+
+MatterSim 需要评估训练数据覆盖和模型外推风险。
+
+对四个结构分别检查：
+
+- 元素是否在模型覆盖范围；
+- 结构是否明显偏离常见训练体系；
+- 原始几何是否异常；
+- 弛豫过程中能量是否异常变化；
+- 力是否异常增大；
+- 晶格是否塌缩；
+- 原子是否发生不合理聚集。
+
+如果模型没有提供可靠的不确定性估计，不得人为将模型间差异直接称为预测方差。
+
+可以使用：
+
+MatterSim 1M 与 5M 的结构预测分歧；
+
+MatterSim 与 NequIP 的力预测分歧；
+
+几何优化路径分歧；
+
+作为风险提示指标。
+
+但这些分歧不能直接等同于真实误差。
+
+---
+
+# 十、第八阶段：GPU 性能与成本评价
+
+每个模型、每个结构分别记录：
+
+- GPU 推理时间；
+- GPU 优化时间；
+- CPU 数据准备时间；
+- CPU 后处理时间；
+- 显存峰值；
+- GPU 利用率；
+- CPU 利用率；
+- 优化步数；
+- 总墙钟时间。
+
+比较：
+
+- MatterSim 1M；
+- MatterSim 5M；
+- NequIP。
+
+NequIP 如果运行在不同设备或不同精度下，必须标注，不能直接将不公平的计时结果作为模型速度结论。
+
+本轮四个结构的数据量较小，主要用于技术可行性判断，不代表 3832 个结构的完整吞吐量。
+
+---
+
+# 十一、第九阶段：四结构验收与扩展门控
+
+## GO 条件
+
+1. MatterSim 1M 成功加载；
+2. MatterSim 5M 成功加载；
+3. 能量、力、应力输出正常；
+4. 三个具有 DFT 终态参考的结构完成配对评价；
+5. 四个结构的弛豫结果均有明确状态；
+6. 不存在未解释的严重几何异常；
+7. GPU 时间和显存可以稳定测量；
+8. 模型适用范围和失败体系已经记录；
+9. 与 NequIP 的差异具有可解释性。
+
+## CONDITIONAL GO
+
+如果：
+
+- 1M 表现稳定；
+- 5M 没有明显质量收益；
+
+优先选择 1M。
+
+如果：
+
+- 5M 精度或结构质量更好；
+- 但速度较慢；
+
+可以将 5M 用作少数重点候选的复核模型。
+
+如果 Ag₂S₂ 出现异常，而其他三个结构正常：
+
+单独标记 Ag₂S₂ 的模型适用性风险，不要因此直接否定 MatterSim。
+
+## STOP
+
+出现：
+
+- 模型无法稳定加载；
+- 能量或力计算异常；
+- 多个结构弛豫失败；
+- 明显晶格塌缩；
+- 严重原子碰撞；
+- 与 DFT 参考结构出现无法解释的巨大偏差；
+- GPU 性能不足；
+- 实际收益不足。
+
+不得放宽几何质量标准来获得 GO。
+
+---
+
+# 十二、第十阶段：3832 个候选扩展方案
+
+本轮不启动批量任务。
+
+四结构通过后，提交独立的批量执行计划。
+
+建议分两阶段：
+
+### 第一批：MatterSim 1M
+
+对 3832 个历史重建端点：
+
+- 原始结构单点计算；
+- 原子力和应力；
+- 固定晶胞弛豫；
+- 必要时完整晶格弛豫；
+- 保存所有失败结构。
+
+### 第二批：MatterSim 5M
+
+优先处理：
+
+- 1M 与 NequIP 分歧较大的结构；
+- 1M 优化异常的结构；
+- 高价值目标性质候选；
+- 高不确定性候选；
+- 新颖结构。
+
+不要默认所有结构都需要 5M 重复计算。
+
+### 第三批：带隙筛选
+
+复用已有 ALIGNN。
+
+对 MatterSim 弛豫后的结构重新进行带隙预测。
+
+分别保存：
+
+- 原始结构预测；
+- MatterSim 弛豫后结构预测；
+- 两者预测差异。
+
+不能把 ALIGNN 预测结果当成 DFT。
+
+### 第四批：少量独立验证
+
+根据 MatterSim 与 NequIP 的分歧、ALIGNN 预测和结构新颖性，选择少量候选进入后续 DFT。
+
+本轮不得自动启动该阶段。
+
+---
+
+# 十三、工程目录与交付
+
+新建：
+
+experiments/20261121_compute-1_mattersim_p13/
+
+如果目录已存在，创建不覆盖的新版本。
+
+建议结构：
+
+```text
+experiments/20261121_compute-1_mattersim_p13/
+├── audit/
+│   ├── environment_audit.md
+│   ├── model_audit.md
+│   ├── structure_manifest.csv
+│   └── source_manifest.json
+├── models/
+│   ├── mattersim_1m/
+│   └── mattersim_5m/
+├── structures/
+│   ├── Si/
+│   ├── NaCl/
+│   ├── BaS/
+│   └── Ag2S2/
+├── single_point/
+│   ├── 1m/
+│   ├── 5m/
+│   └── nequip/
+├── relaxation/
+│   ├── 1m/
+│   ├── 5m/
+│   └── nequip/
+├── dft_comparison/
+│   ├── energy_comparison.csv
+│   ├── force_comparison.csv
+│   ├── stress_comparison.csv
+│   └── geometry_comparison.csv
+├── bandgap/
+│   ├── alignn_comparison.csv
+│   └── pbe_reference.csv
+├── performance/
+│   ├── gpu_timing.csv
+│   ├── cpu_timing.csv
+│   └── memory_profile.csv
+└── reports/
+    ├── P13_Environment_Report.md
+    ├── P13_Model_Comparison.md
+    ├── P13_NequiP_Comparison.md
+    ├── P13_DFT_Comparison.md
+    ├── P13_Performance_Report.md
+    ├── P13_Applicability_Report.md
+    └── P13_GO_STOP_Decision.md
+```
+
+所有实验必须保存：
+
+- 原始 CIF；
+- 原始结构 SHA256；
+- 模型版本；
+- 模型权重 SHA256；
+- Git commit；
+- 环境版本；
+- 计算参数；
+- 优化日志；
+- 失败原因；
+- GPU 显存；
+- CPU/GPU 耗时；
+- 最终结构；
+- SHA256 清单。
+
+不得覆盖 P12 原始结果。
+
+---
+
+# 十四、最终必须回答的问题
+
+1. MatterSim 1M 是否可以稳定用于四个结构？
+2. MatterSim 5M 是否有实际质量收益？
+3. MatterSim 和 NequIP 的结构弛豫结果是否一致？
+4. MatterSim 在 Si、NaCl、BaS 上与 PBE DFT 的几何差异有多大？
+5. Ag₂S₂ 是否存在明显模型外推风险？
+6. MatterSim 的 GPU 吞吐量是多少？
+7. 1M 和 5M 的速度、显存和结构质量如何权衡？
+8. ALIGNN 弛豫前后预测是否发生明显变化？
+9. MatterSim 是否适合承担 3832 个历史候选的批量弛豫？
+10. 是否应该保留 NequIP 作为异常结构复核后端？
+11. 是否值得启动下一阶段 3832 个结构的批量评价？
+12. 是否需要进一步开展少量 DFT 校准？
+
+---
+
+# 十五、执行纪律
+
+1. 本轮只使用 compute-1 GPU 3。
+2. GPU 4 保持空闲。
+3. 不训练 MatterSim。
+4. 不训练 MatterGPT。
+5. 不训练 ALIGNN。
+6. 不执行新增 DFT。
+7. 不启动 3832 个结构的批量任务。
+8. 不修改 SLI2Cry 默认后端。
+9. 不覆盖原始 CIF。
+10. 不混合 MatterSim、NequIP 和 DFT 的绝对能量。
+11. 不将 MatterSim 能量预筛称为严格 Energy Above Hull。
+12. 不将 ALIGNN 预测称为 DFT 带隙。
+13. 不把四个结构的结果外推成总体模型精度。
+14. 不隐瞒 Ag₂S₂ 的异常结果。
+15. 不为了获得 GO 而放宽质量标准。
+
+**最终目标：确定 MatterSim 是否适合成为 SLICES/SLI2Cry 的大规模结构弛豫与能量评价后端，并建立 MatterSim、NequIP 和 PBE DFT 之间可追溯的配对评价基线。**
+
+现在开始环境审计、模型加载和四结构 Smoke Test。完成每个阶段后保存报告。只有四结构正式对照通过验收，才提交 3832 个候选的批量扩展计划。

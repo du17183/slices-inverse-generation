@@ -1,0 +1,854 @@
+# P29：随机等价 SLICES 序列增强与 Classifier-Free Guidance 条件生成研究
+
+## 一、研究目标
+
+项目目录：
+
+`@PROJECT_ROOT@`
+
+毕业论文方向：
+
+**基于深度学习的材料逆向生成。**
+
+本阶段研究两个来自计算机领域的生成算法方向：
+
+### 创新候选一：Stochastic Serialization Augmentation
+
+随机等价序列增强。
+
+参考：
+
+*Randomized SMILES strings improve the quality of molecular generative models*
+
+Journal of Cheminformatics, 2019。
+
+论文：
+https://doi.org/10.1186/s13321-019-0393-0
+
+核心思想：
+
+利用同一晶体对应的多个合法 SLICES 表示，在训练过程中动态采样不同序列视图，改善 Transformer 对序列排列变化的泛化能力。
+
+研究重点：
+
+- 等价序列动态采样。
+- 多视图均衡曝光。
+- 自回归生成泛化。
+- 结构唯一性。
+- 小样本条件生成。
+
+### 创新候选二：Classifier-Free Guidance（CFG）
+
+无分类器引导生成。
+
+参考：
+
+*Classifier-Free Diffusion Guidance*
+
+NeurIPS 2021。
+
+论文：
+https://arxiv.org/abs/2207.12598
+
+同时参考已经在自回归晶体生成中实现条件丢弃和 CFG 的 CrystalFormer：
+
+https://github.com/deepmodeling/CrystalFormer
+
+核心思想：
+
+训练同一个 MatterGPT，使其同时学习有条件和无条件生成能力。
+
+推理时通过条件与无条件预测分布的差异，调节目标属性对生成结果的影响。
+
+研究重点：
+
+- Condition Dropout。
+- Null Condition Representation。
+- Conditional / Unconditional Logits。
+- Guidance Scale。
+- 连续属性条件控制。
+- 条件强度与结构多样性的平衡。
+
+### 本阶段原则
+
+不修改 MatterGPT Transformer 主体。
+
+不增加 Cross-Attention、Graph Bias、RBF、MoE、辅助属性预测头。
+
+随机等价序列增强和 CFG 分开进行。
+
+不预先假设两个方法一定有效。
+
+先做数据和代码审计，再进行单 Seed GPU Pilot，只有通过放行条件才扩展到三个 Seed。
+
+---
+
+# 二、P29-A：历史实验与评价程序审计
+
+首先读取：
+
+- `experiments/P20_multiview_contrastive_cpu/README.md`
+- `experiments/P20_multiview_contrastive_cpu/reports/P20_augmentation_statistics.md`
+- `experiments/P26_dataset_reconstruction/reports/P26_dataset_reconstruction.md`
+- `experiments/P26_dataset_reconstruction/reports/P26_dataset_A_manifest.csv`
+- `experiments/P26_dataset_reconstruction/reports/P26_dataset_B_manifest.csv`
+- `experiments/P27_pretrain_transfer/reports/P27_decision.md`
+- `experiments/P28_fudge_mbr/reports/P28_P27_C0_readout_reaudit.md`
+- `experiments/P28_fudge_mbr/reports/P28_decision.md`
+
+核实：
+
+1. 当前 MatterGPT v4.0.2 的真实网络结构。
+2. 原始 Tokenizer 和词表。
+3. P14 原始 Checkpoint。
+4. P17 M1 Checkpoint。
+5. P27 未训练原始架构初始化权重。
+6. P27 自监督预训练 Checkpoint。
+7. P27 形成能条件训练 Checkpoint。
+8. P20 等价 SLICES 视图文件。
+9. P26 正式数据清单。
+10. P28 修复后的首 EOS 读取代码。
+
+所有历史实验文件只读。
+
+新实验目录：
+
+`experiments/P29_serialization_cfg/`
+
+不得覆盖 P14—P28 的任何文件。
+
+## 特别要求：统一 EOS 读取
+
+P28 已经发现 C0 原始读出程序删除 EOS 却保留了 EOS 后续写 Token。
+
+因此本阶段必须使用 P28 修复并验证的统一解码函数。
+
+对所有新生成序列：
+
+1. 定位第一个 EOS。
+2. 保留 EOS 之前的有效 SLICES Token。
+3. 按官方 Parser 接口正确处理 EOS。
+4. 删除 EOS 后续写。
+5. 删除 Padding。
+6. 验证首 Token。
+7. 重新执行语法解析和结构重构。
+
+C0 和 C2 使用同一套后处理规范。
+
+必须对 P28 已修复的历史样本重新抽样复核，确保新旧评价口径一致。
+
+如果发现 EOS 处理仍有问题，立即 STOP 训练和生成评价，先修复工程。
+
+输出：
+
+`reports/P29_eos_readout_audit.md`
+
+---
+
+# 三、P29-B：随机等价 SLICES 视图数据审计
+
+这是创新候选一的核心前置工作。
+
+P20 已经获得：
+
+- 2,141 个训练和验证晶体。
+- 每个晶体生成 5 个候选视图。
+- 平均每个晶体有 4.695 个有效视图。
+- 95.10% 的晶体至少有 2 个有效视图。
+- 存在 11 对视图分别匹配源 CIF，但彼此未通过结构匹配的情况。
+
+不能直接认为所有 P20 视图都可以使用。
+
+## B1. 重新核查每个视图
+
+对每个晶体：
+
+\[
+C_i\rightarrow
+\{S_i^{(1)},S_i^{(2)},\ldots,S_i^{(K)}\}
+\]
+
+必须检查：
+
+1. 是否能够正确 Tokenize。
+2. 是否能够通过 SLICES Parser。
+3. 是否能够通过周期图校验。
+4. 是否能够重构 CIF。
+5. 是否与源 CIF 结构等价。
+6. 不同视图之间是否互相等价。
+7. 是否存在重复字符串。
+8. 是否存在序列截断。
+9. 是否存在特殊 Token 错误。
+10. 是否存在视图与属性标签映射错误。
+
+### 特别处理 P20 的 11 对异常视图
+
+如果两个视图分别匹配源 CIF，但彼此未匹配：
+
+- 重新检查 StructureMatcher 容差。
+- 检查标准化方式。
+- 检查晶胞变换。
+- 检查原子排列。
+- 检查周期性边映射。
+- 检查是否存在错误的视图配对。
+
+如果不能确认等价性，必须隔离该晶体的相关视图。
+
+不能因为两个视图都分别匹配源 CIF，就跳过视图间一致性审计。
+
+## B2. 只使用训练集构建增强数据
+
+必须按照 P26 的正式 Crystal Group ID 划分：
+
+- Train：只允许使用训练晶体的等价视图。
+- Validation：保持固定 Canonical SLICES。
+- Test：完全封存，不生成训练视图。
+
+禁止把验证集的随机视图放进训练集。
+
+禁止把测试集的任何视图用于训练或数据增强。
+
+每个视图必须保留：
+
+- Crystal Group ID。
+- Source CIF ID。
+- Source SLICES ID。
+- View ID。
+- Token Sequence。
+- Property Labels。
+- Parser Status。
+- Reconstruction Status。
+- Structure Match Status。
+
+输出：
+
+`reports/P29_equivalent_view_audit.md`
+
+## B3. 数据增强必须保持属性标签一致
+
+同一个晶体的所有经过验证的等价 SLICES 视图，共享同一份结构—属性标签。
+
+如果视图不能确认对应同一晶体，则不得共享标签。
+
+不能将随机打乱 Token 得到的字符串直接作为正样本。
+
+只能使用官方 SLICES 编码或数据增强接口产生的合法表示。
+
+---
+
+# 四、P29-C：创新候选一——随机等价序列增强
+
+## C1. 核心研究问题
+
+传统 MatterGPT 对每个晶体通常使用固定的 SLICES 表示。
+
+如果同一个晶体存在多个合法表示，模型可能对特定 Token 排列产生过拟合。
+
+我们希望通过动态随机采样不同的等价视图，让模型学习同一个结构的多种序列表示。
+
+这是一种通用的生成数据增强方法，不改变生成模型主体。
+
+## C2. 建立四组对照
+
+设置：
+
+| 编号 | 方法 | 说明 |
+|---|---|---|
+| A0 | Canonical | 始终使用规范化 SLICES |
+| A1 | Fixed Random View | 每个晶体固定随机选择一个视图 |
+| A2 | Dynamic Random View | 每次样本曝光动态选择一个有效视图 |
+| A3 | Balanced View Sampling | 动态选择，同时均衡不同视图的曝光次数 |
+
+其中：
+
+A0 是原始基线。
+
+A1 用于排除单纯更换序列表示的影响。
+
+A2 是主要候选创新。
+
+A3 用于研究多视图曝光均衡是否带来额外收益。
+
+## C3. 具体实现
+
+对于每个训练晶体：
+
+```python
+class CrystalViewDataset:
+    def __getitem__(self, index):
+        group = self.groups[index]
+        view = sample_valid_view(group)
+        return view.slices, group.property_labels
+```
+
+上面只是接口示意，实际实现必须保证：
+
+- 同一晶体不同视图不会改变属性标签。
+- 视图只从已验证集合中采样。
+- 不同 Seed 的采样过程独立。
+- 不在验证和测试阶段随机改变主评价序列。
+- 不允许产生数据泄漏。
+
+### A1：Fixed Random View
+
+在训练开始前，每个晶体随机选一个视图，整个训练期间保持不变。
+
+### A2：Dynamic Random View
+
+每次样本曝光时，从该晶体有效视图集合中重新采样。
+
+### A3：Balanced View Sampling
+
+维护每个视图的曝光计数。
+
+优先选择历史曝光次数较少的视图。
+
+确保视图使用均衡，但不能改变晶体总体采样概率。
+
+如果某个晶体只有一个有效视图，正常使用该视图，不得人为复制并声称增加了多样性。
+
+## C4. 训练预算公平性
+
+这是本阶段非常重要的要求。
+
+不同 SLICES 视图的序列长度可能不同。
+
+因此必须分别控制：
+
+1. Optimizer Updates。
+2. Crystal Group Exposure。
+3. Supervised Token Exposure。
+4. GPU Hours。
+
+优先采用固定有效 Token Budget 的动态 Batch Packing。
+
+所有模型使用相同的训练晶体组、相同的属性标签和相同的总监督 Token 预算。
+
+如果不同视图长度造成无法完全匹配：
+
+报告实际 Token 数和偏差，并通过等 Token 预算补充对照。
+
+不能因为 A2 生成了更长的序列、获得更多监督 Token，就把提升归因于数据增强。
+
+## C5. 训练任务
+
+第一阶段只做形成能单属性条件训练。
+
+训练目标仍然是：
+
+\[
+L_{\mathrm{AR}}
+=
+-\sum_t
+\log P_\theta(s_t|s_{<t},E_f)
+\]
+
+不增加对比学习损失。
+
+不增加新的辅助预测头。
+
+不修改 MatterGPT 网络。
+
+所有实验使用相同初始化权重。
+
+优先采用 P27 的共同原始架构初始化 Checkpoint。
+
+如果采用其他 Checkpoint，必须保证各组初始化完全一致，并说明它已经接受过哪些训练。
+
+## C6. 评价指标
+
+### 序列层
+
+- Validation NLL。
+- Perplexity。
+- Token Accuracy。
+- EOS NLL。
+- 不同序列长度下的 NLL。
+
+Validation 主评价始终使用固定 Canonical SLICES。
+
+另外单独使用多个合法视图做 Robustness Evaluation。
+
+### 结构层
+
+- Syntax Validity。
+- Parse Success。
+- Reconstruction Success。
+- Reasonable Structure Rate。
+- Unique Valid Structure Count。
+- Novelty。
+- Structural Diversity。
+
+### 条件生成层
+
+- 形成能代理 MAE。
+- 目标窗口命中率。
+- 全部生成请求中的属性命中率。
+- 合理结构中的属性命中率。
+
+### 计算效率
+
+- GPU Hours。
+- Supervised Tokens。
+- 每分钟合理且唯一结构产出。
+- CPU 解析和重构时间。
+
+所有生成结果同时使用 C0 和 C2。
+
+## C7. 放行标准
+
+GO：
+
+1. A2 优于 A0。
+2. A2 优于 A1。
+3. A2 在相同监督 Token 预算下仍有收益。
+4. 三个 Seed 方向一致。
+5. 合理且唯一结构产出改善。
+6. 结构多样性没有明显下降。
+7. 不是单纯增加数据曝光造成的收益。
+
+如果 A2 只优于 A0，但不优于 A1，不能证明动态增强本身有效。
+
+如果 A2 优于 A1，但不优于 A3，需要分析均衡采样是否才是主要贡献。
+
+如果只改善 NLL，没有改善结构生成，标记 CONDITIONAL GO，不直接作为毕业论文核心创新。
+
+---
+
+# 五、P29-D：创新候选二——Classifier-Free Guidance
+
+## D1. 原始 CFG 机制审计
+
+实际检查：
+
+- CFG 原始论文。
+- CrystalFormer 的条件 Dropout 实现。
+- MatterGPT 原始条件输入代码。
+- P27 初始化与训练代码。
+
+重点回答：
+
+1. MatterGPT 的形成能条件如何进入模型？
+2. 是否能够表示 Null Condition？
+3. 是否存在专用 Condition Embedding？
+4. 当前模型是否已经训练过无条件生成？
+5. P27 无条件预训练权重能否用于 CFG 初始化？
+6. 是否需要重新进行条件 Dropout 微调？
+
+不能直接将 P27 的无条件预训练模型当成完整 CFG 模型。
+
+CFG 需要同一个模型同时学习条件和无条件预测分布。
+
+## D2. Null Condition 的设计
+
+必须根据 MatterGPT 的实际条件输入方式设计。
+
+如果条件是独立的数值 Embedding：
+
+可以增加一个明确的 Null Condition 表示，并在训练时随机使用。
+
+如果条件是输入序列中的属性 Token：
+
+需要设计不会与真实材料属性混淆的 Null Condition 输入。
+
+不得简单把形成能设为 0，因为 0 可能是合法属性值。
+
+不得使用训练集均值冒充真正的无条件输入。
+
+如果需要新增一个可训练 Null Embedding，必须记录新增参数，并验证模型确实学会了无条件分布。
+
+## D3. Condition Dropout 训练
+
+训练时：
+
+\[
+c'=
+\begin{cases}
+c,&\text{概率 }1-p_{\mathrm{drop}}\\
+\varnothing,&\text{概率 }p_{\mathrm{drop}}
+\end{cases}
+\]
+
+保留原始自回归损失：
+
+\[
+L_{\mathrm{CFG}}=L_{\mathrm{AR}}(S|c')
+\]
+
+先比较：
+
+- G0：不使用 Condition Dropout。
+- G1：\(p_{\mathrm{drop}}=0.1\)。
+- G2：\(p_{\mathrm{drop}}=0.2\)。
+
+这些是候选实验参数，不是预先认定的最佳设置。
+
+所有模型从同一个初始化 Checkpoint 开始。
+
+使用相同训练样本、更新数、监督 Token 数和优化器。
+
+必须包含不使用 Dropout 的同预算继续训练对照。
+
+## D4. CFG 推理公式
+
+同一个前缀：
+
+\[
+s_{<t}
+\]
+
+分别计算：
+
+\[
+z_{\mathrm{cond}}
+=
+f_\theta(s_{<t},c)
+\]
+
+\[
+z_{\mathrm{uncond}}
+=
+f_\theta(s_{<t},\varnothing)
+\]
+
+然后：
+
+\[
+\boxed{
+z_{\mathrm{CFG}}
+=
+z_{\mathrm{uncond}}
++
+\gamma
+(z_{\mathrm{cond}}-z_{\mathrm{uncond}})
+}
+\]
+
+其中：
+
+- \(\gamma=0\)：无条件分布。
+- \(\gamma=1\)：普通条件分布。
+- \(\gamma>1\)：增强条件影响。
+
+对自回归 Token 分布进行 CFG 时，必须在完整词表 Logits 上按照正确的概率引导方式计算。
+
+不得把概率与 Logits 混用。
+
+### 引导强度
+
+验证：
+
+\[
+\gamma\in\{0,0.5,1.0,1.5,2.0\}
+\]
+
+其中：
+
+- 0：无条件生成对照。
+- 0.5：较弱条件引导。
+- 1.0：标准条件生成。
+- 1.5、2.0：增强条件引导。
+
+只允许使用验证集选择最终引导强度。
+
+测试集不能用于调参。
+
+## D5. 条件与无条件分支的一致性测试
+
+必须验证：
+
+1. 两个分支使用同一个 Transformer 权重。
+2. 两个分支使用同一个 SLICES 前缀。
+3. 两个分支只在条件输入上不同。
+4. Null Condition 经过训练。
+5. \(\gamma=1\) 时结果等价于普通条件模型。
+6. \(\gamma=0\) 时结果等价于无条件模型。
+7. 不存在未来 Token 信息泄漏。
+8. 不存在不同 Tokenizer 或词表。
+
+如果 \(\gamma=1\) 无法复现普通条件分布，说明实现存在问题。
+
+## D6. CFG 对照实验
+
+设置：
+
+| 编号 | 训练 | 推理 |
+|---|---|---|
+| G0 | 原始条件训练 | 普通条件采样 |
+| G1 | Condition Dropout 0.1 | \(\gamma=1\) |
+| G2 | Condition Dropout 0.1 | CFG 引导 |
+| G3 | Condition Dropout 0.2 | \(\gamma=1\) |
+| G4 | Condition Dropout 0.2 | CFG 引导 |
+
+G2、G4 分别测试多个引导强度。
+
+必须保证：
+
+G0、G1、G3 使用相同训练预算。
+
+不能把 CFG 引导效果与额外训练时间混淆。
+
+## D7. CFG 评价
+
+主要：
+
+- 形成能代理 MAE。
+- 目标窗口命中率。
+- 合理结构中的属性命中率。
+- Reasonable Structure Rate。
+- Unique Valid Structures。
+
+辅助：
+
+- Token NLL。
+- EOS NLL。
+- 生成序列长度。
+- 结构多样性。
+- Novelty。
+- 每分钟有效结构产出。
+
+每个模型都必须比较 C0 和 C2。
+
+特别检查：
+
+引导强度提高后，是否出现：
+
+- 结构有效率下降。
+- 序列长度异常。
+- 重复结构增加。
+- 结构多样性下降。
+- 属性命中率提高但有效结构总数下降。
+
+## D8. 计算成本
+
+CFG 推理通常需要同时计算条件和无条件分支。
+
+必须报告：
+
+- 单次条件前向耗时。
+- 双分支前向耗时。
+- KV Cache 是否可以分别缓存。
+- GPU 生成时间。
+- CPU 重构时间。
+- 每分钟合理且唯一结构数量。
+
+不能只报告属性命中率，不报告推理开销。
+
+## D9. 放行标准
+
+GO：
+
+1. Null Condition 训练可靠。
+2. CFG 的 \(\gamma=1\) 能复现普通条件模型。
+3. 至少一个 \(\gamma>1\) 在验证集上有稳定改善。
+4. 三个 Seed 方向一致。
+5. 目标属性命中率提高。
+6. 合理结构率没有不可接受的下降。
+7. 多样性没有明显恶化。
+8. 固定总计算预算下具有实际价值。
+
+STOP：
+
+- Condition Dropout 损害原始条件生成能力。
+- CFG 只是提高属性代理分数，没有独立结构验证。
+- 仅在单个 Seed 或单个条件下有效。
+- 引导增强导致结构模式坍缩。
+- 额外推理成本超过实际收益。
+
+---
+
+# 六、P29-E：两个方向的实验顺序
+
+两个方向必须独立执行。
+
+### 第一阶段：统一工程评价
+
+完成：
+
+- P27 C0 EOS 修复复核。
+- P20 等价视图一致性审计。
+- P26 数据分组核查。
+- P28 属性代理评价复核。
+
+### 第二阶段：随机等价序列增强 Pilot
+
+先进行：
+
+- A0。
+- A1。
+- A2。
+
+A3 作为进一步消融。
+
+使用一个 Seed，进行小规模训练。
+
+Pilot 通过后，扩展到三个 Seed。
+
+### 第三阶段：CFG Pilot
+
+先确认 Null Condition 的实际实现。
+
+然后进行：
+
+- G0。
+- G1。
+- G2。
+
+先使用一个 Seed。
+
+Pilot 通过后，再增加 G3、G4 和三个 Seed。
+
+### 第四阶段：独立判定
+
+分别给出：
+
+- Serialization Augmentation：GO / CONDITIONAL GO / STOP。
+- CFG：GO / CONDITIONAL GO / STOP。
+
+不得因为一项成功就自动保留另一项。
+
+### 第五阶段：联合实验
+
+只有两个方法都通过独立收益门槛后，才进行：
+
+- Baseline。
+- Serialization Augmentation。
+- CFG。
+- Serialization Augmentation + CFG。
+
+联合模型必须证明相对单独方法存在额外收益。
+
+---
+
+# 七、P29-F：统一公平评价协议
+
+所有正式模型：
+
+- 相同训练数据。
+- 相同验证集。
+- 相同测试集。
+- 相同 Tokenizer。
+- 相同词表。
+- 相同属性条件。
+- 相同模型初始化。
+- 相同优化器。
+- 相同训练预算。
+
+所有生成评价同时使用：
+
+- C0 原始采样。
+- C2 约束采样。
+
+C0 和 C2 必须使用 P28 修复后的首 EOS 处理程序。
+
+### 生成评价指标
+
+1. Syntax Validity。
+2. Parse Success。
+3. Reconstruction Success。
+4. Reasonable Structure Rate。
+5. Unique Valid Structures。
+6. Property MAE。
+7. Target Hit Rate。
+8. 合理结构中的属性命中率。
+9. Novelty。
+10. Structural Diversity。
+11. 每分钟合理且唯一结构产出。
+
+属性代理模型的预测只能称为代理评价。
+
+不能称为 DFT 验证。
+
+### Seed
+
+先进行单 Seed Pilot。
+
+只有 Pilot 通过，才使用：
+
+- Seed 42。
+- Seed 43。
+- Seed 44。
+
+三个 Seed 均必须报告。
+
+不能只报告最佳结果。
+
+### 统计
+
+- 95% Bootstrap CI。
+- Crystal Group 分组统计。
+- 分 Seed 统计。
+- 固定 Token Budget 对照。
+- 固定 GPU Hours 对照。
+
+不得将同一晶体的不同视图作为独立晶体进行统计。
+
+---
+
+# 八、P29-G：执行纪律
+
+本阶段允许小规模 GPU 训练。
+
+但必须：
+
+1. 先完成 CPU 数据审计。
+2. 先修复并统一 C0 读取。
+3. 先做随机等价视图单元测试。
+4. 先做 CFG Null Condition 单元测试。
+5. 再启动单 Seed Pilot。
+6. 只有通过后才扩大到三个 Seed。
+
+禁止：
+
+- 修改 P14—P28 历史数据。
+- 使用测试集视图进行训练。
+- 将未确认等价的 SLICES 视图作为正样本。
+- 将 P20 对比学习结果冒充随机增强收益。
+- 把 Condition Dropout 等同于 CFG 已经成功。
+- 使用不可靠的代理模型制造属性命中收益。
+- 只比较生成有效率而不比较唯一性。
+- 将额外监督 Token 曝光带来的收益归因于算法。
+- 在两个算法尚未独立通过前组合训练。
+- 未经验证就将它们写成论文原创创新。
+
+如果某个方向失败，完整保留结果并 STOP，不允许无限调整参数寻找有利结果。
+
+---
+
+# 九、P29 交付物
+
+建立：
+
+`experiments/P29_serialization_cfg/`
+
+生成：
+
+1. `reports/P29_eos_readout_audit.md`
+2. `reports/P29_equivalent_view_audit.md`
+3. `reports/P29_serialization_implementation.md`
+4. `reports/P29_serialization_pilot.md`
+5. `reports/P29_cfg_source_audit.md`
+6. `reports/P29_null_condition_audit.md`
+7. `reports/P29_cfg_pilot.md`
+8. `reports/P29_C0_C2_generation_results.md`
+9. `reports/P29_diversity_analysis.md`
+10. `reports/P29_throughput_analysis.md`
+11. `reports/P29_decision.md`
+12. `reports/P29_experiment_summary.csv`
+
+最终必须明确回答：
+
+1. P20 的等价视图能否在严格结构验证后稳定用于训练？
+2. 动态随机视图是否优于固定随机视图？
+3. 动态随机视图是否优于 Canonical SLICES？
+4. 是否存在独立于 Token 曝光数量的生成收益？
+5. CFG 是否能够可靠学习 Null Condition？
+6. CFG 是否改善形成能目标控制？
+7. CFG 是否牺牲结构有效率和多样性？
+8. 两种方法是否分别值得进入正式三个 Seed 实验？
+9. 是否存在联合收益？
+10. 哪两个算法最适合成为硕士论文核心创新？
+
+**本阶段最高优先级：先验证随机等价序列增强的训练收益，再验证 CFG 的连续属性引导能力。两项必须独立通过。**
+
+现在开始执行 P29。

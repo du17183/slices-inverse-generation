@@ -1,0 +1,528 @@
+# MatterGPT Alex-20 数据恢复与近似重建任务
+
+## 一、任务目标
+
+项目：SLICES + MatterGPT 晶体材料逆向生成。
+
+当前 P1 状态：CONDITIONAL GO。
+
+已经完成：
+
+- MatterGPT 原始模型复现。
+- FSM 动态语法约束解码。
+- 语法正确性与误拒绝验证。
+- 四臂采样策略对照。
+- 当前默认解码方案确定为 Mask → Top-p。
+
+当前数据问题：
+
+- 已恢复 280,033 条 SLICES–带隙数据。
+- 缺少完整形成能标签。
+- 缺少当前 checkpoint 对应的真实训练成员 ID。
+- 缺少原始 Train / Validation / Test 划分。
+- C2、C3 的正式训练分布门尚未通过。
+
+本次任务目标：
+
+1. 通过 Figshare API 获取完整 MatGPT Alex-20 数据。
+2. 获取 Hugging Face 上的 Alex-20 完整数据集。
+3. 重新尝试下载 MatterGPT 官方 Zenodo 数据。
+4. 比较三个来源的数据版本、字段和记录数量。
+5. 尽可能重建符合 MatterGPT 原论文筛选条件的 Alex-20 参考数据集。
+6. 统计形成能和带隙的联合分布。
+7. 判断 C2、C3 是否适合开展指定条件下的鲁棒性测试。
+8. 明确哪些结论可以用于毕设，哪些不能声称为原始 checkpoint 的训练分布结论。
+
+本次不进行模型训练和材料生成。
+
+## 二、执行环境与资源限制
+
+项目根目录：
+
+```bash
+@WORKSPACE@/SLICES_mattergpt_fsm/
+```
+
+输出目录：
+
+```bash
+@WORKSPACE@/SLICES_mattergpt_fsm/reports/cross_condition/alex20_reconstruction/
+```
+
+数据存放目录：
+
+```bash
+@WORKSPACE@/alex20_recovery/
+```
+
+严格限制：
+
+- GPU 使用量为 0。
+- 不运行 MatterGPT 推理。
+- 不训练模型。
+- 不生成 SLICES 材料。
+- 不运行 SLI2Cry。
+- 不运行 CHGNet、MatterSim、NequIP。
+- 不运行 DFT。
+- 不覆盖原始数据。
+- 不删除历史实验。
+- 不修改冻结 checkpoint。
+- 全部使用 CPU。
+
+允许进行：
+
+- 公开数据下载。
+- CSV、JSON、压缩包解析。
+- 数据清洗。
+- 数据关联。
+- 晶体结构元数据分析。
+- 统计分布计算。
+- 论文和源码核对。
+
+如果数据下载失败，记录 HTTP 状态和原因，不得绕过权限控制。
+
+## 三、P0：Figshare 数据恢复
+
+数据来源：
+
+https://figshare.com/articles/dataset/MatGPT_training_data_and_trained_models/34330655
+
+GitHub：
+
+https://github.com/devalab/MatGPT
+
+目标文件：
+
+```text
+Training_dataset_alex20_with_encoding.csv
+```
+
+优先使用 Figshare 官方 API：
+
+```bash
+curl -L \
+  https://api.figshare.com/v2/articles/34330655 \
+  -o figshare_metadata.json
+```
+
+### 执行步骤
+
+1. 获取完整文章元数据。
+2. 列出所有附件。
+3. 记录文件名、大小、下载 URL、文件 ID。
+4. 找到 Alex-20 CSV。
+5. 下载完整文件。
+6. 检查文件大小和完整性。
+7. 计算 SHA256。
+8. 检查 CSV 是否完整、有无截断。
+9. 解析字段及数据类型。
+10. 检查数据是否包含形成能、带隙、SLICES、CIF、晶系。
+
+重点字段：
+
+```text
+SLICES
+e_form
+band_gap_ind
+crystal_system_encoded
+CIF
+```
+
+实际字段名以文件为准。
+
+如果 Figshare API 失败：
+
+- 检查页面是否公开。
+- 检查文件下载 URL。
+- 尝试官方公开下载接口。
+- 记录具体错误。
+- 不要无限重复请求。
+
+特别注意：MatGPT 的 Figshare 文件是衍生数据，必须核对其来源和版本，不能直接认定为当前 MatterGPT checkpoint 的原始训练文件。
+
+## 四、P1：Hugging Face Alex-20 数据恢复
+
+数据集：
+
+https://huggingface.co/datasets/zdcao/alex-20
+
+优先检查：
+
+- 数据集卡。
+- 数据集版本。
+- Train Split。
+- Validation Split。
+- Test Split。
+- 数据文件列表。
+- 字段结构。
+- 数据规模。
+
+重点字段：
+
+```text
+mat_id
+structure
+e_form
+band_gap_ind
+e_above_hull
+```
+
+实际字段名称以仓库文件为准。
+
+建议优先使用 Hugging Face 官方接口：
+
+```python
+from huggingface_hub import HfApi
+
+api = HfApi()
+
+info = api.dataset_info("zdcao/alex-20")
+
+print(info)
+```
+
+再根据实际文件结构选择：
+
+```python
+from datasets import load_dataset
+
+ds = load_dataset("zdcao/alex-20")
+print(ds)
+```
+
+如果数据量较大：
+
+- 不要直接将所有结构载入内存。
+- 优先读取 Parquet 或 Arrow 分片。
+- 使用批处理。
+- 只提取必要字段。
+- 尽量保留原始 Split。
+- 不要重新划分并冒充原始划分。
+
+下载前先检查磁盘空间，避免下载过程中填满共享盘。
+
+如果下载失败，先检查缓存、网络和文件大小，再决定是否使用流式读取。
+
+### 必须回答的问题
+
+1. 该数据集到底有多少条？
+2. 是否真的包含 133.96 万条记录？
+3. Train / Validation / Test 的实际数量是多少？
+4. e_form 和 band_gap_ind 是否都存在？
+5. 是否提供结构 ID？
+6. 是否提供完整晶体结构？
+7. 是否包含 SLICES？
+8. 是否能够按照原论文筛选规则构建近似 Alex-20？
+
+## 五、P2：重新尝试 MatterGPT 官方 Zenodo
+
+来源：
+
+https://zenodo.org/records/16879675
+
+目标：
+
+```text
+MatterGPT_dataset.zip
+Training_dataset_alex20.csv
+```
+
+之前下载曾返回 HTTP 403。
+
+本次重新检查：
+
+1. Zenodo 公开记录状态。
+2. API 返回的文件元数据。
+3. 文件大小。
+4. 下载链接。
+5. 文件是否公开。
+6. 文件校验值。
+7. 是否存在不同版本。
+
+可以使用 Zenodo 官方 API：
+
+```text
+https://zenodo.org/api/records/16879675
+```
+
+如果文件可公开下载，尝试通过官方文件链接下载。
+
+如果仍然 HTTP 403：
+
+- 保存错误响应。
+- 记录文件名和时间。
+- 停止重复请求。
+- 不绕过权限限制。
+- 转向其他公开数据来源。
+
+如果下载成功，优先核对原始数据表和形成能标签。
+
+## 六、P3：三个数据来源的版本比较
+
+最终建立以下比较表：
+
+| 比较项目 | MatterGPT Zenodo | MatGPT Figshare | Hugging Face Alex-20 |
+|---|---|---|---|
+| 数据行数 | | | |
+| SLICES | | | |
+| e_form | | | |
+| band_gap_ind | | | |
+| CIF | | | |
+| material_id | | | |
+| structure_id | | | |
+| Train Split | | | |
+| Validation Split | | | |
+| Test Split | | | |
+| 数据版本 | | | |
+| SHA256 | | | |
+
+重点解释：
+
+280,033 与 306,533 相差 26,500 条。
+
+调查是否由以下因素造成：
+
+- 数据筛选。
+- 重复结构去除。
+- SLICES 编码失败。
+- 缺失属性。
+- 不同数据库快照。
+- 不同训练数据版本。
+- 不同预处理规则。
+
+必须使用真实数据和代码证明。
+
+不能为了让数量一致而人为补齐或删除数据。
+
+## 七、P4：重建 Alex-20 近似参考数据集
+
+如果 Hugging Face 数据集包含足够的形成能、带隙和结构信息，尝试按照 MatterGPT 原论文的方法重建一个近似参考集。
+
+重要原则：
+
+**重建数据集不等于恢复原始训练数据。**
+
+输出必须命名为：
+
+```text
+Alex20_Reconstructed_Reference
+```
+
+不能命名为：
+
+```text
+Original_MatterGPT_Training_Set
+```
+
+### 7.1 过滤条件
+
+先阅读 MatterGPT 原论文和原始数据预处理代码。
+
+确认原论文使用的：
+
+- 晶胞原子数范围。
+- 元素筛选规则。
+- 低维结构过滤。
+- 金属材料过滤。
+- SLICES 编码成功条件。
+- 数据去重方式。
+- 形成能和带隙缺失处理。
+
+逐条实现。
+
+如果某项规则无法恢复，明确标记为 UNKNOWN，不得自行猜测。
+
+### 7.2 数据关联
+
+优先使用：
+
+```text
+material_id
+structure_id
+```
+
+进行数据关联。
+
+如果没有结构 ID，可以使用晶体结构标准化后的结构指纹或结构匹配方法。
+
+不能只用化学式进行匹配。
+
+同一化学式可能对应不同晶体结构。
+
+尤其注意：已经发现同一个 SLICES 字符串可能关联多个不同带隙，因此不能将 SLICES 字符串直接当成唯一材料 ID。
+
+### 7.3 数据去重
+
+区分：
+
+1. 完全相同的 CIF。
+2. 同一晶体结构的不同文件表示。
+3. 同一结构的不同 SLICES 表示。
+4. 同一拓扑但不同晶格参数和原子坐标。
+5. 不同结构但相同化学式。
+
+优先采用结构 ID 或经过验证的 Pymatgen StructureMatcher 进行结构去重。
+
+保留去重前后的数量。
+
+## 八、P5：C1、C2、C3 联合属性分布分析
+
+三个条件：
+
+| 条件 | Formation Energy | Band Gap |
+|---|---:|---:|
+| C1 | -1.0 eV/atom | 2.0 eV |
+| C2 | -2.0 eV/atom | 2.0 eV |
+| C3 | -1.0 eV/atom | 3.0 eV |
+
+邻域统一采用：
+
+```python
+abs(e_form - target_e_form) <= 0.25
+
+abs(band_gap - target_band_gap) <= 0.25
+```
+
+分别统计：
+
+- 原始数据全集。
+- 重建参考数据集。
+- 原始公开 Train Split（如果存在）。
+- 原始公开 Validation Split（如果存在）。
+- 原始公开 Test Split（如果存在）。
+
+必须区分：
+
+- 真实原始训练集统计。
+- 完整数据集统计。
+- 重建参考数据统计。
+- 外部 MP20 参考统计。
+
+不得将这些数据混为一谈。
+
+### 联合分布分析
+
+计算：
+
+1. 形成能分布。
+2. 带隙分布。
+3. 二维联合分布。
+4. 三个目标附近的局部密度。
+5. 不同目标之间的样本重叠。
+6. 属性 Pearson 和 Spearman 相关性。
+7. 各区域最近邻距离。
+8. 不同晶系在目标区域中的分布。
+
+输出二维密度图和三目标邻域可视化。
+
+## 九、P6：明确 C2、C3 后续实验的科学定位
+
+最终需要给出三种可选实验定位。
+
+### 方案 A：原始训练分布内泛化
+
+必须满足：
+
+- 数据与当前 checkpoint 的来源关系可靠。
+- 原始形成能和带隙标签完整。
+- 真实训练成员清单可恢复。
+- 训练集和测试集划分可确认。
+
+满足后才可以声称训练分布内泛化。
+
+### 方案 B：公开 Alex-20 参考分布上的条件鲁棒性
+
+如果能够恢复完整双属性数据，但无法恢复当前 checkpoint 的真实训练划分：
+
+可以进行 C2、C3 条件生成对比。
+
+但结论只能是：
+
+在指定条件和公开 Alex-20 参考数据环境下，FSM 是否具有鲁棒性。
+
+不能声称训练分布内泛化。
+
+### 方案 C：指定条件下的解码鲁棒性
+
+如果无法恢复完整双属性参考数据：
+
+仍然可以运行 A/B 配对实验。
+
+但只能比较：
+
+- SLICES 合法率。
+- 图有效率。
+- CIF 重建成功率。
+- 生成多样性。
+- 生成效率。
+
+不讨论训练数据覆盖率。
+
+### 决策表
+
+| 条件 | 结论 |
+|---|---|
+| 恢复真实训练集和划分 | 可以研究训练分布内泛化 |
+| 恢复完整双属性参考集但无真实划分 | 只做外部条件鲁棒性 |
+| 只恢复部分数据 | 只做指定输入下的解码鲁棒性 |
+| 完全无法恢复 | 保留 C1 结果，停止数据追查 |
+
+## 十、输出文件
+
+所有输出：
+
+```text
+@WORKSPACE@/SLICES_mattergpt_fsm/reports/cross_condition/alex20_reconstruction/
+```
+
+数据：
+
+```text
+@WORKSPACE@/alex20_recovery/
+```
+
+交付：
+
+```text
+Alex20_Reconstruction_Report.md
+figshare_recovery_report.md
+huggingface_recovery_report.md
+zenodo_recovery_report.md
+dataset_version_comparison.csv
+dataset_schema_comparison.csv
+alex20_reconstructed_reference.csv
+dataset_filtering_analysis.md
+structure_deduplication_report.md
+alex20_property_distribution.csv
+alex20_joint_property_distribution.csv
+condition_support_comparison.csv
+mp20_reference_comparison.csv
+P1_cross_condition_experiment_recommendation.md
+download_manifest.csv
+SHA256SUMS
+environment_manifest.txt
+figures/
+```
+
+如果数据集文件过大，报告中不要复制整个数据文件，只提供路径、文件大小、SHA256 和读取脚本。
+
+## 十一、执行纪律
+
+1. 必须实际尝试三个公开数据源。
+2. Figshare 优先使用官方 API。
+3. Hugging Face 优先检查数据集分片和 Split。
+4. Zenodo 优先检查官方 API。
+5. 不绕过 HTTP 403。
+6. 不覆盖原始数据。
+7. 不将衍生数据冒充原始 MatterGPT 数据。
+8. 不将重新划分的数据冒充真实训练划分。
+9. 不使用化学式进行不可靠的结构关联。
+10. 不虚构形成能。
+11. 不虚构材料 ID。
+12. 不使用 GPU。
+13. 不运行模型推理。
+14. 不启动跨条件生成。
+15. 所有数据都计算 SHA256。
+16. 所有结果必须保留来源和处理记录。
+
+**现在开始执行：先恢复 Figshare，再恢复 Hugging Face Alex-20，最后重试 Zenodo。取得数据后进行版本核对、近似 Alex-20 重建、结构去重和 C1/C2/C3 联合分布分析。最终给出 C2/C3 应该采用哪一种科学实验定位。整个过程 GPU 使用量必须为 0。**

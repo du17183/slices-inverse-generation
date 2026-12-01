@@ -1,0 +1,440 @@
+# P19：基于动态合法端点集合的归一化辅助损失研究
+
+## 一、研究目标
+
+项目：
+
+`@PROJECT_ROOT@`
+
+本阶段研究一个新的候选算法创新：
+
+**Dynamic Legal-Set Normalized Auxiliary Loss（动态合法集合归一化辅助损失）**
+
+研究背景：
+
+P14—P18 已完成以下实验：
+
+- MatterGPT v4.0.2 工程基线。
+- C2 结构约束解码。
+- Cross-Attention + Gate 实验，判定 STOP。
+- Graph-aware Attention CPU 验证，判定 STOP。
+
+P18 的关键发现：
+
+1. SLICES 增量周期图解析与原生解析一致。
+2. 图结构特征可以显著改善 EOS 合法性预测。
+3. 图结构 Probe 在边端点预测中 Top-1 有提升，但 Cross Entropy 恶化。
+4. 稠密 Graph Bias 造成明显注意力计算开销。
+5. 不建议启动 Graph Bias GPU Pilot。
+
+当前提出的替代方向：
+
+不改变 Transformer Attention，而是在训练时利用 SLICES 前缀图状态构造动态合法端点候选集合，通过辅助损失改善合法候选之间的概率分配。
+
+本阶段首先进行 CPU 验证。
+
+不允许直接启动完整 Transformer 训练。
+
+## 二、P19-A：审计 P18 的数据与代码
+
+首先读取：
+
+- `experiments/P18_graph_attention_cpu/reports/P18_graph_probe_results.md`
+- `experiments/P18_graph_attention_cpu/reports/P18_architecture_proposal.md`
+- `experiments/P18_graph_attention_cpu/reports/P18_causality_audit.md`
+- `experiments/P18_graph_attention_cpu/reports/P18_prefix_parser.md`
+- `experiments/P17_cross_attention/reports/P17_decision.md`
+
+确认：
+
+1. Prefix Parser 的实际接口。
+2. Token 到节点和边的映射。
+3. 合法端点集合的构造逻辑。
+4. P18 Probe 的标签定义。
+5. 训练集和验证集 Group ID。
+6. M1 Checkpoint。
+7. 词表和 LM Head。
+8. 原始 MatterGPT 的完整词表预测分布。
+
+所有历史结果只读。
+
+新目录：
+
+`experiments/P19_legal_endpoint_loss/`
+
+## 三、P19-B：严格定义动态合法候选集合
+
+对每个预测边端点的前缀：
+
+\[
+s_{<t}
+\]
+
+利用增量 Prefix Parser 得到：
+
+\[
+G_t=\operatorname{ParsePrefix}(s_{<t})
+\]
+
+根据实际 SLICES 语法构造：
+
+\[
+\mathcal V_t^{legal}
+=
+\operatorname{LegalEndpoints}(G_t)
+\]
+
+要求：
+
+1. 候选必须来自当前前缀已经声明且可引用的节点。
+2. 不能使用未来 Token。
+3. 必须考虑当前边解析状态。
+4. 必须考虑节点编号限制。
+5. 必须遵守实际 SLICES 词法规则。
+6. 必须处理重复边和其他不允许的连接。
+7. 对于当前没有合法候选的前缀，不得强行构造非空集合。
+8. 每个训练样本的真实端点必须属于其合法集合。
+
+建立检查：
+
+\[
+y_t\in\mathcal V_t^{legal}
+\]
+
+如果不成立，记录 Parser、Label 或数据错误，不得静默丢弃。
+
+分别统计：
+
+- 合法候选数量。
+- 平均候选集合大小。
+- 候选集合最大值。
+- 候选集合最小值。
+- 不同节点数条件下的候选分布。
+- 第一端点和第二端点的候选分布。
+- 真实端点在候选集合中的排名。
+
+特别注意：第一端点和第二端点可能具有不同的合法性条件，应分别统计，不能混为一个任务。
+
+## 四、P19-C：实现三种训练目标
+
+所有方法使用相同的 MatterGPT 词表输出：
+
+\[
+z_t=W_{\mathrm{LM}}h_t+b
+\]
+
+其中 \(z_t\) 是完整词表 Logits。
+
+### L0：原始全词表自回归损失
+
+\[
+L_{\mathrm{AR}}
+=
+-\sum_t
+\log
+\operatorname{softmax}(z_t)_{y_t}
+\]
+
+作为基础对照。
+
+### L1：加权端点损失
+
+在原始全词表交叉熵基础上，对端点预测位置增加权重：
+
+\[
+L_1
+=
+L_{\mathrm{AR}}
++
+\lambda_w
+\frac{1}{N_e}
+\sum_{t\in E}
+CE_{\mathrm{vocab}}(z_t,y_t)
+\]
+
+其中：
+
+- E 为端点预测位置集合。
+- \(N_e\) 为端点位置数量。
+- \(\lambda_w\) 为权重。
+
+该方法不改变合法候选集合，只是增加端点 Token 的训练权重。
+
+### L2：合法集合归一化辅助损失
+
+首先构造合法集合上的条件概率：
+
+\[
+P_{\mathrm{legal}}(v|s_{<t})
+=
+\frac{\exp(z_t(v))}
+{\sum_{u\in\mathcal V_t^{legal}}\exp(z_t(u))}
+\]
+
+然后：
+
+\[
+L_{\mathrm{legal}}
+=
+-\frac{1}{N_e}
+\sum_{t\in E}
+\log P_{\mathrm{legal}}(y_t|s_{<t})
+\]
+
+联合目标：
+
+\[
+\boxed{
+L_2=L_{\mathrm{AR}}+\lambda_lL_{\mathrm{legal}}
+}
+\]
+
+这一目标在保留原始全词表语言模型训练的同时，额外要求模型学会在合法候选之间选择正确端点。
+
+### 重要理论检查
+
+必须明确：
+
+\[
+L_{\mathrm{legal}}
+\]
+
+本身不保证模型增加合法候选在全词表中的总概率质量。
+
+因此定义诊断指标：
+
+\[
+M_{\mathrm{legal}}
+=
+\sum_{v\in\mathcal V_t^{legal}}
+\operatorname{softmax}(z_t)_v
+\]
+
+同时报告：
+
+- 合法集合内部 Cross Entropy。
+- 全词表 Cross Entropy。
+- 合法集合概率质量。
+- Top-1 Accuracy。
+- Top-k Accuracy。
+- MRR。
+
+如果合法集合内部损失下降，但全词表合法概率质量没有改善，必须如实报告。
+
+可以将合法概率质量作为后续独立研究方向，但本阶段不要提前增加多个损失模块。
+
+## 五、P19-D：CPU 离线验证
+
+首先检查 P18 是否保存了完整的模型 Logits、隐藏状态和逐前缀合法候选集合。
+
+如果已经保存，直接使用。
+
+如果没有：
+
+使用 M1 冻结 Checkpoint 在 CPU 上执行前向推理，提取部分训练集和验证集的隐藏状态与 Logits。
+
+禁止修改原始 Checkpoint。
+
+建立可复现的缓存：
+
+- Hidden States。
+- Vocabulary Logits。
+- Gold Token。
+- Prefix Graph State。
+- Legal Endpoint Set。
+- Crystal Group ID。
+- Endpoint Type。
+- Sequence Position。
+
+不要使用测试集设计损失或选择超参数。
+
+### CPU 实验一：损失和梯度检查
+
+对相同 Logits 分别计算：
+
+- L0。
+- L1。
+- L2。
+
+检查：
+
+1. Loss 数值是否稳定。
+2. 是否存在 NaN。
+3. 是否存在空合法集合。
+4. 真实标签是否在合法集合中。
+5. 梯度是否正常。
+6. 不同候选集合大小下梯度是否异常。
+7. 不同节点数下损失是否存在系统性偏差。
+
+分析 L1 与 L2 对 Logits 的梯度差异。
+
+### CPU 实验二：冻结主干的轻量训练验证
+
+如果 CPU 资源允许，进一步执行一个轻量预测实验：
+
+- 冻结 MatterGPT Transformer Backbone。
+- 使用相同的缓存隐藏状态。
+- 保持相同的词表输出头结构。
+- 仅训练经过审计的输出侧可训练参数。
+- 分别使用 L0、L1、L2。
+- 使用相同初始化。
+- 使用相同训练样本和更新预算。
+
+如果原模型使用权重绑定，必须检查并保持一致，不允许为了方便而静默破坏权重绑定。
+
+这部分是 CPU 预筛选，不是完整 Transformer 的正式训练结果。
+
+必须将其标记为：
+
+**Frozen-Backbone CPU Objective Pilot。**
+
+不能将它直接当作完整模型收益。
+
+## 六、P19-E：参数和损失权重消融
+
+先从小范围开始：
+
+\[
+\lambda_w\in\{0.25,0.5,1.0,2.0\}
+\]
+
+\[
+\lambda_l\in\{0.25,0.5,1.0,2.0\}
+\]
+
+权重只允许在验证集上选择。
+
+测试集保持封存。
+
+同时检查不同候选集合大小的表现：
+
+- 2—4 个合法候选。
+- 5—8 个合法候选。
+- 9 个以上合法候选。
+
+如果合法候选数量差异导致损失权重失衡，需要进行归一化或分组报告。
+
+不要只报告所有端点的平均值。
+
+## 七、P19-F：核心评价指标
+
+### 排序能力
+
+- Top-1 Accuracy。
+- Top-3 Accuracy。
+- MRR。
+- Macro-F1。
+
+### 概率质量
+
+- Legal-set Cross Entropy。
+- Full-vocabulary Cross Entropy。
+- Legal Mass。
+- Brier Score。
+- ECE。
+
+### 结构生成相关
+
+- 正确边端点数量。
+- 结构终止前的剩余合法连接数量。
+- C0 采样下的合理结构率。
+- C2 采样下的合理结构率。
+- 合理且唯一结构数量。
+- 每分钟合理且唯一结构数量。
+
+### 统计要求
+
+按 Crystal Group ID 进行分组 Bootstrap。
+
+不能把同一晶体的多个前缀当作独立晶体。
+
+训练集、验证集和测试集保持结构级隔离。
+
+## 八、P19-G：GPU Pilot 放行条件
+
+满足以下条件才建议启动完整 Transformer GPU Pilot：
+
+1. L2 相对 L0 的合法集合 Cross Entropy 有明确改善。
+2. L2 相对 L1 的排序能力有可信改善。
+3. 全词表 Cross Entropy 不出现不可接受的恶化。
+4. 合法集合概率质量没有明显下降。
+5. 第一端点和第二端点任务均不存在严重退化。
+6. 不同候选集合大小下结果稳定。
+7. 没有未来信息泄漏。
+8. CPU 预筛选结果在多个 Crystal Group 划分下可重复。
+
+如果 L2 只改善 Top-1，但概率质量持续恶化，则 STOP。
+
+如果 L2 与 L1 没有明显差异，则没有必要引入更复杂的合法集合损失。
+
+如果 L2 仅改善候选内部排序，但对 C0 和 C2 生成质量都没有合理改善证据，则标记 INCONCLUSIVE。
+
+## 九、后续 GPU 实验设计
+
+只有 CPU 门通过后，才进入下一阶段。
+
+建议正式 GPU Pilot 比较：
+
+- G0：M1 原始 MatterGPT。
+- G1：M1 + 加权端点损失。
+- G2：M1 + 合法集合归一化辅助损失。
+
+三个模型使用：
+
+- 相同初始化。
+- 相同训练数据。
+- 相同更新预算。
+- 相同训练 Seed。
+- 相同优化器。
+- 相同训练精度。
+
+先进行一个 Seed 的 Pilot，确认训练稳定后再扩展到三个 Seed。
+
+每个模型必须使用 C0 和 C2 两种解码评价。
+
+不增加 Graph Bias，不增加 Cross-Attention，不增加 Dynamic Gate。
+
+## 十、P19 交付物
+
+生成：
+
+1. `reports/P19_legal_set_definition.md`
+2. `reports/P19_loss_derivation.md`
+3. `reports/P19_cpu_gradient_analysis.md`
+4. `reports/P19_frozen_backbone_pilot.md`
+5. `reports/P19_endpoint_ranking_results.md`
+6. `reports/P19_probability_mass_analysis.md`
+7. `reports/P19_decision.md`
+8. `reports/P19_experiment_summary.csv`
+
+最终明确回答：
+
+1. 合法集合归一化损失是否比普通加权损失更有效？
+2. 是否同时改善 Top-1 和 Cross Entropy？
+3. 是否改善真实端点的概率质量？
+4. 是否改善第二端点预测？
+5. 是否对不同候选集合大小都稳定？
+6. 是否值得启动完整 Transformer 训练？
+7. 这个方法是否有资格成为毕业论文的候选创新点？
+
+## 十一、执行纪律
+
+本阶段优先使用 CPU。
+
+不启动大规模 GPU 训练。
+
+不修改原始 Checkpoint。
+
+不修改 C0、C2 解码规则。
+
+不改变数据划分。
+
+不使用测试集进行参数选择。
+
+不允许将 CPU Probe 结果冒充完整 Transformer 生成收益。
+
+如果损失函数没有明确改善，直接 STOP，不要为了获得算法创新点而强行继续。
+
+**本阶段核心目标：证明动态合法候选集合的归一化辅助损失，能够提供比普通端点加权交叉熵更有效的训练信号。**
+
+现在开始执行 P19。

@@ -1,0 +1,708 @@
+# P9：MatterGPT 多性质条件生成与不确定性引导材料候选搜索研究
+
+## 一、研究目标
+
+基于 SLICES / MatterGPT，重新寻找具有独立算法贡献的材料逆向生成方法。
+
+此前研究结论：
+
+1. PGCD：前缀安全性通过，但没有证明实际生成收益。
+2. RAPG：具有理论剪枝能力，但历史轨迹中没有观察到额外计算收益。
+3. AMFR：当前自适应预算策略停止。
+4. SGAL：解析梯度有加速证据，但困难结构上质量保护导致回退比例过高。
+5. NCAO：可以逃离已知鞍点，但没有证明比简单随机扰动更有价值。
+6. P6–P8：保留为论文中的解析梯度、数值优化和负结果证据。
+
+上述实验全部归档，不再继续扩大。
+
+本轮研究方向：
+
+**基于多性质条件生成与不确定性引导搜索的材料逆向设计。**
+
+核心研究问题：
+
+给定目标带隙、形成能等性质要求，MatterGPT 可以生成大量候选，但如何在有限计算预算内，从中找到更多真正满足目标、能够成功重建、具有足够稳定性和结构多样性的材料？
+
+重点探索：
+
+- 多性质条件生成；
+- 性质预测器及不确定性估计；
+- 多候选排序；
+- Pareto 多目标搜索；
+- Batch Bayesian Optimization；
+- 多样性约束；
+- 生成后偏好优化；
+- 重建成功率与性质质量联合评价。
+
+本轮不预设任何方法一定有效。
+
+最终目标不是提高性质预测器的准确率本身，而是提高：
+
+Qualified Novel Materials / Total Compute Cost。
+
+即单位计算成本获得的合格新材料数量。
+
+---
+
+# 二、执行资源与历史实验保护
+
+本轮第一阶段只使用 CPU。
+
+| 资源 | 要求 |
+|---|---|
+| compute-1 GPU 3 | 暂不使用 |
+| compute-1 GPU 4 | 暂不使用 |
+| CPU | 数据审计、预测器训练、候选搜索 |
+| MatterGPT | 不重新训练 |
+| DFT | 不执行 |
+| SLI2Cry | 仅使用必要的已有结构数据和轻量验证 |
+
+首先检查：
+
+- hostname；
+- CPU 核数；
+- 内存；
+- 磁盘；
+- Python 环境；
+- 项目 Git commit；
+- 当前运行任务。
+
+禁止：
+
+- 覆盖 P0–P8 实验；
+- 删除历史 Checkpoint；
+- 修改原始数据；
+- 抢占其他 GPU；
+- 自动启动大型训练；
+- 进行大规模 DFT。
+
+项目根目录：
+
+@WORKSPACE@/
+
+历史实验：
+
+- experiments/20261120_compute-1_pgcd_amfr_p0/
+- experiments/20261121_compute-1_pgcd_p1/
+- experiments/20261121_compute-1_pgcd_p2/
+- experiments/20261121_compute-1_pgcd_p3/
+- experiments/20261121_compute-1_pgcd_p4/
+- experiments/20261121_compute-1_pgcd_p5/
+- experiments/20261121_compute-1_sli2cry_p6/
+- experiments/20261121_compute-1_sli2cry_p7/
+- experiments/20261121_compute-1_sli2cry_p8/
+
+重新核查历史文件 SHA256，确保本轮不修改归档结果。
+
+---
+
+# 三、第一阶段：重新审计材料数据和性质标签
+
+优先恢复 P2–P4 已经固定的数据集。
+
+固定划分：
+
+| 数据集 | 数量 |
+|---|---:|
+| Train | 1903 |
+| Validation | 238 |
+| Test | 238 |
+| Total | 2379 |
+
+如果数据文件不存在，先查找原始数据，不得擅自重新构造数据集冒充历史版本。
+
+## 3.1 性质标签审计
+
+分别检查两个目标性质。
+
+优先核查：
+
+- Formation Energy；
+- Band Gap。
+
+必须确认：
+
+1. 每个标签的单位；
+2. 计算来源；
+3. 是否来自 DFT；
+4. 是否来自机器学习势；
+5. 是否存在缺失值；
+6. 是否存在异常值；
+7. 是否使用相同计算协议；
+8. 两个性质之间是否存在明显关联。
+
+不能把 NequIP、CHGNet、M3GNet 的预测值与 DFT 标签混在一起。
+
+建立完整的性质标签数据字典。
+
+## 3.2 数据泄漏审计
+
+检查：
+
+- CIF 完全重复；
+- SLICES 完全重复；
+- 不同原子排序的相同结构；
+- 相同 reduced formula；
+- 相同晶体原型；
+- 相同结构不同数据库 ID；
+- 训练集和测试集之间的近重复。
+
+尤其注意：
+
+不能通过不同 SLICES 字符串表示同一个晶体，就将其作为独立测试样本。
+
+优先使用 P2 已有的固定划分。
+
+如果发现结构重复，先报告，不得擅自重新划分后仍声称使用原始测试协议。
+
+输出：
+
+- Dataset_Audit.md
+- Property_Label_Audit.md
+- Leakage_Audit.md
+
+---
+
+# 四、第二阶段：性质预测器研究
+
+这部分是候选搜索的基础。
+
+但必须明确：
+
+性质预测器只是代理模型，不是真实材料性质计算器。
+
+## 4.1 建立预测器 Baseline
+
+比较以下方法。
+
+### P0：简单基线
+
+- 均值预测；
+- Ridge Regression；
+- Random Forest；
+- Extra Trees。
+
+### P1：组成特征模型
+
+输入：
+
+- 元素种类；
+- 元素比例；
+- 平均原子属性；
+- 元素属性统计量；
+- 原子数量。
+
+可使用公开的元素属性表。
+
+### P2：结构特征模型
+
+在可复现的条件下增加：
+
+- 配位环境；
+- 晶格特征；
+- 周期图特征；
+- 结构指纹。
+
+优先使用已有 CPU 环境支持的模型。
+
+不要为了训练复杂 GNN 而重新安装庞大的依赖。
+
+## 4.2 多模型 Ensemble
+
+训练多个不同模型：
+
+f_1(x), f_2(x), ..., f_M(x)
+
+计算：
+
+预测均值：
+
+μ(x) = (1/M) Σ f_m(x)
+
+预测方差：
+
+u(x) = Var[f_1(x), ..., f_M(x)]
+
+同时研究：
+
+- Ensemble；
+- Bootstrap；
+- Quantile Regression；
+- Conformal Prediction。
+
+需要区分：
+
+模型间方差不等于真实预测误差。
+
+必须使用 Validation 校准不确定性。
+
+## 4.3 评价指标
+
+对于连续性质：
+
+- MAE；
+- RMSE；
+- R²；
+- Spearman Correlation；
+- Pearson Correlation。
+
+对于不确定性：
+
+- NLL；
+- Calibration Error；
+- Prediction Interval Coverage；
+- Prediction Interval Width；
+- Error-Risk Correlation。
+
+特别关注候选排序能力。
+
+因为逆向生成中，预测器最重要的用途不一定是精确预测数值，而是能够正确区分好候选与差候选。
+
+## 4.4 严格数据划分
+
+- Train：训练预测器；
+- Validation：模型选择和不确定性校准；
+- Test：最终一次性评价。
+
+不能使用测试集性质标签调整：
+
+- 不确定性权重；
+- 搜索策略；
+- Pareto 参数；
+- 目标性质容差。
+
+如果当前 1903/238/238 划分不足以支持稳定评估，先报告统计功效不足，不要擅自使用测试集反复调参。
+
+---
+
+# 五、第三阶段：候选排序算法
+
+这一部分是本轮最重要的研究对象。
+
+先不训练 MatterGPT。
+
+利用已有候选结构，验证不同搜索策略是否能够提高目标性质命中率。
+
+如果历史项目中存在 MatterGPT 生成候选，优先恢复并使用。
+
+如果不存在，不得伪造生成数据。
+
+可以先使用固定 Test 候选池进行离线排序基准，但必须明确这只是候选排序实验，不等同于完整材料逆向生成。
+
+## 5.1 目标性质定义
+
+假设用户指定：
+
+- 目标带隙 \(E_g^*\)；
+- 目标形成能 \(E_f^*\)。
+
+定义归一化目标距离：
+
+D(x) = w_g d_g(x) + w_f d_f(x)
+
+其中：
+
+d_g 和 d_f 分别表示带隙与形成能相对于目标的归一化误差。
+
+不能直接把不同单位的性质相加。
+
+权重必须预先确定，并进行敏感性分析。
+
+## 5.2 排序方法
+
+比较：
+
+A0：随机选择。
+
+A1：按性质预测误差排序。
+
+A2：按预测误差 + 稳定性排序。
+
+A3：按预测误差 + 不确定性排序。
+
+A4：预测误差 + 不确定性 + 多样性联合排序。
+
+A5：Pareto 多目标选择。
+
+A6：不确定性引导的 Batch Bayesian Optimization。
+
+所有方法从相同候选池出发。
+
+## 5.3 不确定性引导评分
+
+探索：
+
+Score(x) = -D(x) + β U(x)
+
+其中：
+
+- D(x)：目标性质误差；
+- U(x)：预测不确定性；
+- β：不确定性探索系数。
+
+这里需要特别注意：
+
+不确定性高不等于材料更好。
+
+不能无限奖励高不确定性候选。
+
+建议比较：
+
+1. 纯 exploitation；
+2. 纯 uncertainty exploration；
+3. UCB；
+4. Expected Improvement；
+5. Lower Confidence Bound；
+6. 多样性约束的 Batch Selection。
+
+参数只能通过 Validation 确定。
+
+## 5.4 多样性约束
+
+不能让搜索结果集中于相同结构原型。
+
+研究：
+
+- Composition Distance；
+- Crystal Structure Fingerprint；
+- Periodic Graph Similarity；
+- StructureMatcher；
+- Max-Min Diversity；
+- DPP（Determinantal Point Process）。
+
+选择候选时同时考虑性质目标和结构差异。
+
+需要评价：
+
+- 选中候选的唯一率；
+- 结构原型数量；
+- 元素组成覆盖；
+- 候选之间的平均结构距离。
+
+---
+
+# 六、第四阶段：Pareto 多目标搜索
+
+当目标性质不止一个时，不能只用固定加权和。
+
+研究 Pareto 前沿。
+
+对于目标向量：
+
+F(x) = [d_g(x), d_f(x)]
+
+如果不存在另一个候选 y，使得：
+
+d_g(y) ≤ d_g(x)
+
+d_f(y) ≤ d_f(x)
+
+且至少一项严格更优，则 x 属于非支配候选。
+
+比较：
+
+- 固定加权和；
+- Pareto Front；
+- NSGA-II（如果实现成本合理）；
+- Pareto + 不确定性；
+- Pareto + 多样性约束。
+
+重点回答：
+
+是否能够在相同候选预算下获得更好的目标性质覆盖？
+
+输出：
+
+- Pareto 前沿图；
+- 各目标命中率；
+- 非支配候选数量；
+- 候选多样性；
+- 选择成本。
+
+不能仅报告 Pareto 候选数量增加，就认定材料质量提升。
+
+---
+
+# 七、第五阶段：验证预测器是否发生奖励投机
+
+这是本研究的强制实验。
+
+不确定性引导和性质排序容易产生一个问题：
+
+生成模型找到预测器认为很好的结构，但真实结构性质并不好。
+
+因此必须构造代理模型失效测试。
+
+## 7.1 评价方式
+
+将预测器排序结果与真实测试标签比较。
+
+分析：
+
+- Top-k 预测误差；
+- Top-k 实际误差；
+- 预测最优与实际最优的差异；
+- 高不确定性候选的实际表现；
+- 不同结构类别上的误差。
+
+## 7.2 OOD 分析
+
+按以下维度检查分布外候选：
+
+- 未见组成；
+- 未见结构原型；
+- 高原子数；
+- 少数元素体系；
+- 不同晶系；
+- 不同周期图结构。
+
+分析模型不确定性是否能够识别预测失败。
+
+如果 Ensemble 方差不能有效识别 OOD 误差，不得将其作为可靠的搜索奖励。
+
+## 7.3 独立评价
+
+测试集预测结果只能用于最终评价。
+
+对于后续真实生成候选：
+
+- MLIP 用于快速预筛选；
+- DFT 用于少量最终验证；
+- 两者必须分别报告。
+
+不能用同一个模型既生成奖励，又独立证明材料性质正确。
+
+---
+
+# 八、第六阶段：重建成功率和性质联合评价
+
+前面 P0–P8 已经证明：
+
+SLICES 字符串通过检查，不代表能够成功进行三维结构重建。
+
+因此后续候选搜索不能只考虑性质预测。
+
+定义候选质量：
+
+Q(x) = [Q_property, Q_reconstruction, Q_stability, Q_novelty]
+
+分别评价：
+
+1. 目标性质误差；
+2. SLI2Cry 成功率；
+3. MLIP 稳定性；
+4. 结构新颖性；
+5. 多样性。
+
+本轮如果已有候选结构，可以恢复其历史重建结果。
+
+没有重建记录时，不要把结构合法性当成重建成功。
+
+不进行大规模新增 SLI2Cry 计算。
+
+先研究是否存在可靠的重建成功预测标签。
+
+---
+
+# 九、第七阶段：算法创新性查重
+
+围绕以下研究方向重新检索：
+
+- uncertainty-aware materials generation；
+- Bayesian optimization for inverse materials design；
+- multi-objective crystal generation；
+- Pareto guided material discovery；
+- active learning for crystal generation；
+- diverse batch selection；
+- generative flow networks for materials；
+- preference optimization for scientific generation；
+- uncertainty calibration for materials property prediction；
+- closed-loop inverse materials design。
+
+重点对比：
+
+- MatterGen；
+- MatterGPT；
+- GenMS；
+- SHAFT；
+- NextCrystal；
+- 其他性质引导生成和材料搜索方法。
+
+每项记录：
+
+- 论文名称；
+- 年份；
+- 链接；
+- 主要机制；
+- 是否有开源代码；
+- 是否使用不确定性；
+- 是否使用 Pareto；
+- 是否进行真实结构验证；
+- 与本研究的差异；
+- 能否构成新贡献。
+
+不能将普通 Ensemble、UCB、Pareto 排序直接包装为新算法。
+
+需要找到真正的材料生成专用机制，例如：
+
+周期图多样性约束与性质不确定性之间的联合选择策略，或者重建失败风险参与候选计算预算分配的算法。
+
+但必须先有数据证据。
+
+---
+
+# 十、第八阶段：评估是否值得训练新的 MatterGPT
+
+本轮默认不训练。
+
+只有满足以下条件，才建议进入下一阶段：
+
+1. 两个性质预测器具有足够的测试集排序能力；
+2. 不确定性具有实际校准效果；
+3. 候选排序优于随机和简单性质排序；
+4. 多样性约束没有明显损害目标命中率；
+5. Pareto 方法具有明确的多目标收益；
+6. 候选池具有足够的新颖性；
+7. 研究结果能够迁移到真正生成的 SLICES 候选。
+
+如果现有候选池不够，则明确提出需要训练一个统一配置的 MatterGPT：
+
+- SLICES v4.0.2；
+- 183 Token；
+- 415-token Context；
+- 固定 1903/238/238 划分；
+- 双目标条件；
+- 保存完整训练和生成配置。
+
+不得使用此前未通过兼容性审计的作者权重。
+
+不得假设 P3 已经成功训练了 MatterGPT。必须先检查是否存在真实可用的共享 Checkpoint。
+
+---
+
+# 十一、第九阶段：GO / STOP 标准
+
+## GO
+
+满足：
+
+1. 性质预测器在测试集具有可靠的排序能力；
+2. 不确定性与真实预测误差存在稳定关系；
+3. 搜索策略显著优于随机和简单性质排序；
+4. 多样性没有不可接受的下降；
+5. 结果在不同随机种子和目标条件下稳定；
+6. 不依赖测试集标签调参；
+7. 有明确的真实材料验证路径。
+
+## CONDITIONAL GO
+
+如果性质排序有效，但不确定性引导没有额外收益：
+
+保留多目标排序，停止复杂不确定性搜索。
+
+如果 Pareto 有收益，但预测器 OOD 能力不足：
+
+保留为离线搜索方法，不进入生成模型联合训练。
+
+## STOP
+
+出现：
+
+- 预测器排序能力不足；
+- 不确定性不能识别 OOD 误差；
+- 搜索结果只是重复训练材料；
+- Pareto 候选没有实际性质优势；
+- 多样性严重下降；
+- 预测收益不能在独立评价中复现；
+- 需要大量 DFT 才能维持方法有效性。
+
+---
+
+# 十二、第十阶段：最终交付
+
+新建：
+
+experiments/20261121_compute-1_mattergpt_p9/
+
+如果目录已存在，创建不覆盖的新版本。
+
+建议结构：
+
+```text
+experiments/20261121_compute-1_mattergpt_p9/
+├── audit/
+│   ├── Dataset_Audit.md
+│   ├── Property_Label_Audit.md
+│   ├── Leakage_Audit.md
+│   └── Model_Audit.md
+├── predictors/
+│   ├── baseline_results.csv
+│   ├── ensemble_results.csv
+│   ├── uncertainty_calibration.csv
+│   └── ood_analysis.csv
+├── candidate_search/
+│   ├── ranking_results.csv
+│   ├── pareto_results.csv
+│   ├── diversity_results.csv
+│   └── budget_comparison.csv
+├── reconstruction/
+│   └── available_reconstruction_records.csv
+├── literature/
+│   └── novelty_audit.md
+└── reports/
+    ├── P9_Predictor_Report.md
+    ├── P9_Search_Report.md
+    ├── P9_Uncertainty_Report.md
+    ├── P9_Novelty_Report.md
+    ├── P9_Algorithm_Proposal.md
+    └── P9_GO_STOP_Decision.md
+```
+
+所有结果必须保存：
+
+- Git commit；
+- 数据集 SHA256；
+- 模型配置；
+- 随机种子；
+- 训练日志；
+- 预测结果；
+- 候选选择记录；
+- 评价标签来源；
+- 实验参数；
+- SHA256 清单。
+
+---
+
+# 十三、最终必须回答的问题
+
+1. 当前两个性质是否能够被可靠预测？
+2. 预测器是否具有足够的候选排序能力？
+3. Ensemble 不确定性是否具有实际校准价值？
+4. 不确定性引导是否优于单纯性质排序？
+5. Pareto 搜索是否改善多性质目标覆盖？
+6. 多样性约束是否有必要？
+7. 候选搜索是否存在代理模型奖励投机？
+8. SLI2Cry 重建成功率能否纳入联合评价？
+9. 是否有足够证据支持训练统一 MatterGPT？
+10. 哪一种搜索方法最值得继续研究？
+11. 是否存在可以形成独立算法贡献的材料专用机制？
+12. 是否能够形成硕士论文第三章或第五章？
+
+## 十四、执行纪律
+
+- 本轮 CPU-only。
+- 不访问 GPU 3、4。
+- 不训练 MatterGPT。
+- 不进行大规模 SLI2Cry。
+- 不执行 DFT。
+- 不继续 PGCD/RAPG。
+- 不继续 SGAL/NCAO。
+- 不扩大 AMFR。
+- 不将代理模型预测当作真实物理性质。
+- 不将排序实验当成完整逆向生成实验。
+- 不将预测相关性解释为材料物理因果关系。
+- 不为了获得正面结果而修改固定测试集。
+
+**最终目标：验证在相同候选池和相同计算预算下，是否存在一种比 MatterGPT 原始采样更有效的材料候选选择机制，并判断它是否值得进一步与生成模型结合。**
+
+先完成数据审计、预测器基线和离线候选排序实验，再决定是否使用 GPU 训练 MatterGPT。

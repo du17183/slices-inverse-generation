@@ -1,0 +1,569 @@
+# MatterGPT P1 Phase 3：四臂采样策略对照实验
+
+## 一、实验目标
+
+项目：SLICES + MatterGPT 动态语法约束解码。
+
+当前 P1 结论：CONDITIONAL GO。
+
+本次实验目标是研究 FSM 与 Top-p 的执行顺序对生成结果的影响，确定最合适的约束采样策略。
+
+比较四种方法：
+
+| 编号 | 方法 | 说明 |
+|---|---|---|
+| A | Original Top-p | 原始 MatterGPT，不使用 FSM |
+| B | Mask → Top-p | 先 FSM 掩码，再归一化，再执行 Top-p |
+| C | Top-p → Mask | 先执行原始 Top-p，再进行 FSM 掩码 |
+| D | Mask Only | 只进行 FSM 掩码，不使用 Top-p |
+
+本次不训练模型、不修改模型权重、不修改 Tokenizer、不修改 FSM 的语法规则。
+
+核心研究问题：
+
+1. B 和 C 哪一种采样顺序更合理？
+2. C 是否能在保证语法合法性的同时，更好地保留原始 MatterGPT 的采样偏好？
+3. D 是否能够提高生成多样性，还是会引入过多低概率 Token？
+4. 四种方法在相同生成预算下，哪一种能产生更多可读 CIF？
+5. 当前 P1 是否应该采用 B、C 或其他采样方式？
+
+## 二、执行资源与硬限制
+
+服务器：
+
+```text
+compute-2
+```
+
+允许使用：
+
+```text
+GPU 4
+GPU 7
+```
+
+GPU 分配：
+
+- GPU 4：方法 C，Top-p → Mask。
+- GPU 7：方法 D，Mask Only。
+
+方法 A、B 直接复用历史实验结果，不重新运行。
+
+执行约束：
+
+1. 开始前确认 hostname 为 compute-2。
+2. 检查 GPU 4、7 的实际型号、UUID、显存和已有进程。
+3. 不得杀死其他用户或其他实验的进程。
+4. 不得使用其他 GPU。
+5. 两个新实验使用独立进程和日志。
+6. 本次新增 GPU 执行的总墙钟时间硬上限为 12 分钟。
+7. 从首次模型 GPU forward 开始计时，12 分钟到达必须立即停止 GPU 推理。
+8. 不允许通过延长时间、换卡或转移服务器完成剩余任务。
+9. 结构重建和 CPU 分析可以在 GPU 推理结束后继续执行。
+10. 如果资源检查不通过，停止并报告。
+
+本次提示词即为本次限定实验的执行授权，但授权范围仅限于上述四臂对照，不包括模型训练、额外 GPU 任务和跨条件扩展。
+
+## 三、实验目录
+
+首先定位现有项目：
+
+```text
+@LOCAL_PATH@/SLICES_mattergpt_fsm/
+```
+
+以实际项目位置为准，不得猜测或覆盖原始目录。
+
+本次输出：
+
+```text
+reports/phase3_four_arm/
+    A_original/
+    B_mask_top_p/
+    C_top_p_mask/
+    D_mask_only/
+    metrics/
+    figures/
+    logs/
+    Phase3_Report.md
+```
+
+A、B 的历史结果只建立索引或引用，不复制、修改或重新生成。
+
+## 四、历史数据复用与样本配对
+
+这是本次实验最重要的公平性要求。
+
+### 4.1 A/B 历史数据
+
+从已经完成的 E0/E1 实验中读取：
+
+- A：Original MatterGPT。
+- B：Current FSM，即 Mask → Top-p。
+
+每个方法选择：
+
+- Seed 42：50 条。
+- Seed 43：50 条。
+- Seed 44：50 条。
+
+合计每种方法 150 条。
+
+优先选取原 Pilot 中每个 Seed 的前 50 条。
+
+样本选择必须依据固定索引，不能根据 CIF 是否成功、生成结果好坏或其他实验指标进行筛选。
+
+### 4.2 RNG 状态核对
+
+必须检查历史实验是否保存了每个批次的 RNG 初始状态。
+
+C/D 必须尽量复用对应 A/B 样本的：
+
+- Seed。
+- Prompt。
+- 批次初始 RNG 状态。
+- Batch Size。
+- 模型权重。
+- Tokenizer。
+- 最大生成长度。
+- 固定解码步数。
+
+历史批次大小为 25，因此每个 Seed 采用两个 25 条批次，共 50 条。
+
+如果只有 RNG 哈希，没有可恢复的状态，不能声称严格配对。
+
+如果无法恢复历史随机状态：
+
+1. 暂停 GPU 生成。
+2. 输出缺失的状态信息。
+3. 说明可以进行的非严格配对替代方案。
+4. 等待用户确认后再执行。
+
+不得伪造随机数状态。
+
+### 4.3 生成预算
+
+| 方法 | Seed 数 | 每 Seed 数量 | 总数量 | 数据来源 |
+|---|---:|---:|---:|---|
+| A | 3 | 50 | 150 | 历史 |
+| B | 3 | 50 | 150 | 历史 |
+| C | 3 | 50 | 150 | 新生成 |
+| D | 3 | 50 | 150 | 新生成 |
+
+本次总共分析 600 条结果，其中新增生成只有 300 条。
+
+## 五、四种采样算法的精确定义
+
+所有方法统一使用：
+
+```python
+temperature = 1.2
+top_p = 0.9
+top_k = 0
+max_length = 397
+condition = [-1.0, 2.0]
+```
+
+其中：
+
+- Formation Energy = -1.0 eV/atom。
+- Band Gap = 2.0 eV。
+
+模型使用原始官方发布权重。
+
+FSM 使用 P1 已经验证的版本。
+
+### A：Original Top-p
+
+执行流程：
+
+```text
+Model Forward
+→ Temperature Scaling
+→ Top-p
+→ Sampling
+```
+
+不加入 FSM。
+
+直接复用历史 B0 结果。
+
+### B：Mask → Top-p
+
+执行流程：
+
+```text
+Model Forward
+→ Temperature Scaling
+→ FSM Mask
+→ Renormalization
+→ Top-p
+→ Sampling
+```
+
+这是当前已经完成的 P1 方法。
+
+直接复用历史 E1 结果。
+
+### C：Top-p → Mask
+
+执行流程：
+
+```text
+Model Forward
+→ Temperature Scaling
+→ Original Top-p
+→ FSM Mask
+→ Renormalization
+→ Sampling
+```
+
+要求：
+
+1. 首先按照原始未屏蔽分布执行 Top-p。
+2. 得到原始 nucleus 候选集合。
+3. 与 FSM 合法 Token 集合求交集。
+4. 在合法候选集合中重新归一化。
+5. 进行采样。
+
+特殊情况：
+
+如果 Top-p 候选集合中没有任何合法 Token：
+
+- 不允许直接解除 FSM 掩码。
+- 不允许选择非法 Token。
+- 按原始概率从高到低，逐步向候选集合扩展。
+- 直到至少存在一个合法 Token。
+- 记录发生回退的次数、扩展排名和前缀状态。
+
+这一方法应命名为：
+
+Top-p → Mask with Adaptive Legal Fallback。
+
+不得把它与没有回退机制的纯 Top-p → Mask 混为一谈。
+
+### D：Mask Only
+
+执行流程：
+
+```text
+Model Forward
+→ Temperature Scaling
+→ FSM Mask
+→ Renormalization
+→ Sampling
+```
+
+不执行 Top-p。
+
+使用完整合法 Token 概率分布采样。
+
+其目的在于研究 Top-p 对受约束生成的作用。
+
+### 统一约束
+
+四种方法：
+
+- 使用相同模型权重。
+- 使用相同 Tokenizer。
+- 使用相同 Prompt。
+- 使用相同目标条件。
+- 使用相同 FSM 语法规则（适用的方法）。
+- 使用相同最大长度。
+- 使用相同 EOS 处理。
+- 使用相同生成批次大小。
+
+保持原项目的固定解码步数和同形状随机数调用方式。
+
+不能为了提高某个方法的指标而单独修改其生成长度或终止规则。
+
+## 六、必须记录的采样分布指标
+
+本次实验不只是比较最终生成结果，还要解释不同采样顺序为什么产生不同结果。
+
+每个生成位置至少记录：
+
+1. 原始 Token 概率分布。
+2. 原始 Top-p 候选数量。
+3. FSM 合法 Token 数量。
+4. FSM 屏蔽 Token 数量。
+5. Top-p 与合法集合的交集数量。
+6. 是否发生自适应回退。
+7. 回退扩展的 Token 排名。
+8. 最终采样候选数量。
+9. 最终采样 Token。
+10. 最终采样分布熵。
+
+重点统计：
+
+### 1. 合法 Token 概率质量
+
+\[
+M_t=\sum_{i\in V_t}P_t(i)
+\]
+
+其中 \(V_t\) 为合法 Token 集合。
+
+观察原始模型在每一步分配给合法 Token 的概率质量。
+
+### 2. Top-p 候选合法比例
+
+\[
+R_t=
+\frac{|S_p\cap V_t|}{|S_p|}
+\]
+
+其中 \(S_p\) 是原始 Top-p 候选集合。
+
+### 3. Top-p 合法候选覆盖率
+
+\[
+C_t=
+\frac{\sum_{i\in S_p\cap V_t}P_t(i)}
+{\sum_{i\in V_t}P_t(i)}
+\]
+
+用于衡量原始 nucleus 候选集合保留了多少合法概率质量。
+
+### 4. 回退率
+
+\[
+F_{\mathrm{fallback}}=
+\frac{N_{\mathrm{fallback}}}
+{N_{\mathrm{generation\ steps}}}
+\]
+
+分别按 Token 步和生成序列统计。
+
+以上指标必须根据真实 logits 计算，不得用随机分布模拟替代。
+
+## 七、生成结果的统一评估
+
+所有 600 条样本使用相同的评估代码和相同的版本。
+
+固定：
+
+- SLICES 4.0.2。
+- Strategy 4 几何重建。
+- CHGNet 0.3.0 CPU。
+- ASE FIRE。
+- FrechetCellFilter。
+- fmax = 0.20 eV/Å。
+- 最大弛豫步数 = 100。
+
+不引入 MatterSim，不进行 DFT。
+
+必须统计：
+
+| 指标 | 说明 |
+|---|---|
+| SLICES Validity | 字符串严格合法率 |
+| Graph Validity | 图结构有效率 |
+| CIF Written Rate | CIF 文件写出率 |
+| CIF Readability | CIF 可读率 |
+| Reconstruction Rate | 成功重建率 |
+| Relaxation Success | 弛豫收敛率 |
+| Uniqueness | 可读结构中的唯一性 |
+| Novelty | 如果缺乏完整训练集，留空 |
+| Generation Throughput | 每秒生成条数 |
+| CIF Throughput | 每秒产生可读 CIF 的数量 |
+
+每个指标必须标注分母。
+
+不能将 CIF 写出成功与 CIF 可读混为一谈。
+
+不能将弛豫收敛等同于热力学稳定。
+
+不能将目标条件输入等同于材料已经达到目标性质。
+
+## 八、核心对照表
+
+最终必须形成：
+
+| 方法 | SLICES Validity | Graph Validity | CIF Readability | Relaxation | Uniqueness | Throughput |
+|---|---:|---:|---:|---:|---:|---:|
+| A Original Top-p | | | | | | |
+| B Mask → Top-p | | | | | | |
+| C Top-p → Mask | | | | | | |
+| D Mask Only | | | | | | |
+
+同时给出三个 Seed 的独立结果：
+
+| Seed | A CIF | B CIF | C CIF | D CIF |
+|---|---:|---:|---:|---:|
+| 42 | | | | |
+| 43 | | | | |
+| 44 | | | | |
+
+本次每臂只有 150 条，属于 Pilot。
+
+必须明确报告：
+
+- 每个 Seed 的独立数量只有 50。
+- C/D 的总样本量只有 150。
+- 不得将 Pilot 结果写成统计显著的普遍结论。
+- 不得直接用历史 1500 条 A/B 汇总值与新生成的 150 条 C/D 做公平性比较。
+
+历史 A/B 的全量结果可以放在附录中，但主比较必须使用相同的 150 个历史样本索引。
+
+## 九、GPU 12 分钟执行预算
+
+开始 GPU 工作之前：
+
+1. 完成历史数据定位。
+2. 完成样本索引确定。
+3. 完成 RNG 状态恢复验证。
+4. 完成模型加载预检查。
+5. 完成采样代码单元测试。
+6. 检查 GPU 4、7 是否空闲。
+
+只有全部通过后才启动 C/D。
+
+GPU 4：
+
+```text
+C：Top-p → Mask
+150 条
+```
+
+GPU 7：
+
+```text
+D：Mask Only
+150 条
+```
+
+两组实验并行执行。
+
+GPU 硬限制：
+
+- 从第一次 GPU Forward 开始计时。
+- 总墙钟执行时间不超过 12 分钟。
+- 达到 12 分钟立即停止 GPU Forward。
+- 不能延长。
+- 不能换卡。
+- 不能将未完成任务转移到其他服务器。
+- 不能使用其他 GPU。
+
+如果时间不够：
+
+- 保存已生成结果。
+- 记录完成数量。
+- 记录停止时所在 Seed 和 Batch。
+- 明确标记实验未完成。
+- 不得将部分数据伪装成完整的 150 条结果。
+
+本次不做速度优劣的最终结论，因为 C/D 在不同物理 GPU 上并行运行。
+
+## 十、结果分析与决策
+
+重点回答：
+
+### 问题 1
+
+C 是否比 B 更好地保留原始 MatterGPT 的采样偏好？
+
+查看：
+
+- 原始 Top-p 合法候选保留率。
+- 合法 Token 概率质量。
+- 分布熵。
+- CIF 生成率。
+
+### 问题 2
+
+B 是否通过重新归一化获得了更高的结构产出？
+
+比较 B、C 的：
+
+- 合法率。
+- CIF 可读率。
+- 弛豫成功率。
+
+### 问题 3
+
+D 是否因为取消 Top-p 而提高多样性？
+
+观察：
+
+- Uniqueness。
+- 化学式分布。
+- CIF 结构分布。
+- 低概率 Token 使用比例。
+
+### 问题 4
+
+哪种算法值得进入正式扩展？
+
+采用以下决策：
+
+| 结果 | 后续选择 |
+|---|---|
+| C 与 B 质量相当、多样性更好 | 优先扩展 C |
+| B 的 CIF 产出更高且多样性不下降 | 保留 B |
+| D 的多样性明显提高但质量下降 | D 作为对照，不作为默认方案 |
+| B/C/D 均无稳定优势 | 保留 P1 为辅助模块，不再扩大投入 |
+
+不能仅凭 150 条 Pilot 选择统计意义上的最优算法。
+
+如果某种方法值得扩展，先制定下一阶段配对实验计划，再等待用户确认。
+
+## 十一、最终交付
+
+输出：
+
+```text
+reports/phase3_four_arm/
+    Phase3_Report.md
+    four_arm_metrics.csv
+    per_seed_metrics.csv
+    sample_level_results.csv
+    sampling_distribution_metrics.csv
+    fallback_analysis.csv
+    rng_replay_audit.md
+    environment_manifest.txt
+    experiment_manifest.json
+    figures/
+```
+
+报告必须包含：
+
+1. 四种方法的算法差异。
+2. A/B 历史样本复用情况。
+3. C/D 新增样本情况。
+4. RNG 状态配对验证。
+5. Top-p 合法候选覆盖分析。
+6. 自适应回退频率。
+7. SLICES 合法率对比。
+8. CIF 可读率对比。
+9. 多样性分析。
+10. 每个 Seed 的结果。
+11. GPU 执行时间与实际新增生成数量。
+12. 下一步推荐方法。
+
+最终明确回答：
+
+- 当前 B 是否优于 C？
+- C 是否值得替换 B？
+- D 是否值得保留？
+- P1 应该使用哪一种最终解码策略？
+- 是否建议扩大正式样本量？
+- 是否已经具备进入跨条件实验的条件？
+
+## 十二、执行纪律
+
+- 优先复用历史结果。
+- 不重复生成 A/B。
+- C/D 各新增 150 条，不擅自扩大。
+- 不进行模型训练。
+- 不修改模型权重。
+- 不修改原始 FSM 规则。
+- 不虚构 RNG 状态。
+- 不虚构 logits。
+- 不修改统计分母。
+- 不跳过失败样本。
+- 不超过 12 分钟 GPU 预算。
+- 所有实验结果必须可追溯。
+- 遇到无法配对或资源阻塞时先停止并报告。
+
+**现在开始：先完成历史样本、RNG 状态和 GPU 资源审计。审计通过后，在 compute-2 的 GPU 4、7 上并行执行 C/D，各 150 条，严格遵守 12 分钟总墙钟预算。**
