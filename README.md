@@ -30,7 +30,7 @@ python -B scripts/replay_p115.py
 sha256sum -c --quiet manifests/SHA256SUMS
 ```
 
-The replay uses released candidate scores and distance matrices with the frozen D2/D4 source. It checks the chosen outputs, main table, paired intervals and quality guards without model inference. See the [scope and asset restoration notes](docs/reproducibility.md).
+The replay uses released candidate scores and distance matrices with the frozen D2/D4 source. It checks the chosen outputs, main table, paired intervals and quality guards without model inference. The exact frozen MLE weights are in the [P115 checkpoint Release](https://github.com/du17183/slices-inverse-generation/releases/tag/p115-mle-weights-v1). See the [scope and asset restoration notes](docs/reproducibility.md).
 
 ## Research history and terms
 
