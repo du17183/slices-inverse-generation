@@ -1,0 +1,23 @@
+{
+  "sources": [
+    {
+      "phase": "P115_c2_d4_integrated_validation",
+      "file": "data/test/pools.json",
+      "sha256": "85032c1db83026959241fa9ad795013e732ed3bc62bd97b1849abf9e12439b90"
+    },
+    {
+      "phase": "P113_pra_k2_d4_triple_combination",
+      "file": "data/test/pools.json",
+      "sha256": "8ab670835fde8ddc66ffca1a7965d0cc0ae4db0fb05b7f931a411b1b5405def9"
+    }
+  ],
+  "description": "Frozen project-generated P115 C0 and P113 MLE C2 summaries. No weights, original reference CIFs, logits or per-atom training data.",
+  "pools": 624,
+  "rows": 4992,
+  "output_slots_per_cell": 936,
+  "seeds": [
+    9301,
+    9302,
+    9303
+  ]
+}
